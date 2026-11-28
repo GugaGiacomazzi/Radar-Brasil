@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T22:40:34.359Z",
+  "updated": "2026-11-28T23:38:34.458Z",
   "market": {
     "ibov": {
       "price": 176573.34,
       "pct": -0.13,
-      "time": "2026-11-28T22:40:26.967Z",
+      "time": "2026-11-28T23:38:28.194Z",
       "history": [
         {
           "d": "2026-10-29",
@@ -141,6 +141,60 @@
   },
   "news": [
     {
+      "title": "Bolsonaro apresenta melhora clínica, mas segue sem previsão de alta de hospital em Brasília",
+      "link": "https://www.estadao.com.br/politica/bolsonaro-apresenta-melhora-clinica-mas-segue-sem-previsao-de-alta/",
+      "date": "2026-11-28T23:17:13.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Embolar CEF com BRB é o anti-pragmatismo, Trabuco que se cuide!",
+      "link": "https://www.estadao.com.br/politica/eliane-cantanhede/embolar-cef-com-brb-e-o-anti-pragmatismo-trabuco-que-se-cuide/",
+      "date": "2026-11-28T23:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Augusto Lima, que voltou a ser preso pela PF, é ligado a petistas da Bahia",
+      "link": "https://g1.globo.com/politica/noticia/2026/11/28/augusto-lima-que-voltou-a-ser-preso-pela-pf-e-ligado-a-petistas-da-bahia.ghtml",
+      "date": "2026-11-28T22:58:51.000Z",
+      "summary": "PF prende Augusto Lima, ex-CEO do Banco Master O ex-banqueiro Augusto Lima, que voltou a ser preso neste sábado (28) pela Polícia Federal (PF) por descumprimento de medida cautelar que o proibia de \"gerir, dirigir ou administrar empresas\", é ligado a petistas ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Empresa ligada a MC Ryan SP comprou R$ 227 milhões em criptomoedas em 3 meses, diz PF",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/empresa-ligada-a-mc-ryan-sp-comprou-r-227-milhoes-em-criptomoedas-em-3-meses-diz-pf/",
+      "date": "2026-11-28T22:53:55.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bolsonaro tem melhora clínica e avança para dieta cremosa, diz boletim",
+      "link": "https://www.poder360.com.br/poder-saude/bolsonaro-tem-melhora-clinica-e-avanca-para-dieta-cremosa-diz-boletim/",
+      "date": "2026-11-28T22:53:07.000Z",
+      "summary": "Ex-presidente continua em tratamento contra suboclusão intestinal e broncopneumonia; internado desde 20 de novembro, segue sem previsão de alta",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PF prende Augusto Lima, ex-sócio de Vorcaro no Banco Master",
+      "link": "https://www.poder360.com.br/poder-justica/pf-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
+      "date": "2026-11-28T22:40:36.000Z",
+      "summary": "Medida foi determinada pelo presidente do STF, Edson Fachin; mandado de prisão integra a 11ª fase da operação Compliance Zero",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
       "title": "Netanyahu propõe governo rotativo com Eisenkot de primeiro-ministro no início",
       "link": "https://www.bbc.com/portuguese/articles/cqx2xrejxz19o?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T22:32:15.000Z",
@@ -177,6 +231,15 @@
       "type": "imprensa"
     },
     {
+      "title": "Brasileiro gasta menos por compra, mas vendas online na Black Friday 2026 movimentam 5,45 bilhões",
+      "link": "https://www.estadao.com.br/economia/negocios/brasileiro-gasta-menos-por-compra-mas-vendas-online-na-black-friday-2026-movimentam-545-bilhoes/",
+      "date": "2026-11-28T22:15:13.000Z",
+      "summary": "Levantamento da plataforma de inteligência de mercado Neotrust mostra os setores que tiveram mais vendas e os que decepcionaram; confira",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
       "title": "Waldez Góes realiza cirurgia de urgência no Amapá",
       "link": "https://www.poder360.com.br/poder-saude/waldez-goes-realiza-cirurgia-de-urgencia-no-amapa/",
       "date": "2026-11-28T22:10:59.000Z",
@@ -191,15 +254,6 @@
       "date": "2026-11-28T22:05:17.000Z",
       "summary": "Luiz Carlos Trabuco Cappi, presidente do Conselho de Administração do Bradesco Edilson Rodrigues/Agência Senado O novo ministro da Fazenda, Luiz Carlos Trabuco, se reunirá pela primeira vez com o atual chefe da pasta, Dario Durigan, na próxima terça-feira (1º)",
       "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alcolumbre vê Salomão como meio-termo para Lula indicar ao STF",
-      "link": "https://www.poder360.com.br/poder-justica/alcolumbre-ve-salomao-como-meio-termo-para-lula-indicar-ao-stf/",
-      "date": "2026-11-28T22:02:52.000Z",
-      "summary": "Presidente do Senado avalia que ministro do STJ seria solução possível entre Rodrigo Pacheco e Jorge Messias; petista cogita indicar novamente o AGU",
-      "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -258,24 +312,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Presidente do PL diz que vai se encontrar com Lula sobre 8/1 e que Bolsonaro concordou com reunião",
-      "link": "https://www.estadao.com.br/politica/presidente-do-pl-diz-que-vai-se-encontrar-com-lula-e-que-bolsonaro-concordou-com-reuniao/",
-      "date": "2026-11-28T21:07:52.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "“Conversa com Lula será sobre anistia”, diz Valdemar",
-      "link": "https://www.poder360.com.br/poder-partidos-politicos/conversa-com-lula-sera-sobre-anistia-diz-valdemar/",
-      "date": "2026-11-28T21:05:25.000Z",
-      "summary": "Presidente do PL disse que teve aval de Jair Bolsonaro para reunião com o petista; declarou que a oposição não será contra tudo: \"Votaremos a favor de temas do interesse do Brasil\"",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Podemos conversa com emissários de Lula e quer indicar deputado para o governo",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/podemos-conversa-com-emissarios-de-lula-e-quer-indicar-deputado-para-o-governo.shtml",
       "date": "2026-11-28T21:00:00.000Z",
@@ -305,15 +341,6 @@
     {
       "title": "Da química de Trabuco com Lula dependerá a saúde econômica do Brasil",
       "link": "https://www.estadao.com.br/economia/gustavo-hb-franco/da-quimica-de-trabuco-com-lula-dependera-a-saude-economica-do-brasil/",
-      "date": "2026-11-28T20:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Estados Unidos: Chegou a hora do grande ajuste nos mercados financeiros?",
-      "link": "https://www.estadao.com.br/economia/jose-roberto-mendonca-de-barros/estados-unidos-chegou-hora-do-ajuste/",
       "date": "2026-11-28T20:00:00.000Z",
       "summary": "",
       "source": "Estadão",
@@ -389,7 +416,7 @@
       "date": "2026-11-28T15:58:04.000Z",
       "summary": "Saiba como a indicação de Trabuco para o Ministério da Fazenda foi recebida na política O presidente Luiz Inácio Lula da Silva (PT) afirmou neste sábado que Luiz Carlos Trabuco, presidente do Conselho de Administração do Bradesco e escolhido para o Ministério ",
       "source": "g1",
-      "cat": "politica",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -420,15 +447,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Se em 40 anos o Brasil cresceu menos que outros países, algo deve mudar, diz David Feffer, da Suzano",
-      "link": "https://www.estadao.com.br/economia/negocios/entrevista-david-feffer-suzano-crescimento-brasil/",
-      "date": "2026-11-28T15:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula está cometendo o mesmo erro de Dilma em 2015, diz Jones Manoel",
       "link": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T13:31:27.000Z",
@@ -447,12 +465,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Câmara do Rio dará medalha à deputada Índia Armelau, que incentivou a demissão de ‘petistas’",
-      "link": "https://www.estadao.com.br/politica/camara-do-rio-dara-medalha-a-deputada-india-armelau-que-incentivou-a-demissao-de-petistas-nprp/",
-      "date": "2026-11-28T01:19:30.000Z",
+      "title": "Manifesto em Paris propõe discutir os limites do poder dos bilionários nas sociedades democráticas",
+      "link": "https://www.estadao.com.br/economia/fabio-gallo/manifesto-em-paris-propoe-discutir-os-limites-do-poder-dos-bilionarios-nas-sociedades-democraticas/",
+      "date": "2026-11-28T01:00:00.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "politica",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -490,15 +508,6 @@
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Netanyahu não será convidado para posse de Lula, mas Planalto tem plano para evitar crise com Israel",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/netanyahu-nao-sera-convidado-para-posse-de-lula-mas-planalto-tem-plano-para-evitar-crise-com-israel/",
-      "date": "2026-11-27T19:46:06.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
     },
     {
       "title": "Estatuto dos Cães e Gatos no Plenário",
