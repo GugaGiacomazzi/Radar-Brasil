@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T21:41:30.117Z",
+  "updated": "2026-11-28T22:40:34.359Z",
   "market": {
     "ibov": {
       "price": 176573.34,
       "pct": -0.13,
-      "time": "2026-11-28T21:41:23.816Z",
+      "time": "2026-11-28T22:40:26.967Z",
       "history": [
         {
           "d": "2026-10-29",
@@ -141,6 +141,87 @@
   },
   "news": [
     {
+      "title": "Netanyahu propõe governo rotativo com Eisenkot de primeiro-ministro no início",
+      "link": "https://www.bbc.com/portuguese/articles/cqx2xrejxz19o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-28T22:32:15.000Z",
+      "summary": "Eisenkot, incumbido no início deste mês de formar um governo em 28 dias, respondeu convidando Netanyahu para \"negociações genuínas e aceleradas\".",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Polícia Federal prende Augusto Lima, ex-sócio de Vorcaro no Banco Master",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/policia-federal-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
+      "date": "2026-11-28T22:24:53.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Valdemar terá reunião com Lula e diz que PL não fará oposição radical se houver indulto por 8/1",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/valdemar-tera-reuniao-com-lula-e-diz-que-pl-nao-fara-oposicao-radical-se-houver-indulto-por-81.shtml",
+      "date": "2026-11-28T22:22:00.000Z",
+      "summary": "O presidente do PL, Valdemar Costa Neto, afirmou à Folha que se reunirá com o presidente Lula (PT) na próxima terça-feira (1) para defender que, caso o petista aprove um indulto aos presos do 8 de Janeiro, o partido não fará uma \"oposição radical\" ao governo. ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ubrabio leva estudos ao governo para defender mais biodiesel no diesel",
+      "link": "https://www.poder360.com.br/poder-energia/ubrabio-leva-estudos-ao-governo-para-defender-mais-biodiesel-no-diesel/",
+      "date": "2026-11-28T22:17:35.000Z",
+      "summary": "Pesquisas da UnB e do Senai Cimatec foram entregues ao ministério e avaliam a viabilidade técnica das misturas B16 e B17",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Waldez Góes realiza cirurgia de urgência no Amapá",
+      "link": "https://www.poder360.com.br/poder-saude/waldez-goes-realiza-cirurgia-de-urgencia-no-amapa/",
+      "date": "2026-11-28T22:10:59.000Z",
+      "summary": "Ministro da Integração e do Desenvolvimento Regional foi submetido a um procedimento para a retirada de um cálculo renal e a desobstrução do ureter",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trabuco e Durigan se reúnem na terça; futuro ministro ainda não definiu nomes de sua equipe para transição",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/28/trabuco-e-durigan-se-reunem-na-terca-futuro-ministro-ainda-nao-definiu-nomes-de-sua-equipe-para-transicao.ghtml",
+      "date": "2026-11-28T22:05:17.000Z",
+      "summary": "Luiz Carlos Trabuco Cappi, presidente do Conselho de Administração do Bradesco Edilson Rodrigues/Agência Senado O novo ministro da Fazenda, Luiz Carlos Trabuco, se reunirá pela primeira vez com o atual chefe da pasta, Dario Durigan, na próxima terça-feira (1º)",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alcolumbre vê Salomão como meio-termo para Lula indicar ao STF",
+      "link": "https://www.poder360.com.br/poder-justica/alcolumbre-ve-salomao-como-meio-termo-para-lula-indicar-ao-stf/",
+      "date": "2026-11-28T22:02:52.000Z",
+      "summary": "Presidente do Senado avalia que ministro do STJ seria solução possível entre Rodrigo Pacheco e Jorge Messias; petista cogita indicar novamente o AGU",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Congresso pode dar um golpe a jato no governo das políticas públicas",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/11/congresso-pode-dar-um-golpe-a-jato-no-governo-das-politicas-publicas.shtml",
+      "date": "2026-11-28T21:58:00.000Z",
+      "summary": "Luiz Carlos Trabuco é banqueiro ou bancário? É \"pelo social\"? É capitalista e representante de \"fração\" de sua classe? Luiz Inácio Lula da Silva fez um lance político inteligente ou traiu seu programa e o povo ao nomeá-lo para a Fazenda? Rendeu-se outra vez ao",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "PF prende Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/pf-prende-augusto-lima-ex-socio-de-daniel-vorcaro-no-banco-master.shtml",
+      "date": "2026-11-28T21:47:00.000Z",
+      "summary": "A Polícia Federal prendeu Augusto Lima, ex-sócio de Daniel Vorcaro no Banco Master. A medida foi tomada por decisão do presidente do STF (Supremo Tribunal Federal), Edson Fachin. Leia mais (11/28/2026 - 18h47)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
       "title": "Governo e Congresso articulam drible à Lei das Estatais para acomodar derrotados nas urnas",
       "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/governo-e-congresso-articulam-drible-a-lei-das-estatais-para-acomodar-derrotados-nas-urnas.shtml",
       "date": "2026-11-28T21:23:00.000Z",
@@ -213,24 +294,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Gilmar enaltece FHC depois de Lula chamá-lo de “morto-vivo”",
-      "link": "https://www.poder360.com.br/poder-justica/gilmar-enaltece-fhc-depois-de-lula-chama-lo-de-morto-vivo/",
-      "date": "2026-11-28T20:29:36.000Z",
-      "summary": "Ministro do STF não citou a declaração nem o nome do petista, que pediu desculpas neste sábado (28.nov) pela \"gafe\"",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alckmin na Segurança Pública é boa escolha, diz Tarso Genro",
-      "link": "https://www.poder360.com.br/poder-governo/alckmin-na-seguranca-publica-e-boa-escolha-diz-tarso-genro/",
-      "date": "2026-11-28T20:21:52.000Z",
-      "summary": "Para ex-ministro da Justiça, vice-presidente é \"gestor experiente, pessoa de muita responsabilidade e honestidade\"",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "É preciso levar a China a sério no agro",
       "link": "https://www.estadao.com.br/economia/marcos-jank/e-preciso-levar-a-china-a-serio-no-agro/",
       "date": "2026-11-28T20:00:00.000Z",
@@ -267,33 +330,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Milei diz não ter interesse em ser convidado para posse de Lula",
-      "link": "https://www.poder360.com.br/poder-internacional/milei-diz-nao-ter-interesse-em-ser-convidado-para-posse-de-lula/",
-      "date": "2026-11-28T19:56:41.000Z",
-      "summary": "Presidente argentino volta a criticar o petista, mas afirma que as relações comerciais entre Brasil e Argentina estão intactas",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Black Friday movimenta R$ 5,4 bi em compras online, alta de 3% em relação a 2025",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/black-friday-movimenta-r-54-bi-em-compras-online-alta-de-3-em-relacao-a-2025.shtml",
-      "date": "2026-11-28T19:33:00.000Z",
-      "summary": "A Black Friday desta sexta-feira (27) movimentou mais de R$ 5,4 bilhões em compras online, um avanço de 3% em relação ao faturamento registrado na mesma data de 2025. As promoções geraram 10,5 milhões de pedidos, 10,5% a mais do que no ano passado. Leia mais (",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Shopping Iguatemi atravessa seis décadas e expõe mudança social em SP",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/shopping-iguatemi-atravessa-seis-decadas-e-expoe-mudanca-social-em-sp.shtml",
-      "date": "2026-11-28T19:22:00.000Z",
-      "summary": "A inauguração do Shopping Center Iguatemi, em 1966, coincide com um dos processos de renovação urbana da cidade de São Paulo e mudou a vida da vizinhança. O maior empreendimento da América Latina foi construído muito perto da minha casa. Leia mais (11/28/2026 ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Em nova derrota para Milei, corte internacional rejeita pedido para barrar extração de petróleo nas Malvinas",
       "link": "https://www.bbc.com/portuguese/articles/cm62pnnvpd30o?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T19:21:12.000Z",
@@ -325,15 +361,6 @@
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/kim-propoe-plebiscito-para-aumento-de-salario-de-deputados-e-senadores.shtml",
       "date": "2026-11-28T18:52:00.000Z",
       "summary": "O deputado federal Kim Kataguiri (Missão-SP) apresentou um projeto de lei que condiciona aumentos salariais e de benefícios de deputados federais e senadores à aprovação da população em plebiscito. Leia mais (11/28/2026 - 15h52)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Estradas sem controle turbinam devastação e crime organizado na Amazônia, diz filha de Chico Mendes",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/estradas-sem-controle-turbinam-devastacao-e-crime-organizado-na-amazonia-diz-filha-de-chico-mendes.shtml",
-      "date": "2026-11-28T18:35:00.000Z",
-      "summary": "A abertura e pavimentação de estradas sem a adoção de medidas de preservação da natureza ameaçam o bioma amazônico, territórios índígenas e reservas extrativistas no estado do Acre, alerta a ambientalista Ângela Mendes. Leia mais (11/28/2026 - 15h35)",
       "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
@@ -393,15 +420,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Ministro da Educação diz que Pé-de-Meia Universitário começa em março",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/28/ministro-da-educacao-diz-que-pe-de-meia-universitario-comeca-em-marco.ghtml",
-      "date": "2026-11-28T15:01:40.000Z",
-      "summary": "O ministro da Educação, Leonardo Barchini, afirmou neste sábado (28) que o programa Pé-de-Meia Universitário vai começar em março, por estudantes de universidades públicas inscritos no Cadastro Único para Programas Sociais do governo federal (CadÚnico). 🔎O Ca",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Se em 40 anos o Brasil cresceu menos que outros países, algo deve mudar, diz David Feffer, da Suzano",
       "link": "https://www.estadao.com.br/economia/negocios/entrevista-david-feffer-suzano-crescimento-brasil/",
       "date": "2026-11-28T15:00:00.000Z",
@@ -411,30 +429,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Lula pede desculpas por chamar FHC de morto-vivo: ‘Prometo nunca mais cometer uma gafe dessas’",
-      "link": "https://www.estadao.com.br/politica/lula-pede-desculpas-por-chamar-fhc-de-morto-vivo-prometo-nunca-mais-cometer-uma-gafe-dessas/",
-      "date": "2026-11-28T14:48:40.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula está cometendo o mesmo erro de Dilma em 2015, diz Jones Manoel",
       "link": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T13:31:27.000Z",
       "summary": "Autodeclarado comunista radical, Jones Manoel critica ajuste nas contas feito por governo Lula e faz alerta sobre risco de repetir \"erros\" do governo de Dilma Rousseff.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo prorroga subvenção ao diesel por mais 30 dias",
-      "link": "https://g1.globo.com/economia/noticia/2026/11/28/governo-prorroga-subvencao-ao-diesel-por-mais-30-dias.ghtml",
-      "date": "2026-11-28T12:40:37.000Z",
-      "summary": "Gasolina combustível etanol diesel posto de combustíveis bomba Marcelo Camargo/Agência Brasil c O Ministério da Fazenda prorrogou a chamada subvenção ao diesel, ou seja, um tipo de subsídio, por mais 30 dias. A medida foi formalizada em uma portaria assinada p",
-      "source": "g1",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -492,6 +492,15 @@
       "type": "oficial"
     },
     {
+      "title": "Netanyahu não será convidado para posse de Lula, mas Planalto tem plano para evitar crise com Israel",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/netanyahu-nao-sera-convidado-para-posse-de-lula-mas-planalto-tem-plano-para-evitar-crise-com-israel/",
+      "date": "2026-11-27T19:46:06.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
       "title": "Estatuto dos Cães e Gatos no Plenário",
       "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/11/estatuto-dos-caes-e-gatos-no-plenario",
       "date": "2026-11-27T19:45:17.000Z",
@@ -546,15 +555,6 @@
       "type": "oficial"
     },
     {
-      "title": "Caso Master: Senador pede levantamento do sigilo de relatórios sobre ministros ao STF",
-      "link": "https://www.estadao.com.br/politica/caso-master-senador-pede-levantamento-do-sigilo-de-relatorios-sobre-ministros-ao-stf-nprp/",
-      "date": "2026-11-27T15:11:56.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Dólar cai e bolsa sobe: a reação do mercado - e de economistas - à escolha de Trabuco para a Fazenda",
       "link": "https://www.bbc.com/portuguese/articles/cv8e014e88xgo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-27T13:53:59.000Z",
@@ -589,15 +589,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "A reação da imprensa internacional à indicação de Trabuco para o Ministério da Fazenda",
-      "link": "https://www.bbc.com/portuguese/articles/cw20x68drd43o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T10:21:42.000Z",
-      "summary": "Indicação de Trabuco foi classificada pela imprensa internacional como uma escolha estratégica para ajudar a tranquilizar o mercado diante da dívida pública",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Os cabo-verdianos abraçaram a ideia do desenvolvimento, diz chefe da ONU no país",
