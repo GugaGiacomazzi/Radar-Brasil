@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T18:04:29.787Z",
+  "updated": "2026-11-29T19:21:22.719Z",
   "market": {
     "ibov": {
       "price": 176573.34,
       "pct": -0.13,
-      "time": "2026-11-29T18:04:22.947Z",
+      "time": "2026-11-29T19:21:18.131Z",
       "history": [
         {
           "d": "2026-10-30",
@@ -137,21 +137,93 @@
   },
   "news": [
     {
-      "title": "Associação de Alzheimer critica fala de Lula sobre FHC",
-      "link": "https://www.poder360.com.br/poder-saude/associacao-de-alzheimer-critica-fala-de-lula-sobre-fhc/",
-      "date": "2026-11-29T17:49:48.000Z",
-      "summary": "ABRAz diz que fala “não foi apropriada” e que “nada justifica o descuido”; presidente se desculpou",
+      "title": "Trabuco diz que juros altos travam redução do Custo Brasil",
+      "link": "https://www.poder360.com.br/poder-economia/trabuco-diz-que-juros-altos-travam-reducao-do-custo-brasil/",
+      "date": "2026-11-29T19:11:25.000Z",
+      "summary": "Artigo foi escrito antes de aceitar convite para a Fazenda; futuro ministro cita entraves estimados em R$ 3,5 trilhões",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Não dá para acreditar em Papai Noel, diz Carlos após PT rejeitar anistia",
-      "link": "https://www.poder360.com.br/poder-partidos-politicos/nao-da-para-acreditar-em-papai-noel-diz-carlos-apos-pt-rejeitar-anistia/",
-      "date": "2026-11-29T17:38:48.000Z",
-      "summary": "Senador eleito reage à declaração de Edinho Silva a 2 dias do encontro de Lula com Valdemar Costa Neto, marcado para 3ª feira (1º.dez)",
+      "title": "Opep+ não ajustará a produção de petróleo no 1º trimestre de 2027",
+      "link": "https://www.poder360.com.br/poder-internacional/opep-nao-ajustara-a-producao-de-petroleo-no-1o-trimestre-de-2027/",
+      "date": "2026-11-29T19:02:46.000Z",
+      "summary": "Grupo manterá cotas atuais e voltará a avaliar volume de extração em junho; possibilidade de revisão não está descartada",
       "source": "Poder360",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Eleição na Espanha tem participação recorde: votação maior beneficiará esquerda ou direita?",
+      "link": "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T18:58:45.000Z",
+      "summary": "Participação até as 18h locais foi 15 pontos percentuais superior à registrada no mesmo horário nas eleições de julho de 2023; movimento tende a favorecer esquerda, mas avanço da direita radical pode limitar ganhos, segundo analistas.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Justiça do Maranhão abre processo para romper contrato de depósitos com BRB",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/justica-do-maranhao-abre-processo-para-romper-contrato-de-depositos-com-brb.shtml",
+      "date": "2026-11-29T18:58:00.000Z",
+      "summary": "O TJMA (Tribunal de Justiça do Maranhão) abriu um procedimento administrativo para rescindir o contrato com o BRB (Banco de Brasília), responsável pela administração de depósitos judiciais, precatórios e RPVs (requisições de pequeno valor) no estado. Leia mais",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fachin diz que não cabe a ele sugerir nomes para Lula indicar ao STF",
+      "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-nao-cabe-a-ele-sugerir-nomes-para-lula-indicar-ao-stf/",
+      "date": "2026-11-29T18:40:28.000Z",
+      "summary": "Presidente do Supremo afirma que sugestão “quebra princípio republicano” e que cabe ao Senado analisar indicação do petista",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fachin chama de 'inadequada' possibilidade de indicar a Lula nomes para compor o STF",
+      "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
+      "date": "2026-11-29T18:33:54.000Z",
+      "summary": "Sessão plenária do STF. Em destaque na foto, Edson Fachin, presidente do STF Alejandro Zambrana/STF O presidente do Supremo Tribunal Federal (STF), Edson Fachin, afirmou neste domingo (29) que considera inadequada a participação do presidente da Corte na escol",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sánchez vota em Madri nas eleições parlamentares da Espanha",
+      "link": "https://www.poder360.com.br/poder-internacional/sanchez-vota-em-madri-nas-eleicoes-parlamentares-da-espanha/",
+      "date": "2026-11-29T18:33:03.000Z",
+      "summary": "Primeiro-ministro espanhol tenta a reeleição em contexto de crise habitacional no país; novos parlamentares escolherão o próximo chefe de governo",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PL empurra o centrão para Lula",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/11/pl-empurra-o-centrao-para-lula.shtml",
+      "date": "2026-11-29T18:29:00.000Z",
+      "summary": "Lula começará o quarto mandato diante de uma Câmara mais conservadora. Ainda assim, o crescimento do PL pode ajudá-lo a montar uma maioria. Leia mais (11/29/2026 - 15h29)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Aliados de Tarcísio projetam saída em massa de prefeitos do PSD de Kassab em São Paulo",
+      "link": "https://www.estadao.com.br/politica/aliados-de-tarcisio-projetam-saida-em-massa-de-prefeitos-do-psd-de-kassab-em-sao-paulo/",
+      "date": "2026-11-29T18:25:29.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quantas horas os CEOs trabalham por dia? O que eles aconselham para ter sucesso",
+      "link": "https://www.estadao.com.br/economia/negocios/quantas-horas-os-ceos-trabalham-por-dia/",
+      "date": "2026-11-29T17:49:04.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -200,15 +272,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Europa deve ceder espaço ao Brics no FMI, diz economista britânico",
-      "link": "https://www.poder360.com.br/poder-internacional/europa-deve-ceder-espaco-ao-brics-no-fmi-diz-economista-britanico/",
-      "date": "2026-11-29T16:43:03.000Z",
-      "summary": "Criador do termo Bric, Jim O’Neill defende maior representação de Brasil, China e Índia nas instituições multilaterais",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula mira taxa de investimento acima de 20% do PIB; hoje está em 16%, bem abaixo da média global",
       "link": "https://www.estadao.com.br/economia/lula-mira-taxa-de-investimento-acima-de-20-do-pib-hoje-esta-em-16-bem-abaixo-da-media-global/",
       "date": "2026-11-29T16:34:32.000Z",
@@ -233,24 +296,6 @@
       "summary": "Militar reformado foi detido por envolvimento na morte de cerca de 400 indígenas guatemaltecos em 1982, durante a longa guerra civil do país.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "China diz que eleição em Taiwan não muda meta de reunificação",
-      "link": "https://www.poder360.com.br/poder-china/china-diz-que-eleicao-em-taiwan-nao-muda-meta-de-reunificacao/",
-      "date": "2026-11-29T16:12:13.000Z",
-      "summary": "Pequim afirma que seguirá princípio de \"uma China\" apesar do resultado das eleições locais na ilha",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dois terços do centrão votaram com o governo ao longo de Lula 3",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/dois-tercos-do-centrao-votaram-com-o-governo-ao-longo-de-lula-3.shtml",
-      "date": "2026-11-29T16:00:00.000Z",
-      "summary": "Cerca de dois terços dos parlamentares de partidos do centrão acompanharam a posição defendida pelo governo Lula (PT) nas votações no Congresso desde 2023, início do atual mandato, segundo análise da Folha com dados extraídos dos sistemas da Câmara e do Senado",
-      "source": "Folha",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -295,15 +340,6 @@
       "date": "2026-11-29T15:33:13.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Porto de Santos restabeleceu apenas 40% dos sistemas após ataque hacker e tenta entender o que aconteceu",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/porto-de-santos-restabeleceu-apenas-40-dos-sistemas-apos-ataque-hacker-e-tenta-entender-o-que-aconteceu.shtml",
-      "date": "2026-11-29T15:30:00.000Z",
-      "summary": "Eram 8h03 de 6 de novembro, sexta-feira, quando a luz piscou na sede da APS (Autoridade Portuária de Santos). Não parecia nada demais. Mas foi o início da cadeia de acontecimentos que resultou no mais sério incidente cibernético já registrado no maior porto do",
-      "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -353,15 +389,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Padilha sobre seguir no Ministério da Saúde: ‘Quem decide é o presidente’",
-      "link": "https://www.estadao.com.br/politica/padilha-sobre-seguir-no-ministerio-da-saude-quem-decide-e-o-presidente/",
-      "date": "2026-11-29T13:10:30.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula participa de corrida do MEC e diz que vai continuar investindo em educação no quarto mandato: 'Será o mandato da minha vida'",
       "link": "https://g1.globo.com/politica/noticia/2026/11/29/lula-participa-de-corrida-do-mec-e-diz-que-vai-continuar-investindo-em-educacao-no-quarto-mandato-sera-o-mandato-da-minha-vida.ghtml",
       "date": "2026-11-29T13:10:14.000Z",
@@ -371,7 +398,7 @@
       "type": "imprensa"
     },
     {
-      "title": "'Últimos na fila' da moradia: os brasileiros afetados pela crise habitacional que levou às eleições antecipadas na Espanha",
+      "title": "'Últimos na fila': os brasileiros afetados pela crise habitacional espanhola que levou às eleições antecipadas",
       "link": "https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-29T12:31:39.000Z",
       "summary": "Problema atinge desproporcionalmente imigrantes e foi agravado por quebra de empresas do setor em 2007 e pelo boom do turismo e da imigração. Em cinco anos, os preços dos aluguéis no país subiram 45%.",
@@ -407,48 +434,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Produtores de abacaxi do noroeste paulista reclamam de baixa margem de lucro",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/produtores-de-abacaxi-do-noroeste-paulista-reclamam-de-baixa-margem-de-lucro.ghtml",
-      "date": "2026-11-29T10:30:00.000Z",
-      "summary": "Produtores de abacaxi do noroeste paulista reclamam de baixa margem de lucro Reprodução / TV TEM Agricultores de Guaraçaí (SP), maior polo produtor de abacaxi do estado, enfrentam dificuldades para obter lucro no fim deste ano. Apesar de o município concentrar",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Espanha vai às urnas sob disputa entre visões opostas de país",
-      "link": "https://www.bbc.com/portuguese/articles/cqwy4wm4n377o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T10:15:03.000Z",
-      "summary": "As eleições de domingo podem marcar a entrada de um partido de extrema direita no governo espanhol pela primeira vez desde a redemocratização.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Sem poder se consultar com homens, mulheres ficam sem acesso a médicos no Afeganistão",
       "link": "https://www.dw.com/pt-br/sem-poder-se-consultar-com-homens-mulheres-ficam-sem-acesso-a-médicos-no-afeganistão/a-80057790?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-29T09:35:00.000Z",
       "summary": "Médicos homens são proibidos de atender mulheres em várias regiões do país. Medida reforça \"apartheid de gênero\" imposto pelo regime fundamentalista.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fictor: Como empresa de TI com capital de R$ 10 mil virou pirâmide bilionária com braço em Brasília",
-      "link": "https://www.estadao.com.br/economia/fictor-como-empresa-de-ti-com-capital-de-r-10-mil-virou-piramide-bilionaria-com-braco-em-brasilia/",
-      "date": "2026-11-29T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Atrasos, contratos em risco e até falha de segurança: entenda crise do BRB com tribunais",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/29/atrasos-contratos-em-risco-e-ate-falha-de-seguranca-entenda-crise-do-brb-com-tribunais.ghtml",
-      "date": "2026-11-29T04:06:52.000Z",
-      "summary": "Sede do Banco de Brasília (BRB), na capital TV Globo Além da crise envolvendo as operações com o Banco Master, o Banco de Brasília (BRB) enfrenta questionamentos sobre contratos para administrar depósitos judiciais de tribunais de Justiça. O BRB, banco público",
-      "source": "g1",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -687,8 +678,8 @@
     }
   ],
   "errors": [
+    "IPCA 12m (SGS 13522): fetch failed",
     "feed CNN Brasil: HTTP 404",
-    "feed CNN Brasil: HTTP 404",
-    "feed Planalto (governo): HTTP 429"
+    "feed CNN Brasil: HTTP 404"
   ]
 }
