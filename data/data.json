@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T22:27:48.466Z",
+  "updated": "2026-11-29T23:26:10.071Z",
   "market": {
     "ibov": {
       "price": 176573.34,
       "pct": -0.13,
-      "time": "2026-11-29T22:27:41.936Z",
+      "time": "2026-11-29T23:26:04.215Z",
       "history": [
         {
           "d": "2026-10-30",
@@ -137,6 +137,69 @@
   },
   "news": [
     {
+      "title": "Eleição na Espanha: conservadores vencem e podem governar com direita radical pela primeira vez",
+      "link": "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T23:22:21.000Z",
+      "summary": "Partido Popular (PP) será a principal força do Parlamento e poderá alcançar maioria com Vox, da direita radical; pleito teve participação recorde e era acompanhado com grande expectativa na Europa.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sánchez reconhece derrota e diz que está no “lado certo da história”",
+      "link": "https://www.poder360.com.br/poder-internacional/sanchez-reconhece-derrota-e-diz-que-esta-no-lado-certo-da-historia/",
+      "date": "2026-11-29T23:21:53.000Z",
+      "summary": "Com maioria de direita no Parlamento, atual primeiro-ministro da Espanha deve dar lugar a Alberto Núñez Feijóo",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Valdemar Costa Neto cancela encontro que havia marcado com Lula",
+      "link": "https://www.poder360.com.br/poder-congresso/valdemar-costa-neto-cancela-encontro-que-havia-marcado-com-lula/",
+      "date": "2026-11-29T22:57:45.000Z",
+      "summary": "Presidente do PL diz que integrantes do PT distorceram o propósito da reunião marcada para 1º de dezembro",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lindbergh critica “silenciamento” de divergências sobre ajuste fiscal",
+      "link": "https://www.poder360.com.br/poder-economia/lindbergh-critica-silenciamento-de-divergencias-sobre-ajuste-fiscal/",
+      "date": "2026-11-29T22:46:08.000Z",
+      "summary": "Deputado do PT afirma ser preciso defender o direito ao debate e que passará a fazer vídeos sobre economia",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mubadala oferece prêmio de 5,8% para ampliar participação na Kepler Weber",
+      "link": "https://www.estadao.com.br/economia/negocios/mubadala-oferece-premio-de-58-para-ampliar-participacao-na-kepler-weber/",
+      "date": "2026-11-29T22:34:03.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Direita vence eleição na Espanha e deve decretar fim do governo do socialista Pedro Sánchez",
+      "link": "https://www.dw.com/pt-br/direita-vence-eleição-na-espanha-e-deve-decretar-fim-do-governo-do-socialista-pedro-sánchez/a-80092874?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-11-29T22:34:00.000Z",
+      "summary": "Conservadores do PP lideram contagem e ultradireitista Vox amplia bancada. Juntos, partidos têm cadeiras suficientes para eleger o próximo primeiro-ministro e encerrar governo de esquerda de Sánchez, no poder desde 2018.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Pluxee libera criação de novos cartões virtuais após cancelamentos por invasão de sistema",
+      "link": "https://www.estadao.com.br/economia/pluxee-libera-criacao-de-novos-cartoes-virtuais-apos-cancelamentos-por-invasao-de-sistema/",
+      "date": "2026-11-29T22:14:08.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
       "title": "Valdemar cancela reunião com Lula e diz que PL não fará parte da base do governo",
       "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml",
       "date": "2026-11-29T22:09:26.000Z",
@@ -150,15 +213,6 @@
       "link": "https://www.poder360.com.br/poder-internacional/direita-vence-eleicao-na-espanha-e-tera-maioria-parlamentar/",
       "date": "2026-11-29T21:44:16.000Z",
       "summary": "Resultado das urnas pode pôr fim ao governo de Sánchez, do Psoe, que é premiê desde 2018",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Oposição conquista maioria das vagas para o Conselho do São Paulo",
-      "link": "https://www.poder360.com.br/poder-sportsmkt/oposicao-conquista-maioria-das-vagas-para-o-conselho-do-sao-paulo/",
-      "date": "2026-11-29T21:35:44.000Z",
-      "summary": "Eleitos se juntam aos 152 integrantes vitalícios do Conselho Deliberativo e definirão o novo presidente do clube em dezembro",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
@@ -182,42 +236,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Medo de recessão e risco de crise bancária alarmaram Lula e levaram Trabuco à Fazenda",
-      "link": "https://www.estadao.com.br/economia/alvaro-gribel/medo-de-recessao-e-risco-de-crise-bancaria-alarmaram-lula-e-levaram-trabuco-a-fazenda/",
-      "date": "2026-11-29T20:29:59.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Suíça flexibiliza exportação de armas para 36 países",
-      "link": "https://www.poder360.com.br/poder-internacional/suica-flexibiliza-exportacao-de-armas-para-36-paises/",
-      "date": "2026-11-29T20:10:29.000Z",
-      "summary": "Com 54,3% dos votos, eleitores suíços aprovam exportação de material militar a nações amigas, mesmo que estejam em conflito",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Escolha do novo ministro da Fazenda, que não é um ‘faria limer’, sela em grande estilo acordo de paz",
-      "link": "https://www.estadao.com.br/economia/luis-eduardo-assis/escolha-do-novo-ministro-da-fazenda-que-nao-e-um-faria-limer-sela-em-grande-estilo-acordo-de-paz/",
-      "date": "2026-11-29T20:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alerta do governo sobre emergências faz britânicos reforçarem estoque de comida e saques em dinheiro",
-      "link": "https://www.estadao.com.br/economia/alerta-do-governo-sobre-emergencias-faz-britanicos-reforcarem-estoque-de-comida-e-saques-em-dinheiro/",
-      "date": "2026-11-29T19:55:42.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Fachin diz ser inadequado que presidente do STF indique nomes para a Corte a Lula",
       "link": "https://www.estadao.com.br/politica/fachin-diz-ser-inadequado-que-presidente-do-stf-indique-nomes-para-a-corte-a-lula/",
       "date": "2026-11-29T19:50:04.000Z",
@@ -233,15 +251,6 @@
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Eleição na Espanha: conservadores vencem e podem governar com direita radical pela primeira vez",
-      "link": "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T18:58:45.000Z",
-      "summary": "Partido Popular (PP) será a principal força do Parlamento e poderá alcançar maioria com Vox, da direita radical; pleito teve participação recorde e era acompanhado com grande expectativa na Europa.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -425,15 +434,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Disputa acirrada na Espanha pode enfraquecer principal voz da centro-esquerda na União Europeia",
-      "link": "https://www.dw.com/pt-br/disputa-acirrada-na-espanha-pode-enfraquecer-principal-voz-da-centro-esquerda-na-união-europeia/a-80078100?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-11-28T21:19:00.000Z",
-      "summary": "Eventual derrota do primeiro-ministro espanhol pode alterar posições sobre imigração, defesa e Oriente Médio, além de reduzir a influência da centro-esquerda entre os maiores países da União Europeia.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Por que clínica dedicada a reavaliar diagnósticos de TDAH e autismo está gerando controvérsias",
       "link": "https://www.bbc.com/portuguese/articles/c69w9dvnrnxro?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T21:18:11.000Z",
@@ -603,6 +603,15 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
+    },
+    {
+      "title": "Prodam amplia atuação nacional com soluções desenvolvidas em São Paulo",
+      "link": "https://www.estadao.com.br/economia/prodam-amplia-atuacao-nacional-com-solucoes-desenvolvidas-em-sao-paulo/",
+      "date": "2026-11-26T03:01:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
     },
     {
       "title": "Diretor de Regulação do BC dará entrevista coletiva às 11 horas de quinta-feira (26/11) sobre as medidas que tratam dos riscos associados ao endividamento de famílias e empresas",
