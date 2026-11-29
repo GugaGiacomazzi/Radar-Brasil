@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T09:50:34.516Z",
+  "updated": "2026-11-29T10:50:13.974Z",
   "market": {
     "ibov": {
       "price": 176573.34,
       "pct": -0.13,
-      "time": "2026-11-29T09:50:27.401Z",
+      "time": "2026-11-29T10:50:06.964Z",
       "history": [
         {
           "d": "2026-10-30",
@@ -137,6 +137,42 @@
   },
   "news": [
     {
+      "title": "Prazo para renegociar dívidas com Ibama termina em 30 de novembro",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/prazo-para-renegociar-dividas-com-ibama-termina-em-30-de-novembro.ghtml",
+      "date": "2026-11-29T10:30:00.000Z",
+      "summary": "Servidor do Ibama Divulgação/Ibama Termina na segunda-feira (30) o prazo para renegociar dívidas com o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) em todo o país. A medida vale para débitos de até R$ 97 mil — o equivalente ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Produtores de abacaxi do noroeste paulista reclamam de baixa margem de lucro",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/produtores-de-abacaxi-do-noroeste-paulista-reclamam-de-baixa-margem-de-lucro.ghtml",
+      "date": "2026-11-29T10:30:00.000Z",
+      "summary": "Produtores de abacaxi do noroeste paulista reclamam de baixa margem de lucro Reprodução / TV TEM Agricultores de Guaraçaí (SP), maior polo produtor de abacaxi do estado, enfrentam dificuldades para obter lucro no fim deste ano. Apesar de o município concentrar",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Espanha vai às urnas sob disputa entre visões opostas de país",
+      "link": "https://www.bbc.com/portuguese/articles/cqwy4wm4n377o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T10:15:03.000Z",
+      "summary": "As eleições de domingo podem marcar a entrada de um partido de extrema direita no governo espanhol pela primeira vez desde a redemocratização.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Eleições nos EUA ameaçam expansão de centros de dados",
+      "link": "https://www.poder360.com.br/poder-china/eleicoes-nos-eua-ameacam-expansao-de-centros-de-dados/",
+      "date": "2026-11-29T09:50:05.000Z",
+      "summary": "Pressão por limites a projetos de IA pode elevar custos, atrasar obras e direcionar investimentos para outros países",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
       "title": "Sem poder se consultar com homens, mulheres ficam sem acesso a médicos no Afeganistão",
       "link": "https://www.dw.com/pt-br/sem-poder-se-consultar-com-homens-mulheres-ficam-sem-acesso-a-médicos-no-afeganistão/a-80057790?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-29T09:35:00.000Z",
@@ -164,29 +200,20 @@
       "type": "imprensa"
     },
     {
-      "title": "Fim da 6 X 1 pode levar a 130 mil demissões, diz associação de shoppings",
-      "link": "https://www.poder360.com.br/poder-economia/fim-da-6-x-1-pode-levar-a-130-mil-demissoes-diz-associacao-de-shoppings/",
-      "date": "2026-11-29T09:00:50.000Z",
-      "summary": "Glauco Humai, presidente da Abrasce, estima um prejuízo de R$ 40 bilhões no 1º ano de implementação da medida",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Brasil realiza 1º leilão de baterias para o sistema elétrico",
-      "link": "https://www.poder360.com.br/poder-energia/brasil-realiza-1o-leilao-de-baterias-para-o-sistema-eletrico/",
-      "date": "2026-11-29T09:00:38.000Z",
-      "summary": "Governo contratará sistemas de armazenamento para reforçar o fornecimento de energia; certames de 2 e 4 de dezembro são marcados por divergências sobre o custeio",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "MST volta a subir o tom contra Desenvolvimento Agrário em meio a definição de novo governo",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/mst-volta-a-subir-o-tom-contra-desenvolvimento-agrario-em-meio-a-definicao-de-novo-governo.shtml",
       "date": "2026-11-29T09:00:00.000Z",
       "summary": "Após uma trégua que durava desde o fim de 2025, o MST (Movimento dos Trabalhadores Rurais Sem Terra) voltou a subir o tom das críticas ao Ministério do Desenvolvimento Agrário. Leia mais (11/29/2026 - 06h00)",
       "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fim do inquérito das fake news não encerra era dos ‘superprocessos’ no STF",
+      "link": "https://www.estadao.com.br/politica/fim-do-inquerito-das-fake-news-nao-encerra-era-dos-superprocessos-no-stf/",
+      "date": "2026-11-29T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -202,15 +229,6 @@
     {
       "title": "Trump será convidado para posse de Lula; diplomatas veem caso distinto ao de Milei",
       "link": "https://www.estadao.com.br/politica/coluna-do-estadao/trump-sera-convidado-para-posse-de-lula-diplomatas-veem-caso-distinto-ao-de-milei/",
-      "date": "2026-11-29T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fim do inquérito das fake news não encerra era dos ‘superprocessos’ no STF",
-      "link": "https://www.estadao.com.br/politica/fim-do-inquerito-das-fake-news-nao-encerra-era-dos-superprocessos-no-stf/",
       "date": "2026-11-29T08:30:00.000Z",
       "summary": "",
       "source": "Estadão",
@@ -272,15 +290,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Preço do tomate dispara no ES com chuvas, falta de mão de obra e alta dos insumos",
-      "link": "https://g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/11/29/preco-do-tomate-dispara-no-es-com-chuvas-falta-de-mao-de-obra-e-alta-dos-insumos.ghtml",
-      "date": "2026-11-29T07:00:00.000Z",
-      "summary": "Produtores falam sobre as dificuldades na produção do tomate em Venda Nova do Imigrante O preço do tomate disparou no Espírito Santo e chegou a R$ 8,98 o quilo em outubro, uma alta de quase 209% em relação a dezembro do ano passado. A escalada é resultado da q",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "O país cuja revolução de energia solar foi tão bem-sucedida que a rede elétrica está ficando para trás",
       "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/o-pais-cuja-revolucao-de-energia-solar-foi-tao-bem-sucedida-que-a-rede-eletrica-esta-ficando-para-tras.shtml",
       "date": "2026-11-29T07:00:00.000Z",
@@ -295,15 +304,6 @@
       "date": "2026-11-29T07:00:00.000Z",
       "summary": "Você provavelmente conhece uma das protagonistas desta história: Elizabeth Holmes, a mulher que simbolizou o potencial da tecnologia e depois caiu em desgraça. Leia mais (11/29/2026 - 04h00)",
       "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Para que serve o carimbo na carne? Preciso tirar antes de comer? Saiba o que ele significa",
-      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/29/para-que-serve-o-carimbo-na-carne-preciso-tirar-antes-de-comer-saiba-o-que-ele-significa.ghtml",
-      "date": "2026-11-29T06:01:11.000Z",
-      "summary": "Carimbo na carne: saiba o que significa e se ele oferece riscos Você já reparou, ao comprar uma peça inteira de carne suína, que ela vem com um carimbo? O Geraldo da Rosa perguntou ao Globo Rural se é preciso descartar a parte marcada antes do consumo. Esse ca",
-      "source": "g1",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -420,15 +420,6 @@
       "link": "https://www.bbc.com/portuguese/articles/c69w9dvnrnxro?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T21:18:11.000Z",
       "summary": "Embora muitas pessoas considerem permanentes os diagnósticos de TDAH ou autismo, uma clínica financiada pelo governo na Suécia está reavaliando pessoas que sentem que as condições não as representam.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "'O patriarcado está de acordo com a forma como Deus fez o mundo', diz à BBC pastor americano contra o voto feminino",
-      "link": "https://www.bbc.com/portuguese/articles/cq4gnz3epz83o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-28T19:59:39.000Z",
-      "summary": "O movimento para revogar o direito ao voto das mulheres ganhou força entre cristãos extremamente conservadores, nos Estados Unidos e em outros países, incluindo o Brasil.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
