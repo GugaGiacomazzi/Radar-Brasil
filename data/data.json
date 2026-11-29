@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T08:48:28.045Z",
+  "updated": "2026-11-29T09:50:34.516Z",
   "market": {
     "ibov": {
       "price": 176573.34,
       "pct": -0.13,
-      "time": "2026-11-29T08:48:22.363Z",
+      "time": "2026-11-29T09:50:27.401Z",
       "history": [
         {
           "d": "2026-10-30",
@@ -137,18 +137,117 @@
   },
   "news": [
     {
-      "title": "Disputa bilionária entre General Shopping e credores deve chegar ao fim",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/disputa-bilionaria-entre-general-shopping-e-credores-deve-chegar-ao-fim/",
-      "date": "2026-11-29T08:00:00.000Z",
+      "title": "Sem poder se consultar com homens, mulheres ficam sem acesso a médicos no Afeganistão",
+      "link": "https://www.dw.com/pt-br/sem-poder-se-consultar-com-homens-mulheres-ficam-sem-acesso-a-médicos-no-afeganistão/a-80057790?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-11-29T09:35:00.000Z",
+      "summary": "Médicos homens são proibidos de atender mulheres em várias regiões do país. Medida reforça \"apartheid de gênero\" imposto pelo regime fundamentalista.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo lança concessões para revitalizar patrimônios históricos",
+      "link": "https://www.poder360.com.br/poder-governo/governo-lanca-concessoes-para-revitalizar-patrimonios-historicos/",
+      "date": "2026-11-29T09:30:43.000Z",
+      "summary": "Fazenda Pau D’Alho e Fortaleza de Santa Cruz receberão R$ 72 milhões para abrigar hotéis, restaurantes e espaços culturais",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "China e Brasil ampliam cooperação para além das commodities",
+      "link": "https://www.poder360.com.br/poder-china/china-e-brasil-ampliam-cooperacao-para-alem-das-commodities/",
+      "date": "2026-11-29T09:20:44.000Z",
+      "summary": "Especialistas chineses indicam avanço de investimentos, tecnologia e serviços como novos motores da relação bilateral",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fim da 6 X 1 pode levar a 130 mil demissões, diz associação de shoppings",
+      "link": "https://www.poder360.com.br/poder-economia/fim-da-6-x-1-pode-levar-a-130-mil-demissoes-diz-associacao-de-shoppings/",
+      "date": "2026-11-29T09:00:50.000Z",
+      "summary": "Glauco Humai, presidente da Abrasce, estima um prejuízo de R$ 40 bilhões no 1º ano de implementação da medida",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil realiza 1º leilão de baterias para o sistema elétrico",
+      "link": "https://www.poder360.com.br/poder-energia/brasil-realiza-1o-leilao-de-baterias-para-o-sistema-eletrico/",
+      "date": "2026-11-29T09:00:38.000Z",
+      "summary": "Governo contratará sistemas de armazenamento para reforçar o fornecimento de energia; certames de 2 e 4 de dezembro são marcados por divergências sobre o custeio",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "MST volta a subir o tom contra Desenvolvimento Agrário em meio a definição de novo governo",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/mst-volta-a-subir-o-tom-contra-desenvolvimento-agrario-em-meio-a-definicao-de-novo-governo.shtml",
+      "date": "2026-11-29T09:00:00.000Z",
+      "summary": "Após uma trégua que durava desde o fim de 2025, o MST (Movimento dos Trabalhadores Rurais Sem Terra) voltou a subir o tom das críticas ao Ministério do Desenvolvimento Agrário. Leia mais (11/29/2026 - 06h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Paulo Pimenta pode ser o novo Marcola de Lula",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/paulo-pimenta-pode-ser-o-novo-marcola-de-lula/",
+      "date": "2026-11-29T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trump será convidado para posse de Lula; diplomatas veem caso distinto ao de Milei",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/trump-sera-convidado-para-posse-de-lula-diplomatas-veem-caso-distinto-ao-de-milei/",
+      "date": "2026-11-29T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fim do inquérito das fake news não encerra era dos ‘superprocessos’ no STF",
+      "link": "https://www.estadao.com.br/politica/fim-do-inquerito-das-fake-news-nao-encerra-era-dos-superprocessos-no-stf/",
+      "date": "2026-11-29T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fictor: Como empresa de TI com capital de R$ 10 mil virou pirâmide bilionária com braço em Brasília",
+      "link": "https://www.estadao.com.br/economia/fictor-como-empresa-de-ti-com-capital-de-r-10-mil-virou-piramide-bilionaria-com-braco-em-brasilia/",
+      "date": "2026-11-29T08:30:00.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Weg obtém financiamento de R$ 817 mi da Finep para nova fábrica de máquinas gigantes",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/weg-obtem-financiamento-de-r-817-mi-da-finep-para-nova-fabrica-de-maquinas-gigantes/",
-      "date": "2026-11-29T07:59:00.000Z",
+      "title": "Otimismo global recua e pessoas buscam soluções individuais para crises, aponta pesquisa da Ipsos",
+      "link": "https://www.estadao.com.br/economia/pesquisa-global-trends-ipsos-otimismo-global-recua/",
+      "date": "2026-11-29T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "‘Cisne negro’, dólar em queda: o que o mercado diz, em palavras e números, sobre Trabuco na Fazenda",
+      "link": "https://www.estadao.com.br/economia/cisne-negro-dolar-em-queda-o-que-o-mercado-diz-em-palavras-e-numeros-sobre-trabuco-na-fazenda/",
+      "date": "2026-11-29T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alto Escalão: semana agitada no mundo corporativo",
+      "link": "https://www.estadao.com.br/economia/alto-escalao/alto-escalao-semana-agitada-no-mundo-corporativo/",
+      "date": "2026-11-29T08:30:00.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
@@ -245,33 +344,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Netanyahu aceita ceder cargo de premiê a Eisenkot por acordo",
-      "link": "https://www.poder360.com.br/poder-internacional/netanyahu-aceita-ceder-cargo-de-premie-a-eisenkot-por-acordo/",
-      "date": "2026-11-29T02:42:07.000Z",
-      "summary": "Líder do Likud propõe alternância no comando do governo israelense e defende a retomada imediata das negociações para formar uma coalizão",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Sergio Janikian é eleito presidente do Corinthians",
-      "link": "https://www.poder360.com.br/poder-sportsmkt/sergio-janikian-e-eleito-presidente-do-corinthians/",
-      "date": "2026-11-29T02:22:39.000Z",
-      "summary": "Empresário comandará o clube até 2029 e terá como uma das prioridades a recuperação financeira do Timão",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Michelle divulga declaração de Bolsonaro assinada como “Jonny Bravo”",
-      "link": "https://www.poder360.com.br/poder-gente/michelle-divulga-declaracao-de-bolsonaro-assinada-como-jonny-bravo/",
-      "date": "2026-11-29T02:14:10.000Z",
-      "summary": "Senadora eleita celebrou 19 anos de casamento com o ex-presidente, internado desde 20 de novembro no Hospital DF Star",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "PSDB, sem novos líderes, perde espaço e não se recupera da aposta no antipetismo",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/psdb-sem-novos-lideres-perde-espaco-e-nao-se-recupera-da-aposta-no-antipetismo.shtml",
       "date": "2026-11-29T02:00:00.000Z",
@@ -294,15 +366,6 @@
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/11/ha-algum-parafuso-solto-na-comemoracao-de-alckmin-no-ministerio-da-seguranca-publica.shtml",
       "date": "2026-11-29T02:00:00.000Z",
       "summary": "Há algum parafuso solto na louvação da possível escolha do vice-presidente Geraldo Alckmin para o futuro Ministério da Segurança Pública por ter sido governador de São Paulo. Leia mais (11/28/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo quer idade mínima e freio a conflito de interesse em reforma do Judiciário, e STF mira lentidão",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/governo-quer-idade-minima-e-freio-a-conflito-de-interesse-em-reforma-do-judiciario-e-stf-mira-lentidao.shtml",
-      "date": "2026-11-29T02:00:00.000Z",
-      "summary": "A discussão sobre reforma do Judiciário reúne, até o momento, visões distintas entre os três Poderes. O governo do presidente Lula (PT) quer priorizar medidas de transparência e integridade, além do debate sobre idade mínima e critérios de indicação para tribu",
       "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
@@ -335,48 +398,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Embolar CEF com BRB é o anti-pragmatismo, Trabuco que se cuide!",
-      "link": "https://www.estadao.com.br/politica/eliane-cantanhede/embolar-cef-com-brb-e-o-anti-pragmatismo-trabuco-que-se-cuide/",
-      "date": "2026-11-28T23:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Empresa ligada a MC Ryan SP comprou R$ 227 milhões em criptomoedas em 3 meses, diz PF",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/empresa-ligada-a-mc-ryan-sp-comprou-r-227-milhoes-em-criptomoedas-em-3-meses-diz-pf/",
-      "date": "2026-11-28T22:53:55.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Netanyahu propõe governo rotativo com Eisenkot de primeiro-ministro no início",
       "link": "https://www.bbc.com/portuguese/articles/cqx2xrejxz19o?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T22:32:15.000Z",
       "summary": "Eisenkot, incumbido no início deste mês de formar um governo em 28 dias, respondeu convidando Netanyahu para \"negociações genuínas e aceleradas\".",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Polícia Federal prende Augusto Lima, ex-sócio de Vorcaro no Banco Master",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/policia-federal-prende-augusto-lima-ex-socio-de-vorcaro-no-banco-master/",
-      "date": "2026-11-28T22:24:53.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Brasileiro gasta menos por compra, mas vendas online na Black Friday 2026 movimentam 5,45 bilhões",
-      "link": "https://www.estadao.com.br/economia/negocios/brasileiro-gasta-menos-por-compra-mas-vendas-online-na-black-friday-2026-movimentam-545-bilhoes/",
-      "date": "2026-11-28T22:15:13.000Z",
-      "summary": "Levantamento da plataforma de inteligência de mercado Neotrust mostra os setores que tiveram mais vendas e os que decepcionaram; confira",
-      "source": "Estadão",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -461,15 +488,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Manifesto em Paris propõe discutir os limites do poder dos bilionários nas sociedades democráticas",
-      "link": "https://www.estadao.com.br/economia/fabio-gallo/manifesto-em-paris-propoe-discutir-os-limites-do-poder-dos-bilionarios-nas-sociedades-democraticas/",
-      "date": "2026-11-28T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Vencedores do concurso Eu e a Lei são premiados na Câmara",
       "link": "https://www.camara.leg.br/noticias/1323889-vencedores-do-concurso-eu-e-a-lei-sao-premiados-na-camara",
       "date": "2026-11-27T21:43:00.000Z",
@@ -486,15 +504,6 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Como empresas de IA da China contornam sanções para obter chips dos EUA",
-      "link": "https://www.dw.com/pt-br/como-empresas-de-ia-da-china-contornam-sanções-para-obter-chips-dos-eua/a-80073419?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-11-27T20:19:00.000Z",
-      "summary": "Chips de IA de alta tecnologia são difíceis de obter na China devido a restrições impostas pelos americanos. Pequim, no entanto, recorre a data centers no Sudeste Asiático, algo que Washington também tentam impedir.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Mulheres cientistas recebem homenagem no Senado e pedem apoio à pesquisa",
