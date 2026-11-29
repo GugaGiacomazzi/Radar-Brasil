@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T19:21:22.719Z",
+  "updated": "2026-11-29T20:29:17.878Z",
   "market": {
     "ibov": {
       "price": 176573.34,
       "pct": -0.13,
-      "time": "2026-11-29T19:21:18.131Z",
+      "time": "2026-11-29T20:29:11.933Z",
       "history": [
         {
           "d": "2026-10-30",
@@ -137,19 +137,82 @@
   },
   "news": [
     {
-      "title": "Trabuco diz que juros altos travam redução do Custo Brasil",
-      "link": "https://www.poder360.com.br/poder-economia/trabuco-diz-que-juros-altos-travam-reducao-do-custo-brasil/",
-      "date": "2026-11-29T19:11:25.000Z",
-      "summary": "Artigo foi escrito antes de aceitar convite para a Fazenda; futuro ministro cita entraves estimados em R$ 3,5 trilhões",
+      "title": "Suíça flexibiliza exportação de armas para 36 países",
+      "link": "https://www.poder360.com.br/poder-internacional/suica-flexibiliza-exportacao-de-armas-para-36-paises/",
+      "date": "2026-11-29T20:10:29.000Z",
+      "summary": "Com 54,3% dos votos, eleitores suíços aprovam exportação de material militar a nações amigas, mesmo que estejam em conflito",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Opep+ não ajustará a produção de petróleo no 1º trimestre de 2027",
-      "link": "https://www.poder360.com.br/poder-internacional/opep-nao-ajustara-a-producao-de-petroleo-no-1o-trimestre-de-2027/",
-      "date": "2026-11-29T19:02:46.000Z",
-      "summary": "Grupo manterá cotas atuais e voltará a avaliar volume de extração em junho; possibilidade de revisão não está descartada",
+      "title": "Opep+ pede segurança em rotas marítimas para estabilizar mercado",
+      "link": "https://www.poder360.com.br/poder-internacional/opep-pede-seguranca-em-rotas-maritimas-para-estabilizar-mercado/",
+      "date": "2026-11-29T20:05:30.000Z",
+      "summary": "Sete países do grupo afirmam em nota que ataques à infraestrutura e rotas prejudicam oferta global e aumentam pressões inflacionárias",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Escolha do novo ministro da Fazenda, que não é um ‘faria limer’, sela em grande estilo acordo de paz",
+      "link": "https://www.estadao.com.br/economia/luis-eduardo-assis/escolha-do-novo-ministro-da-fazenda-que-nao-e-um-faria-limer-sela-em-grande-estilo-acordo-de-paz/",
+      "date": "2026-11-29T20:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Responsabilidade climática: países são reféns de situação crítica de ameaça à qualidade de vida",
+      "link": "https://www.estadao.com.br/economia/antonio-penteado-mendonca/responsabilidade-climatica-paises-sao-refens-de-situacao-critica-de-ameaca-a-qualidade-de-vida/",
+      "date": "2026-11-29T20:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alerta do governo sobre emergências faz britânicos reforçarem estoque de comida e saques em dinheiro",
+      "link": "https://www.estadao.com.br/economia/alerta-do-governo-sobre-emergencias-faz-britanicos-reforcarem-estoque-de-comida-e-saques-em-dinheiro/",
+      "date": "2026-11-29T19:55:42.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fachin diz ser inadequado que presidente do STF indique nomes para a Corte a Lula",
+      "link": "https://www.estadao.com.br/politica/fachin-diz-ser-inadequado-que-presidente-do-stf-indique-nomes-para-a-corte-a-lula/",
+      "date": "2026-11-29T19:50:04.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Milton Leite passa mal na prisão, é hospitalizado e retorna ao presídio",
+      "link": "https://www.estadao.com.br/politica/milton-leite-passa-mal-na-prisao-e-hospitalizado-e-retorna-ao-presidio/",
+      "date": "2026-11-29T19:40:17.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Presidente da Petrobras tocará sino da Bolsa de Nova York",
+      "link": "https://www.poder360.com.br/poder-economia/presidente-da-petrobras-tocara-sino-da-bolsa-de-nova-york/",
+      "date": "2026-11-29T19:29:58.000Z",
+      "summary": "Gesto comemorará os 25 anos da presença da petroleira na lista das ADRs",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sarney e família aguardam lançamento de foguete no Maranhão",
+      "link": "https://www.poder360.com.br/poder-gente/sarney-e-familia-aguardam-lancamento-de-foguete-no-maranhao/",
+      "date": "2026-11-29T19:29:57.000Z",
+      "summary": "Ex-presidente acompanha operação na cidade de Alcântara ao lado da mulher, Marly, da filha Roseana Sarney e de bisnetos",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
@@ -158,7 +221,7 @@
       "title": "Eleição na Espanha tem participação recorde: votação maior beneficiará esquerda ou direita?",
       "link": "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-29T18:58:45.000Z",
-      "summary": "Participação até as 18h locais foi 15 pontos percentuais superior à registrada no mesmo horário nas eleições de julho de 2023; movimento tende a favorecer esquerda, mas avanço da direita radical pode limitar ganhos, segundo analistas.",
+      "summary": "Participação é a mais alta desde os anos 1970, quando país se tornou uma democracia; movimento tende a favorecer esquerda, mas avanço da direita radical pode limitar ganhos, segundo analistas.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -173,29 +236,11 @@
       "type": "imprensa"
     },
     {
-      "title": "Fachin diz que não cabe a ele sugerir nomes para Lula indicar ao STF",
-      "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-nao-cabe-a-ele-sugerir-nomes-para-lula-indicar-ao-stf/",
-      "date": "2026-11-29T18:40:28.000Z",
-      "summary": "Presidente do Supremo afirma que sugestão “quebra princípio republicano” e que cabe ao Senado analisar indicação do petista",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Fachin chama de 'inadequada' possibilidade de indicar a Lula nomes para compor o STF",
       "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/11/29/fachin-chama-de-inadequada-possibilidade-de-indicar-a-lula-nomes-para-compor-o-stf.ghtml",
       "date": "2026-11-29T18:33:54.000Z",
       "summary": "Sessão plenária do STF. Em destaque na foto, Edson Fachin, presidente do STF Alejandro Zambrana/STF O presidente do Supremo Tribunal Federal (STF), Edson Fachin, afirmou neste domingo (29) que considera inadequada a participação do presidente da Corte na escol",
       "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Sánchez vota em Madri nas eleições parlamentares da Espanha",
-      "link": "https://www.poder360.com.br/poder-internacional/sanchez-vota-em-madri-nas-eleicoes-parlamentares-da-espanha/",
-      "date": "2026-11-29T18:33:03.000Z",
-      "summary": "Primeiro-ministro espanhol tenta a reeleição em contexto de crise habitacional no país; novos parlamentares escolherão o próximo chefe de governo",
-      "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -263,24 +308,6 @@
       "type": "imprensa"
     },
     {
-      "title": "The Economist: Robôs humanoides estão chegando — mais cedo do que você imagina",
-      "link": "https://www.estadao.com.br/economia/the-economist-robos-humanoides-estao-chegando-mais-cedo-do-que-voce-imagina/",
-      "date": "2026-11-29T17:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula mira taxa de investimento acima de 20% do PIB; hoje está em 16%, bem abaixo da média global",
-      "link": "https://www.estadao.com.br/economia/lula-mira-taxa-de-investimento-acima-de-20-do-pib-hoje-esta-em-16-bem-abaixo-da-media-global/",
-      "date": "2026-11-29T16:34:32.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Associação critica fala de Lula sobre FHC: ‘Quem vive com demência não é morto-vivo’",
       "link": "https://www.estadao.com.br/politica/associacao-critica-fala-de-lula-sobre-fhc-quem-vive-com-demencia-nao-e-morto-vivo/",
       "date": "2026-11-29T16:32:04.000Z",
@@ -335,24 +362,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Reduzir o Custo Brasil é um trabalho que exige paciência, diálogo e perseverança",
-      "link": "https://www.estadao.com.br/economia/luiz-carlos-trabuco-cappi/reduzir-o-custo-brasil-e-um-trabalho-que-exige-paciencia-dialogo-e-perseveranca/",
-      "date": "2026-11-29T15:33:13.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Carlos Bolsonaro quer herdar gabinete do irmão Flávio no Senado",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/carlos-bolsonaro-quer-herdar-gabinete-do-irmao-flavio-no-senado/",
-      "date": "2026-11-29T15:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Mega-Sena 3092 acumula e prêmio vai a R$ 88 milhões; confira os números sorteados",
       "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/11/29/mega-sena-concurso-3092-confira-os-numeros-sorteados.ghtml",
       "date": "2026-11-29T14:50:44.000Z",
@@ -368,15 +377,6 @@
       "summary": "País muda postura histórica alegando pressão gerada pela guerra na Ucrânia. Referendo expõe contraste entre tradições de neutralidade com preocupações de segurança e uma indústria bélica bilionária.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Após Valdemar confirmar visita a Lula, Edinho diz que PT não negociará anistia aos presos do 8/1",
-      "link": "https://www.estadao.com.br/politica/apos-valdemar-confirmar-visita-a-lula-edinho-diz-que-pt-nao-negociara-anistia-aos-presos-do-81/",
-      "date": "2026-11-29T13:52:42.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -678,7 +678,6 @@
     }
   ],
   "errors": [
-    "IPCA 12m (SGS 13522): fetch failed",
     "feed CNN Brasil: HTTP 404",
     "feed CNN Brasil: HTTP 404"
   ]
