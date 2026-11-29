@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T11:46:33.746Z",
+  "updated": "2026-11-29T12:54:31.339Z",
   "market": {
     "ibov": {
       "price": 176573.34,
       "pct": -0.13,
-      "time": "2026-11-29T11:46:29.485Z",
+      "time": "2026-11-29T12:54:27.664Z",
       "history": [
         {
           "d": "2026-10-30",
@@ -81,6 +81,10 @@
         {
           "d": "2026-11-27",
           "c": 176573
+        },
+        {
+          "d": "2026-11-29",
+          "c": 176573.3438
         }
       ]
     },
@@ -137,6 +141,51 @@
   },
   "news": [
     {
+      "title": "Montadoras chinesas endurecem regras contra revenda paralela no exterior",
+      "link": "https://www.poder360.com.br/poder-china/montadoras-chinesas-endurecem-regras-contra-revenda-paralela-no-exterior/",
+      "date": "2026-11-29T12:50:07.000Z",
+      "summary": "Regra exige comprovação de assistência pós-venda para exportar veículos registrados há menos de 180 dias",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Veja fotos e vídeos de Lula na corrida do MEC",
+      "link": "https://www.poder360.com.br/poder-governo/veja-fotos-e-videos-de-lula-na-corrida-do-mec/",
+      "date": "2026-11-29T12:39:59.000Z",
+      "summary": "Presidente estava acompanhado da primeira-dama, Janja Lula da Silva, e do ministro da Educação, Leonardo Barchini",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "'Últimos na fila' da moradia: os brasileiros afetados pela crise habitacional que levou às eleições antecipadas na Espanha",
+      "link": "https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T12:31:39.000Z",
+      "summary": "Problema atinge desproporcionalmente imigrantes e foi agravado por quebra de empresas do setor em 2007 e pelo boom do turismo e da imigração. Em cinco anos, os preços dos aluguéis no país subiram 45%.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "“Só não sou mais preparado que a Janja”, diz Lula após corrida do MEC",
+      "link": "https://www.poder360.com.br/poder-governo/so-nao-sou-mais-preparado-que-a-janja-diz-lula-apos-corrida-do-mec/",
+      "date": "2026-11-29T12:30:30.000Z",
+      "summary": "Presidente brinca sobre condicionamento físico e diz estar mais preparado que seus ministros em evento pelos 96 anos do MEC",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "TRE-SP recomenda desaprovação das contas de campanha de Derrite",
+      "link": "https://www.poder360.com.br/poder-eleicoes-2026/tre-sp-recomenda-desaprovacao-das-contas-de-campanha-de-derrite/",
+      "date": "2026-11-29T12:07:53.000Z",
+      "summary": "Parecer fala em atraso na comunicação de doação de R$ 2 milhões do PP e menciona divergência em nota fiscal",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
       "title": "Associação Brasileira de Alzheimer reage à fala de Lula sobre FHC: 'Pessoa com demência vive e merece viver com dignidade'",
       "link": "https://g1.globo.com/saude/noticia/2026/11/29/associacao-brasileira-de-alzheimer-reage-a-fala-de-lula-sobre-fhc.ghtml",
       "date": "2026-11-29T11:04:24.000Z",
@@ -146,19 +195,19 @@
       "type": "imprensa"
     },
     {
-      "title": "Expectativa com petróleo mobiliza negócios no Amapá",
-      "link": "https://www.poder360.com.br/poder-empreendedor/expectativa-com-petroleo-mobiliza-negocios-no-amapa/",
-      "date": "2026-11-29T11:00:59.000Z",
-      "summary": "Pequenas e médias empresas locais se preparam para lucrar com os frutos que a descoberta da Petrobras dará ao Estado",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Prazo para renegociar dívidas com Ibama termina em 30 de novembro",
       "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/prazo-para-renegociar-dividas-com-ibama-termina-em-30-de-novembro.ghtml",
       "date": "2026-11-29T10:30:00.000Z",
       "summary": "Servidor do Ibama Divulgação/Ibama Termina na segunda-feira (30) o prazo para renegociar dívidas com o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) em todo o país. A medida vale para débitos de até R$ 97 mil — o equivalente ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Viajantes relaxam e contemplam a beleza de cachoeiras do oeste paulista",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/11/29/viajantes-relaxam-e-contemplam-a-beleza-de-cachoeiras-do-oeste-paulista.ghtml",
+      "date": "2026-11-29T10:30:00.000Z",
+      "summary": "Viajantes relaxam e contemplam a beleza de cachoeiras do oeste paulista Nosso Campo Em Iepê (SP), uma cachoeira escondida entre plantações de soja atrai turistas que buscam tranquilidade e beleza rural. Mensalmente, 400 visitantes passam pela queda d'água. O m",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
@@ -179,15 +228,6 @@
       "summary": "As eleições de domingo podem marcar a entrada de um partido de extrema direita no governo espanhol pela primeira vez desde a redemocratização.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Eleições nos EUA ameaçam expansão de centros de dados",
-      "link": "https://www.poder360.com.br/poder-china/eleicoes-nos-eua-ameacam-expansao-de-centros-de-dados/",
-      "date": "2026-11-29T09:50:05.000Z",
-      "summary": "Pressão por limites a projetos de IA pode elevar custos, atrasar obras e direcionar investimentos para outros países",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -220,15 +260,6 @@
     {
       "title": "Paulo Pimenta pode ser o novo Marcola de Lula",
       "link": "https://www.estadao.com.br/politica/coluna-do-estadao/paulo-pimenta-pode-ser-o-novo-marcola-de-lula/",
-      "date": "2026-11-29T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump será convidado para posse de Lula; diplomatas veem caso distinto ao de Milei",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/trump-sera-convidado-para-posse-de-lula-diplomatas-veem-caso-distinto-ao-de-milei/",
       "date": "2026-11-29T08:30:00.000Z",
       "summary": "",
       "source": "Estadão",
@@ -276,15 +307,6 @@
       "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/11/29/mel-de-aroeira-que-pode-custa-ate-60percent-mais-vira-shampoo-e-e-estudado-contra-bacteria-do-estomago.ghtml",
       "date": "2026-11-29T07:01:48.000Z",
       "summary": "Mel de aroeira é estudado por potencial contra bactéria ligada ao câncer de estômago O mel de aroeira pode custar até 60% mais do que outros tipos de mel. A diferença de preço tem uma explicação: o produto tem diversos benefícios. Cientistas da Universidade Es",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trabuco na Fazenda: após euforia do mercado, veja os desafios para juros, Previdência e emprego",
-      "link": "https://g1.globo.com/economia/noticia/2026/11/29/trabuco-na-fazenda-apos-euforia-do-mercado-veja-os-desafios-para-juros-previdencia-e-emprego.ghtml",
-      "date": "2026-11-29T07:01:46.000Z",
-      "summary": "Luiz Carlos Trabuco durante o Fórum Econômico Mundial em São Paulo Paulo Whitaker/Reuters A chegada de Luiz Carlos Trabuco ao Ministério da Fazenda causou euforia no mercado financeiro. O Ibovespa, principal índice da bolsa brasileira, subiu 6% na semana. E o ",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
@@ -380,15 +402,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Bolsonaro apresenta melhora clínica, mas segue sem previsão de alta de hospital em Brasília",
-      "link": "https://www.estadao.com.br/politica/bolsonaro-apresenta-melhora-clinica-mas-segue-sem-previsao-de-alta/",
-      "date": "2026-11-28T23:17:13.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Netanyahu propõe governo rotativo com Eisenkot de primeiro-ministro no início",
       "link": "https://www.bbc.com/portuguese/articles/cqx2xrejxz19o?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T22:32:15.000Z",
@@ -461,12 +474,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Sánchez tenta mobilizar eleitores para barrar ultradireita na Espanha",
-      "link": "https://www.dw.com/pt-br/sánchez-tenta-mobilizar-eleitores-para-barrar-ultradireita-na-espanha/a-80084584?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-11-28T11:49:00.000Z",
-      "summary": "No último dia da campanha, socialista conclama espanhóis a votar para impedir possível coalizão com a extrema direita em eleição crucial para o equilíbrio de poder na UE. Conservadores tentam virar o voto da esquerda.",
-      "source": "DW Brasil",
-      "cat": "internacional",
+      "title": "Lula sanciona lei que autoriza crédito especial de R$21 mi a aposentadoria compulsória de juízes",
+      "link": "https://www.estadao.com.br/politica/lula-sanciona-lei-que-autoriza-credito-especial-de-r21-mi-a-aposentadoria-compulsoria-de-juizes-nprp/",
+      "date": "2026-11-27T22:08:10.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -486,6 +499,15 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
+    },
+    {
+      "title": "Como empresas de IA da China contornam sanções para obter chips dos EUA",
+      "link": "https://www.dw.com/pt-br/como-empresas-de-ia-da-china-contornam-sanções-para-obter-chips-dos-eua/a-80073419?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-11-27T20:19:00.000Z",
+      "summary": "Chips de IA de alta tecnologia são difíceis de obter na China devido a restrições impostas pelos americanos. Pequim, no entanto, recorre a data centers no Sudeste Asiático, algo que Washington também tentam impedir.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
     },
     {
       "title": "Mulheres cientistas recebem homenagem no Senado e pedem apoio à pesquisa",
@@ -551,12 +573,12 @@
       "type": "oficial"
     },
     {
-      "title": "Dólar cai e bolsa sobe: a reação do mercado - e de economistas - à escolha de Trabuco para a Fazenda",
-      "link": "https://www.bbc.com/portuguese/articles/cv8e014e88xgo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T13:53:59.000Z",
-      "summary": "Escolha de presidente do Conselho de Administração do Bradesco para a pasta demonstra busca do governo Lula por diálogo com o mercado, avaliam entrevistados.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
+      "title": "Moraes autoriza a transferência do cumprimento de pena de Mauro Cid para Niterói, no RJ",
+      "link": "https://www.estadao.com.br/politica/moraes-autoriza-a-transferencia-do-cumprimento-de-pena-de-mauro-cid-para-niteroi-no-rj-nprp/",
+      "date": "2026-11-27T18:43:48.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
