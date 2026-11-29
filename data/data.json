@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-29T12:54:31.339Z",
+  "updated": "2026-11-29T14:00:39.052Z",
   "market": {
     "ibov": {
       "price": 176573.34,
       "pct": -0.13,
-      "time": "2026-11-29T12:54:27.664Z",
+      "time": "2026-11-29T14:00:34.306Z",
       "history": [
         {
           "d": "2026-10-30",
@@ -81,10 +81,6 @@
         {
           "d": "2026-11-27",
           "c": 176573
-        },
-        {
-          "d": "2026-11-29",
-          "c": 176573.3438
         }
       ]
     },
@@ -141,21 +137,102 @@
   },
   "news": [
     {
-      "title": "Montadoras chinesas endurecem regras contra revenda paralela no exterior",
-      "link": "https://www.poder360.com.br/poder-china/montadoras-chinesas-endurecem-regras-contra-revenda-paralela-no-exterior/",
-      "date": "2026-11-29T12:50:07.000Z",
-      "summary": "Regra exige comprovação de assistência pós-venda para exportar veículos registrados há menos de 180 dias",
+      "title": "Personal publica vídeo de quando orientava exercícios de FHC",
+      "link": "https://www.poder360.com.br/poder-gente/personal-publica-video-de-quando-orientava-exercicios-de-fhc/",
+      "date": "2026-11-29T13:55:50.000Z",
+      "summary": "Karen Kataoka diz que ex-presidente “merece respeito”; Lula chamou FHC de “morto vivo” e, depois, se desculpou pela fala",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Veja fotos e vídeos de Lula na corrida do MEC",
-      "link": "https://www.poder360.com.br/poder-governo/veja-fotos-e-videos-de-lula-na-corrida-do-mec/",
-      "date": "2026-11-29T12:39:59.000Z",
-      "summary": "Presidente estava acompanhado da primeira-dama, Janja Lula da Silva, e do ministro da Educação, Leonardo Barchini",
+      "title": "Lula corre 3 km e diz ser “predestinado” a fazer país crescer",
+      "link": "https://www.poder360.com.br/poder-governo/lula-corre-3-km-e-diz-ser-predestinado-a-fazer-pais-crescer/",
+      "date": "2026-11-29T13:45:30.000Z",
+      "summary": "Em evento pelos 96 anos do MEC, presidente defendeu ampliar o Pé-de-Meia e elevar investimentos para mais de 20% do PIB",
       "source": "Poder360",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Pluxee sofre incidente de segurança envolvendo CPFs e dados de cartões de clientes",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/pluxee-sofre-incidente-de-seguranca-envolvendo-cpfs-e-dados-de-cartoes-de-clientes.shtml",
+      "date": "2026-11-29T13:39:00.000Z",
+      "summary": "A Pluxee, ex-Sodexo Benefícios, confirmou neste domingo (29) que sofreu, no último dia 25, um incidente de segurança que expôs dados pessoais e informações dos cartões de clientes. Leia mais (11/29/2026 - 10h39)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Edinho diz que Lula dialoga com todos, mas que anistia a golpistas é inegociável para o PT",
+      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/edinho-diz-que-lula-dialoga-com-todos-mas-que-anistia-a-golpistas-e-inegociavel-para-o-pt.ghtml",
+      "date": "2026-11-29T13:33:28.000Z",
+      "summary": "O presidente nacional do PT, Edinho Silva. Divulgação Um dia depois de o presidente do PL, Valdemar Costa Neto, confirmar que vai se reunir com o presidente Lula na próxima terça-feira, revelado pelo blog, e afirmar que o principal assunto do encontro será a a",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula reafirma Pé-de-Meia e promete ampliar investimento",
+      "link": "https://www.poder360.com.br/poder-governo/lula-se-diz-predestinado-e-reafirma-pe-de-meia-universitario/",
+      "date": "2026-11-29T13:15:50.000Z",
+      "summary": "Em evento do MEC, presidente também disse que quer fazer do 4º mandato o “mandato da vida” e trabalhar para o crescimento do país",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Padilha sobre seguir no Ministério da Saúde: ‘Quem decide é o presidente’",
+      "link": "https://www.estadao.com.br/politica/padilha-sobre-seguir-no-ministerio-da-saude-quem-decide-e-o-presidente/",
+      "date": "2026-11-29T13:10:30.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula participa de corrida do MEC e diz que vai continuar investindo em educação no quarto mandato: 'Será o mandato da minha vida'",
+      "link": "https://g1.globo.com/politica/noticia/2026/11/29/lula-participa-de-corrida-do-mec-e-diz-que-vai-continuar-investindo-em-educacao-no-quarto-mandato-sera-o-mandato-da-minha-vida.ghtml",
+      "date": "2026-11-29T13:10:14.000Z",
+      "summary": "O presidente Luiz Inácio Lula da Silva (PT) participou de uma corrida e caminhada do Ministério da Educação (MEC) em Brasília neste domingo (29). Após o evento, o presidente discursou. Ele reafirmou que vai continuar investindo em educação no próximo ano e agr",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula quer elevar investimentos para mais de 20% do PIB",
+      "link": "https://www.poder360.com.br/poder-governo/lula-quer-elevar-investimentos-para-mais-de-20-do-pib/",
+      "date": "2026-11-29T13:04:26.000Z",
+      "summary": "Presidente reafirmou que vai universalizar o Pé-de-Meia e também falou em ampliar os investimentos nas indústrias digital e criativa",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula participa de corrida do MEC ao lado de Janja, ministros e Janones",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-participa-de-corrida-do-mec-ao-lado-de-janja-ministros-e-janones.shtml",
+      "date": "2026-11-29T13:03:00.000Z",
+      "summary": "O presidente Lula (PT) participou de uma corrida em comemoração aos 96 anos de criação do MEC (Ministério da Educação), neste domingo (29), em Brasília. Leia mais (11/29/2026 - 10h03)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "MDB tenta evitar que pasta das Cidades vá para o PSD",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/mdb-tenta-evitar-que-pasta-das-cidades-va-para-o-psd.shtml",
+      "date": "2026-11-29T13:00:00.000Z",
+      "summary": "Integrantes do MDB tentam evitar que o Ministério das Cidades no próximo governo Lula saia da alçada do partido e passe para o PSD. Leia mais (11/29/2026 - 10h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Presidente da Petrobras tocará o sino da Bolsa de Nova York",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/11/presidente-da-petrobras-tocara-o-sino-da-bolsa-de-nova-york.shtml",
+      "date": "2026-11-29T13:00:00.000Z",
+      "summary": "A presidente da Petrobras, Magda Chambriard, tocará nesta quarta (2) o sino que marca a abertura do pregão da NYSE (New York Stock Exchange, a Bolsa de Valores de Nova York), em comemoração aos 25 anos da listagem das ADRs (American Depositary Receipts, na sig",
+      "source": "Folha",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -165,24 +242,6 @@
       "summary": "Problema atinge desproporcionalmente imigrantes e foi agravado por quebra de empresas do setor em 2007 e pelo boom do turismo e da imigração. Em cinco anos, os preços dos aluguéis no país subiram 45%.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "“Só não sou mais preparado que a Janja”, diz Lula após corrida do MEC",
-      "link": "https://www.poder360.com.br/poder-governo/so-nao-sou-mais-preparado-que-a-janja-diz-lula-apos-corrida-do-mec/",
-      "date": "2026-11-29T12:30:30.000Z",
-      "summary": "Presidente brinca sobre condicionamento físico e diz estar mais preparado que seus ministros em evento pelos 96 anos do MEC",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "TRE-SP recomenda desaprovação das contas de campanha de Derrite",
-      "link": "https://www.poder360.com.br/poder-eleicoes-2026/tre-sp-recomenda-desaprovacao-das-contas-de-campanha-de-derrite/",
-      "date": "2026-11-29T12:07:53.000Z",
-      "summary": "Parecer fala em atraso na comunicação de doação de R$ 2 milhões do PP e menciona divergência em nota fiscal",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -251,15 +310,6 @@
     {
       "title": "Fim do inquérito das fake news não encerra era dos ‘superprocessos’ no STF",
       "link": "https://www.estadao.com.br/politica/fim-do-inquerito-das-fake-news-nao-encerra-era-dos-superprocessos-no-stf/",
-      "date": "2026-11-29T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Paulo Pimenta pode ser o novo Marcola de Lula",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/paulo-pimenta-pode-ser-o-novo-marcola-de-lula/",
       "date": "2026-11-29T08:30:00.000Z",
       "summary": "",
       "source": "Estadão",
@@ -339,66 +389,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Reforma do Judiciário: mudança dependerá de acordo entre Lula e novo Congresso, dizem especialistas",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/29/reforma-do-judiciario-mudanca-dependera-de-acordo-entre-lula-e-novo-congresso-dizem-especialistas.ghtml",
-      "date": "2026-11-29T03:00:00.000Z",
-      "summary": "A Justiça, escultura localizada em frente ao palácio do Supremo Tribunal Federal (STF) Gustavo Moreno/STF Uma nova reforma do Judiciário deve entrar na agenda do novo governo Lula. A implementação das mudanças, porém, dependerá de um cenário político complexo.",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trama golpista: Decisão do STF sobre Lei da Dosimetria pode beneficiar 455 condenados por crimes graves",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/29/trama-golpista-decisao-do-stf-sobre-lei-da-dosimetria-pode-beneficiar-455-condenados-por-crimes-graves.ghtml",
-      "date": "2026-11-29T03:00:00.000Z",
-      "summary": "O Supremo Tribunal Federal (STF) deve começar a julgar na sexta-feira (4) a validade da Lei da Dosimetria, que pode abrir caminho para a redução das penas do ex-presidente Jair Bolsonaro e de condenados pelos ataques de 8 de janeiro de 2023. Ministros avaliam ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "PSDB, sem novos líderes, perde espaço e não se recupera da aposta no antipetismo",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/psdb-sem-novos-lideres-perde-espaco-e-nao-se-recupera-da-aposta-no-antipetismo.shtml",
       "date": "2026-11-29T02:00:00.000Z",
       "summary": "Antes de completar 40 anos de existência, o PSDB enfrentou na eleição deste ano mais uma etapa de seu declínio. Foram apenas dois governadores ?Vicentinho Júnior no Tocantins e JHC em Alagoas? e dois senadores eleitos ?Plínio Valério do Amazonas e Marina Candi",
       "source": "Folha",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Brasil não mudou de lado entre os dois turnos da eleição; mudou de eleitorado",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/brasil-nao-mudou-de-lado-entre-os-dois-turnos-da-eleicao-mudou-de-eleitorado.shtml",
-      "date": "2026-11-29T02:00:00.000Z",
-      "summary": "Até 25 de outubro de 2026, 7 das 7 eleições presidenciais decididas no segundo turno entre 1989 e 2022 haviam sido vencidas por quem chegou à frente no primeiro. Luiz Inácio Lula da Silva quebrou esse padrão ao sair de uma desvantagem de 2,2 milhões de votos n",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Há algum parafuso solto na comemoração de Alckmin no Ministério da Segurança Pública",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/11/ha-algum-parafuso-solto-na-comemoracao-de-alckmin-no-ministerio-da-seguranca-publica.shtml",
-      "date": "2026-11-29T02:00:00.000Z",
-      "summary": "Há algum parafuso solto na louvação da possível escolha do vice-presidente Geraldo Alckmin para o futuro Ministério da Segurança Pública por ter sido governador de São Paulo. Leia mais (11/28/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Estudamos levar empresas para o Nordeste e usar energia renovável desperdiçada, diz CEO global da EDP",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/estudamos-levar-empresas-para-o-nordeste-e-usar-energia-renovavel-desperdicada-diz-ceo-global-da-edp.shtml",
-      "date": "2026-11-29T02:00:00.000Z",
-      "summary": "No momento em que grandes empresas de tecnologia percorrem o mundo em busca de energia limpa e barata para abastecer seus data centers, o Brasil vive o contrassenso de ter de interromper a geração de usinas eólicas e solares por não conseguir aproveitar toda a",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "IA acaba com era do software barato e cria indústria pesada que se autodestrói",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ia-acaba-com-era-do-software-barato-e-cria-industria-pesada-que-se-autodestroi.shtml",
-      "date": "2026-11-29T02:00:00.000Z",
-      "summary": "Um trilhão de dólares saiu da Nvidia e voltou à empresa junto com o seu fundador. Jensen Huang vale tudo isso sozinho porque é uma espécie de Barão de Mauá da inteligência artificial. Leia mais (11/28/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -424,15 +420,6 @@
       "link": "https://www.bbc.com/portuguese/articles/c69w9dvnrnxro?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T21:18:11.000Z",
       "summary": "Embora muitas pessoas considerem permanentes os diagnósticos de TDAH ou autismo, uma clínica financiada pelo governo na Suécia está reavaliando pessoas que sentem que as condições não as representam.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Em nova derrota para Milei, corte internacional rejeita pedido para barrar extração de petróleo nas Malvinas",
-      "link": "https://www.bbc.com/portuguese/articles/cm62pnnvpd30o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-28T19:21:12.000Z",
-      "summary": "Na quarta-feira, Argentina já havia perdido para Gana disputa para presidir órgão da ONU sobre turismo; Brasil apoiou candidatura ganense e festejou o resultado.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -579,6 +566,15 @@
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dólar cai e bolsa sobe: a reação do mercado - e de economistas - à escolha de Trabuco para a Fazenda",
+      "link": "https://www.bbc.com/portuguese/articles/cv8e014e88xgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-27T13:53:59.000Z",
+      "summary": "Escolha de presidente do Conselho de Administração do Bradesco para a pasta demonstra busca do governo Lula por diálogo com o mercado, avaliam entrevistados.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
