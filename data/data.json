@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T09:47:51.930Z",
+  "updated": "2026-11-30T11:08:25.783Z",
   "market": {
     "ibov": {
       "price": 176573.34,
       "pct": -0.13,
-      "time": "2026-11-30T09:47:44.556Z",
+      "time": "2026-11-30T11:08:21.466Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -133,7 +133,97 @@
   },
   "news": [
     {
-      "title": "As razões para a vitória da direita na Espanha — e o que pode mudar com a entrada da direita radical no governo",
+      "title": "Pedro Sánchez demite-se do comando do PSOE, diz jornal",
+      "link": "https://www.poder360.com.br/poder-internacional/pedro-sanchez-demite-se-do-comando-do-psoe/",
+      "date": "2026-11-30T11:02:26.000Z",
+      "summary": "Decisão se dá um dia depois de partidos de direita terem conquistado a maioria parlamentar na Espanha",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Logística influencia compra e venda de trigo no Brasil",
+      "link": "https://www.poder360.com.br/poder-agro/logistica-influencia-compra-e-venda-de-trigo-no-brasil/",
+      "date": "2026-11-30T11:00:30.000Z",
+      "summary": "País importa de 60 nações e exporta para 142; área de cultivo pode dobrar com mais 4 milhões de hectares",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bolsas da China sobem e terminam mês em alta; EUA devem ter perda em novembro",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/bolsas-da-china-sobem-e-terminam-mes-em-alta-eua-devem-ter-perda-em-novembro.shtml",
+      "date": "2026-11-30T11:00:00.000Z",
+      "summary": "As Bolsas da China reverteram as perdas iniciais e fecharam em alta nesta segunda-feira (30), prolongando o alívio da semana passada após a promessa de apoio de Pequim de apoiar o mercado acionário, embora persistissem dúvidas sobre se as medidas se traduziria",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Starbucks completa 20 anos no Brasil e mira expansão após crise",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/cafe-na-prensa/2026/11/starbucks-completa-20-anos-no-brasil-e-mira-expansao-apos-crise.shtml",
+      "date": "2026-11-30T11:00:00.000Z",
+      "summary": "\"Starbucks estreia hoje no Brasil com café a R$ 2,80\", noticiava a Folha no dia 1º de dezembro de 2006. Ao longo dos últimos 20 anos, a operação da gigante norte-americana no Brasil enfrentou a morte repentina de sua fundadora, uma disparada histórica do preço",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Porto anuncia acordo com IFC, do Banco Mundial, para aporte de US$ 80 milhões na Porto Saúde",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/porto-anuncia-acordo-com-ifc-do-banco-mundial-para-aporte-de-us-80-milhoes-na-porto-saude.shtml",
+      "date": "2026-11-30T10:56:00.000Z",
+      "summary": "A Porto, antiga Porto Seguro, anunciou nesta segunda-feira (30) um acordo com a IFC (International Finance Corporation), braço do Banco Mundial, visando um investimento de US$ 80 milhões (R$ 443 milhões na cotação atual) na Porto Saúde, subsidiária do grupo vo",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula reverte expectativas negativas com escolha de Trabuco, mas terá que acertar novas medidas fiscais",
+      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/11/30/lula-reverte-expectativas-negativas-com-escolha-de-trabuco-mas-tera-que-acertar-novas-medidas-fiscais.ghtml",
+      "date": "2026-11-30T10:53:41.000Z",
+      "summary": "Lula tem desgaste de credibilidade para conduzir um ajuste fiscal, dizem analistas, agravado por seu pacote eleitoral com impacto bilionário nas contas públicas EPA/Shutterstock O presidente Luiz Inácio Lula da Silva (PT) e o seu futuro ministro da Fazenda, Lu",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Massacre dos Porongos: a história da emboscada que vitimou mais de 100 soldados negros durante a Guerra dos Farrapos",
+      "link": "https://www.bbc.com/portuguese/articles/cmrlg2z9y26xo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-30T10:42:49.000Z",
+      "summary": "Iphan aprovou tombamento de local marcado por um dos episódios mais polêmicos da Guerra dos Farrapos.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova tarifa social de luz para idoso sem CadÚnico",
+      "link": "https://www.poder360.com.br/poder-congresso/comissao-aprova-tarifa-social-de-luz-para-idoso-sem-cadunico/",
+      "date": "2026-11-30T10:00:45.000Z",
+      "summary": "Benefício vale para pessoas com 60 anos ou mais e renda de até 1 salário mínimo; texto ainda vai ao Plenário da Câmara dos Deputados",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula avalia ir à promulgação da PEC da Segurança no Congresso",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-avalia-ir-a-promulgacao-da-pec-da-seguranca-no-congresso.shtml",
+      "date": "2026-11-30T10:00:00.000Z",
+      "summary": "O presidente Lula (PT) avalia comparecer à cerimônia de promulgação da PEC da Segurança no Congresso Nacional. A ideia é repetir o gesto feito na aprovação do fim da jornada de trabalho 6x1, outra pauta cara de seu mandato. Leia mais (11/30/2026 - 07h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "13º salário tem primeira parcela paga nesta segunda (30); veja valores e quem recebe",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/13o-salario-tem-primeira-parcela-paga-nesta-segunda-30-veja-valores-e-quem-recebe.shtml",
+      "date": "2026-11-30T10:00:00.000Z",
+      "summary": "Trabalhadores contratados pela CLT (Consolidação das Leis do Trabalho) e servidores públicos recebem nesta segunda-feira (30) a primeira parcela do 13º salário. A gratificação natalina é um direito assegurado pela Constituição Federal e regulamentado pela lei ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo",
       "link": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-30T09:37:07.000Z",
       "summary": "Poder de decisão do partido da direita radical dependerá das pastas que conseguir negociar com o PP.",
@@ -157,42 +247,6 @@
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo Lula: leia a agenda de ministros do governo nesta 2ª feira",
-      "link": "https://www.poder360.com.br/poder-governo/governo-lula-leia-a-agenda-de-ministros-do-governo-nesta-2a-feira-13/",
-      "date": "2026-11-30T09:15:51.000Z",
-      "summary": "Sidônio Palmeira se reúne com Bruno Moretti; Dario Durigan tem encontros com equipe econômica e Luiz Marinho",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Agenda de Lula: leia os compromissos do presidente 2ª feira",
-      "link": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-2a-feira-3/",
-      "date": "2026-11-30T09:15:34.000Z",
-      "summary": "Presidente participa do Ato Brasil pela Igualdade Racial 2026, no Planalto, às 15h",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Agenda da semana: Lula em cúpula do Mercosul e IBGE divulga PIB",
-      "link": "https://www.poder360.com.br/poder-governo/agenda-da-semana-lula-em-cupula-do-mercosul-e-ibge-divulga-pib/",
-      "date": "2026-11-30T09:08:51.000Z",
-      "summary": "Semana tem também divulgação dos dados do emprego formal e julgamento das contas da campanha de Lula e Alckmin",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Saiba quais indicadores e balanços saem nesta semana",
-      "link": "https://www.poder360.com.br/poder-economia/saiba-quais-indicadores-e-balancos-saem-nesta-semana-16/",
-      "date": "2026-11-30T09:08:09.000Z",
-      "summary": "Dívida pública, emprego e PIB do 3º trimestre marcam a agenda de 30 de novembro a 4 de dezembro",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -277,42 +331,6 @@
       "type": "imprensa"
     },
     {
-      "title": "A pequena cidade dos EUA que enfrentou o plano da Amazon de entregar produtos por drones",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/a-pequena-cidade-dos-eua-que-enfrentou-o-plano-da-amazon-de-entregar-produtos-por-drones.shtml",
-      "date": "2026-11-30T07:00:00.000Z",
-      "summary": "Em letras tão pequenas que exigiam uma lupa, logo abaixo dos anúncios classificados do jornal, estava o aviso: \"Comunicado de audiência pública\". Leia mais (11/30/2026 - 04h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "'Muita gente vai deixar a atividade', diz federação de médias e pequenas empresas do agro com fim da 6x1",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/muita-gente-vai-deixar-a-atividade-diz-federacao-de-medias-e-pequenas-empresas-do-agro-com-fim-da-6x1.shtml",
-      "date": "2026-11-30T07:00:00.000Z",
-      "summary": "Pequenos e médios produtores rurais, pecuaristas e consultores de empresas do setor afirmam ainda buscar soluções para o fim da escala 6x1. A reclamação é por estarem sujeitos às mesmas regras de grandes produtores, mas sem o mesmo poder financeiro. Outra quei",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "China acelera mercado nacional de eletricidade e amplia uso de energia limpa",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/11/china-acelera-mercado-nacional-de-eletricidade-e-amplia-uso-de-energia-limpa.shtml",
-      "date": "2026-11-30T07:00:00.000Z",
-      "summary": "A iniciativa de décadas da China para criar um mercado nacional unificado de comercialização de eletricidade está perto de ser concluída, com repercussões globais para o combate às mudanças climáticas e para o aumento da competitividade de suas fábricas e data",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "CEO da Nvidia enfrenta desconfiança no Congresso do EUA, com chips, China e espionagem",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/ceo-da-nvidia-enfrenta-desconfianca-no-congresso-do-eua-com-chips-china-e-espionagem.shtml",
-      "date": "2026-11-30T07:00:00.000Z",
-      "summary": "O presidente da Nvidia, Jensen Huang, recém-reconduzido ao cargo em uma decisão surpreendente, será duramente questionado por parlamentares dos Estados Unidos nesta semana sobre o explosivo escândalo sexual e de espionagem envolvendo a China, que levantou dúvi",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Ela notou que não tinha professoras negras na faculdade e criou negócio para mudar cenário no Direito",
       "link": "https://g1.globo.com/empreendedorismo/pegn/noticia/2026/11/30/ela-notou-que-nao-tinha-professoras-negras-na-faculdade-e-criou-negocio-para-mudar-cenario-no-direito.ghtml",
       "date": "2026-11-30T05:00:00.000Z",
@@ -385,15 +403,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Pedido de desculpas por perseguição a jornalista morto no Ceará chega à família após 77 anos",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/pedido-de-desculpas-por-perseguicao-a-jornalista-morto-no-ceara-chega-a-familia-apos-77-anos.shtml",
-      "date": "2026-11-30T02:00:00.000Z",
-      "summary": "Stenka do Amaral Calado tinha oito anos quando o pai, o jornalista Jaime Calado, foi assassinado a tiros, em 29 de julho de 1949, no hall do Theatro José de Alencar, durante a visita de Plínio Salgado a Fortaleza. Leia mais (11/29/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Davi lamenta morte de Eunício e anuncia três dias de luto no Senado",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/11/29/davi-lamenta-morte-de-eunicio-e-anuncia-tres-dias-de-luto-no-senado",
       "date": "2026-11-30T01:08:54.000Z",
@@ -448,15 +457,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Valdemar cancela reunião com Lula e diz que PL não fará parte da base do governo",
-      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml",
-      "date": "2026-11-29T22:09:26.000Z",
-      "summary": "O presidente nacional do PL, Valdemar Costa Neto Beto Barata/PL/Divulgação O presidente nacional do PL, Valdemar Costa Neto, anunciou ao blog neste domingo (29) o cancelamento da reunião com o presidente Luiz Inácio Lula da Silva, prevista para terça-feira (1º",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Ex-coronel é preso por massacre de indígenas na Guatemala nos anos 1980",
       "link": "https://www.dw.com/pt-br/ex-coronel-é-preso-por-massacre-de-indígenas-na-guatemala-nos-anos-1980/a-80091411?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-29T16:25:00.000Z",
@@ -497,15 +497,6 @@
       "link": "https://www.bbc.com/portuguese/articles/c69w9dvnrnxro?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T21:18:11.000Z",
       "summary": "Embora muitas pessoas considerem permanentes os diagnósticos de TDAH ou autismo, uma clínica financiada pelo governo na Suécia está reavaliando pessoas que sentem que as condições não as representam.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula está cometendo o mesmo erro de Dilma em 2015, diz Jones Manoel",
-      "link": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-28T13:31:27.000Z",
-      "summary": "Autodeclarado comunista radical, Jones Manoel critica ajuste nas contas feito por governo Lula e faz alerta sobre risco de repetir \"erros\" do governo de Dilma Rousseff.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
