@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T08:03:51.315Z",
+  "updated": "2026-11-30T09:47:51.930Z",
   "market": {
     "ibov": {
       "price": 176573.34,
       "pct": -0.13,
-      "time": "2026-11-30T08:03:45.589Z",
+      "time": "2026-11-30T09:47:44.556Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -133,12 +133,138 @@
   },
   "news": [
     {
+      "title": "As razões para a vitória da direita na Espanha — e o que pode mudar com a entrada da direita radical no governo",
+      "link": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-30T09:37:07.000Z",
+      "summary": "Poder de decisão do partido da direita radical dependerá das pastas que conseguir negociar com o PP.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quem é Rodrigo Duterte e como foi a \"guerra às drogas\" nas Filipinas",
+      "link": "https://www.dw.com/pt-br/quem-é-rodrigo-duterte-e-como-foi-a-guerra-às-drogas-nas-filipinas/a-71888377?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-11-30T09:36:00.000Z",
+      "summary": "Eleito presidente em 2016 prometendo massacrar usuários de drogas e criminosos, Rodrigo Duterte chegou a se comparar a Hitler ao liderar repressão que resultou na morte de milhares de filipinos.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Natal ameaça consumidores endividados",
+      "link": "https://www.estadao.com.br/economia/claudio-considera/natal-ameaca-consumidores-endividados/",
+      "date": "2026-11-30T09:18:47.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula: leia a agenda de ministros do governo nesta 2ª feira",
+      "link": "https://www.poder360.com.br/poder-governo/governo-lula-leia-a-agenda-de-ministros-do-governo-nesta-2a-feira-13/",
+      "date": "2026-11-30T09:15:51.000Z",
+      "summary": "Sidônio Palmeira se reúne com Bruno Moretti; Dario Durigan tem encontros com equipe econômica e Luiz Marinho",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Agenda de Lula: leia os compromissos do presidente 2ª feira",
+      "link": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-2a-feira-3/",
+      "date": "2026-11-30T09:15:34.000Z",
+      "summary": "Presidente participa do Ato Brasil pela Igualdade Racial 2026, no Planalto, às 15h",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Agenda da semana: Lula em cúpula do Mercosul e IBGE divulga PIB",
+      "link": "https://www.poder360.com.br/poder-governo/agenda-da-semana-lula-em-cupula-do-mercosul-e-ibge-divulga-pib/",
+      "date": "2026-11-30T09:08:51.000Z",
+      "summary": "Semana tem também divulgação dos dados do emprego formal e julgamento das contas da campanha de Lula e Alckmin",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Saiba quais indicadores e balanços saem nesta semana",
+      "link": "https://www.poder360.com.br/poder-economia/saiba-quais-indicadores-e-balancos-saem-nesta-semana-16/",
+      "date": "2026-11-30T09:08:09.000Z",
+      "summary": "Dívida pública, emprego e PIB do 3º trimestre marcam a agenda de 30 de novembro a 4 de dezembro",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Movimentos da agricultura familiar pedem a Lula que mantenha ministra criticada pelo MST",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/movimentos-da-agricultura-familiar-pedem-a-lula-que-mantenha-ministra-criticada-pelo-mst.shtml",
+      "date": "2026-11-30T09:00:00.000Z",
+      "summary": "Doze movimentos da agricultura familiar e camponesa enviaram carta ao presidente Lula (PT) pedindo a permanência da ministra Fernanda Machiaveli à frente da pasta do Desenvolvimento Agrário e Agricultura Familiar (MDA). Leia mais (11/30/2026 - 06h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
+      "link": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-30T08:36:36.000Z",
+      "summary": "Novo ministro da Fazenda nomeado por Lula, Luiz Carlos Trabuco, tem sido comparado a Joaquim Levy, que ocupou a pasta por apenas 11 meses no governo Dilma.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alckmin na Segurança é nome coringa que funciona para Lula como ‘escudo a críticas’",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/alckmin-na-seguranca-e-nome-coringa-que-funciona-para-lula-como-escudo-de-criticas/",
+      "date": "2026-11-30T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lojistas avaliam reduzir expediente, mas donas de shoppings resistem",
+      "link": "https://www.estadao.com.br/economia/negocios/lojistas-expediente-shopping/",
+      "date": "2026-11-30T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "C&A, Renner, Pão de Açúcar: como as gigantes do varejo estão se preparando para o fim da escala 6x1",
+      "link": "https://www.estadao.com.br/economia/cea-renner-pao-de-acucar-varejo-fim-escala-6x1/",
+      "date": "2026-11-30T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Empresas e Faria Lima se preparam para a volta do mercado de capitais e IPOs com Trabuco na Fazenda",
+      "link": "https://www.estadao.com.br/economia/empresas-e-faria-lima-ja-se-preparam-para-volta-do-mercado-de-capitais-e-ipos-com-trabuco-na-fazenda/",
+      "date": "2026-11-30T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
       "title": "Conservadores vencem na Espanha e podem governar com direita radical pela primeira vez",
       "link": "https://www.bbc.com/portuguese/articles/crgj3dvp7lp5o?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-30T08:02:31.000Z",
       "summary": "Partido Popular (PP), liderado por Alberto Núñez Feijóo, será a principal força do Parlamento e poderá alcançar maioria com Vox, da direita radical; pleito teve participação recorde e era acompanhado com grande expectativa na Europa.",
       "source": "BBC News Brasil",
       "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Promotoria investiga a ‘Bancada da Transwolff’, grupo político financiado por empresa do PCC",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/promotoria-investiga-a-bancada-da-transwolff-grupo-politico-financiado-por-empresa-do-pcc/",
+      "date": "2026-11-30T08:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -250,15 +376,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Waldez Góes recebe alta hospitalar depois de cirurgia no Amapá",
-      "link": "https://www.poder360.com.br/poder-governo/waldez-goes-recebe-alta-hospitalar-depois-de-cirurgia-no-amapa/",
-      "date": "2026-11-30T02:41:09.000Z",
-      "summary": "Ministro do Desenvolvimento Regional havia sido submetido a um procedimento para a retirada de um calculo renal",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "STF põe em xeque imunidade parlamentar e ensaia flexibilizar proteção a discursos no Congresso",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/stf-poe-em-xeque-imunidade-parlamentar-e-ensaia-flexibilizar-protecao-a-discursos-no-congresso.shtml",
       "date": "2026-11-30T02:00:00.000Z",
@@ -273,42 +390,6 @@
       "date": "2026-11-30T02:00:00.000Z",
       "summary": "Stenka do Amaral Calado tinha oito anos quando o pai, o jornalista Jaime Calado, foi assassinado a tiros, em 29 de julho de 1949, no hall do Theatro José de Alencar, durante a visita de Plínio Salgado a Fortaleza. Leia mais (11/29/2026 - 23h00)",
       "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Advogado cedeu casa e bancou parte da festa de Flávio Bolsonaro na apuração do segundo turno",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/advogado-cedeu-casa-e-bancou-parte-da-festa-de-flavio-bolsonaro-na-apuracao-do-segundo-turno.shtml",
-      "date": "2026-11-30T02:00:00.000Z",
-      "summary": "Um advogado e procurador do Distrito Federal cedeu uma casa para que o candidato derrotado a presidente Flávio Bolsonaro (PL) acompanhasse a apuração dos votos no segundo turno das eleições, quando foi derrotado por Lula (PT). Ele também pagou parte dos custos",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Janones lamenta derrota de Sánchez na Espanha",
-      "link": "https://www.poder360.com.br/poder-congresso/janones-lamenta-derrota-de-sanchez-na-espanha/",
-      "date": "2026-11-30T01:33:12.000Z",
-      "summary": "Deputado mineiro havia declarado apoio a primeiro-ministro espanhol, que perdeu apoio no parlamento nas eleições deste domingo (29.nov.2026)",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Políticos lamentam a morte de Eunício Oliveira",
-      "link": "https://www.poder360.com.br/poder-congresso/politicos-lamentam-a-morte-de-eunicio-oliveira/",
-      "date": "2026-11-30T01:26:38.000Z",
-      "summary": "Deputado morreu aos 74 anos neste domingo (29.nov) depois de \"longo tratamento contra leucemia e mielodisplasia\"",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump e Milei comemoram derrota de Sánchez na Espanha",
-      "link": "https://www.poder360.com.br/poder-internacional/trump-e-milei-comemoram-derrota-de-sanchez-na-espanha/",
-      "date": "2026-11-30T01:25:09.000Z",
-      "summary": "Eleição geral do país dá maioria parlamentar aos partidos de direita PP e Vox; resultado das urnas pode pôr fim ao governo do primeiro-ministro",
-      "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -358,24 +439,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Maioridade penal: políticas populares devem ser adotadas sempre, mesmo se forem ruins?",
-      "link": "https://www.estadao.com.br/politica/diogo-schelp/maioridade-penal-politicas-populares-devem-ser-adotadas-sempre-mesmo-se-forem-ruins/",
-      "date": "2026-11-29T23:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Mubadala oferece prêmio de 5,8% para ampliar participação na Kepler Weber",
-      "link": "https://www.estadao.com.br/economia/negocios/mubadala-oferece-premio-de-58-para-ampliar-participacao-na-kepler-weber/",
-      "date": "2026-11-29T22:34:03.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Direita vence eleição na Espanha e deve decretar fim do governo do socialista Pedro Sánchez",
       "link": "https://www.dw.com/pt-br/direita-vence-eleição-na-espanha-e-deve-decretar-fim-do-governo-do-socialista-pedro-sánchez/a-80092874?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-29T22:34:00.000Z",
@@ -385,29 +448,11 @@
       "type": "imprensa"
     },
     {
-      "title": "Pluxee libera criação de novos cartões virtuais após cancelamentos por invasão de sistema",
-      "link": "https://www.estadao.com.br/economia/pluxee-libera-criacao-de-novos-cartoes-virtuais-apos-cancelamentos-por-invasao-de-sistema/",
-      "date": "2026-11-29T22:14:08.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Valdemar cancela reunião com Lula e diz que PL não fará parte da base do governo",
       "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/29/valdemar-cancela-reuniao-com-lula-e-diz-que-pl-nao-fara-parte-da-base-do-governo.ghtml",
       "date": "2026-11-29T22:09:26.000Z",
       "summary": "O presidente nacional do PL, Valdemar Costa Neto Beto Barata/PL/Divulgação O presidente nacional do PL, Valdemar Costa Neto, anunciou ao blog neste domingo (29) o cancelamento da reunião com o presidente Luiz Inácio Lula da Silva, prevista para terça-feira (1º",
       "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Associação critica fala de Lula sobre FHC: ‘Quem vive com demência não é morto-vivo’",
-      "link": "https://www.estadao.com.br/politica/associacao-critica-fala-de-lula-sobre-fhc-quem-vive-com-demencia-nao-e-morto-vivo/",
-      "date": "2026-11-29T16:32:04.000Z",
-      "summary": "",
-      "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -445,33 +490,6 @@
       "summary": "País muda postura histórica alegando pressão gerada pela guerra na Ucrânia. Referendo expõe contraste entre tradições de neutralidade com preocupações de segurança e uma indústria bélica bilionária.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "'Últimos na fila': os brasileiros afetados pela crise habitacional espanhola que levou às eleições antecipadas",
-      "link": "https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T12:31:39.000Z",
-      "summary": "Problema atinge desproporcionalmente imigrantes e foi agravado por quebra de empresas do setor em 2007 e pelo boom do turismo e da imigração. Em cinco anos, os preços dos aluguéis no país subiram 45%.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Sem poder se consultar com homens, mulheres ficam sem acesso a médicos no Afeganistão",
-      "link": "https://www.dw.com/pt-br/sem-poder-se-consultar-com-homens-mulheres-ficam-sem-acesso-a-médicos-no-afeganistão/a-80057790?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-11-29T09:35:00.000Z",
-      "summary": "Médicos homens são proibidos de atender mulheres em várias regiões do país. Medida reforça \"apartheid de gênero\" imposto pelo regime fundamentalista.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fictor: Como empresa de TI com capital de R$ 10 mil virou pirâmide bilionária com braço em Brasília",
-      "link": "https://www.estadao.com.br/economia/fictor-como-empresa-de-ti-com-capital-de-r-10-mil-virou-piramide-bilionaria-com-braco-em-brasilia/",
-      "date": "2026-11-29T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -556,15 +574,6 @@
       "type": "oficial"
     },
     {
-      "title": "Dólar cai e bolsa sobe: a reação do mercado - e de economistas - à escolha de Trabuco para a Fazenda",
-      "link": "https://www.bbc.com/portuguese/articles/cv8e014e88xgo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T13:53:59.000Z",
-      "summary": "Escolha de presidente do Conselho de Administração do Bradesco para a pasta demonstra busca do governo Lula por diálogo com o mercado, avaliam entrevistados.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Na ONU, Angola reafirma compromisso com reconciliação nacional e direitos humanos",
       "link": "https://news.un.org/feed/view/pt/story/2026/11/1855027",
       "date": "2026-11-27T12:00:00.000Z",
@@ -608,15 +617,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Prodam amplia atuação nacional com soluções desenvolvidas em São Paulo",
-      "link": "https://www.estadao.com.br/economia/prodam-amplia-atuacao-nacional-com-solucoes-desenvolvidas-em-sao-paulo/",
-      "date": "2026-11-26T03:01:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Diretor de Regulação do BC dará entrevista coletiva às 11 horas de quinta-feira (26/11) sobre as medidas que tratam dos riscos associados ao endividamento de famílias e empresas",
