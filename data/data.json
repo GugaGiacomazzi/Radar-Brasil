@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T11:08:25.783Z",
+  "updated": "2026-11-30T12:28:17.619Z",
   "market": {
     "ibov": {
       "price": 176573.34,
       "pct": -0.13,
-      "time": "2026-11-30T11:08:21.466Z",
+      "time": "2026-11-30T12:28:06.035Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -108,14 +108,14 @@
       "value": 4.63
     },
     "debtPct": {
-      "date": "2026-09-01",
-      "value": 82.95
+      "date": "2026-10-01",
+      "value": 83.7
     },
     "debt": {
-      "value": 11113782530000,
-      "refMonth": "2026-09",
-      "from": "2026-10-01T03:00:00.000Z",
-      "perSec": 43293.665969051246
+      "value": 11268267830000,
+      "refMonth": "2026-10",
+      "from": "2026-11-01T03:00:00.000Z",
+      "perSec": 44787.81519533232
     }
   },
   "tax": {
@@ -133,48 +133,129 @@
   },
   "news": [
     {
-      "title": "Pedro Sánchez demite-se do comando do PSOE, diz jornal",
+      "title": "Mercado eleva projeção de inflação para 5,17% em 2026",
+      "link": "https://www.poder360.com.br/poder-economia/mercado-eleva-projecao-de-inflacao-para-517-em-2026/",
+      "date": "2026-11-30T12:24:20.000Z",
+      "summary": "Boletim Focus desta 2ª feira também aumenta a estimativa do dólar; projeções para a Selic e o PIB se mantêm inalteradas",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dólar abre em alta com avanço no exterior e correção após efeito Trabuco",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/dolar-abre-em-alta-com-avanco-no-exterior-e-correcao-apos-efeito-trabuco.shtml",
+      "date": "2026-11-30T12:23:00.000Z",
+      "summary": "O dólar abriu em alta nesta segunda-feira (30), acompanhando o avanço da moeda americana no exterior e em meio à formação da Ptax de fim de mês. O pregão também é marcado por um movimento de correção após a forte desvalorização da divisa na semana passada, com",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Corpo de Eunício Oliveira será velado no Congresso na 3ª feira",
+      "link": "https://www.poder360.com.br/poder-congresso/corpo-de-eunicio-oliveira-sera-velado-no-congresso-na-3a-feira/",
+      "date": "2026-11-30T12:21:39.000Z",
+      "summary": "Ex-presidente do Senado morreu aos 74 anos, após tratamento contra leucemia; Senado e Câmara decretaram luto de 3 dias",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dívida bruta fica em 83,7% do PIB em outubro, diz Banco Central",
+      "link": "https://www.poder360.com.br/poder-economia/divida-bruta-fica-em-837-do-pib-em-outubro-diz-banco-central/",
+      "date": "2026-11-30T12:14:20.000Z",
+      "summary": "O endividamento brasileiro alcançou R$ 11,3 trilhões, segundo dados do Banco Central divulgados nesta 2ª feira (30.nov.2026)",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Para evitar multas, Meta vai facilitar denúncias de conteúdo ilegal na União Europeia",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/para-evitar-multas-meta-vai-facilitar-denuncias-de-conteudo-ilegal-na-uniao-europeia.ghtml",
+      "date": "2026-11-30T12:13:36.000Z",
+      "summary": "Mark Zuckerberg, CEO da Meta Drew Angerer / AFP Reguladores da União Europeia informaram nesta segunda-feira (30) que a Meta vai facilitar a denúncia de conteúdo ilegal no Facebook e no Instagram. Os usuários do bloco também poderão contestar a remoção de suas",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Reação da base bolsonarista e pressão dos dois lados implodem, por ora, reunião entre Valdemar e Lula",
+      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/relacao-pl-pt-governo-lula.ghtml",
+      "date": "2026-11-30T12:09:54.000Z",
+      "summary": "Reunião entre Valdemar Costa Neto, presidente do PL, e Lula, presidente da República, foi cancelada após pressões das bases bolsonarista e petista. Montagem/g1 A reação da base bolsonarista e a pressão dos dois lados, tanto do PL quanto do PT, implodiram, por ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dívida bruta do Brasil sobe a 83,7% do PIB em outubro, nível mais alto em cinco anos, mostra BC",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/divida-bruta-do-brasil-sobe-a-837-do-pib-em-outubro-nivel-mais-alto-em-cinco-anos-mostra-bc.shtml",
+      "date": "2026-11-30T12:05:00.000Z",
+      "summary": "A dívida bruta do Brasil subiu a 83,7% do PIB (Produto Interno Bruto) em outubro, mantendo-se no nível mais alto em cinco anos, conforme dados divulgados pelo Banco Central nesta quinta-feira (29). O saldo do endividamento do país equivale a R$ 11,3 trilhões. ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Entidades do setor de ouro pedem repressão ao comércio ilícito estimado em R$ 500 bilhões",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/entidades-do-setor-de-ouro-pedem-repressao-ao-comercio-ilicito-estimado-em-r-500-bilhoes.shtml",
+      "date": "2026-11-30T12:04:00.000Z",
+      "summary": "Organizações do setor de ouro e ativistas pela transparência pediram regras mais rígidas ao Gafi (Grupo de Ação Financeira Internacional), órgão global de combate à lavagem de dinheiro para enfrentar o aumento das fraudes e da evasão de sanções relacionadas ao",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dólar abre em alta nesta segunda-feira, com dados econômicos e exterior no foco",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/30/dolar-ibovespa.ghtml",
+      "date": "2026-11-30T12:00:26.000Z",
+      "summary": "Entenda o que faz o preço do dólar subir ou cair 9 O dólar abriu a sessão desta segunda-feira (30) em alta, com avanço de 0,80% perto das 9h, cotado a R$ 5,5589. Já as negociações do Ibovespa, principal índice da bolsa brasileira, começam às 10h. A moeda ameri",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Economistas preveem PIB abaixo de 1% em 2027 e inflação acima de 5%",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/economistas-preveem-pib-abaixo-de-1-em-2027-e-inflacao-acima-de-5.shtml",
+      "date": "2026-11-30T11:57:00.000Z",
+      "summary": "Os economistas voltaram a subir a previsão da inflação em 2026 e 2027 e esperam que o PIB (Produto Interno Bruto) do próximo ano fique abaixo de 1%, de acordo com o boletim Focus divulgado na manhã desta segunda-feira (30). Leia mais (11/30/2026 - 08h57)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão debate efeitos do fim do regime de transição do pedágio free flow; participe",
+      "link": "https://www.camara.leg.br/noticias/1323199-comissao-debate-efeitos-do-fim-do-regime-de-transicao-do-pedagio-free-flow-participe",
+      "date": "2026-11-30T11:37:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "BC divulga Estatísticas Fiscais à imprensa",
+      "link": "https://www.bcb.gov.br/detalhenoticia/21339/nota",
+      "date": "2026-11-30T11:33:49.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
+      "title": "Quem é Alberto Feijóo, líder conservador que poderá governar a Espanha",
+      "link": "https://www.dw.com/pt-br/quem-é-alberto-feijóo-líder-conservador-que-poderá-governar-a-espanha/a-80096131?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-11-30T11:17:00.000Z",
+      "summary": "Originário da classe trabalhadora em região rural, Feijóo pode se tornar o novo líder do governo espanhol após derrota do partido de Pedro Sánchez nas urnas. Para tal, ele depende de aliança com a ultradireita.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Pedro Sánchez demite-se do comando do PSOE",
       "link": "https://www.poder360.com.br/poder-internacional/pedro-sanchez-demite-se-do-comando-do-psoe/",
       "date": "2026-11-30T11:02:26.000Z",
       "summary": "Decisão se dá um dia depois de partidos de direita terem conquistado a maioria parlamentar na Espanha",
       "source": "Poder360",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Logística influencia compra e venda de trigo no Brasil",
-      "link": "https://www.poder360.com.br/poder-agro/logistica-influencia-compra-e-venda-de-trigo-no-brasil/",
-      "date": "2026-11-30T11:00:30.000Z",
-      "summary": "País importa de 60 nações e exporta para 142; área de cultivo pode dobrar com mais 4 milhões de hectares",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bolsas da China sobem e terminam mês em alta; EUA devem ter perda em novembro",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/bolsas-da-china-sobem-e-terminam-mes-em-alta-eua-devem-ter-perda-em-novembro.shtml",
-      "date": "2026-11-30T11:00:00.000Z",
-      "summary": "As Bolsas da China reverteram as perdas iniciais e fecharam em alta nesta segunda-feira (30), prolongando o alívio da semana passada após a promessa de apoio de Pequim de apoiar o mercado acionário, embora persistissem dúvidas sobre se as medidas se traduziria",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Starbucks completa 20 anos no Brasil e mira expansão após crise",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/cafe-na-prensa/2026/11/starbucks-completa-20-anos-no-brasil-e-mira-expansao-apos-crise.shtml",
-      "date": "2026-11-30T11:00:00.000Z",
-      "summary": "\"Starbucks estreia hoje no Brasil com café a R$ 2,80\", noticiava a Folha no dia 1º de dezembro de 2006. Ao longo dos últimos 20 anos, a operação da gigante norte-americana no Brasil enfrentou a morte repentina de sua fundadora, uma disparada histórica do preço",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Porto anuncia acordo com IFC, do Banco Mundial, para aporte de US$ 80 milhões na Porto Saúde",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/porto-anuncia-acordo-com-ifc-do-banco-mundial-para-aporte-de-us-80-milhoes-na-porto-saude.shtml",
-      "date": "2026-11-30T10:56:00.000Z",
-      "summary": "A Porto, antiga Porto Seguro, anunciou nesta segunda-feira (30) um acordo com a IFC (International Finance Corporation), braço do Banco Mundial, visando um investimento de US$ 80 milhões (R$ 443 milhões na cotação atual) na Porto Saúde, subsidiária do grupo vo",
-      "source": "Folha",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -196,30 +277,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Comissão aprova tarifa social de luz para idoso sem CadÚnico",
-      "link": "https://www.poder360.com.br/poder-congresso/comissao-aprova-tarifa-social-de-luz-para-idoso-sem-cadunico/",
-      "date": "2026-11-30T10:00:45.000Z",
-      "summary": "Benefício vale para pessoas com 60 anos ou mais e renda de até 1 salário mínimo; texto ainda vai ao Plenário da Câmara dos Deputados",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula avalia ir à promulgação da PEC da Segurança no Congresso",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-avalia-ir-a-promulgacao-da-pec-da-seguranca-no-congresso.shtml",
       "date": "2026-11-30T10:00:00.000Z",
       "summary": "O presidente Lula (PT) avalia comparecer à cerimônia de promulgação da PEC da Segurança no Congresso Nacional. A ideia é repetir o gesto feito na aprovação do fim da jornada de trabalho 6x1, outra pauta cara de seu mandato. Leia mais (11/30/2026 - 07h00)",
       "source": "Folha",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "13º salário tem primeira parcela paga nesta segunda (30); veja valores e quem recebe",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/13o-salario-tem-primeira-parcela-paga-nesta-segunda-30-veja-valores-e-quem-recebe.shtml",
-      "date": "2026-11-30T10:00:00.000Z",
-      "summary": "Trabalhadores contratados pela CLT (Consolidação das Leis do Trabalho) e servidores públicos recebem nesta segunda-feira (30) a primeira parcela do 13º salário. A gratificação natalina é um direito assegurado pela Constituição Federal e regulamentado pela lei ",
-      "source": "Folha",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -358,39 +421,12 @@
       "type": "oficial"
     },
     {
-      "title": "Após prorrogação, inscrições para concurso do IBGE com 27 mil vagas terminam nesta segunda",
-      "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/11/30/inscricoes-para-concurso-do-ibge.ghtml",
-      "date": "2026-11-30T03:00:02.000Z",
-      "summary": "IBGE Tocantins Helena Pontes/Agência IBGE Notícias Após terem sido prorrogadas, as inscrições para o processo seletivo temporário do Instituto Brasileiro de Geografia e Estatística (IBGE), que vai contratar profissionais para atuar no 12º Censo Agropecuário, F",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Violência doméstica: 26 mil agressores usaram tornozeleira no primeiro semestre; monitoramento aumentou 191% de janeiro a junho",
       "link": "https://g1.globo.com/politica/noticia/2026/11/30/violencia-domestica-26-mil-agressores-usaram-tornozeleira-no-primeiro-semestre-monitoramento-aumentou-191percent-de-janeiro-a-junho.ghtml",
       "date": "2026-11-30T03:00:01.000Z",
       "summary": "Dados da Secretaria Nacional de Políticas Penais (Senappen) do Ministério da Justiça mostram que 26.529 pessoas usaram tornozeleiras eletrônicas em razão de medidas protetivas de urgência relacionadas à violência doméstica no primeiro semestre de 2026. Os dado",
       "source": "g1",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "De fora do ajuste fiscal, emendas parlamentares devem crescer R$ 7,8 bilhões em 2027",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/30/de-fora-do-ajuste-fiscal-emendas-parlamentares-devem-crescer-r-78-bilhoes-em-2027.ghtml",
-      "date": "2026-11-30T03:00:01.000Z",
-      "summary": "A primeira versão do relatório da Lei Orçamentária Anual (PLOA) da União publicado na quinta-feira (26) pelo senador Eduardo Braga (MDB-AM), prevê a destinação de R$ 57,5 bilhões para as emendas parlamentares, sejam elas individuais, de bancada ou de comissão.",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "13º salário: prazo para receber 1ª parcela ou parcela única termina nesta segunda-feira",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/11/30/13o-salario-prazo-para-receber.ghtml",
-      "date": "2026-11-30T03:00:01.000Z",
-      "summary": "13º salário Marcello Casal Jr./Agência Brasil O prazo para o pagamento da primeira parcela ou da parcela única do 13º salário termina nesta segunda-feira (30). Conhecido como um “salário extra”, o benefício é garantido por lei e, normalmente, é pago em duas pa",
-      "source": "g1",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -484,15 +520,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Suíça flexibiliza exportação de armas e reabre debate sobre neutralidade",
-      "link": "https://www.dw.com/pt-br/suíça-flexibiliza-exportação-de-armas-e-reabre-debate-sobre-neutralidade/a-80090706?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-11-29T14:20:00.000Z",
-      "summary": "País muda postura histórica alegando pressão gerada pela guerra na Ucrânia. Referendo expõe contraste entre tradições de neutralidade com preocupações de segurança e uma indústria bélica bilionária.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Por que clínica dedicada a reavaliar diagnósticos de TDAH e autismo está gerando controvérsias",
       "link": "https://www.bbc.com/portuguese/articles/c69w9dvnrnxro?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T21:18:11.000Z",
@@ -520,24 +547,6 @@
       "type": "oficial"
     },
     {
-      "title": "Mulheres cientistas recebem homenagem no Senado e pedem apoio à pesquisa",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/27/mulheres-cientistas-recebem-homenagem-no-senado-e-pedem-apoio-a-pesquisa",
-      "date": "2026-11-27T20:13:18.000Z",
-      "summary": "O Senado homenageou as mulheres cientistas brasileiras, na tarde desta sexta-feira (27), em uma sessão especial que reconheceu a contribuição delas para a produção de conhecimento, a inovação e o desenvolvimento do país. A sessão foi pedida e presidida pela se",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Estatuto dos Cães e Gatos no Plenário",
-      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/11/estatuto-dos-caes-e-gatos-no-plenario",
-      "date": "2026-11-27T19:45:17.000Z",
-      "summary": "",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Seminário debaterá atuação da Comissão da Amazônia em defesa dos povos originários e tradicionais",
       "link": "https://www.camara.leg.br/noticias/1323195-seminario-debatera-atuacao-da-comissao-da-amazonia-em-defesa-dos-povos-originarios-e-tradicionais",
       "date": "2026-11-27T19:36:00.000Z",
@@ -551,15 +560,6 @@
       "link": "https://www.camara.leg.br/noticias/1323205-comissao-debate-mortandade-de-peixes-em-rios-no-sul-do-para",
       "date": "2026-11-27T18:53:00.000Z",
       "summary": "Audiência pública nesta terça-feira (1º) discutirá causas da contaminação e impactos sobre comunidades da região",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão aprova gratuidade de 20 minutos em áreas de embarque de aeroportos",
-      "link": "https://www.camara.leg.br/noticias/1323758-comissao-aprova-gratuidade-de-20-minutos-em-areas-de-embarque-de-aeroportos",
-      "date": "2026-11-27T18:51:00.000Z",
-      "summary": "Proposta segue em análise na Câmara",
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
@@ -637,15 +637,6 @@
       "type": "oficial"
     },
     {
-      "title": "BC divulga IBCR de setembro",
-      "link": "https://www.bcb.gov.br/detalhenoticia/21329/nota",
-      "date": "2026-11-25T17:31:41.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
       "title": "Tentando entrar na Europa, jovens do Afeganistão se endividam pelo caminho",
       "link": "https://news.un.org/feed/view/pt/story/2026/11/1855013",
       "date": "2026-11-25T12:00:00.000Z",
@@ -675,6 +666,7 @@
   ],
   "errors": [
     "feed CNN Brasil: HTTP 404",
-    "feed CNN Brasil: HTTP 404"
+    "feed CNN Brasil: HTTP 404",
+    "feed Planalto (governo): HTTP 429"
   ]
 }
