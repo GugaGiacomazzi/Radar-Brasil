@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T19:01:27.921Z",
+  "updated": "2026-11-30T20:15:52.064Z",
   "market": {
     "ibov": {
-      "price": 177955.17,
-      "pct": 0.78,
-      "time": "2026-11-30T19:01:24.023Z",
+      "price": 178221.05,
+      "pct": 0.93,
+      "time": "2026-11-30T20:15:43.374Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -80,7 +80,7 @@
         },
         {
           "d": "2026-11-30",
-          "c": 177955.1719
+          "c": 178269.4063
         }
       ]
     },
@@ -137,38 +137,209 @@
   },
   "news": [
     {
-      "title": "Zanatta questiona Defesa sobre voos de Moraes em aviões da FAB",
-      "link": "https://www.poder360.com.br/poder-congresso/zanatta-questiona-defesa-sobre-voos-de-moraes-em-avioes-da-fab/",
-      "date": "2026-11-30T19:00:33.000Z",
-      "summary": "Deputada pede informações sobre custos e justificativas para viagens, que deveriam ser restritas a autoridades como presidentes de Senado, Câmara e STF",
-      "source": "Poder360",
+      "title": "PEC do Fundo Constitucional do DF está na pauta do Plenário de quarta",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta",
+      "date": "2026-11-30T20:09:23.000Z",
+      "summary": "O Plenário do Senado pode votar nesta quarta-feira (2) proposta que garante na Constituição a correção anual dos repasses da União ao Fundo Constitucional do Distrito Federal (FCDF), que custeia as polícias e o Corpo de Bombeiros do Distrito Federal. A Propost",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Zema rebate Cleitinho após críticas sobre aumento da dívida de Minas",
+      "link": "https://www.estadao.com.br/politica/zema-rebate-cleitinho-apos-criticas-sobre-divida-de-minas-nprp/",
+      "date": "2026-11-30T20:05:00.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Regras da 6 X 1 para setores específicos devem sair na 3ª feira",
-      "link": "https://www.poder360.com.br/poder-economia/regras-da-6-x-1-para-setores-especificos-devem-sair-na-3a-feira/",
-      "date": "2026-11-30T18:57:30.000Z",
-      "summary": "Segundo ministro, medidas tratam de pontos específicos que ficaram de fora da portaria nº 2.041 de 2026",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Saiba como ficou a Câmara da Espanha após vitória da direita",
-      "link": "https://www.poder360.com.br/poder-internacional/saiba-como-ficou-a-camara-da-espanha-apos-vitoria-da-direita/",
-      "date": "2026-11-30T18:52:30.000Z",
-      "summary": "Maioria conquistada pelo PP e Vox abre caminho para nomeação de Alberto Feijóo como novo premiê do país",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Empresas deverão informar ao governo redução de jornada a partir desta terça (1º)",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/empresas-deverao-informar-ao-governo-reducao-de-jornada-a-partir-desta-terca-1o.shtml",
-      "date": "2026-11-30T18:46:00.000Z",
-      "summary": "O Ministério do Trabalho vai introduzir a partir desta terça-feira (1º) uma mudança no e-Social para que as empresas passem a informar sobre como estão se adaptando à redução de jornada de 44 horas para 42 horas semanais, em cumprimento ao que está previsto na",
+      "title": "Ascenty fecha parceria de R$ 85 milhões para data centers na Grande São Paulo",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/11/ascenty-fecha-parceria-de-r-85-milhoes-para-data-centers-na-grande-sao-paulo.shtml",
+      "date": "2026-11-30T20:00:00.000Z",
+      "summary": "A Ascenty, joint venture entre a americana Digital Realty e a canadense Brookfield Infrastructure, selou uma parceria de R$ 85 milhões com a TensorBay para hospedar processadores de IA (inteligência artificial) em data centers na Grande São Paulo. Leia mais (1",
       "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sancionada lei que cria campanha de conscientização sobre os cânceres ginecológicos",
+      "link": "https://www.camara.leg.br/noticias/1324040-sancionada-lei-que-cria-campanha-de-conscientizacao-sobre-os-canceres-ginecologicos",
+      "date": "2026-11-30T19:58:00.000Z",
+      "summary": "Objetivo da campanha Setembro em Flor é favorecer o diagnóstico oportuno, reduzir a necessidade de tratamentos mais agressivos, minimizar sequelas e salvar vidas",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Ministério Público Eleitoral defende rejeição de contas de Michelle Bolsonaro ao Senado",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/ministerio-publico-eleitoral-defende-rejeicao-de-contas-de-michelle-bolsonaro-ao-senado.shtml",
+      "date": "2026-11-30T19:57:00.000Z",
+      "summary": "O MPE (Ministério Público Eleitoral) se manifestou pela desaprovação das contas da senadora eleita e ex-primeira-dama Michelle Bolsonaro (PL-DF) por repasses a candidatos de outros partidos. Leia mais (11/30/2026 - 16h57)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil gera 3,2 mil vagas de trabalho formal em outubro, pior resultado para o mês desde 2020",
+      "link": "https://www.estadao.com.br/economia/brasil-gera-32-mil-vagas-de-trabalho-formal-em-outubro/",
+      "date": "2026-11-30T19:55:19.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nova equipe econômica ajudou a reduzir os juros, diz Tesouro",
+      "link": "https://www.poder360.com.br/poder-economia/nova-equipe-economica-ajudou-a-reduzir-os-juros-diz-tesouro/",
+      "date": "2026-11-30T19:53:06.000Z",
+      "summary": "Coordenador afirma que expectativa de medidas fiscais estruturantes ampliou o apetite ao risco dos investidores",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "MP que subsidia diesel é prorrogada; medida anterior perde a validade",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/mp-que-subsidia-diesel-e-prorrogada-medida-anterior-perde-a-validade",
+      "date": "2026-11-30T19:49:44.000Z",
+      "summary": "O Congresso Nacional prorrogou por mais 60 dias a medida provisória (MP) que destina R$ 7,52 bilhões a subsídios para produtores e importadores de combustíveis, a maior parte para o diesel. Outra MP com o mesmo objetivo, de R$ 3,33 bilhões, perdeu a validade s",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova regra contra venda casada na contratação de crédito rural",
+      "link": "https://www.camara.leg.br/noticias/1324050-comissao-aprova-regra-contra-venda-casada-na-contratacao-de-credito-rural",
+      "date": "2026-11-30T19:48:00.000Z",
+      "summary": "Condenação por dano social pode variar de 1% a 20% do faturamento das operações ilícitas; proposta segue em análise na Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "PF indicia Vorcaro por organização criminosa e corrupção ativa em inquérito sobre ‘A Turma’",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-indicia-vorcaro-por-organizacao-criminosa-e-corrupcao-ativa-em-inquerito-sobre-a-turma/",
+      "date": "2026-11-30T19:45:22.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Líder do PT leva a Trabuco propostas sobre políticas fiscal e monetária",
+      "link": "https://www.poder360.com.br/poder-congresso/lider-do-pt-leva-a-trabuco-propostas-sobre-politicas-fiscal-e-monetaria/",
+      "date": "2026-11-30T19:44:03.000Z",
+      "summary": "Pedro Uczai apresentou propostas do partido sobre juros e investimentos ao indicado por Lula para a Fazenda",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil pode economizar US$ 1,7 bi ao ano com aumento de biodiesel no diesel, diz Aprobio",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/11/brasil-pode-economizar-r-95-bi-ao-ano-com-aumento-de-biodiesel-no-diesel-diz-aprobio.shtml",
+      "date": "2026-11-30T19:40:00.000Z",
+      "summary": "A Aprobio (Associação dos Produtores de Biocombustíveis do Brasil) estima que a elevação de dois pontos percentuais de mistura do biodiesel ao diesel, que atualmente está em 15% por litro, vá fazer o Brasil economizar US$ 1,7 bilhão (R$ 9,5 bilhões, na cotação",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Moraes autoriza ex-comandante do Exército condenado pela trama golpista a fazer Enem em Brasília",
+      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/30/moraes-autoriza-ex-comandante-do-exercito-condenado-pela-trama-golpista-a-fazer-enem-em-brasilia.ghtml",
+      "date": "2026-11-30T19:37:33.000Z",
+      "summary": "Ex-ministro Paulo Sérgio Nogueira chega ao julgamento da trama golpista. Jorge Silva/Reuters O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), autorizou o ex-comandante do Exército Paulo Sérgio Nogueira de Oliveira a fazer as provas do Exame N",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Casal de brasileiros é preso em Portugal por suspeita de manter mulher em trabalho análogo a escravidão",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/casal-de-brasileiros-e-preso-em-portugal-por-suspeita-de-manter-mulher-em-trabalho-analogo-a-escravidao.shtml",
+      "date": "2026-11-30T19:32:00.000Z",
+      "summary": "Um casal de brasileiros foi preso na cidade portuguesa de Setúbal, ao sul de Lisboa, por suspeita de explorar uma moçambicana de 22 anos. Leia mais (11/30/2026 - 16h32)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Pressão sobre os preços cai no campo em novembro com ajuda do arroz",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/vaivem/2026/11/pressao-sobre-os-precos-cai-no-campo-em-novembro-com-ajuda-do-arroz.shtml",
+      "date": "2026-11-30T19:30:00.000Z",
+      "summary": "Os produtos agrícolas terminam novembro sob uma pressão menor do que a de outubro. A alta do dólar deu maior competitividade às commodities brasileiras no mercado externo nas últimas semanas, impedindo uma queda ainda maior dessa pressão. Leia mais (11/30/2026",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Eleições pressionaram os juros da dívida pública, diz Tesouro",
+      "link": "https://www.poder360.com.br/poder-economia/eleicoes-pressionaram-os-juros-da-divida-publica-diz-tesouro/",
+      "date": "2026-11-30T19:16:33.000Z",
+      "summary": "Taxas chegaram a subir mais de 2 pontos percentuais depois do 2º turno; órgão realizou recompras extraordinárias de títulos",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trabuco pode dar grande contribuição, diz ministro do Trabalho",
+      "link": "https://www.poder360.com.br/poder-governo/trabuco-pode-dar-grande-contribuicao-diz-ministro-do-trabalho/",
+      "date": "2026-11-30T19:16:04.000Z",
+      "summary": "Luiz Marinho afirmou que o presidente Lula continuará a definir a orientação da equipe econômica, como sempre fez; banqueiro assumirá o Ministério da Fazenda em 2027",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dívida pública federal cresce R$ 117 bi em outubro e atinge R$ 9,5 trilhões no ano",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml",
+      "date": "2026-11-30T19:11:26.000Z",
+      "summary": "Tesouro Nacional Ministério da Fazenda/Reprodução A dívida pública federal cresceu R$ 117,62 bilhões somente em outubro de 2026, uma alta de 1,25%, atingindo R$ 9,5 trilhões, informou nesta segunda-feira (30) a Secretaria do Tesouro Nacional. Em setembro o end",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula ouve gritos por ministra negra no STF em ato sobre igualdade racial no Planalto",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/11/lula-ouve-gritos-por-ministra-negra-no-stf-em-ato-sobre-igualdade-racial-no-planalto.shtml",
+      "date": "2026-11-30T19:08:00.000Z",
+      "summary": "Uma plateia de entidades ligadas ao movimento negro e iniciativas de igualdade racial gritaram pedidos para que o presidente Lula (PT) indique uma mulher negra para a vaga do STF (Supremo Tribunal Federal), durante evento no Palácio do Planalto nesta segunda-f",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Líder do PT na Câmara conversa com Trabuco e articula encontro do futuro ministro com a bancada",
+      "link": "https://www.estadao.com.br/economia/lider-do-pt-na-camara-conversa-com-trabuco-e-articula-encontro-do-futuro-ministro-com-a-bancada/",
+      "date": "2026-11-30T19:05:30.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Posse presidencial ainda não tem horário definido em meio a divergências entre Lula e Congresso",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/posse-presidencial-ainda-nao-tem-horario-definido-em-meio-a-divergencias-entre-lula-e-congresso.shtml",
+      "date": "2026-11-30T19:05:00.000Z",
+      "summary": "A pouco mais de um mês da posse presidencial, ainda não se sabe em que horário será o evento. Enquanto o Congresso Nacional defende que o evento em 5 de janeiro ocorra às 15h, como em anos anteriores, o presidente Lula (PT) quer que seja pela manhã. Leia mais ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PF indicia Vorcaro e outras 13 pessoas no inquérito da 'Turma'",
+      "link": "https://g1.globo.com/politica/noticia/2026/11/30/pf-indicia-vorcaro-e-outras-13-pessoas-no-inquerito-da-turma.ghtml",
+      "date": "2026-11-30T19:02:49.000Z",
+      "summary": "PF indicia Vorcaro e outras 13 pessoas no inquérito da Turma A Polícia Federal (PF) indiciou nesta segunda-feira (30) Daniel Vorcaro e outras 13 pessoas no inquérito sobre a \"Turma\", grupo ligado ao ex-banqueiro, suspeito dos crimes de intimidação, coerção, e ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Caixa avalia quatro tipos de operações como ‘possível investidor’ do BRB; veja quais",
+      "link": "https://www.estadao.com.br/economia/caixa-avalia-quatro-tipos-de-operacoes-como-possivel-investidor-do-brb-veja-quais/",
+      "date": "2026-11-30T18:52:05.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -182,24 +353,6 @@
       "type": "imprensa"
     },
     {
-      "title": "PF indicia Daniel Vorcaro e pai em inquérito sobre milícia A Turma",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/pf-indicia-daniel-vorcaro-e-seu-pai-em-inquerito-sobre-milicia-contratada-a-turma.shtml",
-      "date": "2026-11-30T18:25:00.000Z",
-      "summary": "O ex-banqueiro Daniel Vorcaro, seu pai, Henrique Vorcaro, e seu cunhado, Fabiano Zettel, foram indiciados pela Polícia Federal em inquérito sobre \"A Turma\", um grupo suspeito de fazer intimidações, comprar servidores públicos e invadir sistemas oficiais atrás ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Deputada do Rio que incentivou demissão de eleitores do Lula firma acordo de R$ 100 mil com o MPT",
-      "link": "https://www.estadao.com.br/politica/deputada-do-rio-que-incentivou-demissao-de-eleitores-do-lula-firma-acordo-de-r-100-mil-com-o-mpt-nprp/",
-      "date": "2026-11-30T18:23:29.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Lei cria campanha permanente de prevenção de engasgos",
       "link": "https://www.camara.leg.br/noticias/1324181-lei-cria-campanha-permanente-de-prevencao-de-engasgos",
       "date": "2026-11-30T18:23:00.000Z",
@@ -209,15 +362,6 @@
       "type": "oficial"
     },
     {
-      "title": "Patria confirma compra do prédio sede do Nubank, além de edifício butique no Rio",
-      "link": "https://www.estadao.com.br/economia/negocios/patria-confirma-compra-do-predio-sede-do-nubank-alem-de-edificio-butique-no-rio-npr/",
-      "date": "2026-11-30T18:18:56.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Relatório setorial de Trabalho e Previdência do Orçamento de 2027 aponta incertezas sobre despesas e receitas",
       "link": "https://www.camara.leg.br/noticias/1324183-relatorio-setorial-de-trabalho-e-previdencia-do-orcamento-de-2027-aponta-incertezas-sobre-despesas-e-receitas",
       "date": "2026-11-30T18:18:00.000Z",
@@ -225,15 +369,6 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Fim da 6 X 1 não impactou resultado do Caged, diz ministro",
-      "link": "https://www.poder360.com.br/poder-economia/fim-da-6-x-1-nao-impactou-resultado-do-caged-diz-ministro/",
-      "date": "2026-11-30T18:17:17.000Z",
-      "summary": "O Brasil criou 3.271 empregos formais em outubro, o pior resultado do ano e o pior para o mês desde a criação do Novo Caged",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
     },
     {
       "title": "Nova lei atualiza ECA para garantir educação básica obrigatória",
@@ -254,39 +389,12 @@
       "type": "oficial"
     },
     {
-      "title": "Cancelado seminário sobre atuação da Comissão da Amazônia em defesa dos povos originários e tradicionais",
-      "link": "https://www.camara.leg.br/noticias/1323195-cancelado-seminario-sobre-atuacao-da-comissao-da-amazonia-em-defesa-dos-povos-originarios-e-tradicionais",
-      "date": "2026-11-30T17:58:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Cancelado debate sobre aumento da violência sexual contra crianças e adolescentes",
-      "link": "https://www.camara.leg.br/noticias/1323193-cancelado-debate-sobre-aumento-da-violencia-sexual-contra-criancas-e-adolescentes",
-      "date": "2026-11-30T17:53:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Liberais flexibilizam \"cordão sanitário\" contra ultradireita e reacendem debate na Alemanha",
       "link": "https://www.dw.com/pt-br/liberais-flexibilizam-cordão-sanitário-contra-ultradireita-e-reacendem-debate-na-alemanha/a-80100025?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-30T17:49:00.000Z",
       "summary": "Mudança em diretriz do Partido Liberal Democrático (FDP) reabre discussão sobre o \"cordão sanitário\", mecanismo usado por forças tradicionais para evitar cooperação com a ultradireita alemã.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Brasil registra 3.271 novos empregos em outubro e tem pior mês em série iniciada em 2020",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/brasil-registra-3271-novos-empregos-em-outubro-e-tem-pior-mes-em-serie-iniciada-em-2020.shtml",
-      "date": "2026-11-30T17:44:00.000Z",
-      "summary": "O Brasil gerou apenas 3.271 postos de trabalho formais em outubro, uma queda de 96% em comparação com igual mês do ano passado, segundo dados do Caged (Cadastro Geral de Empregados e Desempregados) divulgados nesta segunda-feira (30) pelo Ministério do Trabalh",
-      "source": "Folha",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -308,15 +416,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Presidente do BRB dá novo prazo até 30 de dezembro para resolução definitiva após crise do Master",
-      "link": "https://www.estadao.com.br/economia/presidente-do-brb-da-novo-prazo-ate-30-de-dezembro-para-resolucao-definitiva-apos-crise-do-master/",
-      "date": "2026-11-30T17:33:44.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Presidente do PL elogia Trabuco na Fazenda e Alckmin na Segurança e diz querer conversar com Lula",
       "link": "https://www.estadao.com.br/politica/presidente-do-pl-elogia-trabuco-na-fazenda-e-alckmin-na-seguranca-e-diz-querer-conversar-com-lula/",
       "date": "2026-11-30T17:33:09.000Z",
@@ -326,12 +425,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Lula quer ir ao velório de Eunício, que contará com honrarias e presença da cúpula do Congresso",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/lula-quer-ir-ao-velorio-de-eunicio-que-contara-com-honrarias-e-presenca-da-cupula-do-congresso.shtml",
-      "date": "2026-11-30T17:31:00.000Z",
-      "summary": "O presidente Lula pretende comparecer ao velório do ex-presidente do Senado, Eunício Oliveira, que morreu neste domingo (29). A cerimônia será no Salão Negro do Congresso Nacional nesta terça-feira (1º). Leia mais (11/30/2026 - 14h31)",
-      "source": "Folha",
-      "cat": "politica",
+      "title": "Como a tecnologia e a prevenção ampliam a segurança em mobilidade no Brasil",
+      "link": "https://www.estadao.com.br/economia/negocios/com-tecnologia-e-prevencao-indrive-amplia-a-seguranca-em-mobilidade-no-brasil/",
+      "date": "2026-11-30T17:32:21.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -344,39 +443,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Prefeitura de Maringá muda local de reunião sobre data center bilionário, e manifestantes são barrados",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/prefeitura-de-maringa-muda-local-de-reuniao-sobre-data-center-bilionario-e-manifestantes-sao-barrados.shtml",
-      "date": "2026-11-30T17:12:00.000Z",
-      "summary": "A Prefeitura de Maringá (424 km de Curitiba) mudou o local de uma reunião para apresentar o projeto de instalação de um data center na cidade na sexta-feira (27), após a mobilização de grupos contrários ao empreendimento. Manifestantes foram impedidos de acess",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Agência de cibersegurança alemã investiga se criptografia usada por bancos foi comprometida",
       "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/ciberseguranca-criptografia.ghtml",
       "date": "2026-11-30T17:06:53.000Z",
       "summary": "A cibersegurança continua sendo uma preocupação. Freepik O Escritório Federal de Segurança da Informação da Alemanha (BSI) informou nesta segunda-feira (30) que seus especialistas em criptografia investigam alegações de que o RSA-2048, um dos principais padrõe",
       "source": "g1",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei cria campanha permanente de prevenção de engasgos",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/lei-cria-campanha-permanente-de-prevencao-de-engasgos",
-      "date": "2026-11-30T16:54:31.000Z",
-      "summary": "Restaurantes, bares e lanchonetes terão de afixar cartazes com orientações sobre manobras de desengasgo. A exigência faz parte de uma campanha nacional permanente, criada pela Lei 15.556, de 2026, para divulgar informações sobre prevenção e primeiros socorros ",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Câmara e Senado cancelam votações após morte de Eunício Oliveira",
-      "link": "https://www.estadao.com.br/politica/camara-e-senado-cancelam-votacoes-apos-morte-de-eunicio-oliveira/",
-      "date": "2026-11-30T16:34:14.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -398,75 +470,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Diretores da CGU pedem exoneração em meio a divergência sobre divulgação de auditorias",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/30/diretores-da-cgu-pedem-exoneracao-em-meio-a-divergencia-sobre-divulgacao-de-auditorias.ghtml",
-      "date": "2026-11-30T16:02:29.000Z",
-      "summary": "Prédio da Controladoria-Geral da União (CGU) em Brasília Divulgação Mais cinco diretores da Secretaria Federal de Controle Interno da Controladoria-Geral da União (CGU), responsável pelo controle e auditoria de gastos públicos e da transparência no governo fed",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dívida pública avança e vai a 83,7% do PIB em outubro; o maior valor em cinco anos",
-      "link": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-avanca-e-vai-a-837percent-do-pib-em-outubro-o-maior-valor-em-cinco-anos.ghtml",
-      "date": "2026-11-30T15:47:09.000Z",
-      "summary": "Brasília, 10/07/2024 - Prédio do Banco Central do Brasil. Raphael Ribeiro/BCB A dívida bruta do setor público consolidado foi a 83,7% do Produto Interno Bruto (PIB), atingindo R$ 11,3 trilhões em outubro, segundo dados divulgados nesta segunda-feira (30) pelo ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Janja é nomeada coordenadora da posse de Lula em comissão com outras 13 pessoas",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/janja-e-nomeada-coordenadora-da-posse-de-lula-em-comissao-com-outras-13-pessoas.shtml",
-      "date": "2026-11-30T15:43:00.000Z",
-      "summary": "A primeira-dama, Janja, foi oficialmente nomeada coordenadora do grupo que organiza a cerimônia de posse do presidente Lula (PT), em portaria publicada nesta segunda-feira (30) no Diário Oficial da União. A comissão designada tem outras 13 pessoas. Leia mais (",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Partidos registram maior entrada de filiados em 12 anos, mas só 3 de cada 10 integrantes são mulheres",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/partidos-tem-265-mil-novos-filiados-com-mais-homens-e-jovens-em-agremiacoes-menores.shtml",
-      "date": "2026-11-30T15:30:00.000Z",
-      "summary": "Entre novembro de 2025 e outubro de 2026, mês das eleições, os partidos receberam 265 mil novos filiados, mais do que em qualquer ano de eleição geral desde 2014, segundo levantamento da Folha com dados do TSE (Tribunal Superior Eleitoral). Mais da metade dos ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Douglas Ruas repete propostas e quadros de Cláudio Castro em formação de governo no Rio",
-      "link": "https://www.estadao.com.br/politica/douglas-ruas-repete-propostas-e-quadros-de-claudio-castro-em-formacao-de-governo-no-rio/",
-      "date": "2026-11-30T15:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Após derrota de Sánchez, Lula parabeniza presidente do PP, de centro-direita, por vitória na Espanha",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/30/apos-derrota-de-sanchez-lula-parabeniza-futuro-premie-de-direita-da-espanha.ghtml",
-      "date": "2026-11-30T14:47:46.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) usou as redes sociais, nesta segunda-feira (30), para parabenizar Alberto Núñez Feijóo, presidente do Partido Popular (PP), de centro-direita, pela vitória na Espanha. O PP venceu as eleições parlamentares no país eu",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo",
       "link": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-30T12:40:37.000Z",
       "summary": "Poder de decisão do partido da direita radical dependerá das pastas que conseguir negociar com o PP.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Por que o mercado continua desconfiando dos pacotes fiscais do governo?",
-      "link": "https://www.estadao.com.br/economia/duquesa-de-tax/por-que-mercado-continua-desconfiando-pacotes-fiscais/",
-      "date": "2026-11-30T12:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -524,15 +533,6 @@
       "type": "imprensa"
     },
     {
-      "title": "O paradoxo de Alberto Núñez Feijóo, o político moderado que precisa da direita radical para virar primeiro-ministro",
-      "link": "https://www.bbc.com/portuguese/articles/c8wy5k3n2n4zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T23:38:29.000Z",
-      "summary": "Feijóo construiu toda a sua trajetória política apresentando-se como um gestor moderado, mas, para obter os votos necessários no Parlamento e ser confirmado como primeiro-ministro, terá de negociar com o Vox, de direita radical.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Direita vence eleição na Espanha e deve decretar fim do governo do socialista Pedro Sánchez",
       "link": "https://www.dw.com/pt-br/direita-vence-eleição-na-espanha-e-deve-decretar-fim-do-governo-do-socialista-pedro-sánchez/a-80092874?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-29T22:34:00.000Z",
@@ -564,6 +564,15 @@
       "link": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T13:31:27.000Z",
       "summary": "Autodeclarado comunista radical, Jones Manoel critica ajuste nas contas feito por governo Lula e faz alerta sobre risco de repetir \"erros\" do governo de Dilma Rousseff.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dólar cai e bolsa sobe: a reação do mercado - e de economistas - à escolha de Trabuco para a Fazenda",
+      "link": "https://www.bbc.com/portuguese/articles/cv8e014e88xgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-27T13:53:59.000Z",
+      "summary": "Escolha de presidente do Conselho de Administração do Bradesco para a pasta demonstra busca do governo Lula por diálogo com o mercado, avaliam entrevistados.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -639,15 +648,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Black Friday exige atenção redobrada à segurança digital das pequenas empresas",
-      "link": "https://www.estadao.com.br/economia/negocios/black-friday-exige-atencao-redobrada-a-seguranca-digital-das-pequenas-empresas/",
-      "date": "2026-11-25T17:47:28.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Tentando entrar na Europa, jovens do Afeganistão se endividam pelo caminho",
