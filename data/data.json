@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T17:44:20.438Z",
+  "updated": "2026-11-30T19:01:27.921Z",
   "market": {
     "ibov": {
-      "price": 177622.19,
-      "pct": 0.59,
-      "time": "2026-11-30T17:43:55.409Z",
+      "price": 177955.17,
+      "pct": 0.78,
+      "time": "2026-11-30T19:01:24.023Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -80,7 +80,7 @@
         },
         {
           "d": "2026-11-30",
-          "c": 177628.1875
+          "c": 177955.1719
         }
       ]
     },
@@ -137,12 +137,183 @@
   },
   "news": [
     {
-      "title": "Valdemar diz que Lula quer conversar com PL e fala em novo encontro",
-      "link": "https://www.poder360.com.br/poder-governo/valdemar-diz-que-lula-quer-conversar-com-pl-e-fala-em-novo-encontro/",
-      "date": "2026-11-30T17:39:46.000Z",
-      "summary": "Presidente do partido afirmou que legenda continuará na oposição, mas poderá apoiar propostas do governo",
+      "title": "Zanatta questiona Defesa sobre voos de Moraes em aviões da FAB",
+      "link": "https://www.poder360.com.br/poder-congresso/zanatta-questiona-defesa-sobre-voos-de-moraes-em-avioes-da-fab/",
+      "date": "2026-11-30T19:00:33.000Z",
+      "summary": "Deputada pede informações sobre custos e justificativas para viagens, que deveriam ser restritas a autoridades como presidentes de Senado, Câmara e STF",
       "source": "Poder360",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Regras da 6 X 1 para setores específicos devem sair na 3ª feira",
+      "link": "https://www.poder360.com.br/poder-economia/regras-da-6-x-1-para-setores-especificos-devem-sair-na-3a-feira/",
+      "date": "2026-11-30T18:57:30.000Z",
+      "summary": "Segundo ministro, medidas tratam de pontos específicos que ficaram de fora da portaria nº 2.041 de 2026",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Saiba como ficou a Câmara da Espanha após vitória da direita",
+      "link": "https://www.poder360.com.br/poder-internacional/saiba-como-ficou-a-camara-da-espanha-apos-vitoria-da-direita/",
+      "date": "2026-11-30T18:52:30.000Z",
+      "summary": "Maioria conquistada pelo PP e Vox abre caminho para nomeação de Alberto Feijóo como novo premiê do país",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Empresas deverão informar ao governo redução de jornada a partir desta terça (1º)",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/empresas-deverao-informar-ao-governo-reducao-de-jornada-a-partir-desta-terca-1o.shtml",
+      "date": "2026-11-30T18:46:00.000Z",
+      "summary": "O Ministério do Trabalho vai introduzir a partir desta terça-feira (1º) uma mudança no e-Social para que as empresas passem a informar sobre como estão se adaptando à redução de jornada de 44 horas para 42 horas semanais, em cumprimento ao que está previsto na",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Candidato a presidente da Câmara pelo PL aposta em pauta fiscal",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/candidato-a-presidente-da-camara-pelo-pl-aposta-em-pauta-fiscal.shtml",
+      "date": "2026-11-30T18:36:00.000Z",
+      "summary": "O deputado Luiz Philippe de Orleans e Bragança (PL-SP) aposta no discurso fiscal para se viabilizar como alternativa a Hugo Motta (Republicanos-PB) na disputa pela presidência da Câmara. Leia mais (11/30/2026 - 15h36)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PF indicia Daniel Vorcaro e pai em inquérito sobre milícia A Turma",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/11/pf-indicia-daniel-vorcaro-e-seu-pai-em-inquerito-sobre-milicia-contratada-a-turma.shtml",
+      "date": "2026-11-30T18:25:00.000Z",
+      "summary": "O ex-banqueiro Daniel Vorcaro, seu pai, Henrique Vorcaro, e seu cunhado, Fabiano Zettel, foram indiciados pela Polícia Federal em inquérito sobre \"A Turma\", um grupo suspeito de fazer intimidações, comprar servidores públicos e invadir sistemas oficiais atrás ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Deputada do Rio que incentivou demissão de eleitores do Lula firma acordo de R$ 100 mil com o MPT",
+      "link": "https://www.estadao.com.br/politica/deputada-do-rio-que-incentivou-demissao-de-eleitores-do-lula-firma-acordo-de-r-100-mil-com-o-mpt-nprp/",
+      "date": "2026-11-30T18:23:29.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lei cria campanha permanente de prevenção de engasgos",
+      "link": "https://www.camara.leg.br/noticias/1324181-lei-cria-campanha-permanente-de-prevencao-de-engasgos",
+      "date": "2026-11-30T18:23:00.000Z",
+      "summary": "Restaurantes, bares e lanchonetes terão de afixar cartazes com orientações sobre manobras de desengasgo",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Patria confirma compra do prédio sede do Nubank, além de edifício butique no Rio",
+      "link": "https://www.estadao.com.br/economia/negocios/patria-confirma-compra-do-predio-sede-do-nubank-alem-de-edificio-butique-no-rio-npr/",
+      "date": "2026-11-30T18:18:56.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Relatório setorial de Trabalho e Previdência do Orçamento de 2027 aponta incertezas sobre despesas e receitas",
+      "link": "https://www.camara.leg.br/noticias/1324183-relatorio-setorial-de-trabalho-e-previdencia-do-orcamento-de-2027-aponta-incertezas-sobre-despesas-e-receitas",
+      "date": "2026-11-30T18:18:00.000Z",
+      "summary": "Uma das questões, segundo o relator, são as novas regras para a aposentadoria de agentes de saúde, que aguardam regulamentação",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Fim da 6 X 1 não impactou resultado do Caged, diz ministro",
+      "link": "https://www.poder360.com.br/poder-economia/fim-da-6-x-1-nao-impactou-resultado-do-caged-diz-ministro/",
+      "date": "2026-11-30T18:17:17.000Z",
+      "summary": "O Brasil criou 3.271 empregos formais em outubro, o pior resultado do ano e o pior para o mês desde a criação do Novo Caged",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nova lei atualiza ECA para garantir educação básica obrigatória",
+      "link": "https://www.camara.leg.br/noticias/1323921-nova-lei-atualiza-eca-para-garantir-educacao-basica-obrigatoria",
+      "date": "2026-11-30T18:04:00.000Z",
+      "summary": "A medida adequa as regras do ECA ao que já estabelece a Constituição",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova incentivo a tecnologias de conforto e acessibilidade no transporte público",
+      "link": "https://www.camara.leg.br/noticias/1324017-comissao-aprova-incentivo-a-tecnologias-de-conforto-e-acessibilidade-no-transporte-publico",
+      "date": "2026-11-30T18:00:00.000Z",
+      "summary": "O projeto continua em análise na Câmara dos Deputados",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Cancelado seminário sobre atuação da Comissão da Amazônia em defesa dos povos originários e tradicionais",
+      "link": "https://www.camara.leg.br/noticias/1323195-cancelado-seminario-sobre-atuacao-da-comissao-da-amazonia-em-defesa-dos-povos-originarios-e-tradicionais",
+      "date": "2026-11-30T17:58:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Cancelado debate sobre aumento da violência sexual contra crianças e adolescentes",
+      "link": "https://www.camara.leg.br/noticias/1323193-cancelado-debate-sobre-aumento-da-violencia-sexual-contra-criancas-e-adolescentes",
+      "date": "2026-11-30T17:53:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Liberais flexibilizam \"cordão sanitário\" contra ultradireita e reacendem debate na Alemanha",
+      "link": "https://www.dw.com/pt-br/liberais-flexibilizam-cordão-sanitário-contra-ultradireita-e-reacendem-debate-na-alemanha/a-80100025?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-11-30T17:49:00.000Z",
+      "summary": "Mudança em diretriz do Partido Liberal Democrático (FDP) reabre discussão sobre o \"cordão sanitário\", mecanismo usado por forças tradicionais para evitar cooperação com a ultradireita alemã.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil registra 3.271 novos empregos em outubro e tem pior mês em série iniciada em 2020",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/brasil-registra-3271-novos-empregos-em-outubro-e-tem-pior-mes-em-serie-iniciada-em-2020.shtml",
+      "date": "2026-11-30T17:44:00.000Z",
+      "summary": "O Brasil gerou apenas 3.271 postos de trabalho formais em outubro, uma queda de 96% em comparação com igual mês do ano passado, segundo dados do Caged (Cadastro Geral de Empregados e Desempregados) divulgados nesta segunda-feira (30) pelo Ministério do Trabalh",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil tem pior outubro na geração de novos empregos durante governo Lula",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml",
+      "date": "2026-11-30T17:43:23.000Z",
+      "summary": "O presidente Luiz Inácio Lula da Silva e o ministro do Trabalho e Emprego, Luiz Marinho, durante cerimônia de assinatura das regras sobre a escala 5x2 TV Brasil/Reprodução O Brasil registrou a menor quantidade de novas vagas de emprego criadas no mês de outubr",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alessandro Vieira critica atuação do presidente do Senado no caso Master: 'Com Alcolumbre, não teremos apuração de nada'",
+      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/alessandro-vieira-entrevista-estudio-i.ghtml",
+      "date": "2026-11-30T17:42:20.000Z",
+      "summary": "Alessandro Vieira critica atuação de Davi Alcolumbre no caso Master O senador Alessandro Vieira (MDB-SE) criticou nesta segunda-feira (30) a atuação do presidente do Senado, Davi Alcolumbre (União-AP), diante das denúncias envolvendo o Banco Master. As declara",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Presidente do BRB dá novo prazo até 30 de dezembro para resolução definitiva após crise do Master",
+      "link": "https://www.estadao.com.br/economia/presidente-do-brb-da-novo-prazo-ate-30-de-dezembro-para-resolucao-definitiva-apos-crise-do-master/",
+      "date": "2026-11-30T17:33:44.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -164,33 +335,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Sóstenes defende tentativa de diálogo de Valdemar com Lula",
-      "link": "https://www.poder360.com.br/poder-congresso/sostenes-defende-tentativa-de-dialogo-de-valdemar-com-lula/",
-      "date": "2026-11-30T17:24:47.000Z",
-      "summary": "Líder do PL na Câmara diz que presidente da sigla buscava exclusivamente o indulto a Bolsonaro e aos presos do 8 de Janeiro",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Relatório setorial do Orçamento prevê aumento de 65% nos recursos para o Ministério do Esporte em 2027",
-      "link": "https://www.camara.leg.br/noticias/1324115-relatorio-setorial-do-orcamento-preve-aumento-de-65-nos-recursos-para-o-ministerio-do-esporte-em-2027",
-      "date": "2026-11-30T17:23:00.000Z",
-      "summary": "Comissão deve analisar nesta semana os 16 pareceres setoriais da proposta orçamentária do ano que vem",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Integração e Meio Ambiente recebem mais R$ 2,5 bilhões em emendas no Orçamento de 2027",
-      "link": "https://www.camara.leg.br/noticias/1324090-integracao-e-meio-ambiente-recebem-mais-r-25-bilhoes-em-emendas-no-orcamento-de-2027",
-      "date": "2026-11-30T17:21:00.000Z",
-      "summary": "Orçamento do Ministério da Integração deve crescer 16,4%, enquanto o do Meio Ambiente será 6,5% maior que o de 2026",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Valdemar Costa Neto diz que pode remarcar encontro com Lula e elogia escolha de Trabuco para Fazenda",
       "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/11/30/valdemar-costa-neto-entevista-estudioi.ghtml",
       "date": "2026-11-30T17:13:56.000Z",
@@ -209,48 +353,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Câmara e Senado cancelam votações depois da morte de Eunício Oliveira",
-      "link": "https://www.poder360.com.br/poder-congresso/camara-e-senado-cancelam-votacoes-depois-da-morte-de-eunicio-oliveira/",
-      "date": "2026-11-30T17:10:58.000Z",
-      "summary": "Casa Baixa adia reunião de líderes para 4ª feira; PL das big techs, relatório da maioridade e outras pautas são adiadas",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Agência de cibersegurança alemã investiga se criptografia usada por bancos foi comprometida",
       "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/ciberseguranca-criptografia.ghtml",
       "date": "2026-11-30T17:06:53.000Z",
       "summary": "A cibersegurança continua sendo uma preocupação. Freepik O Escritório Federal de Segurança da Informação da Alemanha (BSI) informou nesta segunda-feira (30) que seus especialistas em criptografia investigam alegações de que o RSA-2048, um dos principais padrõe",
       "source": "g1",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula nomeia Janja como coordenadora da cerimônia de posse",
-      "link": "https://www.estadao.com.br/politica/lula-nomeia-janja-como-coordenadora-da-cerimonia-de-posse-nprp/",
-      "date": "2026-11-30T17:02:25.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Rui Costa articula, mas Minas e Energia pode seguir com Silveira",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/11/rui-costa-articula-mas-minas-e-energia-pode-seguir-com-silveira.shtml",
-      "date": "2026-11-30T17:02:00.000Z",
-      "summary": "O ex-ministro da Casa Civil e senador eleito pela Bahia Rui Costa (PT) tem articulado para ser nomeado como ministro de Minas e Energia. A expectativa de pessoas próximas ao atual ministro da pasta, Alexandre Silveira (PSD), porém, é de que este permaneça no c",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trabuco e Durigan terão 1ª agenda pública conjunta na Febraban",
-      "link": "https://www.poder360.com.br/poder-economia/trabuco-e-durigan-terao-1a-agenda-publica-conjunta-na-febraban/",
-      "date": "2026-11-30T16:59:25.000Z",
-      "summary": "Atual e futuro ministro da Fazenda discursarão a banqueiros em SP na 3ª feira (1º.dez); Galípolo também deve participar",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -263,51 +371,6 @@
       "type": "oficial"
     },
     {
-      "title": "SpaceX e Tesla estão perto de alcançar acordo de fusão, diz jornal",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/spacex-e-tesla-estao-perto-de-alcancar-acordo-de-fusao-diz-jornal.shtml",
-      "date": "2026-11-30T16:49:00.000Z",
-      "summary": "A SpaceX e a Tesla estão próximas de fechar um acordo para uma fusão, segundo o WSJ (Wall Street Journal). Se o acordo for concretizado, Elon Musk, que comanda as duas empresas, poderá efetuar a maior operação desse tipo de todos os tempos. Leia mais (11/30/20",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Após fala de Macron sobre carne ‘dopada’, Tarcísio convida embaixador francês para churrasco em SP",
-      "link": "https://www.estadao.com.br/economia/agronegocios/apos-fala-de-macron-sobre-carne-dopada-tarcisio-convida-embaixador-frances-para-churrasco-em-sp-npr/",
-      "date": "2026-11-30T16:47:42.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Embraer: diretor vê China como mercado promissor e fala em crescimento de 9 vezes no país",
-      "link": "https://www.estadao.com.br/economia/negocios/embraer-diretor-china-mercado-promissor-crescimento-9-vezes/",
-      "date": "2026-11-30T16:46:14.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão especial adia votação de parecer sobre redução da maioridade penal para quarta-feira",
-      "link": "https://www.camara.leg.br/noticias/1323243-comissao-especial-adia-votacao-de-parecer-sobre-reducao-da-maioridade-penal-para-quarta-feira",
-      "date": "2026-11-30T16:45:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "China anuncia medidas para controlar exportação de robôs com pernas e com rodas",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/11/china-anuncia-medidas-para-controlar-exportacao-de-robos-com-pernas-e-com-rodas.shtml",
-      "date": "2026-11-30T16:41:00.000Z",
-      "summary": "A China adotará controles de exportação sobre determinados robôs com pernas e itens relacionados para proteger a segurança e os interesses nacionais, informou o país nesta segunda-feira (30). Leia mais (11/30/2026 - 13h41)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Câmara e Senado cancelam votações após morte de Eunício Oliveira",
       "link": "https://www.estadao.com.br/politica/camara-e-senado-cancelam-votacoes-apos-morte-de-eunicio-oliveira/",
       "date": "2026-11-30T16:34:14.000Z",
@@ -317,40 +380,13 @@
       "type": "imprensa"
     },
     {
-      "title": "Cancelado debate sobre riscos da portabilidade digital para aposentados e pensionistas",
-      "link": "https://www.camara.leg.br/noticias/1323174-cancelado-debate-sobre-riscos-da-portabilidade-digital-para-aposentados-e-pensionistas",
-      "date": "2026-11-30T16:32:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Câmara cancela atividades legislativas desta segunda e terça-feira",
-      "link": "https://www.camara.leg.br/noticias/1324108-camara-cancela-atividades-legislativas-desta-segunda-e-terca-feira",
-      "date": "2026-11-30T16:25:00.000Z",
-      "summary": "Atividade parlamentar foi suspensa em decorrência do falecimento do deputado Eunício Oliveira",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Anthropic impõe espera de 14 dias para evitar que IA acelere o próprio desenvolvimento",
+      "title": "Anthropic cria regra para impedir que sua IA se desenvolva muito rápido",
       "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/anthropic-impoe-espera-de-14-dias-para-evitar-que-ia-acelere-o-proprio-desenvolvimento.ghtml",
       "date": "2026-11-30T16:16:54.000Z",
-      "summary": "Dario Amodei, CEO da Anthropic Reuters/Carlos Barria A Anthropic adotará um período de espera de 14 dias antes de implantar novos modelos de inteligência artificial (IA) de fronteira que possam aprimorar as capacidades de futuras versões, anunciou nesta segund",
+      "summary": "Dario Amodei, CEO da Anthropic Reuters/Carlos Barria A Anthropic vai esperar 14 dias antes de usar cada nova versão de seus modelos de inteligência artificial (IA) mais avançados para ajudar a desenvolver a versão seguinte, anunciou o CEO da empresa, Dario Amo",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
-    },
-    {
-      "title": "Relatorias em temas econômicos marcam trajetória parlamentar de Eunício Oliveira",
-      "link": "https://www.camara.leg.br/noticias/1324083-relatorias-em-temas-economicos-marcam-trajetoria-parlamentar-de-eunicio-oliveira",
-      "date": "2026-11-30T16:09:00.000Z",
-      "summary": "Entre as propostas que relatou está a PEC do Teto de Gastos",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
     },
     {
       "title": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
@@ -367,15 +403,6 @@
       "date": "2026-11-30T16:02:29.000Z",
       "summary": "Prédio da Controladoria-Geral da União (CGU) em Brasília Divulgação Mais cinco diretores da Secretaria Federal de Controle Interno da Controladoria-Geral da União (CGU), responsável pelo controle e auditoria de gastos públicos e da transparência no governo fed",
       "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "MPE vê irregularidades e pede desaprovação das contas de campanha de Michelle Bolsonaro",
-      "link": "https://www.estadao.com.br/politica/mpe-ve-irregularidades-nas-contas-de-campanha-de-michelle-bolsonaro-nprp/",
-      "date": "2026-11-30T15:52:03.000Z",
-      "summary": "",
-      "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -398,16 +425,7 @@
       "type": "imprensa"
     },
     {
-      "title": "O sucesso da IA está em todo lugar, menos nos resultados das empresas, diz Guy Perelmuter",
-      "link": "https://www.estadao.com.br/economia/negocios/entrevista-guy-perelmuter-sucesso-ia-empresas/",
-      "date": "2026-11-30T15:37:05.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Partidos têm 265 mil novos filiados, com mais homens e jovens em agremiações menores",
+      "title": "Partidos registram maior entrada de filiados em 12 anos, mas só 3 de cada 10 integrantes são mulheres",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/partidos-tem-265-mil-novos-filiados-com-mais-homens-e-jovens-em-agremiacoes-menores.shtml",
       "date": "2026-11-30T15:30:00.000Z",
       "summary": "Entre novembro de 2025 e outubro de 2026, mês das eleições, os partidos receberam 265 mil novos filiados, mais do que em qualquer ano de eleição geral desde 2014, segundo levantamento da Folha com dados do TSE (Tribunal Superior Eleitoral). Mais da metade dos ",
@@ -416,30 +434,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Parente de Brilhante Ustra deve assumir vaga na Câmara pelo RS em 2027",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/parente-de-brilhante-ustra-deve-assumir-vaga-na-camara-pelo-rs-em-2027.shtml",
-      "date": "2026-11-30T15:30:00.000Z",
-      "summary": "Um familiar do coronel Carlos Alberto Brilhante Ustra (1932-2015), o primeiro militar a ser declarado pela Justiça como torturador devido à sua atuação durante a ditadura militar brasileira, deve assumir o cargo de deputado federal pelo Rio Grande do Sul a par",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "China vai controlar exportação de robôs com pernas e articulações",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/china-robos.ghtml",
-      "date": "2026-11-30T15:11:11.000Z",
-      "summary": "Robôs andam em formação durante a cerimônia de abertura do World Humanoid Robot Games 2026 em Pequim, China. REUTERS / Florence Lo A China vai impor controles à exportação de alguns tipos de robôs com pernas e de itens relacionados para proteger a segurança e ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Liderança do País precisa estar ‘comprada’ no ajuste fiscal, diz Bruno Funchal",
-      "link": "https://www.estadao.com.br/economia/ajuste-fiscal-entrevista-bruno-funchal-bradesco-asset-management/",
+      "title": "Douglas Ruas repete propostas e quadros de Cláudio Castro em formação de governo no Rio",
+      "link": "https://www.estadao.com.br/politica/douglas-ruas-repete-propostas-e-quadros-de-claudio-castro-em-formacao-de-governo-no-rio/",
       "date": "2026-11-30T15:00:00.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "economia",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -452,21 +452,21 @@
       "type": "imprensa"
     },
     {
-      "title": "Janja é nomeada coordenadora-geral de grupo criado para organizar posse presidencial em janeiro",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/30/janja-e-nomeada-coordenadora-geral-de-grupo-criado-para-organizar-posse-presidencial-em-janeiro.ghtml",
-      "date": "2026-11-30T14:04:54.000Z",
-      "summary": "Janja e Lula durante desfile de 7 de Setembro Ricardo Stuckert A primeira-dama, Janja da Silva, foi nomeada como a coordenadora-geral do grupo especial criado para conduzir os preparativos da cerimônia de posse do presidente reeleito Luiz Inácio Lula da Silva ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo",
       "link": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-30T12:40:37.000Z",
       "summary": "Poder de decisão do partido da direita radical dependerá das pastas que conseguir negociar com o PP.",
       "source": "BBC News Brasil",
       "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Por que o mercado continua desconfiando dos pacotes fiscais do governo?",
+      "link": "https://www.estadao.com.br/economia/duquesa-de-tax/por-que-mercado-continua-desconfiando-pacotes-fiscais/",
+      "date": "2026-11-30T12:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -560,15 +560,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Esquerda alemã segue cartilha de Mamdani buscando virada em 2029",
-      "link": "https://www.dw.com/pt-br/esquerda-alemã-segue-cartilha-de-mamdani-buscando-virada-em-2029/a-80086910?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-11-28T17:19:00.000Z",
-      "summary": "Grupo The Goodforces quer promover uma guinada à esquerda nas eleições alemãs de 2029 e adota modelo usado por prefeito de Nova York nas redes sociais.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula está cometendo o mesmo erro de Dilma em 2015, diz Jones Manoel",
       "link": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T13:31:27.000Z",
@@ -648,6 +639,15 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
+    },
+    {
+      "title": "Black Friday exige atenção redobrada à segurança digital das pequenas empresas",
+      "link": "https://www.estadao.com.br/economia/negocios/black-friday-exige-atencao-redobrada-a-seguranca-digital-das-pequenas-empresas/",
+      "date": "2026-11-25T17:47:28.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
     },
     {
       "title": "Tentando entrar na Europa, jovens do Afeganistão se endividam pelo caminho",
