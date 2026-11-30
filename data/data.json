@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-30T22:27:09.791Z",
+  "updated": "2026-11-30T23:37:53.206Z",
   "market": {
     "ibov": {
       "price": 178348.23,
       "pct": 1.01,
-      "time": "2026-11-30T22:27:03.731Z",
+      "time": "2026-11-30T23:37:46.438Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -80,7 +80,7 @@
         },
         {
           "d": "2026-11-30",
-          "c": 178348.2344
+          "c": 178348.24
         }
       ]
     },
@@ -137,6 +137,141 @@
   },
   "news": [
     {
+      "title": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica do governo",
+      "link": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-30T23:36:50.000Z",
+      "summary": "Geraldo Alckmin (PSB) foi anunciado nesta segunda-feira (30/11) como o futuro ministro da Segurança Pública, uma nova pasta a ser criada a partir de 2027, no quarto mandato do presidente Luiz Inácio Lula da Silva (PT).",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Davi celebra indicação de Geraldo Alckmin para Ministério da Segurança Pública",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/davi-celebra-indicacao-de-geraldo-alckmin-para-ministerio-da-seguranca-publica",
+      "date": "2026-11-30T23:31:31.000Z",
+      "summary": "O presidente do Senado e do Congresso Nacional, Davi Alcolumbre, cumprimentou o vice-presidente da República, Geraldo Alckmin, pela indicação para comandar o futuro Ministério da Segurança Pública. O convite foi feito pelo presidente Luiz Inácio Lula da Silva ",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Congresso e juízes pressionam, e STF não descarta aumento de teto salarial de servidores",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/congresso-e-juizes-pressionam-e-stf-nao-descarta-aumento-de-teto-salarial-de-servidores.shtml",
+      "date": "2026-11-30T23:20:00.000Z",
+      "summary": "O Congresso e entidades que representam os magistrados de todo o país pressionam o STF (Supremo Tribunal Federal) a aprovar um reajuste que aumente o teto remuneratório do funcionalismo público, atualmente fixado em R$ 46.366. Leia mais (11/30/2026 - 20h20)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Israel instalará 200 mil chips da Nvidia em data centers até 2030",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/israel-instalara-200-mil-chips-da-nvidia-em-data-centers-ate-2030.shtml",
+      "date": "2026-11-30T23:20:00.000Z",
+      "summary": "Israel instalará mais de 200 mil unidades avançadas de processamento gráfico da Nvidia até 2030, em uma grande expansão dos data centers de inteligência artificial do país. Leia mais (11/30/2026 - 20h20)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Premiê britânico alerta que IA pode superar capacidade humana de controlá-la e pede ação global",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/premie-britanico-alerta-que-ia-pode-superar-capacidade-humana-de-controla-la-e-pede-acao-global.shtml",
+      "date": "2026-11-30T23:05:00.000Z",
+      "summary": "O primeiro-ministro britânico, Andy Burnham, alertou nesta segunda-feira (30) que as capacidades da inteligência artificial podem avançar mais rápido do que a habilidade humana de controlá-las. Leia mais (11/30/2026 - 20h05)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fachin diz que plenário do STF definirá futuro da relatoria do Master e prevê decisão ainda este ano",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-plenario-do-stf-definira-futuro-da-relatoria-do-master-e-preve-decisao-ainda-este-ano.shtml",
+      "date": "2026-11-30T23:03:00.000Z",
+      "summary": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin, disse nesta segunda-feira (30) que a situação sobre a relatoria do caso envolvendo o Banco Master na corte deve ser decidida ainda em 2026. Ainda segundo o magistrado, essa definição caberá ao plená",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Leila não é Maria: O que uma mulher realmente precisa para o STF?",
+      "link": "https://www.estadao.com.br/economia/pedro-fernando-nery/leila-nao-e-maria-o-que-uma-mulher-realmente-precisa-para-o-stf/",
+      "date": "2026-11-30T23:00:16.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Primeira Turma do STF rejeita pedido de Flávio e mantém suspensão de passaportes",
+      "link": "https://www.estadao.com.br/politica/primeira-turma-do-stf-rejeita-pedido-de-flavio-e-mantem-suspensao-de-passaportes-nprp/",
+      "date": "2026-11-30T22:58:03.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula anuncia Alckmin como ministro da Segurança Pública",
+      "link": "https://www.dw.com/pt-br/lula-anuncia-alckmin-como-ministro-da-segurança-pública/a-80102543?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-11-30T22:55:00.000Z",
+      "summary": "Vice-presidente assume o cargo a partir do ano que vem, quando começa o quarto mandado do petista. Governo espera promulgação de PEC para criar nova pasta.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trabuco e Durigan se encontram em São Paulo nesta terça e devem discutir PEC de contenção de gastos",
+      "link": "https://www.estadao.com.br/economia/trabuco-e-durigan-se-encontram-em-sao-paulo-nesta-terca-e-devem-discutir-pec-de-contencao-de-gastos/",
+      "date": "2026-11-30T22:54:44.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Reunião com Lula mira indulto natalino a Bolsonaro e deflagra críticas e pedido de apoio a Valdemar",
+      "link": "https://www.estadao.com.br/politica/reuniao-com-lula-mira-indulto-natalino-a-bolsonaro-e-deflagra-criticas-e-pedido-de-apoio-a-valdemar/",
+      "date": "2026-11-30T22:43:59.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fachin diz que plenário definirá relatoria do caso Master até fim do ano",
+      "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-plenario-definira-relatoria-do-caso-master-ate-fim-do-ano/",
+      "date": "2026-11-30T22:42:56.000Z",
+      "summary": "Presidente do STF afirma que ministros decidirão se André Mendonça retoma a condução do inquérito",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nvidia anuncia novas medidas de conformidade em meio a pressão do Congresso dos EUA",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/nvidia-anuncia-novas-medidas-de-conformidade-em-meio-a-pressao-do-congresso-dos-eua.shtml",
+      "date": "2026-11-30T22:40:00.000Z",
+      "summary": "A Nvidia afirmou nesta segunda-feira (30) que planeja contratar um diretor de conformidade e passar a exigir que compradores de chips no exterior utilizem um software que rastreie a localização de sua tecnologia. Leia mais (11/30/2026 - 19h40)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Transpetro: braço de transporte da Petrobras vira multimodal e mais do que duplica lucro em 4 anos",
+      "link": "https://www.estadao.com.br/economia/negocios/transpetro-braco-de-transporte-da-petrobras-vira-multimodal-e-mais-do-que-duplica-lucro-em-4-anos/",
+      "date": "2026-11-30T22:35:43.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fachin: STF terá definião ainda neste ano sobre novo relator do caso Master",
+      "link": "https://www.estadao.com.br/politica/fachin-stf-tera-definiao-ainda-neste-ano-sobre-novo-relator-do-caso-master/",
+      "date": "2026-11-30T22:24:48.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
       "title": "Ecommerce brasileiro movimenta R$ 11,7 bi em 4 dias de Black Friday, 4,4% a mais que em 2025",
       "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/ecommerce-brasileiro-movimenta-r-117-bi-em-4-dias-de-black-friday-44-a-mais-que-em-2025.shtml",
       "date": "2026-11-30T22:24:00.000Z",
@@ -155,19 +290,28 @@
       "type": "imprensa"
     },
     {
+      "title": "Lula confirma Alckmin para ministro da Segurança Pública",
+      "link": "https://www.estadao.com.br/politica/lula-confirma-alckmin-para-ministro-da-seguranca-publica/",
+      "date": "2026-11-30T22:14:59.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
       "title": "Primeira Turma do STF mantém suspensão de passaporte de Flávio Bolsonaro",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/primeira-turma-do-stf-mantem-suspensao-de-passaporte-de-flavio-bolsonaro.shtml",
       "date": "2026-11-30T22:14:00.000Z",
-      "summary": "A Primeira Turma do STF (Supremo Tribunal Federal) decidiu nesta segunda-feira (30) manter a suspensão dos passaportes do senador e candidato à Presidência derrotado Flávio Bolsonaro (PL-RJ). A medida havia sido determinada por Alexandre de Moraes após o segun",
+      "summary": "A Primeira Turma do STF (Supremo Tribunal Federal) decidiu nesta segunda-feira (30) manter a suspensão dos passaportes do senador e candidato à Presidência derrotado Flávio Bolsonaro (PL-RJ). A medida determinada por Alexandre de Moraes veio à tona no dia segu",
       "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "No governo de SP por 14 anos, Alckmin combateu ações de facções criminosas e reduziu índices de homicídios no estado",
+      "title": "Em 14 anos à frente do governo de SP, Alckmin lidou com facções criminosas; homicídios caíram no período",
       "link": "https://g1.globo.com/politica/noticia/2026/11/30/no-governo-de-sp-por-14-anos-alckmin-combateu-acoes-de-faccoes-criminosas-e-reduziu-indices-de-homicidios-no-estado.ghtml",
       "date": "2026-11-30T22:12:40.000Z",
-      "summary": "O vice-presidente da República, Geraldo Alckmin Cadu Gomes/VPR O vice-presidente da República, Geraldo Alckmin Cadu Gomes/VPR Anunciado pelo governo do presidente Lula (PT) como futuro ministro da Segurança Pública, o vice-presidente Geraldo Alckmin (PSB) tem ",
+      "summary": "O vice-presidente da República, Geraldo Alckmin Cadu Gomes/VPR O vice-presidente da República, Geraldo Alckmin Cadu Gomes/VPR Anunciado pelo governo do presidente Luiz Inácio Lula da Silva (PT) como futuro ministro da Segurança Pública, o vice-presidente Geral",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
@@ -176,7 +320,7 @@
       "title": "Lula anuncia Geraldo Alckmin como ministro da Segurança Pública",
       "link": "https://g1.globo.com/politica/noticia/2026/11/30/lula-anuncia-geraldo-alckmin-como-ministro-da-seguranca-publica.ghtml",
       "date": "2026-11-30T22:09:34.000Z",
-      "summary": "O vice-presidente da República, Geraldo Alckmin. Cadu Gomes/VPR O presidente Luiz Inácio Lula da Silva (PT) anunciou, nesta segunda-feira (30), que o vice-presidente da República, Geraldo Alckmin, será o novo ministro da Segurança Pública. O Palácio do Planalt",
+      "summary": "O vice-presidente da República, Geraldo Alckmin. Cadu Gomes/VPR O presidente Luiz Inácio Lula da Silva (PT) anunciou, nesta segunda-feira (30), que o vice-presidente da República, Geraldo Alckmin, será o novo ministro da Segurança Pública. Em nota, a Secretari",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
@@ -188,24 +332,6 @@
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Eleitores têm até esta quinta-feira para justificar ausência no primeiro turno",
-      "link": "https://www.estadao.com.br/politica/eleitores-tem-ate-esta-quinta-feira-para-justificar-falta-no-primeiro-turno-das-eleicoes-nprp/",
-      "date": "2026-11-30T22:06:46.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Sóstenes defende Valdemar e afirma que pessoas de ‘má-fé’ distorceram motivos para reunião com Lula",
-      "link": "https://www.estadao.com.br/politica/sostenes-defende-valdemar-e-afirma-que-pessoas-de-ma-fe-distorceram-motivos-para-reuniao-com-lula-nprp/",
-      "date": "2026-11-30T22:06:12.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -230,18 +356,9 @@
       "title": "Primeira Turma do STF tem maioria para manter medidas cautelares impostas a Flávio Bolsonaro",
       "link": "https://g1.globo.com/politica/noticia/2026/11/30/primeira-turma-do-stf-tem-maioria-para-manter-medidas-cautelares-impostas-a-flavio-bolsonaro.ghtml",
       "date": "2026-11-30T21:58:00.000Z",
-      "summary": "Flávio Bolsonaro desembarca nos EUA Eva Marie Uzcategui/Reuters A Primeira Turma do Supremo Tribunal Federal (STF) formou maioria para manter as medidas cautelares impostas ao senador Flávio Bolsonaro (PL-RJ). O candidato derrotado nas eleições presidenciais f",
+      "summary": "Flávio Bolsonaro desembarca nos EUA Eva Marie Uzcategui/Reuters Primeira Turma do Supremo Tribunal Federal (STF) formou maioria para manter as medidas cautelares impostas ao senador Flávio Bolsonaro (PL-RJ), o proibindo de fazer contato com o advogado Willer T",
       "source": "g1",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trabuco conversa com líder do PT na Câmara em meio a críticas a ajuste fiscal",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/trabuco-conversa-com-lider-do-pt-na-camara-em-meio-a-criticas-a-ajuste-fiscal.shtml",
-      "date": "2026-11-30T21:58:00.000Z",
-      "summary": "O líder do PT na Câmara dos Deputados, deputado Pedro Uczai (RS), relatou ter tido nesta segunda-feira (30) uma conversa com o futuro ministro da Fazenda, Luiz Carlos Trabuco, em meio à insatisfação de parte da bancada petista ao nome do banqueiro para o cargo",
-      "source": "Folha",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -272,15 +389,6 @@
       "type": "oficial"
     },
     {
-      "title": "Lula diz querer mudar o patamar do país no próximo mandato",
-      "link": "https://www.poder360.com.br/poder-governo/lula-diz-querer-mudar-o-patamar-do-pais-no-proximo-mandato/",
-      "date": "2026-11-30T21:36:48.000Z",
-      "summary": "Durante ato pela igualdade racial, petista afirma que o governo deve ir além de programas sociais e apostar em desenvolvimento",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Eunício Oliveira: (1952-2026)",
       "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/11/eunicio-oliveira-1952-2026",
       "date": "2026-11-30T21:31:05.000Z",
@@ -302,7 +410,7 @@
       "title": "Em ato pela igualdade racial, Lula ouve pedidos de ministra negra no STF",
       "link": "https://g1.globo.com/politica/noticia/2026/11/30/em-ato-pela-igualdade-racial-lula-ouve-pedidos-de-ministra-negra-no-stf.ghtml",
       "date": "2026-11-30T21:12:31.000Z",
-      "summary": "Agora no g1 Integrantes do movimento negro participaram nesta segunda-feira (30) de uma cerimônia no Palácio do Planalto pela igualdade racial e cobraram do presidente Luiz Inácio Lula da Silva (PT) a indicação de uma mulher negra para o Supremo Tribunal Feder",
+      "summary": "Em ato pela igualdade racial, Lula ouve pedidos de ministra negra no STF Integrantes do movimento negro participaram nesta segunda-feira (30) de uma cerimônia no Palácio do Planalto pela igualdade racial e cobraram do presidente Luiz Inácio Lula da Silva (PT) ",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
@@ -317,15 +425,6 @@
       "type": "oficial"
     },
     {
-      "title": "CVM quer abrir mercado preditivo a pequeno investidor ainda em 2026",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/cvm-quer-abrir-mercado-preditivo-a-pequeno-investidor-ainda-em-2026.shtml",
-      "date": "2026-11-30T21:05:00.000Z",
-      "summary": "O presidente da CVM (Comissão de Valores Mobiliários), Otto Lobo, disse nesta segunda-feira (30) que a autarquia quer regulamentar até o fim do ano os chamados mercados preditivos, popularizados nos Estados Unidos por plataformas como Kalshi e Polymarket. Leia",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Comissão aprova limites de alunos por turma na educação básica pública",
       "link": "https://www.camara.leg.br/noticias/1324278-comissao-aprova-limites-de-alunos-por-turma-na-educacao-basica-publica",
       "date": "2026-11-30T21:04:00.000Z",
@@ -333,24 +432,6 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Competentes em obedecer",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/michael-franca/2026/11/competentes-em-obedecer.shtml",
-      "date": "2026-11-30T21:00:00.000Z",
-      "summary": "Existe uma inconsistência interessante na educação. E essa inconsistência está ligada à formação de indivíduos competentes em operar dentro de um sistema, porém, geralmente, pouco preparados para questionar a lógica que o organiza. Leia mais (11/30/2026 - 18h0",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Velas em navios, aproveitamento de rejeitos: as medidas da Vale para combater as mudanças climáticas",
-      "link": "https://www.estadao.com.br/economia/negocios/entrevista-grazielle-parenti-sustentabilidade-vale-mudancas-climaticas/",
-      "date": "2026-11-30T21:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Senado pode votar aumento de punição para uso de celular em presídios",
@@ -362,15 +443,6 @@
       "type": "oficial"
     },
     {
-      "title": "Líderes do PL defendem que reunião de Valdemar com Lula seja remarcada",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/lideres-do-pl-defendem-que-reuniao-de-valdemar-com-lula-seja-remarcada.shtml",
-      "date": "2026-11-30T20:48:00.000Z",
-      "summary": "Mesmo após o mal-estar gerado no partido, alguns líderes do PL saíram em defesa de um novo encontro entre o presidente da legenda, Valdemar Costa Neto e o presidente Luiz Inácio Lula da Silva (PT), para tratar da anistia. Leia mais (11/30/2026 - 17h48)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Comissão aprova critérios para isentar de Imposto de Renda gratificações de professores",
       "link": "https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores",
       "date": "2026-11-30T20:41:00.000Z",
@@ -378,15 +450,6 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Trabuco encontrará Durigan e pode visitar ministério para iniciar transição na Fazenda",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/trabuco-encontrara-durigan-e-pode-visitar-ministerio-para-iniciar-transicao-na-fazenda.shtml",
-      "date": "2026-11-30T20:32:00.000Z",
-      "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, e o atual ocupante do cargo, Dario Durigan, conversaram durante o final de semana remotamente e deram início ao processo de transição da pasta. Leia mais (11/30/2026 - 17h32)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
     },
     {
       "title": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
@@ -407,15 +470,6 @@
       "type": "oficial"
     },
     {
-      "title": "Zema rebate Cleitinho após críticas sobre aumento da dívida de Minas",
-      "link": "https://www.estadao.com.br/politica/zema-rebate-cleitinho-apos-criticas-sobre-divida-de-minas-nprp/",
-      "date": "2026-11-30T20:05:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Sancionada lei que cria campanha de conscientização sobre os cânceres ginecológicos",
       "link": "https://www.camara.leg.br/noticias/1324040-sancionada-lei-que-cria-campanha-de-conscientizacao-sobre-os-canceres-ginecologicos",
       "date": "2026-11-30T19:58:00.000Z",
@@ -425,29 +479,11 @@
       "type": "oficial"
     },
     {
-      "title": "PF indicia Vorcaro, pai, cunhado e mais 11 em inquérito sobre ‘A Turma’",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-indicia-vorcaro-por-organizacao-criminosa-e-corrupcao-ativa-em-inquerito-sobre-a-turma/",
-      "date": "2026-11-30T19:45:22.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Dívida pública federal cresce R$ 117 bi em outubro e atinge R$ 9,5 trilhões no ano",
       "link": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml",
       "date": "2026-11-30T19:11:26.000Z",
       "summary": "Tesouro Nacional Ministério da Fazenda/Reprodução A dívida pública federal cresceu R$ 117,62 bilhões somente em outubro de 2026, uma alta de 1,25%, atingindo R$ 9,5 trilhões, informou nesta segunda-feira (30) a Secretaria do Tesouro Nacional. Em setembro o end",
       "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Caixa avalia quatro tipos de operações como ‘possível investidor’ do BRB; veja quais",
-      "link": "https://www.estadao.com.br/economia/caixa-avalia-quatro-tipos-de-operacoes-como-possivel-investidor-do-brb-veja-quais/",
-      "date": "2026-11-30T18:52:05.000Z",
-      "summary": "",
-      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -466,15 +502,6 @@
       "date": "2026-11-30T17:43:23.000Z",
       "summary": "O presidente Luiz Inácio Lula da Silva e o ministro do Trabalho e Emprego, Luiz Marinho, durante cerimônia de assinatura das regras sobre a escala 5x2 TV Brasil/Reprodução O Brasil registrou a menor quantidade de novas vagas de emprego criadas no mês de outubr",
       "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Presidente do BRB dá novo prazo até 30 de dezembro para resolução definitiva após crise do Master",
-      "link": "https://www.estadao.com.br/economia/presidente-do-brb-da-novo-prazo-ate-30-de-dezembro-para-resolucao-definitiva-apos-crise-do-master/",
-      "date": "2026-11-30T17:33:44.000Z",
-      "summary": "",
-      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -538,15 +565,6 @@
       "date": "2026-11-30T10:42:49.000Z",
       "summary": "Iphan aprovou tombamento de local marcado por um dos episódios mais polêmicos da Guerra dos Farrapos.",
       "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Direita vence eleição na Espanha e deve decretar fim do governo do socialista Pedro Sánchez",
-      "link": "https://www.dw.com/pt-br/direita-vence-eleição-na-espanha-e-deve-decretar-fim-do-governo-do-socialista-pedro-sánchez/a-80092874?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-11-29T22:34:00.000Z",
-      "summary": "Conservadores do PP lideram contagem e ultradireitista Vox amplia bancada. Juntos, partidos têm cadeiras suficientes para eleger o próximo primeiro-ministro e encerrar governo de esquerda de Sánchez, no poder desde 2018.",
-      "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
@@ -621,15 +639,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "A reação da imprensa internacional à indicação de Trabuco para o Ministério da Fazenda",
-      "link": "https://www.bbc.com/portuguese/articles/cw20x68drd43o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T10:21:42.000Z",
-      "summary": "Indicação de Trabuco foi classificada pela imprensa internacional como uma escolha estratégica para ajudar a tranquilizar o mercado diante da dívida pública",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Os cabo-verdianos abraçaram a ideia do desenvolvimento, diz chefe da ONU no país",
