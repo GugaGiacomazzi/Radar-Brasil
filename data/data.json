@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T00:40:21.598Z",
+  "updated": "2026-12-01T02:54:02.476Z",
   "market": {
     "ibov": {
       "price": 178348.23,
       "pct": 1.01,
-      "time": "2026-12-01T00:40:15.778Z",
+      "time": "2026-12-01T02:53:55.820Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -137,7 +137,133 @@
   },
   "news": [
     {
-      "title": "Nvidia desiste de comitê e coloca novo diretor de conformidade sob supervisão de Huang",
+      "title": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica do governo",
+      "link": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01T02:34:41.000Z",
+      "summary": "Geraldo Alckmin (PSB) foi anunciado nesta segunda-feira (30/11) como o futuro ministro da Segurança Pública, uma nova pasta a ser criada a partir de 2027, no quarto mandato do presidente Luiz Inácio Lula da Silva (PT).",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Venezuela se compromete a renegociar dívida de R$ 6,3 bilhões com Brasil",
+      "link": "https://g1.globo.com/economia/noticia/2026/11/30/venezuela-se-compromete-a-renegociar-divida-de-r-63-bilhoes-com-brasil.ghtml",
+      "date": "2026-12-01T02:34:36.000Z",
+      "summary": "O Ministro Mauro Vieira recebe o Ministro das Relações Exteriores e Comércio Internacional da República Bolivariana da Venezuela, Oliver Blanco. Carlos Cruz/MRE A Venezuela se comprometeu a renegociar sua dívida com o Brasil após retomar as relações bilaterais",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula se reunirá com centrão para tratar de ministérios, e líder do MDB ganha força para articulação política",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/lula-se-reunira-com-centrao-para-tratar-de-ministerios-e-lider-do-mdb-ganha-forca-para-articulacao-politica.shtml",
+      "date": "2026-12-01T02:12:00.000Z",
+      "summary": "O presidente Lula (PT) vai se encontrar nesta terça (1º) com representantes de partidos do centrão para tratar pessoalmente da composição dos ministérios. Até então, a negociação estava a cargo do presidente nacional do PT, Edinho Silva, que ouviu os pedidos e",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Subsídio a combustíveis custará 4 vezes mais que arrecadado em imposto sobre exportação, diz IFI",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/subsidio-a-combustiveis-custara-4-vezes-mais-que-arrecadado-em-imposto-sobre-exportacao-diz-ifi.shtml",
+      "date": "2026-12-01T02:00:00.000Z",
+      "summary": "As obrigações geradas pelos subsídios que o governo Luiz Inácio Lula da Silva (PT) concedeu aos combustíveis após a alta do petróleo provocada pelos conflitos entre os Estados Unidos e o Irã equivalem a mais de três vezes o que se arrecadou até outubro com o i",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "CVM poderá definir quais temas serão objeto de apostas no mercado preditivo, dizem advogados",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/cvm-podera-definir-quais-temas-serao-objeto-de-apostas-no-mercado-preditivo-dizem-advogados.shtml",
+      "date": "2026-12-01T02:00:00.000Z",
+      "summary": "A CVM (Comissão de Valores Mobiliários) poderá definir quais temas serão objetos de apostas no mercado preditivo durante a regulamentação do setor, segundo advogados ouvidos pela Folha. Embora os prognósticos estejam limitados a temas econômicos-financeiros, c",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mercedes Sprinter ganha câmbio automático e passa por teste de consumo e desempenho",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/mercedes-sprinter-ganha-cambio-automatico-e-passa-por-teste-de-consumo-e-desempenho.shtml",
+      "date": "2026-12-01T02:00:00.000Z",
+      "summary": "A van Mercedes Sprinter permite ver o mundo por uma outra perspectiva na estrada. A posição ao volante é mais alta do que a encontrada em qualquer SUV disponível no Brasil. Fabricado na Argentina, o modelo passou pelo teste Folha Mauá na opção 317 com teto alt",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Chevrolet monta Captiva híbrido no Ceará e amplia linha eletrificada",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/chevrolet-monta-captiva-hibrido-no-ceara-e-amplia-linha-eletrificada.shtml",
+      "date": "2026-12-01T02:00:00.000Z",
+      "summary": "A Chevrolet entra no segmento de veículos híbridos plug-in com o Captiva, que chega às lojas com preço sugerido de R$ 199.990 -R$ 20 mil a menos que o pedido pela opção 100% elétrica. Leia mais (11/30/2026 - 23h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Kim Jong-un viaja à China em visita a Xi às vésperas do G20",
+      "link": "https://www.poder360.com.br/poder-internacional/kim-jong-un-viaja-a-china-em-visita-a-xi-as-vesperas-do-g20/",
+      "date": "2026-12-01T01:43:52.000Z",
+      "summary": "É a 1ª visita de Estado de um líder norte-coreano a Pequim desde 1982; Kim Jong-un usou trem blindado",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Itaú: Brasil precisa ter ambição de buscar grau de investimento, defende Maluhy",
+      "link": "https://www.estadao.com.br/economia/itau-brasil-precisa-ter-ambicao-de-buscar-grau-de-investimento-defende-maluhy/",
+      "date": "2026-12-01T01:27:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nome de Trabuco é ovacionado por empresários em evento do Lide, com elogios de Temer e Doria",
+      "link": "https://www.estadao.com.br/economia/nome-de-trabuco-e-ovacionado-por-empresarios-em-evento-do-lide-com-elogios-de-temer-e-doria/",
+      "date": "2026-12-01T01:00:46.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "A internet não pode ser confundida com as plataformas e as aplicações que a usam",
+      "link": "https://www.estadao.com.br/economia/demi-getschko/a-internet-nao-pode-ser-confundida-com-as-plataformas-e-as-aplicacoes-que-a-usam/",
+      "date": "2026-12-01T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quando o juro passa a alimentar o risco que deveria conter",
+      "link": "https://www.estadao.com.br/economia/quando-o-juro-passa-a-alimentar-o-risco-que-deveria-conter/",
+      "date": "2026-12-01T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nvidia reforça controle de chips após pressão do Congresso nos EUA",
+      "link": "https://www.poder360.com.br/poder-internacional/nvidia-reforca-controle-de-chips-apos-pressao-do-congresso-nos-eua/",
+      "date": "2026-12-01T00:57:28.000Z",
+      "summary": "Empresa contratará diretor de compliance e exigirá rastreamento de equipamentos vendidos a clientes no exterior",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Moraes autoriza ex-ministro de Bolsonaro condenado por tentativa de golpe a prestar Enem",
+      "link": "https://www.estadao.com.br/politica/moraes-autoriza-ex-ministro-de-bolsonaro-condenado-por-tentativa-de-golpe-a-prestar-enem-nprp/",
+      "date": "2026-12-01T00:45:47.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nvidia coloca direção de conformidade sob Huang em meio a pressão com supostos envios de chips à China",
       "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/nvidia-diretor-conformidade-jensen-huang.ghtml",
       "date": "2026-12-01T00:35:57.000Z",
       "summary": "Jensen Huang, CEO da Nvidia. Evelyn Hockstein/Reuters A Nvidia afirmou nesta segunda-feira (30) que seu novo diretor de conformidade se reportará ao CEO, Jensen Huang, e ao seu conselho de administração. A decisão muda o plano anterior, que previa a subordinaç",
@@ -155,75 +281,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Administrador judicial recomenda falência da Fictor dias após operação do MP-SP",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/administrador-judicial-recomenda-falencia-da-fictor-dias-apos-operacao-do-mp-sp.shtml",
-      "date": "2026-12-01T00:25:00.000Z",
-      "summary": "A Laspro Consultores, administradora judicial do Grupo Fictor, solicitou nesta segunda-feira (30) a convolação da recuperação judicial da empresa em falência e a suspensão da assembleia de credores marcada para a próxima sexta-feira (4) até que o pedido seja a",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dívida pública cresce 1,25% em outubro e chega a R$ 9,5 tri",
-      "link": "https://www.estadao.com.br/economia/divida-publica-cresce-125-em-outubro-e-chega-a-r-95-tri/",
-      "date": "2026-12-01T00:18:29.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Ex-secretário de Segurança de Alckmin elogia nomeação para ministério e diz ser injusto culpá-lo por PCC",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/ex-secretario-de-seguranca-de-alckmin-elogia-nomeacao-para-ministerio-e-diz-ser-injusto-culpa-lo-por-pcc.shtml",
       "date": "2026-12-01T00:10:00.000Z",
       "summary": "Um dos secretários de Segurança Pública de São Paulo nos governos de Geraldo Alckmin, o advogado Mágino Alves Barbosa Filho afirma que é injusto atribuir ao ex-chefe a expansão do PCC (Primeiro Comando da Capital). Leia mais (11/30/2026 - 21h10)",
       "source": "Folha",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Revisão da remuneração da magistratura deve considerar responsabilidades fiscais do País, diz Fachin",
-      "link": "https://www.estadao.com.br/economia/revisao-da-remuneracao-da-magistratura-deve-considerar-responsabilidades-fiscais-do-pais-diz-fachin/",
-      "date": "2026-11-30T23:58:14.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Consultoria recomenda que acionistas da Embraer votem contra novo plano de remuneração",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/consultoria-recomenda-que-acionistas-da-embraer-votem-contra-novo-plano-de-remuneracao.shtml",
-      "date": "2026-11-30T23:50:00.000Z",
-      "summary": "A Embraer quer que os acionistas aprovem um novo plano de remuneração para ajudar a conter o forte aumento dos custos com incentivos a executivos, que pressionaram o lucro da fabricante brasileira de aviões apesar da receita recorde. Leia mais (11/30/2026 - 20",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Nada é ‘inegociável’ e governo troca figurinhas com o PL",
-      "link": "https://www.estadao.com.br/politica/eliane-cantanhede/nada-e-inegociavel-e-governo-troca-figurinhas-com-o-pl/",
-      "date": "2026-11-30T23:43:55.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "LVMH nomeia Damien Bertrand como CEO da Louis Vuitton",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/lvmh-nomeia-damien-bertrand-como-ceo-da-louis-vuitton.shtml",
-      "date": "2026-11-30T23:40:00.000Z",
-      "summary": "A LVMH nomeou Damien Bertrand como diretor-presidente da Louis Vuitton. A mudança faz parte de uma ampla reorganização na maior marca do conglomerado, que sofre com a queda na demanda dos consumidores chineses. Leia mais (11/30/2026 - 20h40)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica do governo",
-      "link": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-30T23:36:50.000Z",
-      "summary": "Geraldo Alckmin (PSB) foi anunciado nesta segunda-feira (30/11) como o futuro ministro da Segurança Pública, uma nova pasta a ser criada a partir de 2027, no quarto mandato do presidente Luiz Inácio Lula da Silva (PT).",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -254,15 +317,6 @@
       "type": "oficial"
     },
     {
-      "title": "Administradora judicial pede falência da Fictor 4 dias após grupo ser alvo de operação do MP de SP",
-      "link": "https://www.estadao.com.br/economia/administradora-judicial-pede-falencia-da-fictor-4-dias-apos-grupo-ser-alvo-de-operacao-do-mp-de-sp-npr/",
-      "date": "2026-11-30T23:21:50.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Bolsonaro tem “evolução clínica satisfatória”, diz boletim médico",
       "link": "https://www.poder360.com.br/poder-gente/bolsonaro-tem-evolucao-clinica-satisfatoria-diz-boletim-medico/",
       "date": "2026-11-30T23:20:47.000Z",
@@ -281,24 +335,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Israel instalará 200 mil chips da Nvidia em data centers até 2030",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/11/israel-instalara-200-mil-chips-da-nvidia-em-data-centers-ate-2030.shtml",
-      "date": "2026-11-30T23:20:00.000Z",
-      "summary": "Israel instalará mais de 200 mil unidades avançadas de processamento gráfico da Nvidia até 2030, em uma grande expansão dos data centers de inteligência artificial do país. Leia mais (11/30/2026 - 20h20)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin diz que plenário do STF definirá futuro da relatoria do Master e prevê decisão ainda este ano",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/fachin-diz-que-plenario-do-stf-definira-futuro-da-relatoria-do-master-e-preve-decisao-ainda-este-ano.shtml",
-      "date": "2026-11-30T23:03:00.000Z",
-      "summary": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin, disse nesta segunda-feira (30) que a situação da relatoria do caso Banco Master na corte deve ser decidida ainda em 2026. Ainda segundo o magistrado, essa definição caberá ao plenário do Supremo. Le",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula anuncia Alckmin como ministro da Segurança Pública",
       "link": "https://www.dw.com/pt-br/lula-anuncia-alckmin-como-ministro-da-segurança-pública/a-80102543?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-30T22:55:00.000Z",
@@ -312,24 +348,6 @@
       "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-plenario-definira-relatoria-do-caso-master-ate-fim-do-ano/",
       "date": "2026-11-30T22:42:56.000Z",
       "summary": "Presidente do STF afirma que ministros decidirão se André Mendonça retoma a condução do inquérito",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Transpetro: braço de transporte da Petrobras vira multimodal e mais do que duplica lucro em 4 anos",
-      "link": "https://www.estadao.com.br/economia/negocios/transpetro-braco-de-transporte-da-petrobras-vira-multimodal-e-mais-do-que-duplica-lucro-em-4-anos/",
-      "date": "2026-11-30T22:35:43.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula confirma Alckmin no comando do Ministério da Segurança",
-      "link": "https://www.poder360.com.br/poder-governo/lula-confirma-alckmin-no-comando-do-ministerio-da-seguranca/",
-      "date": "2026-11-30T22:16:19.000Z",
-      "summary": "Vice-presidente tem 74 anos e experiência como governador de São Paulo; terá de coordenar combate ao crime organizado em futuro ministério",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
@@ -358,24 +376,6 @@
       "date": "2026-11-30T22:09:34.000Z",
       "summary": "O vice-presidente da República, Geraldo Alckmin. Cadu Gomes/VPR O presidente Luiz Inácio Lula da Silva (PT) anunciou, nesta segunda-feira (30), que o vice-presidente da República, Geraldo Alckmin, será o novo ministro da Segurança Pública. Em nota, a Secretari",
       "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Sóstenes defende Valdemar e afirma que pessoas de ‘má-fé’ distorceram motivos para reunião com Lula",
-      "link": "https://www.estadao.com.br/politica/sostenes-defende-valdemar-e-afirma-que-pessoas-de-ma-fe-distorceram-motivos-para-reuniao-com-lula-nprp/",
-      "date": "2026-11-30T22:06:12.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Apple fecha acordos com veículos de imprensa para alimentar IA da Siri",
-      "link": "https://www.poder360.com.br/poder-tech/apple-fecha-acordos-com-veiculos-de-imprensa-para-alimentar-ia-da-siri/",
-      "date": "2026-11-30T21:59:51.000Z",
-      "summary": "Parcerias com \"Associated Press\", \"BBC\", \"CNN\" e \"The Washington Post\" dão respostas atualizadas à assistente virtual",
-      "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -506,12 +506,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Agência de cibersegurança alemã investiga se criptografia usada por bancos foi comprometida",
-      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/11/30/ciberseguranca-criptografia.ghtml",
-      "date": "2026-11-30T17:06:53.000Z",
-      "summary": "A cibersegurança continua sendo uma preocupação. Freepik O Escritório Federal de Segurança da Informação da Alemanha (BSI) informou nesta segunda-feira (30) que seus especialistas em criptografia investigam alegações de que o RSA-2048, um dos principais padrõe",
-      "source": "g1",
-      "cat": "economia",
+      "title": "Lula nomeia Janja como coordenadora da cerimônia de posse",
+      "link": "https://www.estadao.com.br/politica/lula-nomeia-janja-como-coordenadora-da-cerimonia-de-posse-nprp/",
+      "date": "2026-11-30T17:02:25.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
