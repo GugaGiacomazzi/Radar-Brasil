@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T10:02:51.351Z",
+  "updated": "2026-12-01T12:34:51.342Z",
   "market": {
     "ibov": {
       "price": 178348.23,
       "pct": 1.01,
-      "time": "2026-12-01T10:02:46.143Z",
+      "time": "2026-12-01T12:34:47.555Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -137,20 +137,191 @@
   },
   "news": [
     {
-      "title": "Clubes da Premier League defendem venda forçada do Manchester City",
-      "link": "https://www.poder360.com.br/poder-sportsmkt/clubes-da-premier-league-defendem-venda-forcada-do-manchester-city/",
-      "date": "2026-12-01T09:45:53.000Z",
-      "summary": "Clube recorre de condenação por violações financeiras; punições ainda serão definidas",
+      "title": "Petrobras aumenta preço do querosene de aviação em dezembro",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/01/petrobras-preco-querosene-de-aviacao-dezembro.ghtml",
+      "date": "2026-12-01T12:13:31.000Z",
+      "summary": "Petrobras divulga plano de investimentos até 2031 A Petrobras elevará em aproximadamente 0,8% o preço médio de venda do querosene de aviação (QAV) para distribuidoras a partir de dezembro, segundo informações da agência Reuters. O combustível é utilizado princ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dólar cai na comparação com pacote de seis moedas após atingir maior patamar em 20 meses",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://aovivo.folha.uol.com.br/mercado/2026/12/01/6570-dolar-empresas-e-bolsas-acompanhe-ao-vivo-o-mercado.shtml#post468084",
+      "date": "2026-12-01T12:13:00.000Z",
+      "summary": "O índice do dólar recuou nesta terça-feira (1°) na comparação com um pacote de outras seis importantes divisas do mundo, um dia depois de ter atingido o maior patamar em 20 meses. O índice caiu 0,2%, para 104,21, depois de atingir 104,59 nesta segunda-feira (3",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo libera R$ 710 mi para emendas e R$ 605 mi para Educação ao reduzir contenção de despesas",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-libera-r-710-mi-para-emendas-e-r-605-mi-para-educacao-ao-reduzir-contencao-de-despesas.shtml",
+      "date": "2026-12-01T12:06:00.000Z",
+      "summary": "O governo do presidente Lula (PT) liberou nesta segunda-feira (30) R$ 710 milhões para emendas parlamentares e R$ 2,7 bilhões para gastos do Executivo ao reduzir a contenção de despesas, que atinge um montante total de R$ 12,63 bilhões. Leia mais (12/01/2026 -",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Milei anuncia projeto de US$ 50,75 bilhões para exportar gás",
+      "link": "https://www.poder360.com.br/poder-internacional/milei-anuncia-projeto-de-us-5075-bilhoes-para-exportar-gas/",
+      "date": "2026-12-01T12:04:05.000Z",
+      "summary": "Empreendimento de YPF, Eni e XRG projeta primeiras exportações em 2030 e capacidade de 12 milhões de toneladas anuais",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Após impasse sobre reunião, Valdemar ameaça travar Congresso por anistia",
-      "link": "https://www.poder360.com.br/poder-congresso/apos-impasse-sobre-reuniao-valdemar-ameaca-travar-congresso-por-anistia/",
-      "date": "2026-12-01T09:39:36.000Z",
-      "summary": "Presidente do PL diz que diálogo com Lula é opção após derrota de Flávio: “Deram um baile na gente. Vai fazer o quê?”",
+      "title": "Ford abandona produção de carros na Alemanha e amplia crise do setor",
+      "link": "https://www.dw.com/pt-br/ford-abandona-produção-de-carros-na-alemanha-e-amplia-crise-do-setor/a-80106063?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-01T12:03:00.000Z",
+      "summary": "Após investir bilhões na eletrificação de sua fábrica, montadora encerrará a fabricação de veículos no país em 2028, em mais um golpe para um dos setores mais importantes da economia alemã.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dólar abre em queda, de olho em dados econômicos e almoço da Febraban com Durigan e Trabuco",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/01/dolar-ibovespa.ghtml",
+      "date": "2026-12-01T12:00:00.000Z",
+      "summary": "Entenda o que faz o preço do dólar subir ou cair a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia americana ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo do Rio propõe tributar heranças e doações no exterior",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/que-imposto-e-esse/2026/12/governo-do-rio-propoe-tributar-herancas-e-doacoes-no-exterior.shtml",
+      "date": "2026-12-01T12:00:00.000Z",
+      "summary": "O governo do Rio de Janeiro apresentou à Alerj (Assembleia Legislativa do Rio de Janeiro), na última sexta-feira (27), o Projeto de Lei nº 8.571/2026, que permite ao estado cobrar ITCMD (Imposto sobre Transmissão Causa Mortis e Doação) sobre heranças e doações",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Megaspeed tem US$ 13 bilhões em contratos de equipamentos de IA",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/megaspeed-tem-us-13-bilhoes-em-contratos-de-equipamentos-de-ia.shtml",
+      "date": "2026-12-01T11:57:00.000Z",
+      "summary": "Envolvida no escândalo de um possível contrabando de chips, a Megaspeed registrou US$ 13,3 bilhões (R$ 74,07 bilhões) em contratos envolvendo equipamentos de inteligência artificial da Nvidia sujeitos aos controles de exportação dos EUA para a China, incluindo",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Valor médio de vales alimentação e refeição sobe 11,3% na VR em 1 ano",
+      "link": "https://www.poder360.com.br/poder-economia/valor-medio-de-vales-alimentacao-e-refeicao-sobe-113-na-vr-em-1-ano/",
+      "date": "2026-12-01T11:50:58.000Z",
+      "summary": "Alta supera em mais de duas vezes a inflação acumulada nos 12 meses até setembro, de 4,58%",
       "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Transpetro planeja construir terminal voltado ao agro em MT",
+      "link": "https://www.poder360.com.br/poder-energia/transpetro-planeja-construir-terminal-voltado-ao-agro-em-mt/",
+      "date": "2026-12-01T11:35:47.000Z",
+      "summary": "Segundo Sérgio Bacci, companhia também estuda soluções logísticas para eventual produção de petróleo na Margem Equatorial",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Cancelado debate sobre os efeitos do fim do regime de transição do pedágio free flow",
+      "link": "https://www.camara.leg.br/noticias/1323199-cancelado-debate-sobre-os-efeitos-do-fim-do-regime-de-transicao-do-pedagio-free-flow",
+      "date": "2026-12-01T11:35:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Administradora judicial pede falência da Fictor após operação do MP",
+      "link": "https://www.poder360.com.br/poder-economia/administradora-judicial-pede-falencia-da-fictor-apos-operacao-do-mp/",
+      "date": "2026-12-01T11:30:32.000Z",
+      "summary": "Laspro Consultores diz que parte do patrimônio que o conglomerado alega ter está bloqueada pela Justiça",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Cancelado debate sobre mortandade de peixes em rios no sul do Pará",
+      "link": "https://www.camara.leg.br/noticias/1323205-cancelado-debate-sobre-mortandade-de-peixes-em-rios-no-sul-do-para",
+      "date": "2026-12-01T11:25:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Ford vai encerrar produção de carros na Alemanha após quase 100 anos",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/01/ford-alemanha-encerrar-producao.ghtml",
+      "date": "2026-12-01T11:20:27.000Z",
+      "summary": "Ford do Brasil faz recall de Bronco Sport e Maverick e pede que unidades afetadas não seja A montadora americana Ford vai encerrar a produção de carros na Alemanha em 2028. A decisão deve provocar o corte de cerca de 2,3 mil empregos na fábrica de Colônia, ond",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Plano de saúde, gasolina e aluguel lideram pesos em nova cesta do IPCA",
+      "link": "https://www.estadao.com.br/economia/plano-saude-gasolina-aluguel-pesos-nova-cesta-ipca/",
+      "date": "2026-12-01T11:20:08.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "PF mira grupo suspeito de vender créditos tributários falsos em esquema de R$ 1,2 bilhão",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-mira-grupo-suspeito-de-vender-creditos-tributarios-falsos-em-esquema-de-r-12-bilhao/",
+      "date": "2026-12-01T11:09:38.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Credibilidade de Trabuco pode dar a Lula tempo para um ajuste gradual",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/deborah-bizarria/2026/12/credibilidade-de-trabuco-pode-dar-a-lula-tempo-para-um-ajuste-gradual.shtml",
+      "date": "2026-12-01T11:00:00.000Z",
+      "summary": "Na quinta-feira passada (26), bastou circular o rumor de que Luiz Carlos Trabuco, presidente do conselho do Bradesco, assumiria o Ministério da Fazenda para o mercado se mexer. Seja ele um banqueiro ou bancário, o dólar já havia caído de R$ 5,82 para R$ 5,74, ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil sobe uma posição no ranking de desenvolvimento humano e fica mais próximo de países desenvolvidos",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/01/brasil-no-ranking-global-de-desenvolvimento-humano.ghtml",
+      "date": "2026-12-01T10:48:54.000Z",
+      "summary": "Movimentação de consumidores na região de comércio popular da Rua 25 de Março, no centro de São Paulo, na tarde deste sábado, 26 de novembro de 2022. WAGNER VILAS/ESTADÃO CONTEÚDO O Brasil subiu uma posição no ranking global do Índice de Desenvolvimento Humano",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trabuco dará seus primeiros sinais de como vai atuar como ministro da Fazenda no Lula 4",
+      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/01/trabuco-dara-seus-primeiros-sinais-de-como-vai-atuar-como-ministro-da-fazenda-no-lula-4.ghtml",
+      "date": "2026-12-01T10:41:54.000Z",
+      "summary": "Em almoço na Federação Brasileira de Bancos (Febraban) nesta terça-feira (1º), o futuro ministro da Fazenda do quarto mandato do presidente Luiz Inácio Lula da Silva (PT), Luiz Carlos Trabuco, dará os primeiros sinais de como pretende atuar à frente da nova mi",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "O que é a remigração, polêmica proposta de partido de direita radical na Espanha que avança na Europa",
+      "link": "https://www.bbc.com/portuguese/articles/cr78218w1d95o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-01T10:27:08.000Z",
+      "summary": "O Vox incluiu a 'remigração' em seu programa eleitoral, conceito que ganha força entre movimentos da direita radical na Europa. Mas o que isso significa?",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "PF deflagra operação contra ataques cibernéticos a instituições financeiras",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/01/pf-deflagra-operacao-contra-ataques-ciberneticos-a-instituicoes-financeiras.ghtml",
+      "date": "2026-12-01T10:21:58.000Z",
+      "summary": "PF deflagra operação contra ataques cibernéticos a instituições financeiras A Polícia Federal (PF) deflagrou, nesta terça-feira (1º), uma a operação contra um grupo suspeito de ataques cibernéticos coordenados contra instituições financeiras públicas e privada",
+      "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -164,66 +335,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Tarifa da Sabesp subirá 6,2% em 2027; fundo do Governo de SP injetou R$ 4 bi para amortecer reajuste",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/tarifa-da-sabesp-subira-62-em-2027-fundo-do-governo-de-sp-injetou-r-4-bi-para-amortecer-reajuste.shtml",
-      "date": "2026-12-01T09:38:00.000Z",
-      "summary": "Clientes da Sabesp terão um reajuste médio de 6,2% nas tarifas de água e esgoto a partir de 1º de janeiro de 2027. A alta, 35% superior à inflação oficial do período, foi amortecida por um fundo do Governo de São Paulo, que injetou R$ 4 bilhões para cobrir par",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "IBGE inclui vacinas e tira telefone fixo do IPCA",
-      "link": "https://www.poder360.com.br/poder-economia/ibge-inclui-vacinas-e-tira-telefone-fixo-do-ipca/",
-      "date": "2026-12-01T09:34:38.000Z",
-      "summary": "Cuiabá passa a integrar índice de inflação; número de bens e serviços pesquisados recua de 377 a 353",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Agenda de Lula: leia os compromissos do presidente nesta 3ª feira",
-      "link": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-3a-feira-7/",
-      "date": "2026-12-01T09:15:23.000Z",
-      "summary": "Presidente tem reuniões com auxiliares e integrantes do Tribunal de Contas da União; agenda começa às 10h",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Magistrados da Justiça Juvenil divulgam carta contra PEC da redução da maioriade penal",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/magistrados-da-justica-juvenil-divulgam-carta-contra-pec-da-reducao-da-maioriade-penal.shtml",
       "date": "2026-12-01T09:00:00.000Z",
       "summary": "Magistrados da Justiça Juvenil em fóruns do Brasil assinaram na última quinta-feira (26) uma carta contra a PEC (Proposta de Emenda à Constituição) que prevê a redução da maioridade penal para 16 anos. Leia mais (12/01/2026 - 06h00)",
       "source": "Folha",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "A melhor política social é o equilíbrio fiscal",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/a-melhor-politica-social-e-o-equilibrio-fiscal.shtml",
-      "date": "2026-12-01T09:00:00.000Z",
-      "summary": "O maior mal do Brasil é a desigualdade. E desigualdade se combate com mobilidade social: a capacidade de uma criança nascida na base chegar mais longe do que seus pais. Nesse indicador, o Brasil está entre os piores do mundo. A OCDE (Organização para a Coopera",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Brasil e Venezuela concordam em conversar sobre dívida pendente de quase US$ 2 bilhões",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/brasil-e-venezuela-concordam-em-conversar-sobre-divida-pendente-de-quase-us-2-bilhoes.shtml",
-      "date": "2026-12-01T09:00:00.000Z",
-      "summary": "O governo do Brasil e e o regime da Venezuela concordaram em discutir o pagamento de uma dívida pendente dos venezuelanos, informou declaração conjunta divulgada nesta segunda-feira (30). Leia mais (12/01/2026 - 06h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Transpetro planeja novo terminal para o agro em MT e estuda apoio à Margem Equatorial",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/transpetro-planeja-novo-terminal-para-o-agro-em-mt-e-estuda-apoio-a-margem-equatorial.shtml",
-      "date": "2026-12-01T09:00:00.000Z",
-      "summary": "A Transpetro, subsidiária de transporte e logística da Petrobras, planeja construir um novo terminal no Centro-Oeste, em Rondonópolis (MT), como parte de uma estratégia para expandir a oferta de combustíveis ao agronegócio, afirmou o presidente da companhia, S",
-      "source": "Folha",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -272,51 +389,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Livro sobre Lula abre debate sobre ética na relação entre preso e carcereiro",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/livro-sobre-lula-abre-debate-sobre-etica-na-relacao-entre-preso-e-carcereiro.shtml",
-      "date": "2026-12-01T07:00:00.000Z",
-      "summary": "Quando o agente da Polícia Federal Jorge Chastalo Filho resolveu escrever um diário, era óbvio que ele não seria o protagonista. O próprio título não dá margem a dúvida: \"Banho de Sol ? os 580 dias de Lula na prisão\". Chastalo era chefe do Núcleo de Operações ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Como proteger suas contas com gerenciadores de senhas e chaves de acesso; VÍDEO",
-      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/01/como-proteger-suas-contas-com-gerenciadores-de-senhas-e-chaves-de-acesso-video.ghtml",
-      "date": "2026-12-01T06:00:00.000Z",
-      "summary": "Como proteger contas com gerenciadores de senha e chaves de acesso A senha do seu Instagram é a mesma que você usa no e-mail e naquela loja onde costuma comprar pela internet? Agora imagine que a senha da loja vazou. Quem tiver acesso a ela pode tentar usá-la ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Venezuela se compromete a renegociar dívida de US$ 1,2 bilhão com o Brasil",
-      "link": "https://www.estadao.com.br/politica/venezuela-se-compromete-a-renegociar-divida-de-us-12-bilhao-com-o-brasil-npr/",
-      "date": "2026-12-01T05:14:53.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Vai ficar mais difícil se aposentar em 2027? Veja o que muda e como calcular o benefício",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/aposentar-em-2027-veja-o-que-muda.ghtml",
-      "date": "2026-12-01T05:00:00.000Z",
-      "summary": "Previdência Social Marco Favero/ Agencia RBS O ano de 2027 ainda nem começou, mas já trará mudanças importantes nos requisitos para a aposentadoria de parte dos trabalhadores que já contribuíam para o INSS antes da Reforma da Previdência. A reforma da Previdên",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo reduz contenção de despesas em R$ 3,43 bilhões e encerra faseamento",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/01/governo-reduz-contencao-de-despesas-em-r-343-bilhoes-e-encerra-faseamento.ghtml",
-      "date": "2026-12-01T04:41:41.000Z",
-      "summary": "Torres do Prédio do Congresso Nacional, na Esplanada dos Ministérios, no dia 13 de julho de 2026 Rafa Neddermeyer/Agência Brasil O governo federal reduziu em R$ 3,43 bilhões o volume de despesas que permaneciam retidas no Orçamento de 2026. Com a mudança, a co",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Minério de alta qualidade ganha importância na descarbonização da siderurgia",
       "link": "https://www.estadao.com.br/economia/minerio-de-alta-qualidade-ganha-importancia-na-descarbonizacao-da-siderurgia/",
       "date": "2026-12-01T03:01:00.000Z",
@@ -338,26 +410,17 @@
       "title": "Do avanço das facções à diversificação da atividade criminosa: os desafios de Alckmin na Segurança Pública",
       "link": "https://g1.globo.com/politica/noticia/2026/12/01/do-avanco-das-faccoes-a-diversificacao-da-atividade-criminosa-os-desafios-de-alckmin-na-seguranca-publica.ghtml",
       "date": "2026-12-01T03:00:00.000Z",
-      "summary": "Geraldo Alckmin Globo Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o futuro Ministério da Segurança Pública, Geraldo Alckmin terá o desafio de enfrentar o avanço do crime pelo território brasileiro e a diversificação das atividades da",
+      "summary": "Alckmin vai comandar a segurança pública, no próximo mandato Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o futuro Ministério da Segurança Pública, o vice-presidente Geraldo Alckmin (PSB) terá o desafio de enfrentar o avanço do crime ",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Junto com governadores, Alckmin terá que encontrar soluções para combater crime organizado e feminicídios",
-      "link": "https://g1.globo.com/politica/blog/camila-bomfim/post/2026/12/01/junto-com-governadores-alckmin-tera-que-encontrar-solucoes-para-combater-crime-organizado-e-feminicidios.ghtml",
-      "date": "2026-12-01T03:00:00.000Z",
-      "summary": "O vice-presidente da República, Geraldo Alckmin. Cadu Gomes/VPR Anunciado, nesta segunda-feira (30), novo ministro da Segurança Pública, Geraldo Alckmin terá que lidar, junto com governadores, com o avanço das facções criminosas em todas as regiões do país e c",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Saque-aniversário FGTS dezembro: veja calendário e quem pode sacar",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/01/saque-aniversario-fgts-dezembro-veja-calendario-e-quem-pode-sacar.ghtml",
-      "date": "2026-12-01T03:00:00.000Z",
-      "summary": "Saque-aniversário FGTS dezembro. Reprodução/Jornal Nacional O saque-aniversário do FGTS de dezembro de 2026 já está disponível para os trabalhadores que nasceram neste mês e aderiram à modalidade. O dinheiro pode ser retirado entre 1º de dezembro e 26 de fever",
-      "source": "g1",
+      "title": "Governo Lula detalha contenção de R$ 12,6 bi no Orçamento de 2026; veja ministérios mais afetados",
+      "link": "https://www.estadao.com.br/economia/governo-lula-detalhe-contencao-de-r-126-bi-no-orcamento-de-2026-veja-ministerios-mais-afetados/",
+      "date": "2026-12-01T02:47:51.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -371,15 +434,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Quando o juro passa a alimentar o risco que deveria conter",
-      "link": "https://www.estadao.com.br/economia/quando-o-juro-passa-a-alimentar-o-risco-que-deveria-conter/",
-      "date": "2026-12-01T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Moraes autoriza ex-ministro de Bolsonaro condenado por tentativa de golpe a prestar Enem",
       "link": "https://www.estadao.com.br/politica/moraes-autoriza-ex-ministro-de-bolsonaro-condenado-por-tentativa-de-golpe-a-prestar-enem-nprp/",
       "date": "2026-12-01T00:45:47.000Z",
@@ -389,39 +443,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Alcolumbre parabeniza Geraldo Alckmin após vice-presidente ser indicado a ministro da Segurança Pública",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/30/alcolumbre-parabeniza-geraldo-alckmin-apos-vice-presidente-ser-indicado-a-ministro-da-seguranca-publica.ghtml",
-      "date": "2026-11-30T23:36:14.000Z",
-      "summary": "Os presidentes da Câmara, Hugo Motta, e do Senado, Davi Alcolumbre, junto com Geraldo Alckmin Pedro Gontijo/Senado O presidente do Senado e do Congresso, Davi Alcolumbre (União-AP), parabenizou o vice-presidente Geraldo Alckmin pelo anúncio, nesta segunda-feir",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Davi celebra indicação de Geraldo Alckmin para Ministério da Segurança Pública",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/davi-celebra-indicacao-de-geraldo-alckmin-para-ministerio-da-seguranca-publica",
-      "date": "2026-11-30T23:31:31.000Z",
-      "summary": "O presidente do Senado e do Congresso Nacional, Davi Alcolumbre, cumprimentou o vice-presidente da República, Geraldo Alckmin, pela indicação para comandar o futuro Ministério da Segurança Pública. O convite foi feito pelo presidente Luiz Inácio Lula da Silva ",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Lula anuncia Alckmin como ministro da Segurança Pública",
       "link": "https://www.dw.com/pt-br/lula-anuncia-alckmin-como-ministro-da-segurança-pública/a-80102543?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-30T22:55:00.000Z",
       "summary": "Vice-presidente assume o cargo a partir do ano que vem, quando começa o quarto mandado do petista. Governo espera promulgação de PEC para criar nova pasta.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trabuco e Durigan se encontram em São Paulo nesta terça e devem discutir PEC de contenção de gastos",
-      "link": "https://www.estadao.com.br/economia/trabuco-e-durigan-se-encontram-em-sao-paulo-nesta-terca-e-devem-discutir-pec-de-contencao-de-gastos/",
-      "date": "2026-11-30T22:54:44.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -443,29 +470,11 @@
       "type": "oficial"
     },
     {
-      "title": "Eunício Oliveira: (1952-2026)",
-      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/11/eunicio-oliveira-1952-2026",
-      "date": "2026-11-30T21:31:05.000Z",
-      "summary": "",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Comissão aprova proposta para retirar alimentação escolar do teto fiscal",
       "link": "https://www.camara.leg.br/noticias/1324250-comissao-aprova-proposta-para-retirar-alimentacao-escolar-do-teto-fiscal",
       "date": "2026-11-30T21:24:00.000Z",
       "summary": "Texto também garante a continuidade dos repasses regulares e automáticos; projeto segue em análise na Câmara",
       "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Novo marco legal para sistema de pagamentos está na pauta da CCJ",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/novo-marco-legal-para-sistema-de-pagamentos-esta-na-pauta-da-ccj",
-      "date": "2026-11-30T21:07:25.000Z",
-      "summary": "A Comissão de Constituição e Justiça (CCJ) pode votar nesta quarta-feira (2), em reunião marcada para as 9h, o projeto que cria um novo marco legal para o Sistema de Pagamentos Brasileiro (SPB). O sistema é responsável por intermediar as operações de transferê",
-      "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
     },
@@ -479,46 +488,10 @@
       "type": "oficial"
     },
     {
-      "title": "Senado pode votar aumento de punição para uso de celular em presídios",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios",
-      "date": "2026-11-30T20:56:53.000Z",
-      "summary": "Entre os itens que podem ir a votação no Plenário do Senado na quinta (3), em sessão que começa às 11h, está uma proposta que dificulta o uso de celulares por facções criminosas nas prisões. É o PL 2.905/2022, projeto de lei que aumenta as punições para: quem ",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Comissão aprova critérios para isentar de Imposto de Renda gratificações de professores",
       "link": "https://www.camara.leg.br/noticias/1324254-comissao-aprova-criterios-para-isentar-de-imposto-de-renda-gratificacoes-de-professores",
       "date": "2026-11-30T20:41:00.000Z",
       "summary": "Proposta segue em análise na Câmara dos Deputados",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão de Finanças debate com Receita Federal regulamentação da reforma tributária",
-      "link": "https://www.camara.leg.br/noticias/1323369-comissao-de-financas-debate-com-receita-federal-regulamentacao-da-reforma-tributaria",
-      "date": "2026-11-30T20:13:00.000Z",
-      "summary": "Debate vai abordar alíquotas, Imposto Seletivo e desafios operacionais do novo sistema tributário",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "PEC do Fundo Constitucional do DF está na pauta do Plenário de quarta",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/pec-do-fundo-constitucional-do-df-esta-na-pauta-do-plenario-de-quarta",
-      "date": "2026-11-30T20:09:23.000Z",
-      "summary": "O Plenário do Senado pode votar nesta quarta-feira (2) proposta que garante na Constituição a correção anual dos repasses da União ao Fundo Constitucional do Distrito Federal (FCDF), que custeia as polícias e o Corpo de Bombeiros do Distrito Federal. A Propost",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Sancionada lei que cria campanha de conscientização sobre os cânceres ginecológicos",
-      "link": "https://www.camara.leg.br/noticias/1324040-sancionada-lei-que-cria-campanha-de-conscientizacao-sobre-os-canceres-ginecologicos",
-      "date": "2026-11-30T19:58:00.000Z",
-      "summary": "Objetivo da campanha Setembro em Flor é favorecer o diagnóstico oportuno, reduzir a necessidade de tratamentos mais agressivos, minimizar sequelas e salvar vidas",
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
@@ -591,24 +564,6 @@
       "link": "https://www.dw.com/pt-br/ex-coronel-é-preso-por-massacre-de-indígenas-na-guatemala-nos-anos-1980/a-80091411?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-29T16:25:00.000Z",
       "summary": "Militar reformado foi detido por envolvimento na morte de cerca de 400 indígenas guatemaltecos em 1982, durante a longa guerra civil do país.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "'Últimos na fila': os brasileiros afetados pela crise habitacional espanhola que levou às eleições antecipadas",
-      "link": "https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-29T12:31:39.000Z",
-      "summary": "Problema atinge desproporcionalmente imigrantes e foi agravado por quebra de empresas do setor em 2007 e pelo boom do turismo e da imigração. Em cinco anos, os preços dos aluguéis no país subiram 45%.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Sem poder se consultar com homens, mulheres ficam sem acesso a médicos no Afeganistão",
-      "link": "https://www.dw.com/pt-br/sem-poder-se-consultar-com-homens-mulheres-ficam-sem-acesso-a-médicos-no-afeganistão/a-80057790?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-11-29T09:35:00.000Z",
-      "summary": "Médicos homens são proibidos de atender mulheres em várias regiões do país. Medida reforça \"apartheid de gênero\" imposto pelo regime fundamentalista.",
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -705,7 +660,6 @@
     }
   ],
   "errors": [
-    "Selic (SGS 432): HTTP 304",
     "feed CNN Brasil: HTTP 404",
     "feed CNN Brasil: HTTP 404"
   ]
