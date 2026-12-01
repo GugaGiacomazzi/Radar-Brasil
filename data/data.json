@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T14:48:44.156Z",
+  "updated": "2026-12-01T16:53:11.430Z",
   "market": {
     "ibov": {
-      "price": 176400.9,
-      "pct": -1.09,
-      "time": "2026-12-01T14:48:39.265Z",
+      "price": 176534.67,
+      "pct": -1.02,
+      "time": "2026-12-01T16:53:05.552Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -84,7 +84,7 @@
         },
         {
           "d": "2026-12-01",
-          "c": 176585.9531
+          "c": 176593.625
         }
       ]
     },
@@ -141,11 +141,308 @@
   },
   "news": [
     {
-      "title": "PF faz operação contra fraudes com criptoativos em 5 Estados",
-      "link": "https://www.poder360.com.br/poder-seguranca-publica/pf-faz-operacao-contra-fraudes-com-criptoativos-em-5-estados/",
-      "date": "2026-12-01T14:47:46.000Z",
-      "summary": "Agentes cumprem 65 mandados de busca; grupo ofertava produtos de investimento com promessa de alta rentabilidade",
+      "title": "Projeto prevê emissão de certidão para consulta de condenações por violência contra a mulher",
+      "link": "https://www.camara.leg.br/noticias/1323985-projeto-preve-emissao-de-certidao-para-consulta-de-condenacoes-por-violencia-contra-a-mulher",
+      "date": "2026-12-01T16:49:00.000Z",
+      "summary": "Texto está em análise na Câmara dos Deputados",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Presidente do conselho da Febraban defende recuperar grau de investimento como meta do Lula 4",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-conselho-da-febraban-defende-recuperar-grau-de-investimento-como-meta-do-lula-4.shtml",
+      "date": "2026-12-01T16:49:00.000Z",
+      "summary": "A equipe econômica que será liderada pelo futuro ministro da Fazenda, Luiz Carlos Trabuco, deveria ter como grande ambição reconquistar o grau de investimento para o Brasil. A afirmação é de Milton Maluhy Filho, presidente do conselho diretor da Febraban (Fede",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "TCU aponta falhas na coordenação da política de segurança pública, área que será comandada por Alckmin",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/01/tcu-aponta-falhas-na-coordenacao-da-politica-de-seguranca-publica-area-que-sera-comandada-por-alckmin.ghtml",
+      "date": "2026-12-01T16:47:00.000Z",
+      "summary": "A futura gestão do vice-presidente Geraldo Alckmin na segurança pública herdará uma série de desafios apontados pelo Tribunal de Contas da União (TCU), que classificou a implementação da Política Nacional de Segurança Pública e Defesa Social como tema de alto ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Seremos capazes de transformar energia produtiva do Brasil em PIB e crescimento, diz Trabuco",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/seremos-capazes-de-transformar-energia-produtiva-do-brasil-em-pib-e-crescimento-diz-trabuco.shtml",
+      "date": "2026-12-01T16:47:00.000Z",
+      "summary": "Em seu primeiro discurso após ter aceitado ser ministro da Fazenda no governo Lula 4, Luiz Carlos Trabuco falou em transformar a energia do povo brasileiro em PIB e crescimento. Leia mais (12/01/2026 - 13h47)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula entra em campo e toma a frente das negociações por ministérios",
+      "link": "https://www.poder360.com.br/poder-congresso/lula-entra-em-campo-e-toma-a-frente-das-negociacoes-por-ministerios/",
+      "date": "2026-12-01T16:42:14.000Z",
+      "summary": "Presidente passa a conduzir tratativas sobre cargos, antes tocadas por Edinho; conversas começam pelo MDB e avançam para o PSB",
       "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Relatório prevê R$ 25 bilhões para áreas de Ciência e Tecnologia e de Comunicações no Orçamento 2027",
+      "link": "https://www.camara.leg.br/noticias/1324443-relatorio-preve-r-25-bilhoes-para-areas-de-ciencia-e-tecnologia-e-de-comunicacoes-no-orcamento-2027",
+      "date": "2026-12-01T16:42:00.000Z",
+      "summary": "Comissão deve votar nesta semana os 16 pareceres setoriais da proposta orçamentária do ano que vem",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Trabuco fala pela primeira vez após indicação para a Fazenda",
+      "link": "https://g1.globo.com/economia/ao-vivo/ao-vivo-trabuco-fala-pela-primeira-vez-apos-indicacao-para-a-fazenda.ghtml",
+      "date": "2026-12-01T16:40:59.000Z",
+      "summary": "Trabuco fala pela primeira vez após indicação para a Fazenda Indicado para comandar a pasta no quarto mandato de Lula, Trabuco participa de evento da Febraban. Acompanhe a cobertura em tempo real.",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Anúncio de Alckmin na Segurança Pública agrada a aliados, Centrão e até nomes da oposição",
+      "link": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/01/anuncio-de-alckmin-na-seguranca-publica-agrada-a-aliados-centrao-e-ate-nomes-da-oposicao.ghtml",
+      "date": "2026-12-01T16:35:09.000Z",
+      "summary": "O nome de Geraldo Alckmin para o Ministério da Segurança Pública agradou a aliados, partidos de centro e, até mesmo, nomes da oposição, como o governador eleito do Rio de Janeiro, Douglas Ruas (PL). Ruas definiu, como uma de suas prioridades, o combate à violê",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Galípolo diz que autonomia do BC passou por testes após críticas aos juros",
+      "link": "https://www.poder360.com.br/poder-economia/galipolo-diz-que-autonomia-do-bc-passou-por-testes-apos-criticas-aos-juros/",
+      "date": "2026-12-01T16:29:30.000Z",
+      "summary": "Patamar da Selic é alvo frequente de reclamações de Lula e aliados; presidente do BC defende também autonomia financeira",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Tarifa Social de Energia: Aneel prorroga para abril de 2027 prazo para regularizar dados",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/01/tarifa-social-de-energia-aneel-prorroga-prazo-para-regularizacao-de-dados-de-familias-beneficiarias.ghtml",
+      "date": "2026-12-01T16:25:47.000Z",
+      "summary": "A Agência Nacional de Energia Elétrica (Aneel) prorrogou nesta terça-feira (1º) o prazo para regularização da titularidade e do endereço de famílias atendidas pela Tarifa Social de Energia Elétrica. ➡️A data, que venceria em 31 de dezembro deste ano, foi adiad",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "PT apresenta propostas de ajuste fiscal ao governo na 4ª feira",
+      "link": "https://www.poder360.com.br/poder-governo/pt-apresenta-propostas-de-ajuste-fiscal-ao-governo-na-4a-feira/",
+      "date": "2026-12-01T16:22:40.000Z",
+      "summary": "Partido articula reunião com Luiz Carlos Trabuco na próxima semana; Congresso deve analisar ainda em 2026 novas propostas fiscais",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Responsabilidade fiscal não é escolha, é condição necessária para país ter crescimento sustentável, diz Trabuco",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/01/trabuco-evento-febraban.ghtml",
+      "date": "2026-12-01T16:19:17.000Z",
+      "summary": "Trabuco e Durigan em evento da Febraban Reprodução O futuro ministro da Fazenda, Luiz Carlos Trabuco, afirmou nesta terça-feira (1º) que responsabilidade fiscal é uma condição necessária para que o país consiga ter crescimento sustentável. Ele também falou em ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "É possível recuperar uma internet mais democrática?",
+      "link": "https://www.dw.com/pt-br/é-possível-recuperar-uma-internet-mais-democrática/a-80102446?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-01T16:18:00.000Z",
+      "summary": "Após eleições no Brasil, especialistas defendem convivência offline e maior transparência nos algoritmos para reduzir polarização e poder das big techs.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Tarcísio escolhe Ana Carolina Oliveira, mãe de Isabella Nardoni, como secretária no governo de SP",
+      "link": "https://www.estadao.com.br/politica/tarcisio-escolhe-ana-carolina-oliveira-mae-de-isabella-nardoni-como-secretaria-no-governo-de-sp/",
+      "date": "2026-12-01T16:16:50.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Gonet pede à PF ‘alcance’ de diálogos de Vorcaro sobre Moraes, Nunes Marques, Toffoli e Mendonça",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/gonet-pede-a-pf-alcance-de-dialogos-de-vorcaro-sobre-moraes-nunes-marques-toffoli-e-mendonca/",
+      "date": "2026-12-01T16:12:07.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Gonet pede a Fachin que mande PF complementar relatório sobre relação de ministros com Banco Master",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gonet-pede-a-fachin-que-mande-pf-complementar-relatorio-sobre-ministros.shtml",
+      "date": "2026-12-01T16:11:00.000Z",
+      "summary": "O procurador-geral da República, Paulo Gonet, pediu ao presidente do STF (Supremo Tribunal Federal), Edson Fachin, que mande a Polícia Federal complementar o relatório sobre a relação de ministros da corte com o Banco Master. Leia mais (12/01/2026 - 13h11)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Com efeito Trabuco, Bolsa lidera investimentos em novembro",
+      "link": "https://www.poder360.com.br/poder-economia/com-efeito-trabuco-bolsa-lidera-investimentos-em-novembro/",
+      "date": "2026-12-01T16:08:13.000Z",
+      "summary": "Ibovespa subiu 6,21% no mês, depois de acumular queda de 11% até a véspera da confirmação do nome do futuro ministro",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Senadores pressionam Lula a indicar nome ao STF nesta semana para ter tempo de aprovação",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/senadores-pressionam-lula-a-indicar-nome-ao-stf-nesta-semana-para-ter-tempo-de-aprovacao.shtml",
+      "date": "2026-12-01T16:07:00.000Z",
+      "summary": "Senadores da base de Lula têm pressionado o presidente a fazer a indicação de um nome ao STF (Supremo Tribunal Federal) ainda nesta semana, para garantir o tempo necessário para aprovação na Casa. Leia mais (12/01/2026 - 13h07)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Venezuelanos recorrem a dólares digitais, e transações com criptomoedas superam US$ 1 bi por mês",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/venezuelanos-recorrem-a-dolares-digitais-e-transacoes-com-criptomoedas-superam-us-1-bi-por-mes.shtml",
+      "date": "2026-12-01T16:07:00.000Z",
+      "summary": "Os venezuelanos movimentam agora mais de US$ 1 bilhão (R$ 5,57 bilhões) em transações com dólares digitais todos os meses, à medida que comerciantes de rua, idosos e outros grupos recorrem às criptomoedas para se proteger da inflação. Leia mais (12/01/2026 - 1",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alemanha denuncia dois suspeitos de espionar para Rússia",
+      "link": "https://www.dw.com/pt-br/alemanha-denuncia-dois-suspeitos-de-espionar-para-rússia/a-80109183?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-01T16:04:00.000Z",
+      "summary": "Segundo o Ministério Público alemão, um ucraniano e uma mulher com três nacionalidades monitoraram empresário ligado ao envio de drones à Ucrânia para preparar uma operação de assassinato.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "'Sentar nessa cadeira é difícil em qualquer lugar do mundo', diz Galípolo a Trabuco; acompanhe ao vivo o almoço da Febraban",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/sentar-nessa-cadeira-e-dificil-em-qualquer-lugar-do-mundo-diz-galipolo-a-trabuco-acompanhe-ao-vivo-o-almoco-da-febraban.shtml",
+      "date": "2026-12-01T16:02:00.000Z",
+      "summary": "O presidente do Banco Central, Gabriel Galípolo, disse nesta terça-feira (1º), que ser ministro da Fazenda é difícil em qualquer lugar do mundo, porém o Brasil tem suas particularidades. Em recado ao atual ocupante do cargo, Dario Durigan, e ao futuro, Luiz Ca",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "O que o avanço da ultradireita representa para imigrantes na Espanha?",
+      "link": "https://www.dw.com/pt-br/o-que-o-avanço-da-ultradireita-representa-para-imigrantes-na-espanha/a-80108240?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-01T15:52:00.000Z",
+      "summary": "Vox ampliou sua bancada e deve ser peça-chave para a formação do próximo governo espanhol, liderado pelos conservadores do PP. Especialistas avaliam o que pode mudar para os imigrantes, especialmente para os latinos.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Caso Master: PGR pede a Fachin complementação de relatórios da PF sobre envolvimento de ministros",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/01/caso-master-pgr-pede-a-fachin-complementacao-de-relatorios-da-pf-sobre-envolvimento-de-ministros.ghtml",
+      "date": "2026-12-01T15:51:54.000Z",
+      "summary": "A Procuradoria-Geral da República (PGR) pediu ao presidente do Supremo Tribunal Federal (STF), Edson Fachin, a complementação dos relatórios elaborados pela Polícia Federal sobre menções a ministros da Corte encontradas no celular do ex-banqueiro Daniel Vorcar",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Novos mercados geraram US$ 4 bi em exportação ao Brasil; potencial é de US$ 60 bi",
+      "link": "https://www.estadao.com.br/economia/agronegocios/novos-mercados-exportacao-brasil-apexbrasil/",
+      "date": "2026-12-01T15:37:02.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Deputados destacam atuação de Eunício Oliveira em defesa do Ceará",
+      "link": "https://www.camara.leg.br/noticias/1324513-deputados-destacam-atuacao-de-eunicio-oliveira-em-defesa-do-ceara",
+      "date": "2026-12-01T15:35:00.000Z",
+      "summary": "Parlamentares ressaltaram a capacidade de diálogo e a contribuição do ex-presidente do Senado para o desenvolvimento do estado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Partidos nanicos vivem debandada de deputados mesmo após brecha que garantiu sobrevida",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/partidos-nanicos-vivem-debandada-de-deputados-mesmo-apos-brecha-que-garantiu-sobrevida.shtml",
+      "date": "2026-12-01T15:27:00.000Z",
+      "summary": "A brecha legal encontrada por Avante, PDT, PRD e Solidariedade para continuarem existindo, mesmo após não terem superado a cláusula de barreira na eleição, não os poupará de um enfraquecimento no Congresso. Leia mais (12/01/2026 - 12h27)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Guerra e crise econômica elevam riscos de casamento infantil no Irã",
+      "link": "https://www.dw.com/pt-br/guerra-e-crise-econômica-elevam-riscos-de-casamento-infantil-no-irã/a-80107635?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-01T15:20:00.000Z",
+      "summary": "Consequências do conflito iniciado por Estados Unidos e Israel têm intensificado fatores que podem contribuir para casamentos infantis, expondo meninas a abusos, gravidez precoce e evasão escolar, alertam entidades.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Cancelado debate sobre regulamentação da reforma tributária",
+      "link": "https://www.camara.leg.br/noticias/1323369-cancelado-debate-sobre-regulamentacao-da-reforma-tributaria",
+      "date": "2026-12-01T15:12:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Emendas parlamentares elevam orçamento de 2027 do Ministério do Turismo",
+      "link": "https://www.camara.leg.br/noticias/1324420-emendas-parlamentares-elevam-orcamento-de-2027-do-ministerio-do-turismo",
+      "date": "2026-12-01T15:05:00.000Z",
+      "summary": "O relatório setorial acrescentou R$ 2,8 bilhões ao total dos recursos previsto para o ministério",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "‘Qual é a contrapartida que temos?’, questiona Dora Kaufman sobre data centers",
+      "link": "https://www.estadao.com.br/economia/qual-e-a-contrapartida-que-temos-questiona-dora-kaufman-sobre-data-centers/",
+      "date": "2026-12-01T15:00:13.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Montagem do governo Lula 4 acirra disputa entre pragmáticos e ala ideológica do PT",
+      "link": "https://www.estadao.com.br/politica/montagem-do-governo-lula-4-acirra-disputa-entre-pragmaticos-e-ala-ideologica-do-pt/",
+      "date": "2026-12-01T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Com Trabuco na Fazenda, mercado já discute quando juros vão cair, diz economista-chefe do Inter",
+      "link": "https://www.estadao.com.br/economia/entrevista-rafaela-vitoria-inter-trabuco-fazenda-mercado-juros/",
+      "date": "2026-12-01T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova ampliação de fontes de recursos para o Fundo Nacional de Segurança Pública",
+      "link": "https://www.camara.leg.br/noticias/1324424-comissao-aprova-ampliacao-de-fontes-de-recursos-para-o-fundo-nacional-de-seguranca-publica",
+      "date": "2026-12-01T14:57:00.000Z",
+      "summary": "Projeto de lei segue em análise na Câmara dos Deputados",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Disputa por vaga no STF provoca racha entre ministros da corte e pressiona Lula",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/disputa-por-vaga-no-stf-provoca-racha-entre-ministros-da-corte-e-pressiona-lula.shtml",
+      "date": "2026-12-01T14:57:00.000Z",
+      "summary": "Ministros do STF (Supremo Tribunal Federal) têm divergido sobre a sucessão na corte. Na noite desta segunda-feira (30), magistrados e aliados do presidente Lula (PT) reagiram à possibilidade de indicação do presidente do STJ (Superior Tribunal de Justiça), Luí",
+      "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -171,7 +468,7 @@
       "title": "Dino cobra dados de União e estados sobre punição por incêndios florestais",
       "link": "https://g1.globo.com/politica/noticia/2026/12/01/dino-cobra-dados-de-uniao-e-estados-sobre-punicao-por-incendios-florestais.ghtml",
       "date": "2026-12-01T14:28:38.000Z",
-      "summary": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de 15 dias úteis para que a União e 10 estados apresentem relatórios sobre as medidas adotadas para responsabilizar os autores de incêndios florestais criminosos. 🔎A decisão desta terça-feir",
+      "summary": "Dino dá prazo para responsabilização por incêndios florestais O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de 15 dias úteis para que a União e 10 estados apresentem relatórios sobre as medidas adotadas para responsabilizar os autores de",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
@@ -191,51 +488,6 @@
       "date": "2026-12-01T14:24:51.000Z",
       "summary": "O Senado recebeu em 2026 a melhor classificação oferecida por programa que avalia a transparência em órgãos públicos. Foi a primeira vez que o Senado conquistou o Selo Diamante, oferecido pela Associação dos Membros dos Tribunais de Contas do Brasil (Atricon),",
       "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Kim Jong-un chega a Pequim em um trem blindado",
-      "link": "https://www.poder360.com.br/poder-internacional/kim-jong-un-chega-a-pequim-em-um-trem-blindado/",
-      "date": "2026-12-01T14:23:18.000Z",
-      "summary": "Líder da Coreia do Norte foi recebido pelo presidente chinês, Xi Jinping, nesta 3ª feira (1º.dez.2026); é a 1ª visita de Estado desde 1982",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula comparece a velório do ex-presidente do Senado Eunício Oliveira",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/lula-comparece-a-velorio-do-ex-presidente-do-senado-eunicio-oliveira.shtml",
-      "date": "2026-12-01T14:22:00.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) foi ao velório do ex-presidente do Senado Eunício Oliveira (MDB), no Salão Negro do Congresso Nacional. O deputado morreu no último domingo (29), e o Legislativo interrompeu as atividades em luto oficial. Leia mais (",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "União Europeia inclui mais 417 produtos em taxa de carbono; China questiona efeitos",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/uniao-europeia-inclui-mais-417-produtos-em-taxa-de-carbono-china-questiona-efeitos.shtml",
-      "date": "2026-12-01T14:21:00.000Z",
-      "summary": "Os países da UE (União Europeia) chegaram nesta terça-feira (1º) a um acordo provisório com o Parlamento Europeu para reforçar o mecanismo de CBAM (ajuste de carbono na fronteira), que impõe uma tarifa sobre as emissões de gases de efeito estufa associadas à i",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Vale revê meta de minério para a década e projeta gastos maiores com alta do petróleo",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/vale-reve-meta-de-minerio-para-a-decada-e-projeta-gastos-maiores-com-alta-do-petroleo.shtml",
-      "date": "2026-12-01T14:20:00.000Z",
-      "summary": "A Vale reduziu suas metas de produção de minério de ferro para a próxima década e adiou em cinco anos a expansão de pelotas e briquetes, produtos de maior valor. A empresa também passou a projetar custos maiores no próximo ano, com o petróleo caro elevando o f",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Autoridades destacam capacidade de diálogo de Eunício Oliveira",
-      "link": "https://www.camara.leg.br/noticias/1324441-autoridades-destacam-capacidade-de-dialogo-de-eunicio-oliveira",
-      "date": "2026-12-01T14:16:00.000Z",
-      "summary": "Representantes dos três Poderes presentes ao velório no Congresso também ressaltaram a atuação do parlamentar em defesa do Ceará.",
-      "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
     },
@@ -267,165 +519,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Após polêmica de espionagem, CEO da Nvidia diz em depoimento que EUA precisam vencer corrida global da IA",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/01/eua-china-huang-congresso.ghtml",
-      "date": "2026-12-01T14:06:03.000Z",
-      "summary": "CEO da Nvidia chega ao Congresso dos EUA para depor O CEO da Nvidia, Jensen Huang, afirmou nesta terça-feira (1º), durante depoimento ao Congresso dos Estados Unidos, que o país precisa vencer a competição global pelo desenvolvimento da inteligência artificial",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Gilmar Mendes classifica como ‘acertada’ a escolha de Alckmin como ministro da Segurança Pública",
-      "link": "https://www.estadao.com.br/politica/gilmar-mendes-classifica-como-acertada-a-escolha-de-alckmin-como-ministro-da-seguranca-publica-nprp/",
-      "date": "2026-12-01T14:05:46.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Com Edinho, Lula vai ao Congresso para velório de Eunício Oliveira",
-      "link": "https://www.poder360.com.br/poder-governo/com-edinho-lula-vai-ao-congresso-para-velorio-de-eunicio-oliveira/",
-      "date": "2026-12-01T14:01:24.000Z",
-      "summary": "Presidente estava acompanhado do presidente do PT e foi recebido pelos chefes do Legislativo",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "C&A testa 5x2 em 62 lojas e vê mudança às vésperas do Natal como desafio para varejo",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/ca-testa-5x2-em-62-lojas-e-ve-mudanca-as-vesperas-do-natal-como-desafio-para-varejo.shtml",
-      "date": "2026-12-01T14:00:00.000Z",
-      "summary": "A mudança para a escala 5x2 começou mais cedo na C&amp;A. A vigência da PEC (Proposta de Emenda à Constituição) que reduz a jornada de trabalho está prevista para 16 de dezembro, mas a varejista já vem testando o novo modelo desde o último trimestre de 2025. L",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Congresso e governo abrem as portas ao loteamento do Estado",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/congresso-e-governo-abrem-as-portas-ao-loteamento-do-estado.shtml",
-      "date": "2026-12-01T13:54:00.000Z",
-      "summary": "O Congresso Nacional e o Palácio do Planalto engendram um novo retrocesso na estrutura do Estado. Mais um -e como sempre- em prejuízo da lisura e da eficácia na máquina pública. Leia mais (12/01/2026 - 10h54)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Grupo Prada muda de nome para 1913 Group",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/grupo-prada-muda-de-nome-para-1913-group.shtml",
-      "date": "2026-12-01T13:51:00.000Z",
-      "summary": "O Grupo Prada vai mudar de nome para 1913 Group. A grife italiana de luxo busca esclarecer a \"confusão\" em torno de seu portfólio de marcas após a aquisição da Versace. Leia mais (12/01/2026 - 10h51)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Renda, educação e saúde: o que falta para o Brasil chegar ao grupo mais alto do IDH?",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/01/o-que-falta-para-o-brasil-avancar-no-idh.ghtml",
-      "date": "2026-12-01T13:48:54.000Z",
-      "summary": "Movimentação na 25 de Março, região central de SP RENATO S. CERQUEIRA/ATO PRESS/ESTADÃO CONTEÚDO O Brasil ficou mais perto de entrar no grupo de países com desenvolvimento humano muito alto, segundo o Programa das Nações Unidas para o Desenvolvimento (Pnud), q",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula, parlamentares e ministros participam de velório de Eunício no Congresso Nacional",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/01/lula-parlamentares-e-ministros-participam-de-velorio-de-eunicio-no-congresso-nacional.ghtml",
-      "date": "2026-12-01T13:46:58.000Z",
-      "summary": "Lula chega ao velório de Eunício Oliveira no Congresso Lula chega ao velório de Eunício Oliveira no Congresso O presidente Luiz Inácio Lula da Silva (PT), parlamentares, ministros do Supremo Tribunal Federal (STF) e outras autoridades participaram nesta terça-",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei homenageia legado dos poloneses no Brasil",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/lei-homenageia-legado-dos-poloneses-no-brasil",
-      "date": "2026-12-01T13:40:38.000Z",
-      "summary": "O Dia Nacional da Herança Cultural dos Poloneses no Brasil será celebrado anualmente em 11 de novembro. A data marca a independência da Polônia, em 1918, e homenageia a contribuição dos poloneses para a formação cultural brasileira. A comemoração foi oficializ",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Governo avalia retorno de Paulo Caffarelli ao comando do Banco do Brasil, em aceno ao mercado",
-      "link": "https://www.estadao.com.br/economia/governo-avalia-paulo-caffarelli-comando-banco-do-brasil/",
-      "date": "2026-12-01T13:40:20.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "PF realiza operação contra esquema de pirâmide com criptoativos; Paulo Guedes é investigado",
       "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-cumpre-64-mandados-contra-esquema-de-fraude-em-criptoativos/",
       "date": "2026-12-01T13:30:42.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "É possível recuperar uma internet mais democrática?",
-      "link": "https://www.dw.com/pt-br/é-possível-recuperar-uma-internet-mais-democrática/a-80102446?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-01T13:27:00.000Z",
-      "summary": "Após eleições no Brasil, especialistas defendem convivência offline e maior transparência nos algoritmos para reduzir polarização e poder das big techs.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissões debatem risco de desabastecimento de óleo diesel no país",
-      "link": "https://www.camara.leg.br/noticias/1323953-comissoes-debatem-risco-de-desabastecimento-de-oleo-diesel-no-pais",
-      "date": "2026-12-01T13:25:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Pressionado e ouvindo coro por 'ministra negra' no STF, Lula pode deixar indicação para 2027; aliados ainda tentam emplacar homem",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/01/pressionado-e-ouvindo-coro-por-ministra-negra-no-stf-lula-pode-deixar-indicacao-para-2027-aliados-ainda-tentam-emplacar-homem.ghtml",
-      "date": "2026-12-01T13:23:18.000Z",
-      "summary": "Do jeito que a coisa vai, o presidente Lula vai acabar deixando para o ano que vem o envio de um novo nome para o Supremo Tribunal Federal (STF). O petista não gosta de ser pressionado. E, atualmente, está sob pressão de todos os lados. A avaliação é de interl",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Boulos sacramenta saída do PSOL para o PT a convite de Lula",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/boulos-sacramenta-saida-do-psol-para-o-pt-a-convite-de-lula.shtml",
-      "date": "2026-12-01T13:23:00.000Z",
-      "summary": "A convite do presidente Lula, o ministro da secretaria-geral da Presidência, Guilherme Boulos (PSOL), decidiu se filiar ao PT ainda neste ano. Boulos, que já conversou com Lula e o com o presidente nacional do PT, Edinho Silva, reúne-se na noite desta terça-fe",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ao vivo: Galípolo, Durigan e Trabuco participam de evento da Febraban",
-      "link": "https://www.poder360.com.br/poder-economia/ao-vivo-galipolo-durigan-e-trabuco-participam-de-evento-da-febraban/",
-      "date": "2026-12-01T13:00:06.000Z",
-      "summary": "Presidente do Banco Central, secretário-executivo da Fazenda e escolhido por Lula para comandar a equipe econômica participam de encontro nesta 3ª feira (1º.dez)",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Federação de policiais da PRF elogia Alckmin e papel do ministério para reformar corporação",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/federacao-de-policiais-da-prf-elogia-alckmin-e-papel-do-ministerio-para-reformar-corporacao/",
-      "date": "2026-12-01T12:56:39.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Petrobras reajusta preço do querosene de aviação em 0,8%",
-      "link": "https://www.estadao.com.br/economia/petrobras-reajusta-preco-querosene-aviacao-dezembro-2026/",
-      "date": "2026-12-01T12:52:54.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -438,92 +537,11 @@
       "type": "imprensa"
     },
     {
-      "title": "Dias Toffoli autoriza pastor Isidório a deixar Avante sem perda de mandato",
-      "link": "https://www.estadao.com.br/politica/dias-toffoli-autoriza-pastor-isidorio-a-deixar-avante-sem-perda-de-mandato-nprp/",
-      "date": "2026-12-01T12:38:10.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Projeto aumenta valor máximo para transferência de imóvel sem necessidade de escritura pública",
-      "link": "https://www.camara.leg.br/noticias/1307453-projeto-aumenta-valor-maximo-para-transferencia-de-imovel-sem-necessidade-de-escritura-publica",
-      "date": "2026-12-01T12:36:00.000Z",
-      "summary": "Texto está em análise na Câmara dos Deputados",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Petrobras aumenta preço do querosene de aviação em dezembro",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/01/petrobras-preco-querosene-de-aviacao-dezembro.ghtml",
-      "date": "2026-12-01T12:13:31.000Z",
-      "summary": "Petrobras divulga plano de investimentos até 2031 A Petrobras vai reajustar em cerca de 0,8% o preço médio do querosene de aviação (QAV) vendido às distribuidoras a partir desta terça-feira (1º), uma alta de R$ 0,05 por litro. O combustível é utilizado princip",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ford abandona produção de carros na Alemanha e amplia crise do setor",
-      "link": "https://www.dw.com/pt-br/ford-abandona-produção-de-carros-na-alemanha-e-amplia-crise-do-setor/a-80106063?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-01T12:03:00.000Z",
-      "summary": "Após investir bilhões na eletrificação de sua fábrica, montadora encerrará fabricação de veículos no país em 2028 e cortará cerca de 2.300 empregos, em novo golpe para um dos setores mais importantes da economia alemã.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dólar inverte e passa a subir, de olho em dados econômicos e evento com Durigan e Trabuco",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/01/dolar-ibovespa.ghtml",
-      "date": "2026-12-01T12:00:00.000Z",
-      "summary": "Trabuco e Durigan devem se encontrar em SP nesta terça-feira (1) O dólar inverteu o sinal negativo visto na primeira hora do pregão e passou a operar em alta nesta terça-feira (1º), com avanço de 0,07% perto das 11h, cotado a R$ 5,5722. Já o Ibovespa, principa",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cancelado debate sobre os efeitos do fim do regime de transição do pedágio free flow",
-      "link": "https://www.camara.leg.br/noticias/1323199-cancelado-debate-sobre-os-efeitos-do-fim-do-regime-de-transicao-do-pedagio-free-flow",
-      "date": "2026-12-01T11:35:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Cancelado debate sobre mortandade de peixes em rios no sul do Pará",
-      "link": "https://www.camara.leg.br/noticias/1323205-cancelado-debate-sobre-mortandade-de-peixes-em-rios-no-sul-do-para",
-      "date": "2026-12-01T11:25:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Credibilidade de Trabuco pode dar a Lula tempo para um ajuste gradual",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/deborah-bizarria/2026/12/credibilidade-de-trabuco-pode-dar-a-lula-tempo-para-um-ajuste-gradual.shtml",
-      "date": "2026-12-01T11:00:00.000Z",
-      "summary": "Na quinta-feira passada (26), bastou circular o rumor de que Luiz Carlos Trabuco, presidente do conselho do Bradesco, assumiria o Ministério da Fazenda para o mercado se mexer. Seja ele um banqueiro ou bancário, o dólar já havia caído de R$ 5,82 para R$ 5,74, ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "O que é a remigração, polêmica proposta de partido de direita radical na Espanha que avança na Europa",
       "link": "https://www.bbc.com/portuguese/articles/cr78218w1d95o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-01T10:27:08.000Z",
       "summary": "O Vox incluiu a 'remigração' em seu programa eleitoral, conceito que ganha força entre movimentos da direita radical na Europa. Mas o que isso significa?",
       "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Kim Jong-un chega a Pequim para visita de Estado e reforça aproximação entre China e Coreia do Norte",
-      "link": "https://www.dw.com/pt-br/kim-jong-un-chega-a-pequim-para-visita-de-estado-e-reforça-aproximação-entre-china-e-coreia-do-norte/a-80103919?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-01T09:38:00.000Z",
-      "summary": "Após chegar a bordo de trem blindado, líder norte-coreano é recebido por Xi Jinping em momento de fortalecimento dos laços bilaterais e de articulação diplomática diante da aproximação entre Pequim, Moscou e Washington.",
-      "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
@@ -535,24 +553,6 @@
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
-    },
-    {
-      "title": "Lula anuncia Alckmin como ministro da Segurança Pública",
-      "link": "https://www.dw.com/pt-br/lula-anuncia-alckmin-como-ministro-da-segurança-pública/a-80102543?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-11-30T22:55:00.000Z",
-      "summary": "Vice-presidente assume o cargo a partir do ano que vem, quando começa o quarto mandado do petista. Governo espera promulgação de PEC para criar nova pasta.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão avalia ações de proteção durante a COP30 contra exploração sexual infantil",
-      "link": "https://www.camara.leg.br/noticias/1323383-comissao-avalia-acoes-de-protecao-durante-a-cop30-contra-exploracao-sexual-infantil",
-      "date": "2026-11-30T21:43:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
     },
     {
       "title": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
@@ -643,15 +643,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "De escriturário do Bradesco a ministro da Fazenda de Lula: relembre a trajetória de Luiz Trabuco",
-      "link": "https://www.estadao.com.br/economia/de-escriturario-do-bradesco-a-ministro-da-fazenda-de-lula-relembre-a-trajetoria-de-luiz-trabuco/",
-      "date": "2026-11-26T22:06:07.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Os cabo-verdianos abraçaram a ideia do desenvolvimento, diz chefe da ONU no país",
