@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T02:54:02.476Z",
+  "updated": "2026-12-01T04:57:32.424Z",
   "market": {
     "ibov": {
       "price": 178348.23,
       "pct": 1.01,
-      "time": "2026-12-01T02:53:55.820Z",
+      "time": "2026-12-01T04:57:25.378Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -137,21 +137,102 @@
   },
   "news": [
     {
+      "title": "Governo reduz contenção de despesas em R$ 3,43 bilhões e encerra faseamento",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/01/governo-reduz-contencao-de-despesas-em-r-343-bilhoes-e-encerra-faseamento.ghtml",
+      "date": "2026-12-01T04:41:41.000Z",
+      "summary": "Torres do Prédio do Congresso Nacional, na Esplanada dos Ministérios, no dia 13 de julho de 2026 Rafa Neddermeyer/Agência Brasil O governo federal reduziu em R$ 3,43 bilhões o volume de despesas que permaneciam retidas no Orçamento de 2026. Com a mudança, a co",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Cotas de gênero não são sinônimo de menor qualidade",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/cecilia-machado/2026/12/cotas-de-genero-nao-sao-sinonimo-de-menor-qualidade.shtml",
+      "date": "2026-12-01T03:33:00.000Z",
+      "summary": "A baixa representatividade de mulheres em determinados setores, posições de liderança e em espaços de poder tem levado à adoção de políticas de ação afirmativa, como as cotas, em diversos contextos. Mas, ainda que aumentem a representação do grupo beneficiado,",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Minério de alta qualidade ganha importância na descarbonização da siderurgia",
+      "link": "https://www.estadao.com.br/economia/minerio-de-alta-qualidade-ganha-importancia-na-descarbonizacao-da-siderurgia/",
+      "date": "2026-12-01T03:01:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Vaga no STF está aberta há mais de 400 dias, e Senado ainda aguarda indicação de Lula",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/01/vaga-no-stf-esta-aberta-ha-mais-de-400-dias-e-senado-ainda-aguarda-indicacao-de-lula.ghtml",
+      "date": "2026-12-01T03:00:00.000Z",
+      "summary": "Advogado-geral da União e indicado ao Supremo Tribunal Federal, Jorge Messias, e presidente da República, Luiz Inácio Lula da Silva (PT). Ricardo Stuckert / PR A poucas semanas do fim do ano legislativo, previsto para 22 de dezembro, o presidente Lula (PT) ain",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Do avanço das facções à diversificação da atividade criminosa: os desafios de Alckmin na Segurança Pública",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/01/do-avanco-das-faccoes-a-diversificacao-da-atividade-criminosa-os-desafios-de-alckmin-na-seguranca-publica.ghtml",
+      "date": "2026-12-01T03:00:00.000Z",
+      "summary": "Geraldo Alckmin Globo Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o futuro Ministério da Segurança Pública, Geraldo Alckmin terá o desafio de lidar com o avanço do crime pelo território brasileiro e com a diversificação das atividade",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Junto com governadores, Alckmin terá que encontrar soluções para combater crime organizado e feminicídios",
+      "link": "https://g1.globo.com/politica/blog/camila-bomfim/post/2026/12/01/junto-com-governadores-alckmin-tera-que-encontrar-solucoes-para-combater-crime-organizado-e-feminicidios.ghtml",
+      "date": "2026-12-01T03:00:00.000Z",
+      "summary": "O vice-presidente da República, Geraldo Alckmin. Cadu Gomes/VPR Anunciado, nesta segunda-feira (30), novo ministro da Segurança Pública, Geraldo Alckmin terá que lidar, junto com governadores, com o avanço das facções criminosas em todas as regiões do país e c",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Saque-aniversário FGTS dezembro: veja calendário e quem pode sacar",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/01/saque-aniversario-fgts-dezembro-veja-calendario-e-quem-pode-sacar.ghtml",
+      "date": "2026-12-01T03:00:00.000Z",
+      "summary": "Saque-aniversário FGTS dezembro. Reprodução/Jornal Nacional O saque-aniversário do FGTS de dezembro de 2026 já está disponível para os trabalhadores que nasceram neste mês e aderiram à modalidade. O dinheiro pode ser retirado entre 1º de dezembro e 26 de fever",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Calendário BPC/Loas dezembro 2026: veja datas de pagamento",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/01/calendario-bpcloas-dezembro-2026-veja-datas-de-pagamento.ghtml",
+      "date": "2026-12-01T03:00:00.000Z",
+      "summary": "Calendário BPC/Loas dezembro 2026. Divulgação O calendário de pagamento do BPC/Loas de dezembro de 2026 já está disponível. Os beneficiários que recebem até um salário mínimo terão os valores liberados entre 22 de dezembro e 8 de janeiro de 2027, de acordo com",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mega-Sena pode pagar R$ 88 milhões nesta terça-feira; g1 transmite ao vivo",
+      "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/01/mega-sena-pode-pagar-r-88-milhoes-nesta-terca-feira-g1-transmite-ao-vivo.ghtml",
+      "date": "2026-12-01T03:00:00.000Z",
+      "summary": "Como funciona a Mega-Sena? O concurso 3.093 da Mega-Sena pode pagar um prêmio de R$ 88 milhões para os apostadores que acertarem as seis dezenas. O sorteio ocorre às 21h desta terça-feira (1º), em São Paulo. 📱Favorite o g1 no Google e acompanhe as principais ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula detalhe contenção de R$ 12,6 bi no Orçamento de 2026; veja ministérios mais afetados",
+      "link": "https://www.estadao.com.br/economia/governo-lula-detalhe-contencao-de-r-126-bi-no-orcamento-de-2026-veja-ministerios-mais-afetados/",
+      "date": "2026-12-01T02:47:51.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
       "title": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica do governo",
       "link": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-01T02:34:41.000Z",
       "summary": "Geraldo Alckmin (PSB) foi anunciado nesta segunda-feira (30/11) como o futuro ministro da Segurança Pública, uma nova pasta a ser criada a partir de 2027, no quarto mandato do presidente Luiz Inácio Lula da Silva (PT).",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Venezuela se compromete a renegociar dívida de R$ 6,3 bilhões com Brasil",
-      "link": "https://g1.globo.com/economia/noticia/2026/11/30/venezuela-se-compromete-a-renegociar-divida-de-r-63-bilhoes-com-brasil.ghtml",
-      "date": "2026-12-01T02:34:36.000Z",
-      "summary": "O Ministro Mauro Vieira recebe o Ministro das Relações Exteriores e Comércio Internacional da República Bolivariana da Venezuela, Oliver Blanco. Carlos Cruz/MRE A Venezuela se comprometeu a renegociar sua dívida com o Brasil após retomar as relações bilaterais",
-      "source": "g1",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -191,57 +272,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Chevrolet monta Captiva híbrido no Ceará e amplia linha eletrificada",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/chevrolet-monta-captiva-hibrido-no-ceara-e-amplia-linha-eletrificada.shtml",
-      "date": "2026-12-01T02:00:00.000Z",
-      "summary": "A Chevrolet entra no segmento de veículos híbridos plug-in com o Captiva, que chega às lojas com preço sugerido de R$ 199.990 -R$ 20 mil a menos que o pedido pela opção 100% elétrica. Leia mais (11/30/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Kim Jong-un viaja à China em visita a Xi às vésperas do G20",
       "link": "https://www.poder360.com.br/poder-internacional/kim-jong-un-viaja-a-china-em-visita-a-xi-as-vesperas-do-g20/",
       "date": "2026-12-01T01:43:52.000Z",
       "summary": "É a 1ª visita de Estado de um líder norte-coreano a Pequim desde 1982; Kim Jong-un usou trem blindado",
       "source": "Poder360",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Itaú: Brasil precisa ter ambição de buscar grau de investimento, defende Maluhy",
-      "link": "https://www.estadao.com.br/economia/itau-brasil-precisa-ter-ambicao-de-buscar-grau-de-investimento-defende-maluhy/",
-      "date": "2026-12-01T01:27:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Nome de Trabuco é ovacionado por empresários em evento do Lide, com elogios de Temer e Doria",
-      "link": "https://www.estadao.com.br/economia/nome-de-trabuco-e-ovacionado-por-empresarios-em-evento-do-lide-com-elogios-de-temer-e-doria/",
-      "date": "2026-12-01T01:00:46.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "A internet não pode ser confundida com as plataformas e as aplicações que a usam",
-      "link": "https://www.estadao.com.br/economia/demi-getschko/a-internet-nao-pode-ser-confundida-com-as-plataformas-e-as-aplicacoes-que-a-usam/",
-      "date": "2026-12-01T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quando o juro passa a alimentar o risco que deveria conter",
-      "link": "https://www.estadao.com.br/economia/quando-o-juro-passa-a-alimentar-o-risco-que-deveria-conter/",
-      "date": "2026-12-01T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -263,21 +299,21 @@
       "type": "imprensa"
     },
     {
-      "title": "Nvidia coloca direção de conformidade sob Huang em meio a pressão com supostos envios de chips à China",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/11/30/nvidia-diretor-conformidade-jensen-huang.ghtml",
-      "date": "2026-12-01T00:35:57.000Z",
-      "summary": "Jensen Huang, CEO da Nvidia. Evelyn Hockstein/Reuters A Nvidia afirmou nesta segunda-feira (30) que seu novo diretor de conformidade se reportará ao CEO, Jensen Huang, e ao seu conselho de administração. A decisão muda o plano anterior, que previa a subordinaç",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Bolsonaristas veem governo Lula correndo risco com nomeação de Alckmin para Segurança",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/bolsonaristas-veem-governo-lula-correndo-risco-com-nomeacao-de-alckmin-para-seguranca.shtml",
       "date": "2026-12-01T00:27:00.000Z",
       "summary": "Bolsonaristas avaliam que o presidente Luiz Inácio Lula da Silva fez uma jogada de alto risco ao nomear o vice-presidente, Geraldo Alckmin, para a pasta da Segurança Pública. Leia mais (11/30/2026 - 21h27)",
       "source": "Folha",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dívida pública cresce 1,25% em outubro e chega a R$ 9,5 tri",
+      "link": "https://www.estadao.com.br/economia/divida-publica-cresce-125-em-outubro-e-chega-a-r-95-tri/",
+      "date": "2026-12-01T00:18:29.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -294,15 +330,6 @@
       "link": "https://g1.globo.com/politica/noticia/2026/11/30/alcolumbre-parabeniza-geraldo-alckmin-apos-vice-presidente-ser-indicado-a-ministro-da-seguranca-publica.ghtml",
       "date": "2026-11-30T23:36:14.000Z",
       "summary": "Os presidentes da Câmara, Hugo Motta, e do Senado, Davi Alcolumbre, junto com Geraldo Alckmin Pedro Gontijo/Senado O presidente do Senado e do Congresso, Davi Alcolumbre (União-AP), parabenizou o vice-presidente Geraldo Alckmin pelo anúncio, nesta segunda-feir",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "BRB assina acordo de confidencialidade com Caixa para avaliar possível investimento ou parceria financeira",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/11/30/brb-assina-acordo-de-confidencialidade-com-caixa-para-avaliar-possivel-investimento-ou-parceria-financeira.ghtml",
-      "date": "2026-11-30T23:34:08.000Z",
-      "summary": "Sede do Banco de Brasília (BRB), na capital TV Globo O Banco de Brasília (BRB) informou, em notícia de fato, nesta segunda-feira (30) que assinou um acordo de confidencialidade com a Caixa Econômica Federal para avaliar possíveis alternativas de investimento o",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
@@ -362,24 +389,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Em 14 anos à frente do governo de SP, Alckmin lidou com facções criminosas; homicídios caíram no período",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/30/no-governo-de-sp-por-14-anos-alckmin-combateu-acoes-de-faccoes-criminosas-e-reduziu-indices-de-homicidios-no-estado.ghtml",
-      "date": "2026-11-30T22:12:40.000Z",
-      "summary": "O vice-presidente da República, Geraldo Alckmin Cadu Gomes/VPR Lula e Alckmin em cerimônia Ricardo Stuckert/PR Anunciado pelo governo do presidente Luiz Inácio Lula da Silva (PT) como futuro ministro da Segurança Pública, o vice-presidente Geraldo Alckmin (PSB",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula anuncia Geraldo Alckmin como ministro da Segurança Pública",
-      "link": "https://g1.globo.com/politica/noticia/2026/11/30/lula-anuncia-geraldo-alckmin-como-ministro-da-seguranca-publica.ghtml",
-      "date": "2026-11-30T22:09:34.000Z",
-      "summary": "O vice-presidente da República, Geraldo Alckmin. Cadu Gomes/VPR O presidente Luiz Inácio Lula da Silva (PT) anunciou, nesta segunda-feira (30), que o vice-presidente da República, Geraldo Alckmin, será o novo ministro da Segurança Pública. Em nota, a Secretari",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Como Jorge Amado virou fonte de renda para a Alemanha comunista",
       "link": "https://www.dw.com/pt-br/como-jorge-amado-virou-fonte-de-renda-para-a-alemanha-comunista/a-80102502?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-30T21:59:00.000Z",
@@ -434,6 +443,15 @@
       "type": "oficial"
     },
     {
+      "title": "Velas em navios, aproveitamento de rejeitos: as medidas da Vale para combater as mudanças climáticas",
+      "link": "https://www.estadao.com.br/economia/negocios/entrevista-grazielle-parenti-sustentabilidade-vale-mudancas-climaticas/",
+      "date": "2026-11-30T21:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
       "title": "Senado pode votar aumento de punição para uso de celular em presídios",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/11/30/senado-pode-votar-aumento-de-punicao-para-uso-de-celular-em-presidios",
       "date": "2026-11-30T20:56:53.000Z",
@@ -479,30 +497,12 @@
       "type": "oficial"
     },
     {
-      "title": "Dívida pública federal cresce R$ 117 bi em outubro e atinge R$ 9,5 trilhões no ano",
-      "link": "https://g1.globo.com/economia/noticia/2026/11/30/divida-publica-federal-cresce-em-setembro-e-atinge-r-95-trilhoes.ghtml",
-      "date": "2026-11-30T19:11:26.000Z",
-      "summary": "Tesouro Nacional Ministério da Fazenda/Reprodução A dívida pública federal cresceu R$ 117,62 bilhões somente em outubro de 2026, uma alta de 1,25%, atingindo R$ 9,5 trilhões, informou nesta segunda-feira (30) a Secretaria do Tesouro Nacional. Em setembro o end",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Liberais flexibilizam \"cordão sanitário\" contra ultradireita e reacendem debate na Alemanha",
       "link": "https://www.dw.com/pt-br/liberais-flexibilizam-cordão-sanitário-contra-ultradireita-e-reacendem-debate-na-alemanha/a-80100025?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-30T17:49:00.000Z",
       "summary": "Mudança em diretriz do Partido Liberal Democrático (FDP) reabre discussão sobre o \"cordão sanitário\", mecanismo usado por forças tradicionais para evitar cooperação com a ultradireita alemã.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Brasil tem pior outubro na geração de novos empregos durante governo Lula",
-      "link": "https://g1.globo.com/economia/noticia/2026/11/30/brasil-3-mil-empregos-no-mes-de-outubro.ghtml",
-      "date": "2026-11-30T17:43:23.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva e o ministro do Trabalho e Emprego, Luiz Marinho, durante cerimônia de assinatura das regras sobre a escala 5x2 TV Brasil/Reprodução O Brasil registrou a menor quantidade de novas vagas de emprego criadas no mês de outubr",
-      "source": "g1",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -705,6 +705,7 @@
     }
   ],
   "errors": [
+    "Selic (SGS 432): HTTP 304",
     "feed CNN Brasil: HTTP 404",
     "feed CNN Brasil: HTTP 404"
   ]
