@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T18:53:34.633Z",
+  "updated": "2026-12-01T21:00:23.886Z",
   "market": {
     "ibov": {
-      "price": 175060.89,
-      "pct": -1.84,
-      "time": "2026-12-01T18:53:28.841Z",
+      "price": 175137.31,
+      "pct": -1.8,
+      "time": "2026-12-01T21:00:16.523Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -84,7 +84,7 @@
         },
         {
           "d": "2026-12-01",
-          "c": 175060.8906
+          "c": 175099.9688
         }
       ]
     },
@@ -141,46 +141,235 @@
   },
   "news": [
     {
-      "title": "Medida provisória permite prorrogação de contratos temporários para emergências ambientais",
-      "link": "https://www.camara.leg.br/noticias/1324466-medida-provisoria-permite-prorrogacao-de-contratos-temporarios-para-emergencias-ambientais",
-      "date": "2026-12-01T18:48:00.000Z",
-      "summary": "O texto já está em vigor, mas precisa ser aprovado por deputados e senadores para virar lei",
-      "source": "Agência Câmara",
+      "title": "Casa Parlamento escolhe os 30 congressistas mais influentes de 2026",
+      "link": "https://www.poder360.com.br/poder-congresso/casa-parlamento-escolhe-os-30-congressistas-mais-influentes-de-2026/",
+      "date": "2026-12-01T20:59:02.000Z",
+      "summary": "Segunda edição do prêmio reúne deputados e senadores de todas as regiões; 13 dos escolhidos são do Nordeste",
+      "source": "Poder360",
       "cat": "politica",
-      "type": "oficial"
+      "type": "imprensa"
     },
     {
-      "title": "Após Lula escolher Alckmin como ministro, Alcolumbre marca para quinta promulgação da PEC da Segurança Pública",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/01/apos-lula-escolher-alckmin-como-ministro-alcolumbre-marca-promulgacao-da-pec-da-seguranca-publica.ghtml",
-      "date": "2026-12-01T18:47:34.000Z",
-      "summary": "A assessoria de imprensa da Presidência do Senado informou nesta terça-feira (1º) que, na próxima quinta-feira (3), o Congresso vai promulgar a Proposta de Emenda à Constituição (PEC) da Segurança Pública.",
+      "title": "Bradesco corrige informação de currículo de Trabuco e confirma que banqueiro é formado em História, não em Filosofia",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/01/bradesco-corrige-informacao-de-curriculo-de-trabuco.ghtml",
+      "date": "2026-12-01T20:53:35.000Z",
+      "summary": "O futuro Ministro da Fazenda do Brasil, Luiz Carlos Trabuco, participa do almoço anual da Confederação Brasileira de Bancos (Febraban) para executivos do setor bancário em São Paulo, Brasil, em 1º de dezembro de 2026 REUTERS/Jean Carniel O Bradesco corrigiu um",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Alvo de operação por esquema com criptomoedas, Onilx soma R$ 300 milhões em ações por perdas",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/alvo-de-operacao-por-esquema-com-criptomoedas-onilx-soma-r-300-milhoes-em-acoes-por-perdas.shtml",
-      "date": "2026-12-01T18:47:00.000Z",
-      "summary": "As ações judiciais contra a Onilx, empresa de criptoativos investigada pela Polícia Federal por suspeita de pirâmide financeira, somam R$ 300 milhões, segundo levantamento do advogado Bernardo Regueira Campos. Desse total, R$ 70 milhões correspondem a processo",
+      "title": "Lei prevê cursos e campanhas para incentivar parentalidade positiva",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/lei-preve-cursos-e-campanhas-para-incentivar-parentalidade-positiva",
+      "date": "2026-12-01T20:51:06.000Z",
+      "summary": "As ações de promoção da parentalidade positiva serão apoiadas por cursos, campanhas e palestras baseados em evidências científicas, determina uma lei sancionada pelo presidente Luiz Inácio Lula da Silva e publicada no Diário Oficial da União (DOU) desta terça-",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Defesa diz que empresa de Paulo Guedes atuou com 'rigorosos critérios de compliance', após ex-ministro ser alvo de operação contra fraude bilionária com criptomoedas",
+      "link": "https://g1.globo.com/pr/norte-noroeste/noticia/2026/12/01/defesa-paulo-guedes-fraude-bilionaria-criptomoedas-pgea.ghtml",
+      "date": "2026-12-01T20:49:35.000Z",
+      "summary": "Paulo Guedes é alvo de operação contra esquema bilionário de fraude em criptoativos Paulo Guedes, ex-ministro da Economia, é investigado em uma operação da Polícia Federal que apura um esquema bilionário de fraudes em investimentos em criptoativos. Nesta terça",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PF diz que ex-sócio do Master tinha grupo armado semelhante à estrutura de Vorcaro com Sicário",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/pf-diz-que-ex-socio-do-master-tinha-grupo-armado-semelhante-a-estrutura-de-vorcaro-com-sicario.shtml",
+      "date": "2026-12-01T20:49:00.000Z",
+      "summary": "A Polícia Federal afirmou ao STF (Supremo Tribunal Federal) que o ex-sócio do Banco Master Augusto Lima contratou um núcleo armado de policiais militares em estrutura semelhante à que tinha o ex-banqueiro Daniel Vorcaro com Felipe Mourão, o Sicário. Leia mais ",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Vagas em aberto nos EUA atingem maior nível em quase dois anos e meio",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/vagas-em-aberto-nos-eua-atingem-maior-nivel-em-quase-dois-anos-e-meio.shtml",
-      "date": "2026-12-01T18:39:00.000Z",
-      "summary": "As vagas de emprego em aberto nos Estados Unidos aumentaram inesperadamente em outubro, atingindo seu nível mais alto em quase dois anos e meio, o que indica uma resiliência contínua do mercado de trabalho embora as contratações tenham enfraquecido. Leia mais ",
+      "title": "Acordo com UE avança, mas tensões entre Lula e Milei desafiam Mercosul",
+      "link": "https://www.dw.com/pt-br/acordo-com-ue-avança-mas-tensões-entre-lula-e-milei-desafiam-mercosul/a-80104866?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-01T20:44:00.000Z",
+      "summary": "Cúpula no Uruguai debate primeiros resultados do acordo com europeus, enquanto divergências comerciais e a relação conturbada entre Brasil e Argentina ofuscam a coesão do bloco sul-americano.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova bolsas para projetos de estudantes superdotados",
+      "link": "https://www.camara.leg.br/noticias/1324624-comissao-aprova-bolsas-para-projetos-de-estudantes-superdotados",
+      "date": "2026-12-01T20:41:00.000Z",
+      "summary": "Programa prevê apoio a iniciativas científicas, esportivas, artísticas e educacionais; projeto segue em análise na Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Rio Tinto amplia investimentos em lítio e mira produção de 200 mil toneladas",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/rio-tinto-amplia-investimentos-em-litio-e-mira-producao-de-200-mil-toneladas.shtml",
+      "date": "2026-12-01T20:41:00.000Z",
+      "summary": "À beira de um salar de um branco ofuscante, no remoto norte da Argentina, a aposta ambiciosa da Rio Tinto no lítio se materializa em uma enorme planta industrial verde. Leia mais (12/01/2026 - 17h41)",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Comissão aprova programa de recuperação ambiental para pequenos produtores da Amazônia",
-      "link": "https://www.camara.leg.br/noticias/1324563-comissao-aprova-programa-de-recuperacao-ambiental-para-pequenos-produtores-da-amazonia",
-      "date": "2026-12-01T18:38:00.000Z",
-      "summary": "Projeto de lei segue em análise na Câmara",
+      "title": "Após anúncio de Alckmin, Tarcísio cobra governo por segurança",
+      "link": "https://www.poder360.com.br/poder-seguranca-publica/apos-anuncio-de-alckmin-tarcisio-cobra-governo-por-seguranca/",
+      "date": "2026-12-01T20:39:32.000Z",
+      "summary": "Vice-presidente comandará novo ministério oriundo de desmembramento de pasta da Justiça e Segurança Pública",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PEC da Segurança Pública será promulgada nesta quinta-feira",
+      "link": "https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira",
+      "date": "2026-12-01T20:35:00.000Z",
+      "summary": "Sessão está marcada para as 10 horas, no plenário do Senado; texto reforça combate a facções e amplia participação federal na área",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Paraná combate sonegação em distribuidoras de combustíveis",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/parana-combate-sonegacao-em-distribuidoras-de-combustiveis.shtml",
+      "date": "2026-12-01T20:23:00.000Z",
+      "summary": "A Secretaria da Fazenda do Estado do Paraná está conduzindo ações inéditas para combater irregularidades no setor de combustíveis. Entre as medidas está o enquadramento de distribuidoras na Lei do Devedor Contumaz, que foi regulamentada pelo governo federal em",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Tarcísio cobra ações do governo Lula na segurança após escolha de Alckmin para nova pasta",
+      "link": "https://www.estadao.com.br/politica/tarcisio-cobra-acoes-do-governo-lula-na-seguranca-apos-escolha-de-alckmin-para-nova-pasta/",
+      "date": "2026-12-01T20:18:26.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ex-CEO do Master, Augusto Lima comandava seis empresas mesmo após proibição, aponta PF",
+      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/01/ex-ceo-do-master-augusto-lima-comandava-seis-empresas-mesmo-apos-proibicao-aponta-pf.ghtml",
+      "date": "2026-12-01T20:16:16.000Z",
+      "summary": "PF prende Augusto Lima, ex-CEO do Banco Master A Polícia Federal identificou que o ex-CEO do Banco Master Augusto Ferreira Lima continuou comandando empresas e entidades mesmo após ser proibido pela Justiça de exercer atividades de gestão e administração nesse",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Preço dos produtos agropecuários cai no atacado, mas ainda tem alta acumulada no ano",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/vaivem/2026/12/preco-dos-produtos-agropecuarios-cai-no-atacado-mas-ainda-tem-alta-acumulada-no-ano.shtml",
+      "date": "2026-12-01T20:15:00.000Z",
+      "summary": "Em junho, o cenário dos preços dos produtos agropecuários no atacado era tranquilo, com estabilidade no mês e uma queda acumulada de 4,5% no ano. Mudanças nos preços internacionais, demanda externa aquecida, efeitos do El Niño, menor oferta de alguns produtos ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Motta elogia escolha de Alckmin para o futuro Ministério da Segurança Pública",
+      "link": "https://www.camara.leg.br/noticias/1324724-motta-elogia-escolha-de-alckmin-para-o-futuro-ministerio-da-seguranca-publica",
+      "date": "2026-12-01T20:13:00.000Z",
+      "summary": "Presidente da Câmara destacou experiência do vice-presidente e defendeu atuação conjunta entre União e estados no combate a facções",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Congresso promulgará PEC da Segurança Pública na 5ª feira",
+      "link": "https://www.poder360.com.br/poder-congresso/congresso-promulgara-pec-da-seguranca-publica-na-5a-feira/",
+      "date": "2026-12-01T20:10:48.000Z",
+      "summary": "Data foi anunciada 1 dia depois da escolha de Geraldo Alckmin para comandar o futuro Ministério da Segurança Pública",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Presidente do PSOL diz que sigla não pedirá mandatos de deputados que forem pro PT e seguirá com Lula",
+      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/01/presidente-do-psol-diz-que-sigla-nao-pedira-mandatos-de-deputados-que-forem-pro-pt-e-seguira-com-lula.ghtml",
+      "date": "2026-12-01T20:10:03.000Z",
+      "summary": "No Centro, a presidente do PSOL, Paula Coradi, ao lado do presidente Lula (PT), e a deputada Érika Hilton e Guilherme Boulos, que podem migrar do PSOL para o PT. Montagem/g1/Agência Brasil A presidente nacional do PSOL, Paula Coradi, disse nesta terça-feira (1",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Plataformas P-19 e P-26 da Petrobras, desativadas, serão leiloadas dia 7 para reciclagem",
+      "link": "https://www.estadao.com.br/economia/negocios/plataformas-p-19-e-p-26-da-petrobras-desativadas-serao-leiloadas-dia-7-para-reciclagem/",
+      "date": "2026-12-01T20:08:45.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão mista do Desenrola Brasil 3.0 analisa relatório nesta quarta",
+      "link": "https://www.camara.leg.br/noticias/1324552-comissao-mista-do-desenrola-brasil-3-0-analisa-relatorio-nesta-quarta",
+      "date": "2026-12-01T20:07:00.000Z",
+      "summary": "Parlamentares votarão medida provisória que institui um programa emergencial de renegociação de dívidas de pessoas físicas",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Indústria rejeita aumento da meta de descarbonização do gás",
+      "link": "https://www.poder360.com.br/poder-infra/industria-rejeita-alta-da-meta-de-descarbonizacao-do-gas-discutida-no-cnpe/",
+      "date": "2026-12-01T20:05:47.000Z",
+      "summary": "Entidades pedem que governo mantenha percentual de redução de emissões em 0,5% em 2027, em vez de elevá-lo para 1%",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Com Trabuco, banqueiros deixam de lado onda de pessimismo e voltam a falar em grau de investimento",
+      "link": "https://www.estadao.com.br/economia/alvaro-gribel/com-trabuco-banqueiros-deixam-de-lado-onda-de-pessimismo-e-voltam-a-falar-em-grau-de-investimento/",
+      "date": "2026-12-01T20:00:46.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Congresso Nacional vai promulgar PEC da Segurança Pública nesta quinta-feira",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/congresso-nacional-vai-promulgar-pec-da-seguranca-publica-nesta-quinta-feira",
+      "date": "2026-12-01T19:49:09.000Z",
+      "summary": "O Congresso Nacional agendou sessão para esta quinta-feira (3), às 10h, para promulgar a PEC da Segurança Pública — proposta de emenda à Constituição apresentada pelo governo federal para ampliar a integração entre os órgãos de segurança e fortalecer o combate",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "STF mantém ressarcimento e punições definitivas por improbidade administrativa culposa",
+      "link": "https://www.estadao.com.br/politica/stf-mantem-ressarcimento-e-punicoes-definitivas-por-improbidade-administrativa-culposa-nprp/",
+      "date": "2026-12-01T19:26:24.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Os recados de Trabuco em seu 1º discurso público como futuro ministro da Fazenda",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/01/os-recados-de-trabuco-em-seu-1o-discurso-publico-como-futuro-ministro-da-fazenda.ghtml",
+      "date": "2026-12-01T19:15:29.000Z",
+      "summary": "Luiz Carlos Trabuco fala em evento em SP Em seu primeiro discurso público após ser anunciado como ministro da Fazenda do governo Lula 4, Luiz Carlos Trabuco adotou um tom sereno e uma fala pausada para acenar ao mercado financeiro, ao Congresso Nacional e ao B",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova regras para atendimento no SUS a pessoas com transtornos do neurodesenvolvimento",
+      "link": "https://www.camara.leg.br/noticias/1324566-comissao-aprova-regras-para-atendimento-no-sus-a-pessoas-com-transtornos-do-neurodesenvolvimento",
+      "date": "2026-12-01T19:07:00.000Z",
+      "summary": "Proposta segue em análise na Câmara dos Deputados",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova correção de bolsas e auxílios de pesquisa pela inflação a cada dois anos",
+      "link": "https://www.camara.leg.br/noticias/1324607-comissao-aprova-correcao-de-bolsas-e-auxilios-de-pesquisa-pela-inflacao-a-cada-dois-anos",
+      "date": "2026-12-01T19:02:00.000Z",
+      "summary": "O projeto continua em análise na Câmara dos Deputados",
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
@@ -195,24 +384,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Tarcísio anuncia mãe de Isabella Nardoni como secretária no governo",
-      "link": "https://www.poder360.com.br/poder-brasil/tarcisio-anuncia-mae-de-isabella-nardoni-como-secretaria-no-governo/",
-      "date": "2026-12-01T18:32:42.000Z",
-      "summary": "Deputada federal eleita, Ana Carolina Oliveira chefiará a Secretaria dos Direitos da Pessoa com Deficiência",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova incentivo a tecnologias de conforto no transporte público urbano",
-      "link": "https://www.camara.leg.br/noticias/1324569-comissao-aprova-incentivo-a-tecnologias-de-conforto-no-transporte-publico-urbano",
-      "date": "2026-12-01T18:31:00.000Z",
-      "summary": "Projeto original tornava obrigatório o sistema de ar-condicionado nos ônibus, mas relator propôs diretriz que dá autonomia aos municípios",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Casos de HIV na Rússia explodem após guerra na Ucrânia",
       "link": "https://www.dw.com/pt-br/casos-de-hiv-na-rússia-explodem-após-guerra-na-ucrânia/a-80109977?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-01T18:29:00.000Z",
@@ -222,39 +393,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Nvidia anuncia supercomputador para data centers no espaço",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/nvidia-anuncia-supercomputador-para-data-centers-no-espaco.shtml",
-      "date": "2026-12-01T18:29:00.000Z",
-      "summary": "A Nvidia revelou um supercomputador compacto para data centers espaciais antes de sua conferência de desenvolvedores GTC, em Washington, nesta terça-feira (1) -no mesmo dia em que o presidente-executivo Jensen Huang prestará depoimento a parlamentares dos Esta",
-      "source": "Folha",
+      "title": "Trabuco filósofo? Bradesco esclarece formação do futuro ministro da Fazenda de Lula após polêmica",
+      "link": "https://www.estadao.com.br/economia/bradesco-esclarece-que-trabuco-e-formado-em-historia-e-nao-em-filosofia-npr/",
+      "date": "2026-12-01T18:25:51.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Um dia antes de ser liquidado, Master comprou R$ 21 milhões em moeda dos Emirados Árabes",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/um-dia-antes-de-ser-liquidado-master-comprou-r-21-milhoes-em-moeda-dos-emirados-arabes.shtml",
-      "date": "2026-12-01T18:26:00.000Z",
-      "summary": "Um dia antes da liquidação do Banco Master, que aconteceu no dia 18 de novembro de 2025, a instituição financeira firmou um contrato de câmbio com a Royal FIC Comercial Importadora e Exportadora para a compra de 14.690.000,00 dirhams dos Emirados Árabes Unidos",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova venda a policiais e bombeiros de armas excedentes das corporações",
-      "link": "https://www.camara.leg.br/noticias/1324508-comissao-aprova-venda-a-policiais-e-bombeiros-de-armas-excedentes-das-corporacoes",
-      "date": "2026-12-01T18:21:00.000Z",
-      "summary": "Proposta segue em análise na Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "“Tenho relação de longa data e confiança mútua com Lula”, diz Trabuco",
-      "link": "https://www.poder360.com.br/poder-governo/tenho-relacao-de-longa-data-e-confianca-mutua-com-lula-diz-trabuco/",
-      "date": "2026-12-01T18:20:58.000Z",
-      "summary": "Futuro ministro da Fazenda defende o cumprimento das metas fiscais, a estabilização da dívida pública e a harmonia entre as políticas fiscal e monetária",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -264,87 +408,6 @@
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Futuro ministro, Trabuco é formado em história e não em filosofia",
-      "link": "https://www.poder360.com.br/poder-economia/futuro-ministro-trabuco-e-formado-em-historia-e-nao-em-filosofia/",
-      "date": "2026-12-01T18:15:20.000Z",
-      "summary": "Bradesco muda currículo do banqueiro, que constava como graduado em filosofia havia mais de 20 anos",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Clientes encontram mais de R$ 7 mil em novo aplicativo da Caixa; veja como consultar",
-      "link": "https://www.estadao.com.br/economia/clientes-encontram-mais-de-r-7-mil-esquecidos-no-novo-aplicativo-da-caixa-veja-como-consultar-npr/",
-      "date": "2026-12-01T18:14:19.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Entenda o que diz plano do governo Lula sobre o consumo de insetos",
-      "link": "https://www.poder360.com.br/poder-governo/entenda-o-que-diz-plano-do-governo-lula-sobre-o-consumo-de-insetos/",
-      "date": "2026-12-01T18:02:00.000Z",
-      "summary": "Programa para o enfrentamento das mudanças climáticas nos próximos anos prevê ampliar fontes de proteínas alternativas",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "PSD indica deputado federal Domingos Neto para Agricultura; governo avalia",
-      "link": "https://www.estadao.com.br/politica/psd-indica-deputado-federal-domingos-neto-para-agricultura-governo-avalia/",
-      "date": "2026-12-01T17:55:04.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei institui 1º de junho como Dia Nacional da Parentalidade",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/lei-institui-1o-de-junho-como-dia-nacional-da-parentalidade",
-      "date": "2026-12-01T17:51:05.000Z",
-      "summary": "O Brasil passa a ter o Dia Nacional da Parentalidade, a ser comemorado todo ano em 1º de junho. A data tem como objetivo valorizar o papel de pais, mães e responsáveis no desenvolvimento integral de crianças e adolescentes. A Lei 15.561, que cria a data, foi s",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão aprova criação de sistema nacional para integrar dados das forças policiais",
-      "link": "https://www.camara.leg.br/noticias/1324462-comissao-aprova-criacao-de-sistema-nacional-para-integrar-dados-das-forcas-policiais",
-      "date": "2026-12-01T17:48:00.000Z",
-      "summary": "O projeto segue em análise na Câmara dos Deputados",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Velório de Eunício Oliveira reúne Davi, Motta e Lula no Salão Negro do Congresso",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/velorio-de-eunicio-oliveira-reune-davi-motta-e-lula-no-salao-negro-do-congresso",
-      "date": "2026-12-01T17:24:19.000Z",
-      "summary": "O presidente do Senado, Davi Alcolumbre, o presidente da Câmara dos Deputados, Hugo Motta, e o presidente da República, Luiz Inácio Lula da Silva, participaram nesta terça-feira (1º) do velório do ex-presidente do Senado Eunício Oliveira (MDB-CE), realizado no",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Relatório setorial de Poderes de Estado no Orçamento 2027 aponta divergências sobre limite de despesas com pessoal",
-      "link": "https://www.camara.leg.br/noticias/1324530-relatorio-setorial-de-poderes-de-estado-no-orcamento-2027-aponta-divergencias-sobre-limite-de-despesas-com-pessoal",
-      "date": "2026-12-01T17:23:00.000Z",
-      "summary": "Recursos para o setor estão orçados em R$ 130,8 bilhões, o que significa 6,9% maior que o da proposta de 2026",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Trabuco defende responsabilidade fiscal e prega parceria com o Congresso e o Judiciário",
-      "link": "https://www.estadao.com.br/economia/trabuco-fazenda-febraban-responsabilidade-fiscal/",
-      "date": "2026-12-01T17:16:08.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -375,33 +438,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Anúncio de Alckmin na Segurança Pública agrada a aliados, Centrão e até nomes da oposição",
-      "link": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/01/anuncio-de-alckmin-na-seguranca-publica-agrada-a-aliados-centrao-e-ate-nomes-da-oposicao.ghtml",
-      "date": "2026-12-01T16:35:09.000Z",
-      "summary": "O nome de Geraldo Alckmin para o Ministério da Segurança Pública agradou a aliados, partidos de centro e, até mesmo, nomes da oposição, como o governador eleito do Rio de Janeiro, Douglas Ruas (PL). Ruas definiu, como uma de suas prioridades, o combate à violê",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "PSD indica Kassab para Cidades; governo Lula avalia e MDB tenta manter ministério",
-      "link": "https://www.estadao.com.br/politica/psd-indica-kassab-para-cidades-governo-lula-avalia-e-mdb-tenta-manter-ministerio/",
-      "date": "2026-12-01T16:32:41.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Tarifa Social de Energia: Aneel prorroga para abril de 2027 prazo para regularizar dados",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/01/tarifa-social-de-energia-aneel-prorroga-prazo-para-regularizacao-de-dados-de-familias-beneficiarias.ghtml",
-      "date": "2026-12-01T16:25:47.000Z",
-      "summary": "A Agência Nacional de Energia Elétrica (Aneel) prorrogou nesta terça-feira (1º) o prazo para regularização da titularidade e do endereço de famílias atendidas pela Tarifa Social de Energia Elétrica. ➡️A data, que venceria em 31 de dezembro deste ano, foi adiad",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "É possível recuperar uma internet mais democrática?",
       "link": "https://www.dw.com/pt-br/é-possível-recuperar-uma-internet-mais-democrática/a-80102446?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-01T16:18:00.000Z",
@@ -411,7 +447,7 @@
       "type": "imprensa"
     },
     {
-      "title": "Gonet pede para Fachin mandar PF complementar relatório sobre relação de ministros com Banco Master",
+      "title": "Gonet pede a Fachin que mande PF complementar relatório sobre relação de ministros com Banco Master",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gonet-pede-a-fachin-que-mande-pf-complementar-relatorio-sobre-ministros.shtml",
       "date": "2026-12-01T16:11:00.000Z",
       "summary": "O procurador-geral da República, Paulo Gonet, pediu ao presidente do STF (Supremo Tribunal Federal), Edson Fachin, que mande a Polícia Federal complementar o relatório sobre a relação de ministros da corte com o Banco Master. Leia mais (12/01/2026 - 13h11)",
@@ -447,12 +483,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Caso Master: PGR pede a Fachin complementação de relatórios da PF sobre envolvimento de ministros",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/01/caso-master-pgr-pede-a-fachin-complementacao-de-relatorios-da-pf-sobre-envolvimento-de-ministros.ghtml",
-      "date": "2026-12-01T15:51:54.000Z",
-      "summary": "Master: PGR pede mais detalhes de relatórios sobre ministros do STF A Procuradoria-Geral da República (PGR) pediu ao presidente do Supremo Tribunal Federal (STF), Edson Fachin, a complementação dos relatórios elaborados pela Polícia Federal sobre menções a min",
-      "source": "g1",
-      "cat": "politica",
+      "title": "Novos mercados geraram US$ 4 bi em exportação ao Brasil; potencial é de US$ 60 bi",
+      "link": "https://www.estadao.com.br/economia/agronegocios/novos-mercados-exportacao-brasil-apexbrasil/",
+      "date": "2026-12-01T15:37:02.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -474,30 +510,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Trabuco participa de almoço da Febraban, 1º evento após indicação à Fazenda; veja o que ele disse",
-      "link": "https://www.estadao.com.br/economia/ao-vivo-trabuco-fazenda-febraban-almoco/",
-      "date": "2026-12-01T14:36:25.000Z",
+      "title": "PF realiza operação contra esquema de pirâmide com criptoativos; Paulo Guedes é investigado",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-cumpre-64-mandados-contra-esquema-de-fraude-em-criptoativos/",
+      "date": "2026-12-01T13:30:42.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dino cobra dados de União e estados sobre punição por incêndios florestais",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/01/dino-cobra-dados-de-uniao-e-estados-sobre-punicao-por-incendios-florestais.ghtml",
-      "date": "2026-12-01T14:28:38.000Z",
-      "summary": "Dino dá prazo para responsabilização por incêndios florestais O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu prazo de 15 dias úteis para que a União e 10 estados apresentem relatórios sobre as medidas adotadas para responsabilizar os autores de",
-      "source": "g1",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Como o governo Lula pretende regular as Big Techs",
-      "link": "https://www.dw.com/pt-br/como-o-governo-lula-pretende-regular-as-big-techs/a-80108053?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-01T14:11:00.000Z",
-      "summary": "Lula venceu as eleições e agora quer conter a influência das gigantes americanas de tecnologia. Agora, dois projetos de lei pretendem coibir práticas anticompetitivas e regulamentar a IA.",
-      "source": "DW Brasil",
-      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -570,15 +588,6 @@
       "summary": "Iphan aprovou tombamento de local marcado por um dos episódios mais polêmicos da Guerra dos Farrapos.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alckmin na Segurança é nome curinga que funciona para Lula como ‘escudo a críticas’",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/alckmin-na-seguranca-e-nome-coringa-que-funciona-para-lula-como-escudo-de-criticas/",
-      "date": "2026-11-30T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -670,18 +679,10 @@
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
-    },
-    {
-      "title": "Diversidade que gera confiança: por uma influência mais inclusiva",
-      "link": "https://www.estadao.com.br/economia/diversidade-que-gera-confianca-por-uma-influencia-mais-inclusiva/",
-      "date": "2026-11-24T22:29:13.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     }
   ],
   "errors": [
+    "Dívida/PIB (SGS 13762): HTTP 304",
     "feed CNN Brasil: HTTP 404",
     "feed CNN Brasil: HTTP 404"
   ]
