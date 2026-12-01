@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T04:57:32.424Z",
+  "updated": "2026-12-01T07:17:20.651Z",
   "market": {
     "ibov": {
       "price": 178348.23,
       "pct": 1.01,
-      "time": "2026-12-01T04:57:25.378Z",
+      "time": "2026-12-01T07:17:15.126Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -137,20 +137,101 @@
   },
   "news": [
     {
-      "title": "Governo reduz contenção de despesas em R$ 3,43 bilhões e encerra faseamento",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/01/governo-reduz-contencao-de-despesas-em-r-343-bilhoes-e-encerra-faseamento.ghtml",
-      "date": "2026-12-01T04:41:41.000Z",
-      "summary": "Torres do Prédio do Congresso Nacional, na Esplanada dos Ministérios, no dia 13 de julho de 2026 Rafa Neddermeyer/Agência Brasil O governo federal reduziu em R$ 3,43 bilhões o volume de despesas que permaneciam retidas no Orçamento de 2026. Com a mudança, a co",
+      "title": "Escolha de ministros por Lula teve aceno ao mercado e definição de última hora em anos anteriores; relembre",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/escolha-de-ministros-por-lula-teve-aceno-ao-mercado-e-definicao-de-ultima-hora-em-anos-anteriores-relembre.shtml",
+      "date": "2026-12-01T07:06:00.000Z",
+      "summary": "Trinta e dois dias após a vitória nas urnas, o presidente Lula (PT) anunciou na última quinta (26) a indicação do banqueiro Luiz Carlos Trabuco para o comando do Ministério da Fazenda. Leia mais (12/01/2026 - 04h06)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Divisão entre bolsonarismo e Valdemar se acirra no PL, e governo Lula instiga racha",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/divisao-entre-bolsonarismo-e-valdemar-se-acirra-no-pl-e-governo-lula-instiga-racha.shtml",
+      "date": "2026-12-01T07:02:00.000Z",
+      "summary": "A tentativa de adesão ao governo Lula (PT) por parte do PL escalou a crise de identidade do partido, dividido entre uma ala mais pragmática e outra alinhada ao ex-presidente Jair Bolsonaro (PL). Lideranças de ambos os grupos consideram terem aumentado as chanc",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Livro sobre Lula abre debate sobre ética na relação entre preso e carcereiro",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/livro-sobre-lula-abre-debate-sobre-etica-na-relacao-entre-preso-e-carcereiro.shtml",
+      "date": "2026-12-01T07:00:00.000Z",
+      "summary": "Quando o agente da Polícia Federal Jorge Chastalo Filho resolveu escrever um diário, era óbvio que ele não seria o protagonista. O próprio título não dá margem a dúvida: \"Banho de Sol ? os 580 dias de Lula na prisão\". Chastalo era chefe do Núcleo de Operações ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo pagará Bolsa Família nos dias 10,11e 14 de dezembro; veja calendário",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-pagara-bolsa-familia-nos-dias-1011e-14-de-dezembro-veja-calendario.shtml",
+      "date": "2026-12-01T07:00:00.000Z",
+      "summary": "O calendário do Bolsa Família seguirá o modelo de pagamento unificado em dezembro, com todos os beneficiários recebendo em três dias, ao invés de serem distribuídos ao longo do mês. A medida foi adotada a partir de outubro e permitiu a chegada do benefício ant",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Santander vende mais de 780 imóveis em leilões com desconto de até 83%",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/santander-vende-mais-de-780-imoveis-em-leiloes-com-desconto-de-ate-83.shtml",
+      "date": "2026-12-01T07:00:00.000Z",
+      "summary": "O Santander vende, nesta terça-feira (1º), mais de 780 imóveis em diferentes regiões do país por meio de quatro leilões. Os lances começam em R$ 29,4 mil, e os descontos chegam a 83% sobre os valores de avaliação. Leia mais (12/01/2026 - 04h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Notebooks do Will Bank vão a leilão do Master sem limpeza de dados",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/notebooks-do-will-bank-vao-a-leilao-do-master-sem-limpeza-de-dados.shtml",
+      "date": "2026-12-01T07:00:00.000Z",
+      "summary": "Ao menos quatro notebooks dos escritórios do Will Bank foram leiloados sem passar por limpeza de dados e, portanto, com risco de exposição de informações de clientes, segundo especialistas. Um influenciador que disse ter comprado um lote dos equipamentos em le",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "TST mantém indenização a mulher trans por discriminação na Casas Bahia",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tst-mantem-indenizacao-a-mulher-trans-por-discriminacao-na-casas-bahia.shtml",
+      "date": "2026-12-01T07:00:00.000Z",
+      "summary": "O TST (Tribunal Superior do Trabalho) condenou o Grupo Casas Bahia a pagar uma indenização por danos morais de R$ 15 mil a uma mulher trans que disse ter sofrido discriminação e assédio moral durante mais de sete anos de trabalho na empresa. Leia mais (12/01/2",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Como proteger suas contas com gerenciadores de senhas e chaves de acesso; VÍDEO",
+      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/01/como-proteger-suas-contas-com-gerenciadores-de-senhas-e-chaves-de-acesso-video.ghtml",
+      "date": "2026-12-01T06:00:00.000Z",
+      "summary": "Como proteger contas com gerenciadores de senha e chaves de acesso A senha do seu Instagram é a mesma que você usa no e-mail e naquela loja onde costuma comprar pela internet? Agora imagine que a senha da loja vazou. Quem tiver acesso a ela pode tentar usá-la ",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Cotas de gênero não são sinônimo de menor qualidade",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/cecilia-machado/2026/12/cotas-de-genero-nao-sao-sinonimo-de-menor-qualidade.shtml",
-      "date": "2026-12-01T03:33:00.000Z",
-      "summary": "A baixa representatividade de mulheres em determinados setores, posições de liderança e em espaços de poder tem levado à adoção de políticas de ação afirmativa, como as cotas, em diversos contextos. Mas, ainda que aumentem a representação do grupo beneficiado,",
-      "source": "Folha",
+      "title": "Venezuela se compromete a renegociar dívida de US$ 1,2 bilhão com o Brasil",
+      "link": "https://www.estadao.com.br/politica/venezuela-se-compromete-a-renegociar-divida-de-us-12-bilhao-com-o-brasil-npr/",
+      "date": "2026-12-01T05:14:53.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Vai ficar mais difícil se aposentar em 2027? Veja o que muda e como calcular o benefício",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/01/aposentar-em-2027-veja-o-que-muda.ghtml",
+      "date": "2026-12-01T05:00:00.000Z",
+      "summary": "Previdência Social Marco Favero/ Agencia RBS O ano de 2027 ainda nem começou, mas já trará mudanças importantes nos requisitos para a aposentadoria de parte dos trabalhadores que já contribuíam para o INSS antes da Reforma da Previdência. A reforma da Previdên",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo reduz contenção de despesas em R$ 3,43 bilhões e encerra faseamento",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/01/governo-reduz-contencao-de-despesas-em-r-343-bilhoes-e-encerra-faseamento.ghtml",
+      "date": "2026-12-01T04:41:41.000Z",
+      "summary": "Torres do Prédio do Congresso Nacional, na Esplanada dos Ministérios, no dia 13 de julho de 2026 Rafa Neddermeyer/Agência Brasil O governo federal reduziu em R$ 3,43 bilhões o volume de despesas que permaneciam retidas no Orçamento de 2026. Com a mudança, a co",
+      "source": "g1",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -176,7 +257,7 @@
       "title": "Do avanço das facções à diversificação da atividade criminosa: os desafios de Alckmin na Segurança Pública",
       "link": "https://g1.globo.com/politica/noticia/2026/12/01/do-avanco-das-faccoes-a-diversificacao-da-atividade-criminosa-os-desafios-de-alckmin-na-seguranca-publica.ghtml",
       "date": "2026-12-01T03:00:00.000Z",
-      "summary": "Geraldo Alckmin Globo Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o futuro Ministério da Segurança Pública, Geraldo Alckmin terá o desafio de lidar com o avanço do crime pelo território brasileiro e com a diversificação das atividade",
+      "summary": "Geraldo Alckmin Globo Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o futuro Ministério da Segurança Pública, Geraldo Alckmin terá o desafio de enfrentar o avanço do crime pelo território brasileiro e a diversificação das atividades da",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
@@ -195,24 +276,6 @@
       "link": "https://g1.globo.com/economia/noticia/2026/12/01/saque-aniversario-fgts-dezembro-veja-calendario-e-quem-pode-sacar.ghtml",
       "date": "2026-12-01T03:00:00.000Z",
       "summary": "Saque-aniversário FGTS dezembro. Reprodução/Jornal Nacional O saque-aniversário do FGTS de dezembro de 2026 já está disponível para os trabalhadores que nasceram neste mês e aderiram à modalidade. O dinheiro pode ser retirado entre 1º de dezembro e 26 de fever",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Calendário BPC/Loas dezembro 2026: veja datas de pagamento",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/01/calendario-bpcloas-dezembro-2026-veja-datas-de-pagamento.ghtml",
-      "date": "2026-12-01T03:00:00.000Z",
-      "summary": "Calendário BPC/Loas dezembro 2026. Divulgação O calendário de pagamento do BPC/Loas de dezembro de 2026 já está disponível. Os beneficiários que recebem até um salário mínimo terão os valores liberados entre 22 de dezembro e 8 de janeiro de 2027, de acordo com",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Mega-Sena pode pagar R$ 88 milhões nesta terça-feira; g1 transmite ao vivo",
-      "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/01/mega-sena-pode-pagar-r-88-milhoes-nesta-terca-feira-g1-transmite-ao-vivo.ghtml",
-      "date": "2026-12-01T03:00:00.000Z",
-      "summary": "Como funciona a Mega-Sena? O concurso 3.093 da Mega-Sena pode pagar um prêmio de R$ 88 milhões para os apostadores que acertarem as seis dezenas. O sorteio ocorre às 21h desta terça-feira (1º), em São Paulo. 📱Favorite o g1 no Google e acompanhe as principais ",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
@@ -245,39 +308,21 @@
       "type": "imprensa"
     },
     {
-      "title": "Subsídio a combustíveis custará 4 vezes mais que arrecadado em imposto sobre exportação, diz IFI",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/subsidio-a-combustiveis-custara-4-vezes-mais-que-arrecadado-em-imposto-sobre-exportacao-diz-ifi.shtml",
-      "date": "2026-12-01T02:00:00.000Z",
-      "summary": "As obrigações geradas pelos subsídios que o governo Luiz Inácio Lula da Silva (PT) concedeu aos combustíveis após a alta do petróleo provocada pelos conflitos entre os Estados Unidos e o Irã equivalem a mais de três vezes o que se arrecadou até outubro com o i",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "CVM poderá definir quais temas serão objeto de apostas no mercado preditivo, dizem advogados",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/11/cvm-podera-definir-quais-temas-serao-objeto-de-apostas-no-mercado-preditivo-dizem-advogados.shtml",
-      "date": "2026-12-01T02:00:00.000Z",
-      "summary": "A CVM (Comissão de Valores Mobiliários) poderá definir quais temas serão objetos de apostas no mercado preditivo durante a regulamentação do setor, segundo advogados ouvidos pela Folha. Embora os prognósticos estejam limitados a temas econômicos-financeiros, c",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Mercedes Sprinter ganha câmbio automático e passa por teste de consumo e desempenho",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/mercedes-sprinter-ganha-cambio-automatico-e-passa-por-teste-de-consumo-e-desempenho.shtml",
-      "date": "2026-12-01T02:00:00.000Z",
-      "summary": "A van Mercedes Sprinter permite ver o mundo por uma outra perspectiva na estrada. A posição ao volante é mais alta do que a encontrada em qualquer SUV disponível no Brasil. Fabricado na Argentina, o modelo passou pelo teste Folha Mauá na opção 317 com teto alt",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Kim Jong-un viaja à China em visita a Xi às vésperas do G20",
       "link": "https://www.poder360.com.br/poder-internacional/kim-jong-un-viaja-a-china-em-visita-a-xi-as-vesperas-do-g20/",
       "date": "2026-12-01T01:43:52.000Z",
       "summary": "É a 1ª visita de Estado de um líder norte-coreano a Pequim desde 1982; Kim Jong-un usou trem blindado",
       "source": "Poder360",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quando o juro passa a alimentar o risco que deveria conter",
+      "link": "https://www.estadao.com.br/economia/quando-o-juro-passa-a-alimentar-o-risco-que-deveria-conter/",
+      "date": "2026-12-01T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -295,33 +340,6 @@
       "date": "2026-12-01T00:45:47.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bolsonaristas veem governo Lula correndo risco com nomeação de Alckmin para Segurança",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/bolsonaristas-veem-governo-lula-correndo-risco-com-nomeacao-de-alckmin-para-seguranca.shtml",
-      "date": "2026-12-01T00:27:00.000Z",
-      "summary": "Bolsonaristas avaliam que o presidente Luiz Inácio Lula da Silva fez uma jogada de alto risco ao nomear o vice-presidente, Geraldo Alckmin, para a pasta da Segurança Pública. Leia mais (11/30/2026 - 21h27)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dívida pública cresce 1,25% em outubro e chega a R$ 9,5 tri",
-      "link": "https://www.estadao.com.br/economia/divida-publica-cresce-125-em-outubro-e-chega-a-r-95-tri/",
-      "date": "2026-12-01T00:18:29.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ex-secretário de Segurança de Alckmin elogia nomeação para ministério e diz ser injusto culpá-lo por PCC",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/11/ex-secretario-de-seguranca-de-alckmin-elogia-nomeacao-para-ministerio-e-diz-ser-injusto-culpa-lo-por-pcc.shtml",
-      "date": "2026-12-01T00:10:00.000Z",
-      "summary": "Um dos secretários de Segurança Pública de São Paulo nos governos de Geraldo Alckmin, o advogado Mágino Alves Barbosa Filho afirma que é injusto atribuir ao ex-chefe a expansão do PCC (Primeiro Comando da Capital). Leia mais (11/30/2026 - 21h10)",
-      "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -353,21 +371,21 @@
       "type": "imprensa"
     },
     {
-      "title": "Congresso e juízes pressionam, e STF não descarta aumento de teto salarial de servidores",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/congresso-e-juizes-pressionam-e-stf-nao-descarta-aumento-de-teto-salarial-de-servidores.shtml",
-      "date": "2026-11-30T23:20:00.000Z",
-      "summary": "O Congresso e entidades que representam os magistrados de todo o país pressionam o STF (Supremo Tribunal Federal) a aprovar um reajuste que aumente o teto remuneratório do funcionalismo público, atualmente fixado em R$ 46.366. Leia mais (11/30/2026 - 20h20)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula anuncia Alckmin como ministro da Segurança Pública",
       "link": "https://www.dw.com/pt-br/lula-anuncia-alckmin-como-ministro-da-segurança-pública/a-80102543?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-30T22:55:00.000Z",
       "summary": "Vice-presidente assume o cargo a partir do ano que vem, quando começa o quarto mandado do petista. Governo espera promulgação de PEC para criar nova pasta.",
       "source": "DW Brasil",
       "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trabuco e Durigan se encontram em São Paulo nesta terça e devem discutir PEC de contenção de gastos",
+      "link": "https://www.estadao.com.br/economia/trabuco-e-durigan-se-encontram-em-sao-paulo-nesta-terca-e-devem-discutir-pec-de-contencao-de-gastos/",
+      "date": "2026-11-30T22:54:44.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -441,15 +459,6 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Velas em navios, aproveitamento de rejeitos: as medidas da Vale para combater as mudanças climáticas",
-      "link": "https://www.estadao.com.br/economia/negocios/entrevista-grazielle-parenti-sustentabilidade-vale-mudancas-climaticas/",
-      "date": "2026-11-30T21:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Senado pode votar aumento de punição para uso de celular em presídios",
@@ -533,6 +542,15 @@
       "type": "imprensa"
     },
     {
+      "title": "Tropas estrangeiras são autorizadas a entrar em Gaza apesar de instabilidade",
+      "link": "https://news.un.org/feed/view/pt/story/2026/11/1855035",
+      "date": "2026-11-30T12:00:00.000Z",
+      "summary": "Conselho de Segurança debateu a situação no enclave palestino, que permanece em conflito mais de um ano após implementação de cessar-fogo e plano de paz; ONU ressalta desafios humanitários e reforça apelo por solução de dois Estados.&nbsp;",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
       "title": "Angola celebra 50 anos como membro da ONU e defende reformas para 2027",
       "link": "https://news.un.org/feed/view/pt/story/2026/11/1855007",
       "date": "2026-11-30T12:00:00.000Z",
@@ -557,15 +575,6 @@
       "summary": "Iphan aprovou tombamento de local marcado por um dos episódios mais polêmicos da Guerra dos Farrapos.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alckmin na Segurança é nome coringa que funciona para Lula como ‘escudo a críticas’",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/alckmin-na-seguranca-e-nome-coringa-que-funciona-para-lula-como-escudo-de-criticas/",
-      "date": "2026-11-30T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -693,20 +702,11 @@
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
-    },
-    {
-      "title": "Iêmen: chefe humanitário da ONU busca formas de salvar civis presos no conflito",
-      "link": "https://news.un.org/feed/view/pt/story/2026/11/1855006",
-      "date": "2026-11-25T12:00:00.000Z",
-      "summary": "Em visita ao país, Tom Fletcher quer negociar envio seguro de ajuda; milhares de pessoas estão sofrendo com falta de abastecimento de alimentos e medicamentos, especialmente na província de Taiz; mais de 350 mil crianças ficaram sem acesso a vacinas para saram",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
     }
   ],
   "errors": [
-    "Selic (SGS 432): HTTP 304",
     "feed CNN Brasil: HTTP 404",
-    "feed CNN Brasil: HTTP 404"
+    "feed CNN Brasil: HTTP 404",
+    "feed Planalto (governo): HTTP 429"
   ]
 }
