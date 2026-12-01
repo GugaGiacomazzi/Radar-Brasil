@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-01T07:17:20.651Z",
+  "updated": "2026-12-01T10:02:51.351Z",
   "market": {
     "ibov": {
       "price": 178348.23,
       "pct": 1.01,
-      "time": "2026-12-01T07:17:15.126Z",
+      "time": "2026-12-01T10:02:46.143Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -137,6 +137,123 @@
   },
   "news": [
     {
+      "title": "Clubes da Premier League defendem venda forçada do Manchester City",
+      "link": "https://www.poder360.com.br/poder-sportsmkt/clubes-da-premier-league-defendem-venda-forcada-do-manchester-city/",
+      "date": "2026-12-01T09:45:53.000Z",
+      "summary": "Clube recorre de condenação por violações financeiras; punições ainda serão definidas",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Após impasse sobre reunião, Valdemar ameaça travar Congresso por anistia",
+      "link": "https://www.poder360.com.br/poder-congresso/apos-impasse-sobre-reuniao-valdemar-ameaca-travar-congresso-por-anistia/",
+      "date": "2026-12-01T09:39:36.000Z",
+      "summary": "Presidente do PL diz que diálogo com Lula é opção após derrota de Flávio: “Deram um baile na gente. Vai fazer o quê?”",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Kim Jong-un chega a Pequim para visita de Estado e reforça aproximação entre China e Coreia do Norte",
+      "link": "https://www.dw.com/pt-br/kim-jong-un-chega-a-pequim-para-visita-de-estado-e-reforça-aproximação-entre-china-e-coreia-do-norte/a-80103919?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-01T09:38:00.000Z",
+      "summary": "Após chegar a bordo de trem blindado, líder norte-coreano é recebido por Xi Jinping em momento de fortalecimento dos laços bilaterais e de articulação diplomática diante da aproximação entre Pequim, Moscou e Washington.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Tarifa da Sabesp subirá 6,2% em 2027; fundo do Governo de SP injetou R$ 4 bi para amortecer reajuste",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/tarifa-da-sabesp-subira-62-em-2027-fundo-do-governo-de-sp-injetou-r-4-bi-para-amortecer-reajuste.shtml",
+      "date": "2026-12-01T09:38:00.000Z",
+      "summary": "Clientes da Sabesp terão um reajuste médio de 6,2% nas tarifas de água e esgoto a partir de 1º de janeiro de 2027. A alta, 35% superior à inflação oficial do período, foi amortecida por um fundo do Governo de São Paulo, que injetou R$ 4 bilhões para cobrir par",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "IBGE inclui vacinas e tira telefone fixo do IPCA",
+      "link": "https://www.poder360.com.br/poder-economia/ibge-inclui-vacinas-e-tira-telefone-fixo-do-ipca/",
+      "date": "2026-12-01T09:34:38.000Z",
+      "summary": "Cuiabá passa a integrar índice de inflação; número de bens e serviços pesquisados recua de 377 a 353",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Agenda de Lula: leia os compromissos do presidente nesta 3ª feira",
+      "link": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-3a-feira-7/",
+      "date": "2026-12-01T09:15:23.000Z",
+      "summary": "Presidente tem reuniões com auxiliares e integrantes do Tribunal de Contas da União; agenda começa às 10h",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Magistrados da Justiça Juvenil divulgam carta contra PEC da redução da maioriade penal",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/magistrados-da-justica-juvenil-divulgam-carta-contra-pec-da-reducao-da-maioriade-penal.shtml",
+      "date": "2026-12-01T09:00:00.000Z",
+      "summary": "Magistrados da Justiça Juvenil em fóruns do Brasil assinaram na última quinta-feira (26) uma carta contra a PEC (Proposta de Emenda à Constituição) que prevê a redução da maioridade penal para 16 anos. Leia mais (12/01/2026 - 06h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "A melhor política social é o equilíbrio fiscal",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/a-melhor-politica-social-e-o-equilibrio-fiscal.shtml",
+      "date": "2026-12-01T09:00:00.000Z",
+      "summary": "O maior mal do Brasil é a desigualdade. E desigualdade se combate com mobilidade social: a capacidade de uma criança nascida na base chegar mais longe do que seus pais. Nesse indicador, o Brasil está entre os piores do mundo. A OCDE (Organização para a Coopera",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil e Venezuela concordam em conversar sobre dívida pendente de quase US$ 2 bilhões",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/brasil-e-venezuela-concordam-em-conversar-sobre-divida-pendente-de-quase-us-2-bilhoes.shtml",
+      "date": "2026-12-01T09:00:00.000Z",
+      "summary": "O governo do Brasil e e o regime da Venezuela concordaram em discutir o pagamento de uma dívida pendente dos venezuelanos, informou declaração conjunta divulgada nesta segunda-feira (30). Leia mais (12/01/2026 - 06h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Transpetro planeja novo terminal para o agro em MT e estuda apoio à Margem Equatorial",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/transpetro-planeja-novo-terminal-para-o-agro-em-mt-e-estuda-apoio-a-margem-equatorial.shtml",
+      "date": "2026-12-01T09:00:00.000Z",
+      "summary": "A Transpetro, subsidiária de transporte e logística da Petrobras, planeja construir um novo terminal no Centro-Oeste, em Rondonópolis (MT), como parte de uma estratégia para expandir a oferta de combustíveis ao agronegócio, afirmou o presidente da companhia, S",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bastidores: Durigan sai de cena e Trabuco muda clima do almoço dos banqueiros após anos de tensão",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/bastidores-durigan-sai-de-cena-e-trabuco-muda-clima-do-almoco-dos-banqueiros-apos-anos-de-tensao/",
+      "date": "2026-12-01T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ex-sócio da Fictor usou candidato a deputado como ‘laranja’ para doar R$ 250 mil ao MDB, aponta PF",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/ex-socio-da-fictor-usou-candidato-a-deputado-como-laranja-para-doar-r-250-mil-ao-mdb-aponta-pf/",
+      "date": "2026-12-01T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Reforma tributária pode pressionar inflação em 2027 e colocar novo desafio ao BC no corte dos juros",
+      "link": "https://www.estadao.com.br/economia/reforma-tributaria-pode-pressionar-inflacao-em-2027-e-colocar-novo-desafio-ao-bc-no-corte-dos-juros/",
+      "date": "2026-12-01T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
       "title": "Escolha de ministros por Lula teve aceno ao mercado e definição de última hora em anos anteriores; relembre",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/escolha-de-ministros-por-lula-teve-aceno-ao-mercado-e-definicao-de-ultima-hora-em-anos-anteriores-relembre.shtml",
       "date": "2026-12-01T07:06:00.000Z",
@@ -161,42 +278,6 @@
       "summary": "Quando o agente da Polícia Federal Jorge Chastalo Filho resolveu escrever um diário, era óbvio que ele não seria o protagonista. O próprio título não dá margem a dúvida: \"Banho de Sol ? os 580 dias de Lula na prisão\". Chastalo era chefe do Núcleo de Operações ",
       "source": "Folha",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo pagará Bolsa Família nos dias 10,11e 14 de dezembro; veja calendário",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-pagara-bolsa-familia-nos-dias-1011e-14-de-dezembro-veja-calendario.shtml",
-      "date": "2026-12-01T07:00:00.000Z",
-      "summary": "O calendário do Bolsa Família seguirá o modelo de pagamento unificado em dezembro, com todos os beneficiários recebendo em três dias, ao invés de serem distribuídos ao longo do mês. A medida foi adotada a partir de outubro e permitiu a chegada do benefício ant",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Santander vende mais de 780 imóveis em leilões com desconto de até 83%",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/santander-vende-mais-de-780-imoveis-em-leiloes-com-desconto-de-ate-83.shtml",
-      "date": "2026-12-01T07:00:00.000Z",
-      "summary": "O Santander vende, nesta terça-feira (1º), mais de 780 imóveis em diferentes regiões do país por meio de quatro leilões. Os lances começam em R$ 29,4 mil, e os descontos chegam a 83% sobre os valores de avaliação. Leia mais (12/01/2026 - 04h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Notebooks do Will Bank vão a leilão do Master sem limpeza de dados",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/notebooks-do-will-bank-vao-a-leilao-do-master-sem-limpeza-de-dados.shtml",
-      "date": "2026-12-01T07:00:00.000Z",
-      "summary": "Ao menos quatro notebooks dos escritórios do Will Bank foram leiloados sem passar por limpeza de dados e, portanto, com risco de exposição de informações de clientes, segundo especialistas. Um influenciador que disse ter comprado um lote dos equipamentos em le",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "TST mantém indenização a mulher trans por discriminação na Casas Bahia",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tst-mantem-indenizacao-a-mulher-trans-por-discriminacao-na-casas-bahia.shtml",
-      "date": "2026-12-01T07:00:00.000Z",
-      "summary": "O TST (Tribunal Superior do Trabalho) condenou o Grupo Casas Bahia a pagar uma indenização por danos morais de R$ 15 mil a uma mulher trans que disse ter sofrido discriminação e assédio moral durante mais de sete anos de trabalho na empresa. Leia mais (12/01/2",
-      "source": "Folha",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -281,39 +362,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Governo Lula detalhe contenção de R$ 12,6 bi no Orçamento de 2026; veja ministérios mais afetados",
-      "link": "https://www.estadao.com.br/economia/governo-lula-detalhe-contencao-de-r-126-bi-no-orcamento-de-2026-veja-ministerios-mais-afetados/",
-      "date": "2026-12-01T02:47:51.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica do governo",
+      "title": "Alckmin assumirá novo Ministério da Segurança Pública: como ex-rival de Lula virou aposta em área crítica",
       "link": "https://www.bbc.com/portuguese/articles/ckx2701e9jgwo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-01T02:34:41.000Z",
       "summary": "Geraldo Alckmin (PSB) foi anunciado nesta segunda-feira (30/11) como o futuro ministro da Segurança Pública, uma nova pasta a ser criada a partir de 2027, no quarto mandato do presidente Luiz Inácio Lula da Silva (PT).",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula se reunirá com centrão para tratar de ministérios, e líder do MDB ganha força para articulação política",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/11/lula-se-reunira-com-centrao-para-tratar-de-ministerios-e-lider-do-mdb-ganha-forca-para-articulacao-politica.shtml",
-      "date": "2026-12-01T02:12:00.000Z",
-      "summary": "O presidente Lula (PT) vai se encontrar nesta terça (1º) com representantes de partidos do centrão para tratar pessoalmente da composição dos ministérios. Até então, a negociação estava a cargo do presidente nacional do PT, Edinho Silva, que ouviu os pedidos e",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Kim Jong-un viaja à China em visita a Xi às vésperas do G20",
-      "link": "https://www.poder360.com.br/poder-internacional/kim-jong-un-viaja-a-china-em-visita-a-xi-as-vesperas-do-g20/",
-      "date": "2026-12-01T01:43:52.000Z",
-      "summary": "É a 1ª visita de Estado de um líder norte-coreano a Pequim desde 1982; Kim Jong-un usou trem blindado",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -323,15 +377,6 @@
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Nvidia reforça controle de chips após pressão do Congresso nos EUA",
-      "link": "https://www.poder360.com.br/poder-internacional/nvidia-reforca-controle-de-chips-apos-pressao-do-congresso-nos-eua/",
-      "date": "2026-12-01T00:57:28.000Z",
-      "summary": "Empresa contratará diretor de compliance e exigirá rastreamento de equipamentos vendidos a clientes no exterior",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -362,15 +407,6 @@
       "type": "oficial"
     },
     {
-      "title": "Bolsonaro tem “evolução clínica satisfatória”, diz boletim médico",
-      "link": "https://www.poder360.com.br/poder-gente/bolsonaro-tem-evolucao-clinica-satisfatoria-diz-boletim-medico/",
-      "date": "2026-11-30T23:20:47.000Z",
-      "summary": "Apesar da melhora no quadro abdominal, ex-presidente segue sem previsão de alta",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula anuncia Alckmin como ministro da Segurança Pública",
       "link": "https://www.dw.com/pt-br/lula-anuncia-alckmin-como-ministro-da-segurança-pública/a-80102543?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-30T22:55:00.000Z",
@@ -386,24 +422,6 @@
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin diz que plenário definirá relatoria do caso Master até fim do ano",
-      "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-plenario-definira-relatoria-do-caso-master-ate-fim-do-ano/",
-      "date": "2026-11-30T22:42:56.000Z",
-      "summary": "Presidente do STF afirma que ministros decidirão se André Mendonça retoma a condução do inquérito",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula confirma Alckmin para ministro da Segurança Pública",
-      "link": "https://www.estadao.com.br/politica/lula-confirma-alckmin-para-ministro-da-seguranca-publica/",
-      "date": "2026-11-30T22:14:59.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -515,15 +533,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Lula nomeia Janja como coordenadora da cerimônia de posse",
-      "link": "https://www.estadao.com.br/politica/lula-nomeia-janja-como-coordenadora-da-cerimonia-de-posse-nprp/",
-      "date": "2026-11-30T17:02:25.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Trabuco na Fazenda: dá para comparar a escolha de Lula com a de Dilma na crise de 2015?",
       "link": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-30T16:04:53.000Z",
@@ -569,7 +578,7 @@
       "type": "oficial"
     },
     {
-      "title": "Massacre dos Porongos: a história da emboscada que vitimou mais de 100 soldados negros durante a Guerra dos Farrapos",
+      "title": "Massacre dos Porongos: a história da emboscada que vitimou mais de 100 soldados negros no RS",
       "link": "https://www.bbc.com/portuguese/articles/cmrlg2z9y26xo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-30T10:42:49.000Z",
       "summary": "Iphan aprovou tombamento de local marcado por um dos episódios mais polêmicos da Guerra dos Farrapos.",
@@ -587,6 +596,15 @@
       "type": "imprensa"
     },
     {
+      "title": "'Últimos na fila': os brasileiros afetados pela crise habitacional espanhola que levou às eleições antecipadas",
+      "link": "https://www.bbc.com/portuguese/articles/cqly46kx24j4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-11-29T12:31:39.000Z",
+      "summary": "Problema atinge desproporcionalmente imigrantes e foi agravado por quebra de empresas do setor em 2007 e pelo boom do turismo e da imigração. Em cinco anos, os preços dos aluguéis no país subiram 45%.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
       "title": "Sem poder se consultar com homens, mulheres ficam sem acesso a médicos no Afeganistão",
       "link": "https://www.dw.com/pt-br/sem-poder-se-consultar-com-homens-mulheres-ficam-sem-acesso-a-médicos-no-afeganistão/a-80057790?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-11-29T09:35:00.000Z",
@@ -596,28 +614,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Esquerda alemã segue cartilha de Mamdani buscando virada em 2029",
-      "link": "https://www.dw.com/pt-br/esquerda-alemã-segue-cartilha-de-mamdani-buscando-virada-em-2029/a-80086910?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-11-28T17:19:00.000Z",
-      "summary": "Grupo The Goodforces quer promover uma guinada à esquerda nas eleições alemãs de 2029 e adota modelo usado por prefeito de Nova York nas redes sociais.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula está cometendo o mesmo erro de Dilma em 2015, diz Jones Manoel",
       "link": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T13:31:27.000Z",
       "summary": "Autodeclarado comunista radical, Jones Manoel critica ajuste nas contas feito por governo Lula e faz alerta sobre risco de repetir \"erros\" do governo de Dilma Rousseff.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dólar cai e bolsa sobe: a reação do mercado - e de economistas - à escolha de Trabuco para a Fazenda",
-      "link": "https://www.bbc.com/portuguese/articles/cv8e014e88xgo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-27T13:53:59.000Z",
-      "summary": "Escolha de presidente do Conselho de Administração do Bradesco para a pasta demonstra busca do governo Lula por diálogo com o mercado, avaliam entrevistados.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -705,8 +705,8 @@
     }
   ],
   "errors": [
+    "Selic (SGS 432): HTTP 304",
     "feed CNN Brasil: HTTP 404",
-    "feed CNN Brasil: HTTP 404",
-    "feed Planalto (governo): HTTP 429"
+    "feed CNN Brasil: HTTP 404"
   ]
 }
