@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-02T00:43:04.278Z",
+  "updated": "2026-12-02T22:33:44.919Z",
   "market": {
     "ibov": {
-      "price": 174631.19,
-      "pct": -2.08,
-      "time": "2026-12-02T00:42:56.546Z",
+      "price": 172625.31,
+      "pct": -1.15,
+      "time": "2026-12-02T22:33:38.240Z",
       "history": [
         {
           "d": "2026-11-03",
@@ -85,6 +85,10 @@
         {
           "d": "2026-12-01",
           "c": 174631.18
+        },
+        {
+          "d": "2026-12-02",
+          "c": 172625.3125
         }
       ]
     },
@@ -141,390 +145,435 @@
   },
   "news": [
     {
-      "title": "Fala de Macron sobre ‘carne dopada’ brasileira contraria auditoria da Comissão Europeia",
-      "link": "https://www.estadao.com.br/economia/agronegocios/fala-de-macron-sobre-carne-dopada-brasileira-contraria-auditoria-da-comissao-europeia/",
-      "date": "2026-12-02T00:36:10.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Warren Buffett: a trajetória do investidor que morre aos 96 anos como um Midas dos tempos modernos",
-      "link": "https://www.estadao.com.br/economia/negocios/warren-buffett-a-trajetoria-do-investidor-que-morre-aos-96-anos-como-um-midas-dos-tempos-modernos/",
-      "date": "2026-12-02T00:22:06.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Morre Warren Buffett: veja alguns dos principais ensinamentos do megainvestidor",
-      "link": "https://www.estadao.com.br/economia/morre-warren-buffett-principais-ensinamentos-npr/",
-      "date": "2026-12-02T00:08:09.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Mega-Sena 3093 acumula e prêmio vai a R$ 96 milhões; confira os números sorteados",
-      "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/01/mega-sena-concurso-3093-confira-os-numeros-sorteados.ghtml",
-      "date": "2026-12-02T00:04:18.000Z",
-      "summary": "Mega-Sena, concurso 3093: confira os números sorteados O sorteio do concurso 3.093 da Mega-Sena foi realizado na noite desta terça-feira (1º), em São Paulo. O prêmio para as apostas que acertassem as seis dezenas era de R$ 87,4 milhões. No entanto, ninguém lev",
+      "title": "Senado adia votação de projeto que facilita a indicação de políticos para o comando de agências reguladoras",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/02/senado-adia-votacao-de-projeto-que-facilita-a-indicacao-de-politicos-para-o-comando-de-agencias-reguladoras.ghtml",
+      "date": "2026-12-02T22:29:31.000Z",
+      "summary": "Senado pode votar fim da 'quarentena' para agências nesta quarta-feira (2) O Senado adiou para esta quinta-feira (3) a votação de um projeto de lei que flexibiliza a quarentena imposta a ministros, secretários, parlamentares, dirigentes partidários e pessoas q",
       "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bancada do MDB no Senado fecha apoio unânime a Renan Filho para Ministério dos Transportes",
+      "link": "https://g1.globo.com/politica/blog/gerson-camarotti/post/2026/12/02/bancada-do-mdb-no-senado-fecha-apoio-unanime-a-renan-filho-para-ministerio-dos-transportes.ghtml",
+      "date": "2026-12-02T22:28:18.000Z",
+      "summary": "A bancada do MDB no Senado Federal fechou apoio por unanimidade ao senador Renan Filho (MDB-AL) para comandar o Ministério dos Transportes no quarto mandato do presidente Luiz Inácio Lula da Silva (PT). A decisão foi tomada em reunião da bancada nesta quarta-f",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissões debatem acesso de mulheres a cargos de liderança no sistema de Justiça",
+      "link": "https://www.camara.leg.br/noticias/1324892-comissoes-debatem-acesso-de-mulheres-a-cargos-de-lideranca-no-sistema-de-justica",
+      "date": "2026-12-02T22:26:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Banco do Brasil lança conta global em parceria com Wise",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/banco-do-brasil-lanca-conta-global-em-parceria-com-wise.shtml",
+      "date": "2026-12-02T22:25:00.000Z",
+      "summary": "O Banco do Brasil lançou nesta quarta-feira (2) sua conta global, em uma parceria com a Wise, ampliando o portfólio de produtos e serviços internacionais da instituição. Leia mais (12/02/2026 - 19h25)",
+      "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Ofereceria paz a Lula, mas Edinho não permitiu, diz Valdemar",
-      "link": "https://www.poder360.com.br/poder-partidos-politicos/ofereceria-paz-a-lula-mas-edinho-nao-permitiu-diz-valdemar/",
-      "date": "2026-12-02T00:00:58.000Z",
-      "summary": "Presidente do PL afirma que iria propor trégua no Congresso em troca de indulto aos presos do 8 de Janeiro; reunião foi cancelada após declarações de Edinho Silva, presidente do PT",
+      "title": "“Lula vai blindar saúde e educação de novo pacote fiscal”, diz Pimenta",
+      "link": "https://www.poder360.com.br/poder-congresso/lula-vai-blindar-saude-e-educacao-de-novo-pacote-fiscal-diz-pimenta/",
+      "date": "2026-12-02T22:23:03.000Z",
+      "summary": "Líder do Governo afirmou que presidente discute com líderes da Câmara e do Senado propostas com impacto nas contas públicas",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Valdemar diz que STF persegue a direita: “Vamos recorrer a Deus?”",
-      "link": "https://www.poder360.com.br/poder-justica/valdemar-diz-que-stf-persegue-a-direita-vamos-recorrer-a-deus/",
-      "date": "2026-12-02T00:00:50.000Z",
-      "summary": "Presidente do PL diz que se reuniu com Alexandre de Moraes para tratar de diferentes assuntos e que pretende visitar Edson Fachin; cita processo contra Van Hattem como exemplo de perseguição à direita",
+      "title": "Câmara aprova transporte gratuito para estudantes de baixa renda no dia das provas do Enem; acompanhe",
+      "link": "https://www.camara.leg.br/noticias/1325234-camara-aprova-transporte-gratuito-para-estudantes-de-baixa-renda-no-dia-das-provas-do-enem-acompanhe",
+      "date": "2026-12-02T22:21:00.000Z",
+      "summary": "Projeto de lei será enviado ao Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Relatório de Educação e Cultura do Orçamento 2027 mostra redução de despesas não obrigatórias",
+      "link": "https://www.camara.leg.br/noticias/1325245-relatorio-de-educacao-e-cultura-do-orcamento-2027-mostra-reducao-de-despesas-nao-obrigatorias",
+      "date": "2026-12-02T22:19:00.000Z",
+      "summary": "Ainda assim, relatório indica um aumento de recursos para as duas áreas no ano que vem",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Aprovada PEC que amplia autonomia do DF na segurança pública",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/aprovada-pec-que-amplia-autonomia-do-df-na-seguranca-publica",
+      "date": "2026-12-02T22:17:18.000Z",
+      "summary": "O Plenário do Senado aprovou nesta quarta-feira (2) uma proposta de emenda à Constituição (PEC) que altera as competências da União sobre as forças de segurança do Distrito Federal, dando mais autonomia ao governo do DF na gestão de suas polícias e do corpo de",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova projeto que regulamenta coleta e análise de dados por polícias ostensivas",
+      "link": "https://www.camara.leg.br/noticias/1325163-comissao-aprova-projeto-que-regulamenta-coleta-e-analise-de-dados-por-policias-ostensivas",
+      "date": "2026-12-02T22:17:00.000Z",
+      "summary": "Projeto de lei segue para análise do Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova projeto que criminaliza o disparo em massa de chamadas telefônicas",
+      "link": "https://www.camara.leg.br/noticias/1325105-comissao-aprova-projeto-que-criminaliza-o-disparo-em-massa-de-chamadas-telefonicas",
+      "date": "2026-12-02T22:12:00.000Z",
+      "summary": "Pela proposta, também se torna crime o envio de mensagens eletrônicas para oferta de produtos e serviços sem autorização do destinatário",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "STF valida dispensa de licenças ambientais para atividades de baixo risco",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/stf-valida-dispensa-de-licencas-ambientais-para-atividades-de-baixo-risco.shtml",
+      "date": "2026-12-02T22:10:00.000Z",
+      "summary": "O STF (Supremo Tribunal Federal) validou, por 7 votos contra 3, nesta quarta-feira (2) a dispensa de licenças ambientais para atividades de baixo risco, como previsto na Lei de Liberdade Econômica. Leia mais (12/02/2026 - 19h10)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo altera regras de notas fiscais da reforma tributária",
+      "link": "https://www.poder360.com.br/poder-economia/governo-altera-regras-de-notas-fiscais-da-reforma-tributaria/",
+      "date": "2026-12-02T22:08:50.000Z",
+      "summary": "Decreto e resolução detalham correção de documentos fiscais e modificam regras para bancos, cooperativas e setor imobiliário",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Aos 96 anos, morre investidor e filantropo americano Warren Buffett",
-      "link": "https://www.bbc.com/portuguese/articles/cr1ew469x1pyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-01T23:59:53.000Z",
-      "summary": "O empresário tornou-se uma lenda no mundo dos investimentos, tendo acumulado uma fortuna de quase US$ 160 bilhões.",
+      "title": "Entidades de servidores cobram apuração de denúncias contra diretor da Anvisa",
+      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/02/entidades-de-servidores-cobram-apuracao-de-denuncias-contra-diretor-da-anvisa.ghtml",
+      "date": "2026-12-02T22:08:04.000Z",
+      "summary": "Daniel Pereira durante reunião da diretoria colegiada da Anvisa Reprodução/Anvisa O Sindicato Nacional dos Servidores das Agências Nacionais de Regulação (Sinagências) e a Associação dos Servidores da Anvisa (Univisa) cobraram, em nota conjunta, uma apuração r",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula quer chamar novo ajuste fiscal de ‘plano de desenvolvimento’ para evitar desgaste",
+      "link": "https://www.estadao.com.br/economia/governo-lula-quer-chamar-novo-ajuste-fiscal-de-plano-de-desenvolvimento-para-evitar-desgaste/",
+      "date": "2026-12-02T22:07:25.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Entidade muçulmana repudia projeto de prefeito de Sorocaba que proíbe burca e niqab",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/entidade-muculmana-repudia-projeto-de-prefeito-de-sorocaba-que-proibe-burca-e-niqab.shtml",
+      "date": "2026-12-02T22:05:00.000Z",
+      "summary": "A Sociedade Beneficente Muçulmana do Estado de São Paulo divulgou nota de repúdio ao prefeito de Sorocaba, Rodrigo Manga (sem partido), que elaborou um projeto de lei que proíbe o uso de burca e niqab, vestimentas muçulmanas, na cidade. A justificativa é imped",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Orçamento de Defesa para 2027 é 3,2% maior que o do projeto de 2026",
+      "link": "https://www.camara.leg.br/noticias/1325147-orcamento-de-defesa-para-2027-e-32-maior-que-o-do-projeto-de-2026",
+      "date": "2026-12-02T22:01:00.000Z",
+      "summary": "Projeto de aquisição dos caças Gripen teve um aumento de 113% no Orçamento de 2027",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "O que acontecerá com a fortuna de Warren Buffet?",
+      "link": "https://www.dw.com/pt-br/o-que-acontecerá-com-a-fortuna-de-warren-buffet/a-80124267?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-02T22:01:00.000Z",
+      "summary": "Investidor não deixou sua fortuna como herança aos filhos, mas destinou o patrimônio a fundações filantrópicas administradas por eles. Ele assumiu o compromisso de doar mais de 99,5% de seu dinheiro.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Impasse sobre multa aos postos adia votação do Desenrola 3.0 em comissão",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/impasse-sobre-multa-aos-postos-adia-votacao-do-desenrola-3-0-em-comissao",
+      "date": "2026-12-02T21:58:02.000Z",
+      "summary": "O senador Cid Gomes (PSB-CE) apresentou nesta quarta-feira (2) parecer favorável à medida provisória que cria o Desenrola Brasil 3.0, programa de renegociação de dívidas de pessoas físicas, na reunião da comissão mista que trata da matéria (MP 1.393/2026). O p",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Pedido de vista adia votação em comissão sobre proposta para reduzir maioridade penal",
+      "link": "https://g1.globo.com/politica/ao-vivo/camara-votacao-reducao-maioridade-penal.ghtml",
+      "date": "2026-12-02T21:56:03.000Z",
+      "summary": "Pedido de vista adia votação em comissão sobre proposta para reduzir maioridade penal Mudança na Constituição está em análise em comissão e enfrenta resistência de governistas. A Comissão especial da Câmara se reuniu para discutir a proposta que prevê a reduçã",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Vendas do varejo farmacêutico sobem 10,7% em um ano",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/vendas-do-varejo-farmaceutico-sobem-107-em-um-ano.shtml",
+      "date": "2026-12-02T21:55:00.000Z",
+      "summary": "O varejo farmacêutico viu seu faturamento aumentar 10,7% no acumulado de 12 meses até setembro deste ano em relação ao mesmo período anterior, segundo dados da Abrafarma (Associação dos Distribuidores Farmacêuticos do Brasil). O montante total chega a R$ 269,6",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Estrangeiros retiram R$ 8,9 bi da Bolsa em novembro de 2026",
+      "link": "https://www.poder360.com.br/poder-economia/estrangeiros-retiram-r-89-bi-da-bolsa-em-novembro-de-2026/",
+      "date": "2026-12-02T21:52:26.000Z",
+      "summary": "Saída de capital externo foi a 3ª maior do ano; escolha de Trabuco para a Fazenda amenizou o movimento de retirada",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "CNI apresentará na CCXP \"monstrinhos\" do Custo Brasil",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/cni-apresentara-na-ccxp-monstrinhos-do-custo-brasil.shtml",
+      "date": "2026-12-02T21:48:00.000Z",
+      "summary": "A CNI (Confederação Nacional da Indústria) apresentará na CCXP (Comic Con Experience), que acontece de 3 a 6 de dezembro, em São Paulo, seus monstrinhos do Custo Brasil. A campanha da entidade ilustra quais são os maiores fantasmas da indústria nacional e é pr",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Silveira faz retrospectiva sobre Minas e Energia em discurso que soa como despedida; leia bastidor",
+      "link": "https://www.estadao.com.br/economia/silveira-faz-retrospectiva-sobre-minas-e-energia-em-discurso-que-soou-como-despedida-leia-bastidor/",
+      "date": "2026-12-02T21:39:17.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ibovespa cai 1,05% após PIB recuar 0,4%; dólar fecha a R$ 5,587",
+      "link": "https://www.poder360.com.br/poder-economia/ibovespa-cai-105-apos-pib-recuar-04-dolar-fecha-a-r-5587/",
+      "date": "2026-12-02T21:36:37.000Z",
+      "summary": "Índice fecha aos 172.799,09 pontos e dólar sobe 0,01%; economia encolheu 0,4% no 3º trimestre, diz o IBGE",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Reforma tributária desafia imobiliárias e exige revisão de processos e custos",
+      "link": "https://www.estadao.com.br/economia/negocios/reforma-tributaria-imobiliarias-revisao-processos-custos/",
+      "date": "2026-12-02T21:20:51.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Luis Salomão: filhos de cotado para o STF atuaram para Daniel Vorcaro, do Master; o que mostram mensagens",
+      "link": "https://www.bbc.com/portuguese/articles/c9gkle23z35eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T21:19:03.000Z",
+      "summary": "Filhos do ministro trocaram mais de 100 mensagens com o banqueiro e trabalharam em processos de interesse do banco.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
     {
-      "title": "'Um homem que nunca deixou de aprender e de ensinar': sucessor de Warren Buffett divulga carta de despedida",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/01/veja-a-carta-do-ceo-da-berkshire-hathaway-sobre-a-morte-de-warren-buffett.ghtml",
-      "date": "2026-12-01T23:50:37.000Z",
-      "summary": "Warren Buffett, megainvestidor e filantropo, morre aos 96 anos O investidor e filantropo americano Warren Buffett morreu nesta terça-feira (1º) aos 96 anos, informou a Berkshire Hathaway, conglomerado do qual ele era presidente emérito. O atual presidente da e",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trabuco tenta fazer amigos e cavar trincheiras para defender ideias econômicas",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/trabuco-tenta-fazer-amigos-e-cavar-trincheiras-para-defender-ideias-economicas.shtml",
-      "date": "2026-12-01T23:48:00.000Z",
-      "summary": "O discurso inaugural de Luiz Carlos Trabuco foi previsível. Inevitável. Disse muito pouco de substância econômica. Mas disse obviedades que para a maior parte do governismo, do PT e da esquerda são motivo de anátema. Mais sobre isso mais adiante. Leia mais (12",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula será o 1º homenageado pela Fundação Pepe Mujica",
-      "link": "https://www.poder360.com.br/poder-governo/lula-sera-o-1o-homenageado-pela-fundacao-pepe-mujica/",
-      "date": "2026-12-01T23:47:37.000Z",
-      "summary": "Prêmio reconhece personalidades que tenham valores semelhantes aos defendidos pelo ex-presidente uruguaio como democracia e justiça social",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Relembre frases marcantes de Warren Buffett, megainvestidor morto aos 96 anos",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/relembre-frases-marcantes-de-warren-buffett-megainvestidor-morto-aos-96-anos.shtml",
-      "date": "2026-12-01T23:47:00.000Z",
-      "summary": "O megainvestidor Warren Buffett morreu nesta terça-feira (1º), aos 96 anos. Ao longo da vida, tornou-se uma espécie de lenda no glossário dos investimentos. Um simples gesto dele para uma empresa de capital aberto poderia ser o suficiente para a cotação do pap",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "O que é a Berkshire Hathaway, empresa que Buffett transformou em um império de US$ 1 trilhão",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/01/o-que-e-a-berkshire-hathaway.ghtml",
-      "date": "2026-12-01T23:44:54.000Z",
-      "summary": "Logo da Berkshire Hathway. Reuters A Berkshire Hathaway, empresa comandada por Warren Buffett durante seis décadas, é um dos maiores conglomerados dos Estados Unidos, com valor de mercado superior a US$ 1 trilhão e negócios em diferentes setores da economia. A",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Caso das rachadinhas: TRF-1 julga pedido de Flávio Bolsonaro para acessar registros sobre ele na Receita Federal e no Serpro",
-      "link": "https://g1.globo.com/politica/blog/octavio-guedes/post/2026/12/01/caso-das-rachadinhas-trf-1-julga-pedido-de-flavio-bolsonaro-para-acessar-registros.ghtml",
-      "date": "2026-12-01T23:39:03.000Z",
-      "summary": "Foto de arquivo mostra o senador Flávio Bolsonaro no Palácio do Planalto Dida Sampaio/Estadão Conteúdo O Tribunal Regional Federal da 1ª Região (TRF-1) deve julgar nesta quarta-feira (2) um recurso do senador Flávio Bolsonaro (PL-RJ) para ter acesso a informaç",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Buffett foi o maior investidor de todos os tempos, diz sucessor como CEO em carta; leia a íntegra",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/buffett-foi-o-maior-investidor-de-todos-os-tempos-diz-sucessor-como-ceo-em-carta-leia-a-integra.shtml",
-      "date": "2026-12-01T23:28:00.000Z",
-      "summary": "O investidor americano Warren Buffett, morto nesta terça-feira (1º) aos 96, foi referenciado por Greg Abel, CEO da Berkshire Hathaway, como o maior investidor de todos os tempos em carta homenageando o empresário. Leia mais (12/01/2026 - 20h28)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Prefeito de Sorocaba quer proibir uso de burca por mulheres muçulmanas",
-      "link": "https://www.estadao.com.br/politica/prefeito-de-sorocaba-quer-proibir-uso-de-burca-por-mulheres-muculmanas/",
-      "date": "2026-12-01T23:24:28.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quem era Warren Buffett, o megainvestidor que transformou uma fábrica têxtil em um império de US$ 1 trilhão",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/01/warren-buffett.ghtml",
-      "date": "2026-12-01T23:16:45.000Z",
-      "summary": "Warren Buffett, megainvestidor e filantropo, morre aos 96 anos Warren Buffett, megainvestidor e filantropo que morreu nesta terça-feira (1º), aos 96 anos, foi um dos nomes mais conhecidos do mercado financeiro mundial. Ao longo de seis décadas, transformou a B",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Entenda o que é a OnilX e sua ligação com Paulo Guedes",
-      "link": "https://www.poder360.com.br/poder-seguranca-publica/entenda-o-que-e-a-onilx-e-sua-ligacao-com-paulo-guedes/",
-      "date": "2026-12-01T23:14:16.000Z",
-      "summary": "Ex-ministro da Economia é investigado pela PF em operação que apura prática de fraudes com criptoativos; ele não foi alvo de mandados",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Morre Warren Buffett, investidor cultuado no mercado e proeminente filantropo",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/morre-warren-buffett-investidor-cultuado-no-mercado-e-proeminente-filantropo.shtml",
-      "date": "2026-12-01T23:10:00.000Z",
-      "summary": "Morreu nesta terça-feira (1º) o cultuado investidor americano Warren Buffett, aos 96 anos. Ele era conhecido como o \"oráculo de Omaha\", em referência à sua cidade natal, em Nebraska, e especialmente à capacidade de ganhar bilhões mesmo em época de vacas magras",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Centrão recebe mapa de ministérios e prepara indicados para levar a Lula",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/centrao-recebe-mapa-de-ministerios-e-prepara-indicados-para-levar-a-lula.shtml",
-      "date": "2026-12-01T23:09:00.000Z",
-      "summary": "O centrão recebeu de petistas o mapa dos prováveis ministérios para o novo governo Lula (PT) e já prepara as indicações para quando se encontrar com o presidente. As reuniões estavam previstas desde segunda (30), mas acabaram adiadas por outros compromissos na",
+      "title": "Nota de Repúdio do JusPorn Awards",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/conrado-hubner-mendes/2026/12/nota-de-repudio-do-jusporn-awards.shtml",
+      "date": "2026-12-02T21:06:00.000Z",
+      "summary": "Vai começar o JusPorn Awards 2026. A tão esperada festa do recesso com penduricalho, porém, está em crise. Foi o ano mais explícito na história universal da juspornografia. O JusPorn Committee vem a público repudiar tamanha crise de valores. Leia mais (12/02/2",
       "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "As duas marcas opostas que associam Alckmin à Segurança Pública e à eleição de 2030",
-      "link": "https://www.estadao.com.br/politica/marcelo-godoy/as-duas-marcas-opostas-que-associam-alckmin-a-seguranca-publica-e-a-eleicao-de-2030/",
-      "date": "2026-12-01T23:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "TCU suspende abertura de mercado de ônibus interestadual em meio a embate entre entidades do ramo",
-      "link": "https://www.estadao.com.br/economia/tcu-suspende-abertura-de-mercado-de-onibus-interestadual-em-meio-a-embate-entre-entidades-do-ramo/",
-      "date": "2026-12-01T22:45:33.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "PT e PSD negociam Ministério das Cidades para Kassab; mudança desagrada ao MDB, que quer compensação",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/01/pt-e-psd-negociam-ministerio-das-cidades-para-kassab-mudanca-desagrada-ao-mdb-que-quer-compensacao.ghtml",
-      "date": "2026-12-01T22:41:52.000Z",
-      "summary": "O presidente Nacional do PSD, Gilberto Kassab, e o presidente reeleito Lula (PT). Montagem/g1/Reprodução/GloboNews/Marcelo Camargo/Agência Brasil No desenho da nova Esplanada dos Ministérios, PT e PSD negociam a entrega do Ministério das Cidades ao presidente ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Moraes cobra Comando Militar sobre cursos ofertados para presos que buscam remição de pena",
-      "link": "https://www.estadao.com.br/politica/moraes-cobra-comando-militar-sobre-cursos-ofertados-para-presos-que-buscam-remicao-de-pena-nprp/",
-      "date": "2026-12-01T22:41:10.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei prevê cursos e campanhas para incentivar parentalidade positiva",
-      "link": "https://www.camara.leg.br/noticias/1324783-lei-preve-cursos-e-campanhas-para-incentivar-parentalidade-positiva",
-      "date": "2026-12-01T22:20:00.000Z",
-      "summary": "Foi sancionada também a lei que institui o Dia Nacional da Parentalidade, a ser comemorado todo ano em 1º de junho",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Augusto Lima, ex-CEO do Master, mantinha 'milícia privada' com PMs da Bahia para intimidar desafetos, diz PF",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/01/augusto-lima-ex-ceo-do-master-mantinha-milicia-privada-com-pms-da-bahia-para-intimidar-desafetos-diz-pf.ghtml",
-      "date": "2026-12-01T22:05:37.000Z",
-      "summary": "PF prende Augusto Lima, ex-CEO do Banco Master Além de seguir atuando em negócios ligados ao Banco Master, o ex-CEO e ex-sócio de Daniel Vorcaro Augusto Ferreira Lima também é investigado por supostamente manter uma \"milícia privada\" formada por policiais mili",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "TRE aprova com ressalvas contas de campanha de André do Prado",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tre-aprova-com-ressalvas-contas-de-campanha-de-andre-do-prado.shtml",
-      "date": "2026-12-01T22:05:00.000Z",
-      "summary": "O Tribunal Regional Eleitoral de São Paulo aprovou com ressalvas, nesta terça-feira (1º), as contas de campanha do senador eleito por São Paulo e atual presidente da Assembleia Legislativa, André do Prado (PL). Leia mais (12/01/2026 - 19h05)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula deve manter Vieira no Itamaraty, mas mudança ao longo do mandato é provável",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-deve-manter-vieira-no-itamaraty-mas-mudanca-ao-longo-do-mandato-e-provavel.shtml",
-      "date": "2026-12-01T22:00:00.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva deve manter em seu quarto mandato Mauro Vieira à frente do Ministério das Relações Exteriores, ao menos no início. É o que dizem aliados do presidente no Palácio do Planalto e no Itamaraty. Leia mais (12/01/2026 - 19h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova crédito e assistência para agricultura familiar na região do Marajó (PA)",
-      "link": "https://www.camara.leg.br/noticias/1324718-comissao-aprova-credito-e-assistencia-para-agricultura-familiar-na-regiao-do-marajo-pa",
-      "date": "2026-12-01T21:42:00.000Z",
-      "summary": "Projeto do Senado não foi alterado na Câmara e segue para sanção presidencial",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Eleições 2026: TSE vai julgar contas da campanha de Lula e Alckmin à reeleição na sexta",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/01/eleicoes-2026-tse-vai-julgar-contas-da-campanha-de-lula-e-alckmin-a-reeleicao-na-sexta.ghtml",
-      "date": "2026-12-01T21:39:14.000Z",
-      "summary": "O Tribunal Superior Eleitoral (TSE) vai julgar na sexta-feira (4) as contas da campanha do presidente Luiz Inácio Lula da Silva (PT) e do vice-presidente Geraldo Alckmin (PSB), reeleitos nas eleições de outubro. A análise será no plenário virtual da Corte, qua",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova programa de apoio a trabalhadoras informais afetadas por desastres",
-      "link": "https://www.camara.leg.br/noticias/1324722-comissao-aprova-programa-de-apoio-a-trabalhadoras-informais-afetadas-por-desastres",
-      "date": "2026-12-01T21:37:00.000Z",
-      "summary": "Beneficiárias poderão receber auxílio mensal de R$ 450 por até seis meses; proposta segue em análise na Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Diretores e secretários da CGU deixam o cargo após críticas sobre a divulgação de relatórios",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/diretores-e-secretarios-da-cgu-deixam-o-cargo-apos-criticas-sobre-a-divulgacao-de-relatorios.shtml",
-      "date": "2026-12-01T21:29:00.000Z",
-      "summary": "Quatro diretores e uma secretária-adjunta da CGU (Controladoria-Geral da União) pediram exoneração de seus cargos, no último dia 27, em meio a críticas sobre uma norma que alterou regras sobre a divulgação de relatórios de auditoria do órgão. Leia mais (12/01/",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei homenageia legado dos poloneses no Brasil",
-      "link": "https://www.camara.leg.br/noticias/1324437-lei-homenageia-legado-dos-poloneses-no-brasil",
-      "date": "2026-12-01T21:27:00.000Z",
-      "summary": "Brasil tem a segunda maior população de origem polonesa fora da Polônia",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão aprova delimitação de áreas de banho, pesca e esportes em praias",
-      "link": "https://www.camara.leg.br/noticias/1324572-comissao-aprova-delimitacao-de-areas-de-banho-pesca-e-esportes-em-praias",
-      "date": "2026-12-01T21:23:00.000Z",
-      "summary": "Proposta segue em análise na Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão aprova projeto de combate à discriminação contra pessoas idosas",
-      "link": "https://www.camara.leg.br/noticias/1324656-comissao-aprova-projeto-de-combate-a-discriminacao-contra-pessoas-idosas",
-      "date": "2026-12-01T21:12:00.000Z",
-      "summary": "A proposta continua em análise na Câmara dos Deputados",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "CEO da Nvidia diz não crer que tenha vazado segredos à suposta espiã",
-      "link": "https://www.dw.com/pt-br/ceo-da-nvidia-diz-não-crer-que-tenha-vazado-segredos-à-suposta-espiã/a-80111353?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-01T21:08:00.000Z",
-      "summary": "Jensen Huang diz ao Congresso dos EUA que não sabia que sua amante era uma suposta espiã e que não colocou em risco a segurança nacional. Democrata acusa Trump de tentar abafar escândalo evolvendo o empresário.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei prevê cursos e campanhas para incentivar parentalidade positiva",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/lei-preve-cursos-e-campanhas-para-incentivar-parentalidade-positiva",
-      "date": "2026-12-01T20:51:06.000Z",
-      "summary": "As ações de promoção da parentalidade positiva serão apoiadas por cursos, campanhas e palestras baseados em evidências científicas, determina uma lei sancionada pelo presidente Luiz Inácio Lula da Silva e publicada no Diário Oficial da União (DOU) desta terça-",
+      "title": "Novo centro cultural do Senado pode ganhar o nome de Eunício Oliveira",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/02/novo-centro-cultural-do-senado-pode-ganhar-o-nome-de-eunicio-oliveira",
+      "date": "2026-12-02T21:03:41.000Z",
+      "summary": "O espaço cultural que o Senado inaugura na próxima quarta-feira (9) poderá se chamar “Senado Cultural – Senador Eunício Oliveira”, em homenagem ao ex-presidente da Casa, que morreu em Brasília no domingo (29), aos 74 anos. O projeto de resolução com a proposta",
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
     },
     {
-      "title": "Acordo com UE avança, mas tensões entre Lula e Milei desafiam Mercosul",
-      "link": "https://www.dw.com/pt-br/acordo-com-ue-avança-mas-tensões-entre-lula-e-milei-desafiam-mercosul/a-80104866?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-01T20:44:00.000Z",
-      "summary": "Cúpula no Uruguai debate primeiros resultados do acordo com europeus, enquanto divergências comerciais e a relação conturbada entre Brasil e Argentina ofuscam a coesão do bloco sul-americano.",
+      "title": "Entre mulher negra no STF e Alcolumbre, Lula vai de pizza",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/entre-mulher-negra-no-stf-e-alcolumbre-lula-vai-de-pizza.shtml",
+      "date": "2026-12-02T20:48:00.000Z",
+      "summary": "Para setores expressivos do debate público, Lula deveria levar em conta critérios de gênero e raça na indicação de um nome para o STF, optando por uma mulher negra. Outros defendem que o presidente, diante da crise do Supremo, faria melhor em voltar ao básico ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula se reúne nesta quarta com Alcolumbre, Motta e líderes do governo para tratar de novas medidas de ajuste fiscal",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/02/lula-se-reune-nesta-quarta-com-alcolumbre-motta-e-lideres-do-governo-para-tratar-de-novas-medidas-de-ajuste-fiscal.ghtml",
+      "date": "2026-12-02T20:40:14.000Z",
+      "summary": "Responsabilidade fiscal é condição para o Brasil crescer de forma sustentável, afirma Trabuco O presidente Luiz Inácio Lula da Silva se reunirá nesta quarta-feira (2) com os presidentes do Senado, Davi Alcolumbre (União-AP), e da Câmara, Hugo Motta (Republican",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "\"Ouro do Báltico\": Sanções à Rússia pressionam indústria do âmbar",
+      "link": "https://www.dw.com/pt-br/ouro-do-báltico-sanções-à-rússia-pressionam-indústria-do-âmbar/a-80117105?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-02T20:39:00.000Z",
+      "summary": "Embargo da União Europeia ao âmbar russo força fabricantes poloneses de joias a buscar novos fornecedores e levanta dúvidas sobre como comprovar a origem da matéria-prima.",
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
     {
-      "title": "Congresso Nacional vai promulgar PEC da Segurança Pública nesta quinta-feira",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/01/congresso-nacional-vai-promulgar-pec-da-seguranca-publica-nesta-quinta-feira",
-      "date": "2026-12-01T19:49:09.000Z",
-      "summary": "O Congresso Nacional agendou sessão para esta quinta-feira (3), às 10h, para promulgar a PEC da Segurança Pública — proposta de emenda à Constituição apresentada pelo governo federal para ampliar a integração entre os órgãos de segurança e fortalecer o combate",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "‘Meu comandante’: PF diz que Augusto Lima, sócio de Vorcaro, montou milícia com policiais da Bahia",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/meu-comandante-pf-diz-que-augusto-lima-socio-de-vorcaro-montou-milicia-com-policiais-da-bahia/",
-      "date": "2026-12-01T18:59:54.000Z",
+      "title": "Lula escolhe Rui Costa para comandar Ministério de Minas e Energia",
+      "link": "https://www.estadao.com.br/politica/lula-escolhe-rui-costa-para-comandar-ministerio-de-minas-e-energia/",
+      "date": "2026-12-02T20:18:35.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Casos de HIV na Rússia explodem após guerra na Ucrânia",
-      "link": "https://www.dw.com/pt-br/casos-de-hiv-na-rússia-explodem-após-guerra-na-ucrânia/a-80109977?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-01T18:29:00.000Z",
-      "summary": "Estudo aponta que diagnósticos de HIV entre militares russos ficaram 40 vezes mais frequentes após o início da invasão da Ucrânia. Especialistas também atribuem avanço da epidemia à queda das ações de prevenção.",
+      "title": "Jorge Oliveira é eleito presidente do Tribunal de Contas da União",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/02/jorge-oliveira-e-eleito-presidente-do-tribunal-de-contas-da-uniao.ghtml",
+      "date": "2026-12-02T20:12:17.000Z",
+      "summary": "O ministro Jorge Oliveira foi eleito, nesta quarta-feira (2), presidente do Tribunal de Contas da União (TCU). O mandato tem duração de um ano, com possibilidade de recondução por igual período. Seu vice será o ministro Antonio Anastasia. A cerimônia de posse ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bolsonaro tem melhora gradual, mas internação e uso de antibióticos serão prolongados",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/bolsonaro-tem-melhora-gradual-mas-internacao-e-uso-de-antibioticos-serao-prolongados.shtml",
+      "date": "2026-12-02T20:10:00.000Z",
+      "summary": "O ex-presidente Jair Bolsonaro apresentou melhoras do quadro de obstrução intestinal, mas seguirá internado por um período indeterminado para o tratamento da broncopneumonia. Leia mais (12/02/2026 - 17h10)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Senado aprova PEC do Fundo Constitucional do DF; texto reafirma papel federal de custear segurança pública da capital",
+      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/02/senado-aprova-pec-do-fundo-constitucional-do-df.ghtml",
+      "date": "2026-12-02T20:09:28.000Z",
+      "summary": "Plenário do Senado Carlos Moura/Agência Senado O Senado Federal aprovou nesta quarta-feira (2), em primeiro turno, a proposta de emenda à Constituição (PEC) que mexe nas regras do Fundo Constitucional do Distrito Federal. O texto altera a Constituição no trech",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Durigan e Trabuco vão ao Planalto discutir transição e medidas fiscais com Lula",
+      "link": "https://www.estadao.com.br/economia/durigan-e-trabuco-vao-ao-planalto-discutir-transicao-e-medidas-fiscais-com-lula/",
+      "date": "2026-12-02T20:02:41.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "‘Tem pastel na quinta?’; Promotoria identifica senhas para propinas de esquema do PCC em prefeituras",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/tem-pastel-na-quinta-promotoria-identifica-senhas-para-propinas-de-esquema-do-pcc-em-prefeituras/",
+      "date": "2026-12-02T19:31:29.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Queda de drone russo danifica embaixada da Alemanha em Kiev",
+      "link": "https://www.dw.com/pt-br/queda-de-drone-russo-danifica-embaixada-da-alemanha-em-kiev/a-80123335?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-02T18:23:00.000Z",
+      "summary": "Explosão estilhaçou vidraças e danificou a fachada do edifício, sem deixar feridos. \"Não seremos intimidados\", diz ministro alemão do Exterior. Segundo Zelenski, ataques russos deixaram ao menos oito mortos na capital.",
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
     {
-      "title": "É possível recuperar uma internet mais democrática?",
-      "link": "https://www.dw.com/pt-br/é-possível-recuperar-uma-internet-mais-democrática/a-80102446?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-01T16:18:00.000Z",
-      "summary": "Após eleições no Brasil, especialistas defendem convivência offline e maior transparência nos algoritmos para reduzir polarização e poder das big techs.",
+      "title": "Proibição da UE contra deepfakes sexuais entra em vigor",
+      "link": "https://www.dw.com/pt-br/proibição-da-ue-contra-deepfakes-sexuais-entra-em-vigor/a-80122530?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-02T17:46:00.000Z",
+      "summary": "Medida se aplica a ferramentas que utilizam inteligência artificial para criar ou manipular imagens sexualmente explícitas que retratam pessoas reais, de maneira identificável, sem o seu consentimento.",
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
     {
-      "title": "Alemanha denuncia dois suspeitos de espionar para Rússia",
-      "link": "https://www.dw.com/pt-br/alemanha-denuncia-dois-suspeitos-de-espionar-para-rússia/a-80109183?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-01T16:04:00.000Z",
-      "summary": "Segundo o Ministério Público alemão, um ucraniano e uma mulher com três nacionalidades monitoraram empresário ligado ao envio de drones à Ucrânia para preparar uma operação de assassinato.",
+      "title": "Minas e Energia é disputado por PT e PSD, e empresariado quer manter Silveira; leia bastidores",
+      "link": "https://www.estadao.com.br/politica/minas-e-energia-e-disputado-por-pt-e-psd-e-empresariado-quer-manter-silveira-leia-bastidores/",
+      "date": "2026-12-02T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fiji segue exportando água de luxo em meio à seca agravada por El Niño",
+      "link": "https://www.dw.com/pt-br/fiji-segue-exportando-água-de-luxo-em-meio-à-seca-agravada-por-el-niño/a-80119123?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-02T14:36:00.000Z",
+      "summary": "País é o 4° maior exportador mundial de água engarrafada, mas enfrenta crise hídrica, com comunidades sem acesso à água potável. Em situação paradoxal, Fiji tem recebido doações de água enquanto exporta versão de luxo.",
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
     {
-      "title": "O que o avanço da ultradireita representa para imigrantes na Espanha?",
-      "link": "https://www.dw.com/pt-br/o-que-o-avanço-da-ultradireita-representa-para-imigrantes-na-espanha/a-80108240?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-01T15:52:00.000Z",
-      "summary": "Vox ampliou sua bancada e deve ser peça-chave para a formação do próximo governo espanhol, liderado pelos conservadores do PP. Especialistas avaliam o que pode mudar para os imigrantes, especialmente para os latinos.",
+      "title": "As lições de Warren Buffett para investidores na era da IA",
+      "link": "https://www.dw.com/pt-br/as-lições-de-warren-buffett-para-investidores-na-era-da-ia/a-80116600?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-02T14:12:00.000Z",
+      "summary": "Apelidado de \"Oráculo de Omaha\", investidor que morreu aos 96 anos deixou mais do que uma fortuna bilionária: uma filosofia de investimento baseada em paciência, disciplina e empresas de qualidade.",
       "source": "DW Brasil",
       "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "7 lições de Warren Buffett, que começou a investir aos 11 e se aposentou com US$ 144 bi",
+      "link": "https://www.bbc.com/portuguese/articles/c6y4977n4g3lo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T14:06:58.000Z",
+      "summary": "Buffett desenvolveu sua própria forma de administrar os negócios, concentrando-se em investimentos de longo prazo e evitando a compra e venda rápida de ações.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Efeito Trabuco? Por que economistas estão mais otimistas com a economia apesar da queda do PIB",
+      "link": "https://www.bbc.com/portuguese/articles/cv8e09792623o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T12:09:28.000Z",
+      "summary": "A economia perdeu força no terceiro trimestre e deve crescer pouco em 2027, mas a indicação de Luiz Carlos Trabuco para a Fazenda é vista como sinal de compromisso com o ajuste das contas públicas e reduz risco de recessão.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Extremistas israelenses incendeiam igrejas na Cisjordânia: 'atos repugnantes', diz embaixador dos EUA",
+      "link": "https://www.bbc.com/portuguese/articles/cmly7knpzv70o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-02T11:49:28.000Z",
+      "summary": "Duas igrejas foram danificadas na Cisjordânia ocupada, uma delas com gravidade. Os responsáveis pelos ataques deixaram grafites com os dizeres \"guerra santa\".",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "BC divulga Ata da 67ª reunião do Comef",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21340/nota",
+      "date": "2026-12-02T11:02:36.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
+      "title": "Angola reforça diplomacia de paz ao completar meio século nas Nações Unidas",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855045",
+      "date": "2026-12-01T12:00:00.000Z",
+      "summary": "Estabilidade, desenvolvimento e alargamento da presença no sistema global são prioridades do país; ministro das Relações Exteriores Téte António diz à ONU News que país tem planos de cooperar com centro de formação de tropas de paz, abrigado pelo Brasil. &nbsp",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Ex-sócio da Fictor usou ‘laranja’ ligado a candidato a deputado para doar R$ 250 mil ao MDB, diz PF",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/ex-socio-da-fictor-usou-candidato-a-deputado-como-laranja-para-doar-r-250-mil-ao-mdb-aponta-pf/",
+      "date": "2026-12-01T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -532,15 +581,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cwly4v0m8mzyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-30T16:04:53.000Z",
       "summary": "Ministro da Fazenda escolhido por Lula, Luiz Carlos Trabuco fez sua carreira no Bradesco e tem sido comparado a Joaquim Levy, que ocupou a pasta por apenas 11 meses no governo Dilma.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "As razões para a vitória da direita na Espanha — e o que pode mudar se a direita radical entrar no governo",
-      "link": "https://www.bbc.com/portuguese/articles/cmq8l3vqyl4zo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-30T12:40:37.000Z",
-      "summary": "Poder de decisão do partido da direita radical dependerá das pastas que conseguir negociar com o PP.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -573,28 +613,10 @@
       "type": "oficial"
     },
     {
-      "title": "Massacre dos Porongos: a história da emboscada que vitimou mais de 100 soldados negros no RS",
-      "link": "https://www.bbc.com/portuguese/articles/cmrlg2z9y26xo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-30T10:42:49.000Z",
-      "summary": "Iphan aprovou tombamento de local marcado por um dos episódios mais polêmicos da Guerra dos Farrapos.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Por que clínica dedicada a reavaliar diagnósticos de TDAH e autismo está gerando controvérsias",
       "link": "https://www.bbc.com/portuguese/articles/c69w9dvnrnxro?at_medium=RSS&at_campaign=rss",
       "date": "2026-11-28T21:18:11.000Z",
       "summary": "Embora muitas pessoas considerem permanentes os diagnósticos de TDAH ou autismo, uma clínica financiada pelo governo na Suécia está reavaliando pessoas que sentem que as condições não as representam.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula está cometendo o mesmo erro de Dilma em 2015, diz Jones Manoel",
-      "link": "https://www.bbc.com/portuguese/articles/cmp3e7ke9epzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-28T13:31:27.000Z",
-      "summary": "Autodeclarado comunista radical, Jones Manoel critica ajuste nas contas feito por governo Lula e faz alerta sobre risco de repetir \"erros\" do governo de Dilma Rousseff.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -660,24 +682,6 @@
       "summary": "",
       "source": "Banco Central",
       "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "O Adicional Contracíclico de Capital Principal relativo ao Brasil segue em 0%",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21333/nota",
-      "date": "2026-11-25T21:26:53.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "Tentando entrar na Europa, jovens do Afeganistão se endividam pelo caminho",
-      "link": "https://news.un.org/feed/view/pt/story/2026/11/1855013",
-      "date": "2026-11-25T12:00:00.000Z",
-      "summary": "Algumas travessias duram até sete meses pela região dos Bálcãs; custo médio da jornada chega a € 7,5 mil; Itália, Alemanha e França são os destinos preferidos; agência da ONU entrevistou 1.045 migrantes afegãos.",
-      "source": "ONU News",
-      "cat": "internacional",
       "type": "oficial"
     }
   ],
