@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-03T21:48:42.621Z",
+  "updated": "2026-12-04T10:58:42.802Z",
   "market": {
     "ibov": {
       "price": 170703.08,
       "pct": -1.11,
-      "time": "2026-12-03T21:48:36.360Z",
+      "time": "2026-12-04T10:58:28.576Z",
       "history": [
-        {
-          "d": "2026-11-03",
-          "c": 165528.92
-        },
         {
           "d": "2026-11-04",
           "c": 167563.47
@@ -92,7 +88,7 @@
         },
         {
           "d": "2026-12-03",
-          "c": 170703.0781
+          "c": 170703.08
         }
       ]
     },
@@ -149,31 +145,274 @@
   },
   "news": [
     {
-      "title": "Saiba como cada deputado votou no PL das big techs",
-      "link": "https://www.poder360.com.br/poder-congresso/saiba-como-cada-deputado-votou-no-pl-das-big-techs/",
-      "date": "2026-12-03T21:38:02.000Z",
-      "summary": "Proposta cria superintendência no Cade para fiscalizar o setor digital; texto segue ao Senado com 311 votos favoráveis e 160 contrários",
+      "title": "Bitcoin atinge mínima em dois anos em meio a temores sobre criptografia por IA",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/04/bitcoin-atinge-minima-em-dois-anos-em-meio-a-temores-sobre-criptografia-por-ia.ghtml",
+      "date": "2026-12-04T10:54:40.000Z",
+      "summary": "O Bitcoin atingiu o menor valor em dois anos por causa da preocupações com o impacto potencial da inteligência artificial (IA) nos sistemas de segurança online. A maior criptomoeda do mundo caiu mais de 14% desde a manhã da quinta-feira (3/12), depois que algu",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Chuvas atrasam colheita de cana e puxam alta nos preços do etanol e do açúcar no mercado paulista, aponta USP",
+      "link": "https://g1.globo.com/sp/piracicaba-regiao/noticia/2026/12/04/chuvas-atrasam-colheita-de-cana-e-puxam-alta-nos-precos-do-etanol-e-do-acucar-no-mercado-paulista-aponta-usp.ghtml",
+      "date": "2026-12-04T10:37:39.000Z",
+      "summary": "Cultivo da cana-de-açúcar no interior de São Paulo Claudia Assencio/g1 Com demanda aquecida e oferta limitada, devido às chuvas nas regiões produtoras, as cotações dos etanóis anidro e hidratado tiveram altas no mercado paulista em novembro de 2026. Os preços ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Esquema de lavagem de dinheiro do Comando Vermelho em SP é alvo do Gaeco; R$ 2,2 bi são bloqueados",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/esquema-de-lavagem-de-dinheiro-do-comando-vermelho-em-sp-e-alvo-do-gaeco-r-22-bi-sao-bloqueados/",
+      "date": "2026-12-04T10:25:02.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo publica lista de 27 minerais críticos e estratégicos",
+      "link": "https://www.poder360.com.br/poder-governo/governo-publica-lista-de-27-minerais-criticos-e-estrategicos/",
+      "date": "2026-12-04T10:02:39.000Z",
+      "summary": "Resoluções apresentam justificativas para a inclusão das substâncias; conheça o estado de produção do Brasil e vulnerabilidades",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Nestlé investe R$ 30 milhões para abrir próprio ecommerce de nutrição e saúde",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/nestle-investe-r-30-milhoes-para-abrir-proprio-ecommerce-de-nutricao-e-saude.shtml",
-      "date": "2026-12-03T21:35:00.000Z",
-      "summary": "A Nestlé investiu R$ 30 milhões no Nestlé Nutre, ecommerce próprio que reúne todo o portfólio de nutrição e saúde da empresa. Leia mais (12/03/2026 - 18h35)",
+      "title": "Governo Lula: leia a agenda de ministros do governo nesta 6ª feira",
+      "link": "https://www.poder360.com.br/poder-governo/governo-lula-leia-a-agenda-de-ministros-do-governo-nesta-6a-feira-18/",
+      "date": "2026-12-04T09:15:56.000Z",
+      "summary": "Cúpula do Mercosul e compromissos em Palmas, Teresina e Fortaleza estão nas agendas de integrantes do Executivo",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Agenda de Lula: leia os compromissos do presidente nesta 6ª feira",
+      "link": "https://www.poder360.com.br/poder-governo/agenda-de-lula-leia-os-compromissos-do-presidente-nesta-6a-feira-8/",
+      "date": "2026-12-04T09:15:54.000Z",
+      "summary": "Presidente participa de cúpula do Mercosul, reúne-se com líderes de Paraguai e Uruguai e viaja a São Paulo",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Saiba quais ações estão na pauta do STF nesta 6ª feira",
+      "link": "https://www.poder360.com.br/poder-justica/saiba-quais-acoes-estao-na-pauta-do-stf-nesta-6a-feira/",
+      "date": "2026-12-04T09:15:18.000Z",
+      "summary": "Sessão virtual começa às 11h e inclui ações sobre a lei da dosimetria e as eleições para o governo do Rio",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sob pressão do PSB, PCdoB pede a Lula para manter Ministério da Ciência e Tecnologia",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/sob-pressao-do-psb-pcdob-pede-a-lula-para-manter-ministerio-da-ciencia-e-tecnologia.shtml",
+      "date": "2026-12-04T09:00:00.000Z",
+      "summary": "O PCdoB pediu a interlocutores do governo Lula para manter o Ministério da Ciência e Tecnologia, que atualmente controla. A própria presidente da legenda comunista, Luciana Santos, está à frente da pasta. Leia mais (12/04/2026 - 06h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Por que quase nada mudou 6 meses após classificação do PCC e CV como terroristas pelos EUA",
+      "link": "https://www.bbc.com/portuguese/articles/ck879lqpyrgpo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T08:45:24.000Z",
+      "summary": "Medida ampliou instrumentos para sanções e rastreamento financeiro, mas especialistas dizem que ainda não há evidências de enfraquecimento operacional das facções.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Suíça tenta resolver mistério de corpo preso no gelo há 70 anos",
+      "link": "https://www.dw.com/pt-br/suíça-tenta-resolver-mistério-de-corpo-preso-no-gelo-há-70-anos/a-80138350?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-04T08:33:00.000Z",
+      "summary": "Corpo foi descoberto em agosto por alpinista. Moedas encontradas com corpo indicam que ele teria desaparecido entre 1925 e meados da década de 1950.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF julga Lei da Dosimetria em meio à disputa pelo comando do Congresso e à pressão por impeachment",
+      "link": "https://www.estadao.com.br/politica/stf-julga-lei-da-dosimetria-em-meio-a-disputa-pelo-comando-do-congresso-e-a-pressao-por-impeachment/",
+      "date": "2026-12-04T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Senador pede que CGU apure se diretor da Anvisa favoreceu laboratórios de canetas emagrecedoras",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/senador-pede-que-cgu-apure-se-diretor-da-anvisa-favoreceu-laboratorios-de-canetas-emagrecedoras/",
+      "date": "2026-12-04T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Se governo segurar gastos, Brasil pode ter juro de um dígito em 2028, diz Mansueto Almeida",
+      "link": "https://www.estadao.com.br/economia/entrevista-mansueto-almeida-juro-um-digito/",
+      "date": "2026-12-04T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Menos bois, carne mais cara: por que a produção brasileira deve encolher em 2026 e 2027",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/menos-bois-carne-mais-cara-por-que-a-producao-brasileira-deve-encolher-em-2026-e-2027.ghtml",
+      "date": "2026-12-04T08:00:00.000Z",
+      "summary": "Imagem ilustrativa de carne bovina. Wenderson Araujo/CNA O Brasil está com menos gado disponível para o abate. No terceiro trimestre, o volume de animais abatidos foi o menor em quase dois anos, segundo dados do Instituto Brasileiro de Geografia e Estatística ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Incidentes cibernéticos podem custar R$ 46 bi por ano a organizações no Brasil, estima estudo",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/incidentes-ciberneticos-podem-custar-r-46-bi-por-ano-a-organizacoes-no-brasil-estima-estudo.shtml",
+      "date": "2026-12-04T08:00:00.000Z",
+      "summary": "Incidentes cibernéticos podem custar até R$ 45,8 bilhões por ano a empresas, entidades sem fins lucrativos e órgãos públicos no Brasil, segundo estudo divulgado nesta sexta-feira (4) pelo INCC (Instituto Nacional de Combate ao Cibercrime e Terrorismo). Leia ma",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Anvisa deu autorizações a farmácia de canetas emagrecedoras antes de local ficar pronto; empresa é de sócio do irmão de diretor da agência",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/03/anvisa-deu-autorizacoes-a-farmacia-de-canetas-emagrecedoras-antes-de-local-ficar-pronto-empresa-e-de-socio-do-irmao-do-diretor-da-agencia.ghtml",
-      "date": "2026-12-03T21:34:15.000Z",
-      "summary": "Fachada do edifício sede da Agência Nacional de Vigilância Sanitária (Anvisa). Marcelo Camargo/Agência Brasil A Agência Nacional de Vigilância Sanitária (Anvisa) concedeu autorizações para uma farmácia de manipulação de produtos estéreis — que incluem canetas ",
+      "title": "Crimes cibernéticos tiram R$ 57,8 bi do PIB do Brasil por ano, calcula INCC em estudo inédito",
+      "link": "https://www.estadao.com.br/economia/negocios/crimes-ciberneticos-tiram-r-578-bi-do-pib-do-brasil-por-ano-calcula-incc-em-estudo-inedito/",
+      "date": "2026-12-04T08:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF deve deixar para 2027 discussão sobre abertura de investigação de ministros por elo com Master",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-deve-deixar-para-2027-discussao-sobre-abertura-de-investigacao-de-ministros-por-elo-com-master.shtml",
+      "date": "2026-12-04T07:03:00.000Z",
+      "summary": "A expectativa no STF (Supremo Tribunal Federal) é a de que os relatórios sobre as suspeitas envolvendo as relações de seus ministros com o Banco Master sejam avaliados em plenário -com a participação de todos os integrantes na corte- apenas no próximo ano. Só ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Leitores avaliam decisão de Lula ao adiar indicação para o STF",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/frederico-vasconcelos/2026/12/leitores-avaliam-decisao-de-lula-ao-adiar-indicacao-para-o-stf.shtml",
+      "date": "2026-12-04T07:02:00.000Z",
+      "summary": "Surpreendeu a rapidez com que foi desarmado o lobby pela indicação ao Supremo Tribunal Federal de Luís Felipe Salomão, presidente do STJ (Superior Tribunal de Justiça). A escolha de quem ocupará a vaga aberta com a aposentadoria do ministro Luís Roberto Barros",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara avança com projeto que prevê até 3 anos de prisão para quem organiza ou divulga rachas",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/04/camara-avanca-com-projeto-que-preve-ate-3-anos-de-prisao-para-quem-organiza-ou-divulga-rachas.ghtml",
+      "date": "2026-12-04T07:00:02.000Z",
+      "summary": "Veículos suspeitos de participarem de racha são apreendidos pela PM porque estavam reunidos sem autorização num posto de combustíveis em São Paulo Reprodução/TV Globo A Comissão de Viação e Transportes da Câmara dos Deputados aprovou nesta semana um projeto de",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Políticos das cinco regiões do Brasil gastam com Réveillon mesmo com problemas financeiros",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/politicos-das-cinco-regioes-do-brasil-gastam-com-reveillon-mesmo-com-problemas-financeiros.shtml",
+      "date": "2026-12-04T07:00:00.000Z",
+      "summary": "Prefeitos de municípios das cinco regiões do Brasil preveem gastos com shows e festas de Réveillon, apesar do diagnóstico ruim na saúde fiscal. Leia mais (12/04/2026 - 04h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "STJ limita prazo de revisão da aposentadoria do INSS; entenda",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/stj-limita-prazo-de-revisao-da-aposentadoria-do-inss-entenda.shtml",
+      "date": "2026-12-04T07:00:00.000Z",
+      "summary": "O STJ (Superior Tribunal de Justiça) aplicou entendimento (Instituto Nacional do Seguro Social) e limitou o prazo de revisão da aposentadoria em julgamento do tema 1.370 na tarde desta quinta-feira (3). Leia mais (12/04/2026 - 04h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "BMW lança ofensiva de 15 modelos no Brasil em defesa contra avanço chinês",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/bmw-lanca-ofensiva-de-15-modelos-no-brasil-em-defesa-contra-avanco-chines.shtml",
+      "date": "2026-12-04T07:00:00.000Z",
+      "summary": "O BMW Group anunciou nesta quinta-feira (3) uma das maiores ofensivas da marca no mercado brasileiro, com a previsão de lançar 15 novos modelos no país em 2027. O anúncio ocorre em meio ao avanço de grandes montadoras chinesas no segmento liderado pela companh",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Líder na fabricação de botijões de gás paralisa produção após disparada de importação chinesa",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/lider-na-fabricacao-de-botijoes-de-gas-paralisa-producao-apos-disparada-de-importacao-chinesa.shtml",
+      "date": "2026-12-04T07:00:00.000Z",
+      "summary": "A importação de produtos da China acaba de colocar na lona as operações da maior fabricante de botijões de gás do Brasil. A Mangels, que está há 87 anos no mercado e lidera este setor, está paralisando integralmente sua linha de produção de botijões em Três Co",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula e Milei frente a frente: relembre os ataques e a crise diplomática entre os países",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/04/lula-e-milei-frente-a-frente-relembre-os-ataques-e-a-crise-diplomatica-entre-os-paises.ghtml",
+      "date": "2026-12-04T06:00:00.000Z",
+      "summary": "Crise diplomática: Brasil rebaixa embaixada na Argentina e descarta presença de Milei na posse O presidente Luiz Inácio Lula da Silva (PT) e seu equivalente argentino,Javier Milei, devem se encontrar na cúpula do Mercosul, nesta sexta-feira (4), em Buenos Aire",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
+    },
+    {
+      "title": "O escândalo da Nvidia e a guerra tecnológica entre Estados Unidos e China - O Assunto #1859",
+      "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/04/o-escandalo-da-nvidia-e-a-guerra-tecnologica-entre-estados-unidos-e-china-o-assunto-1859.ghtml",
+      "date": "2026-12-04T03:30:00.000Z",
+      "summary": "O presidente da Nvidia, Jensen Huang, prestou depoimento no Senado americano nesta quinta-feira (3) em meio a um escândalo que mistura suspeita de espionagem e disputa tecnológica entre Estados Unidos e China. O caso envolve um relacionamento extraconjugal com",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial",
+      "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
+      "date": "2026-12-04T03:04:17.000Z",
+      "summary": "Cúpula do Mercosul reúne líderes em meio a desgaste entre Lula e Milei e impasse comercial Mercosul vive uma encruzilhada, com Argentina e Uruguai pleiteando mais liberdade para fechar acordos por conta própria. Brasil acredita que negociações paralelas prejud",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Novos relatórios da PF sobre relação entre ministros do STF e Master podem arrastar crise no tribunal para 2027",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/04/novos-relatorios-da-pf-sobre-relacao-entre-ministros-do-stf-e-master-podem-arrastar-crise-no-tribunal-para-2027.ghtml",
+      "date": "2026-12-04T03:00:01.000Z",
+      "summary": "Sadi: Relatórios sobre ministros do STF no caso Master se tornam jogo de empurra na corte A determinação pelo presidente do Supremo Tribunal Federal (STF), Edson Fachin, para que a Polícia Federal (PF) aprofunde a análise de dados sobre as relações de quatro m",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Paraguai realizará segunda rodada de devolução de dinheiro aos afetados pelo escândalo do Ueno Bank",
+      "link": "https://www.estadao.com.br/economia/paraguai-segunda-etapa-devolucao-dinheiro-afetados-ueno-bank-npr/",
+      "date": "2026-12-04T00:42:55.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Motta comemora aprovação do projeto de lei dos mercados digitais",
+      "link": "https://www.camara.leg.br/noticias/1325930-motta-comemora-aprovacao-do-projeto-de-lei-dos-mercados-digitais",
+      "date": "2026-12-03T23:15:00.000Z",
+      "summary": "Presidente afirma que regras claras são necessárias diante das mudanças no setor",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Projeto que regula big techs divide deputados em temas como concorrência e censura",
+      "link": "https://www.camara.leg.br/noticias/1325880-projeto-que-regula-big-techs-divide-deputados-em-temas-como-concorrencia-e-censura",
+      "date": "2026-12-03T21:49:00.000Z",
+      "summary": "Proposta elaborada pelo governo foi aprovada pela Câmara com alterações e seguirá para votação no Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
     },
     {
       "title": "Câmara aprova projeto que torna feriado escolar o Dia do Professor comemorado em 15 de outubro",
@@ -194,24 +433,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Google passa a mostrar a sites quantos cliques vêm da IA",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/google-passa-a-mostrar-a-sites-quantos-cliques-vem-da-ia.shtml",
-      "date": "2026-12-03T21:25:00.000Z",
-      "summary": "O Google acaba de lançar uma série de atualizações em sua IA (inteligência artificial), em meio a críticas de sites de que o resumo oferecido no buscador pode substituir os cliques. Uma das novidades é que agora o Search Console vai mostrar quanto do tráfego v",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "TRE-ES manda deputado do PL explicar uso de R$ 310 mil recebidos de fundo eleitoral voltado para candidatos negros",
-      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/03/tre-es-manda-deputado-do-pl-explicar-uso-de-r-310-mil-recebidos-de-fundo-eleitoral-voltado-para-candidatos-negros.ghtml",
-      "date": "2026-12-03T21:22:01.000Z",
-      "summary": "Deputado estadual eleito Vitor Louzada (PL) Reprodução/Redes sociais O Tribunal Regional Eleitoral do Espírito Santo (TRE-ES) determinou que o deputado estadual eleito Vitor Louzada (PL) explique o uso de R$ 310 mil vindos do Fundo Eleitoral destinado ao finan",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Câmara aprova prêmio para jogadoras da seleção feminina de futebol participante da Copa de 1995",
       "link": "https://www.camara.leg.br/noticias/1325801-camara-aprova-premio-para-jogadoras-da-selecao-feminina-de-futebol-participante-da-copa-de-1995",
       "date": "2026-12-03T21:19:00.000Z",
@@ -219,15 +440,6 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Governo e Congresso enviam ao STF proposta para criar código de rastreio único de emendas parlamentares",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/03/governo-e-congresso-enviam-ao-stf-proposta-para-criar-identificador-unico-das-emendas-parlamentares.ghtml",
-      "date": "2026-12-03T21:14:46.000Z",
-      "summary": "O governo federal e o Congresso Nacional fecharam uma proposta conjunta para ampliar o rastreio das emendas parlamentares, recursos bilionários indicados por deputados e senadores no orçamento federal, principalmente para seus redutos eleitorais. De acordo com",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
     },
     {
       "title": "Em sessão especial, biomédicos pedem reconhecimento e piso salarial nacional",
@@ -239,33 +451,6 @@
       "type": "oficial"
     },
     {
-      "title": "Locação por temporada pode ser laboratório para desenvolvimento do turismo, dizem especialistas",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/seminariosfolha/2026/12/locacao-por-temporada-pode-ser-laboratorio-para-desenvolvimento-do-turismo-dizem-especialistas.shtml",
-      "date": "2026-12-03T21:10:00.000Z",
-      "summary": "O aluguel por temporada pode democratizar o acesso à hospedagem, distribuir os benefícios econômicos do turismo e complementar a rede hoteleira. Ao mesmo tempo, a expansão dessa modalidade levanta questões sobre seus efeitos no mercado imobiliário e na dinâmic",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Advogados defendem autonomia do condomínio para regular aluguel por plataforma",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/seminariosfolha/2026/12/advogados-defendem-autonomia-do-condominio-para-regular-aluguel-por-plataforma.shtml",
-      "date": "2026-12-03T21:10:00.000Z",
-      "summary": "O debate sobre o aluguel por temporada em condomínios pode ganhar uma definição nacional no próximo dia 9 de dezembro, quando está marcado no STJ (Superior Tribunal de Justiça) o julgamento do tema 1.443. Como a ação tramita no rito dos recursos repetitivos, t",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "MPF denuncia 45 pessoas por fraude em concursos públicos; Criminosos agiam em diversos Estados",
-      "link": "https://www.estadao.com.br/politica/mpf-denuncia-45-pessoas-por-fraude-em-concursos-publicos-nprp/",
-      "date": "2026-12-03T21:09:25.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "BC aprova aperfeiçoamentos nas regras do Sistema de Pagamentos Brasileiro",
       "link": "https://www.bcb.gov.br//detalhenoticia/21342/nota",
       "date": "2026-12-03T21:04:32.000Z",
@@ -275,53 +460,8 @@
       "type": "oficial"
     },
     {
-      "title": "Campanha de Marinho tem operação longe de holofotes, festa em barco e esforço por voto de Michelle",
-      "link": "https://www.estadao.com.br/politica/campanha-de-marinho-tem-operacao-longe-de-holofotes-festa-em-barco-e-esforco-por-voto-de-michelle/",
-      "date": "2026-12-03T21:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Busca por eficiência e produtividade impulsiona adoção de IA nas empresas, diz presidente da Lenovo",
-      "link": "https://www.estadao.com.br/economia/negocios/entrevista-ricardo-bloj-lenovo-ia-empresas/",
-      "date": "2026-12-03T21:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Casa no clima certo: equipamentos que fazem diferença na rotina",
-      "link": "https://www.estadao.com.br/economia/negocios/casa-no-clima-certo-equipamentos-que-fazem-diferenca-na-rotina/",
-      "date": "2026-12-03T20:57:47.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "PF indicia sete da cúpula do BMP por gestão fraudulenta e lavagem de dinheiro do crime organizado",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-indicia-sete-da-cupula-do-bmp-por-gestao-fraudulenta-e-lavagem-de-dinheiro-do-crime-organizado/",
-      "date": "2026-12-03T20:57:32.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Racha no Mercosul: Brasil e Paraguai defendem negociar em bloco; Argentina e Uruguai, flexibilidade para acordos individuais",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/03/racha-no-mercosul-brasil-e-paraguai-defendem-negociar-em-bloco-argentina-e-uruguai-flexibilidade-para-acordos-individuais.ghtml",
-      "date": "2026-12-03T20:54:54.000Z",
-      "summary": "Lula viaja para cúpula do Mercosul no Uruguai A reunião de chanceleres do Mercosul, nesta quinta-feira (3), em Montevidéu, expôs a divisão no bloco sobre como negociar acordos comerciais com outros países. De um lado, Brasil e Paraguai defendem que o Mercosul ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Câmara conclui votação do projeto que regulamenta concorrência de mercados digitais",
-      "link": "https://www.camara.leg.br/noticias/1325823-camara-conclui-votacao-do-projeto-que-regulamenta-concorrencia-de-mercados-digitais",
+      "title": "Câmara aprova projeto que regulamenta concorrência de mercados digitais",
+      "link": "https://www.camara.leg.br/noticias/1325823-camara-aprova-projeto-que-regulamenta-concorrencia-de-mercados-digitais",
       "date": "2026-12-03T20:44:00.000Z",
       "summary": "Texto seguirá para o Senado",
       "source": "Agência Câmara",
@@ -338,48 +478,12 @@
       "type": "oficial"
     },
     {
-      "title": "Comissão aprova projeto que permite comprovar trabalho rural anterior ao documento mais antigo",
-      "link": "https://www.camara.leg.br/noticias/1325750-comissao-aprova-projeto-que-permite-comprovar-trabalho-rural-anterior-ao-documento-mais-antigo",
-      "date": "2026-12-03T20:30:00.000Z",
-      "summary": "O projeto continua em análise na Câmara dos Deputados",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Japão põe pacifismo em xeque com plano de submarinos nucleares",
       "link": "https://www.dw.com/pt-br/japão-põe-pacifismo-em-xeque-com-plano-de-submarinos-nucleares/a-80136320?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-03T20:28:00.000Z",
       "summary": "Opositores temem que proposta para construir frota nuclear seja passo em direção a desenvolvimento de armas, o que vai contra a Constituição do país, traumatizado pelas bombas atômicas da Segunda Guerra Mundial.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula prepara convite para Kassab no Ministério das Cidades, e PSD terá dois cargos no primeiro escalão",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-prepara-convite-para-kassab-no-ministerio-das-cidades-e-psd-tera-dois-cargos-no-primeiro-escalao.shtml",
-      "date": "2026-12-03T20:27:00.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) prepara um convite formal para o presidente do PSD, Gilberto Kassab, assumir o Ministério das Cidades. Interlocutores do petista já levaram a proposta ao ex-prefeito de São Paulo, que acenou positivamente. Se confirm",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alcolumbre fala em buscar votos ao abraçar Moraes no Senado",
-      "link": "https://www.poder360.com.br/poder-justica/alcolumbre-fala-em-buscar-votos-ao-abracar-moraes-no-senado/",
-      "date": "2026-12-03T20:23:32.000Z",
-      "summary": "Diálogo se deu um dia depois de o presidente do Congresso anunciar que a indicação ao STF ficará para 2027",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dólar sobe e Bolsa cai com investidores atentos a novo ajuste fiscal",
-      "link": "https://www.poder360.com.br/poder-economia/dolar-sobe-e-bolsa-cai-com-investidores-atentos-a-novo-ajuste-fiscal/",
-      "date": "2026-12-03T20:17:22.000Z",
-      "summary": "Governo Lula deve anunciar novo pacote na 6ª feira, com uma proposta de emenda à Constituição e um projeto de lei",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -392,51 +496,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Entenda as medidas em discussão na segunda etapa do pacote fiscal do governo federal",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/03/entenda-as-medidas-em-discussao-na-segunda-etapa-do-pacote-fiscal-do-governo-federal.ghtml",
-      "date": "2026-12-03T20:15:05.000Z",
-      "summary": "Governo prepara nova PEC de Ajuste Fiscal O governo do presidente Luiz Inácio Lula da Silva (PT) prepara uma segunda etapa do pacote de ajuste fiscal, com medidas para conter o crescimento das despesas públicas e aumentar a arrecadação. A expectativa é que as ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Aprovado texto-base do projeto que regulamenta concorrência de mercados digitais; acompanhe",
-      "link": "https://www.camara.leg.br/noticias/1325785-aprovado-texto-base-do-projeto-que-regulamenta-concorrencia-de-mercados-digitais-acompanhe",
-      "date": "2026-12-03T20:15:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Câmara aprova projeto que regulamenta mercado de big techs",
-      "link": "https://www.poder360.com.br/poder-congresso/camara-aprova-projeto-que-regulamenta-mercado-de-big-techs/",
-      "date": "2026-12-03T20:09:53.000Z",
-      "summary": "Deputado Aliel Machado inclui trecho sobre liberdade de expressão e reduz prazo para revisão de obrigações das empresas",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Câmara aprova projeto de mercados digitais que amplia poderes do Cade sobre big techs",
-      "link": "https://www.estadao.com.br/economia/camara-aprova-texto-base-do-projeto-de-mercados-digitais-que-amplia-poderes-do-cade-sobre-big-techs/",
-      "date": "2026-12-03T20:00:59.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Conselho de Direitos Humanos quer que prefeitura cubra cruz nazista erguida na década de 30 no Amapá",
-      "link": "https://www.estadao.com.br/politica/conselho-de-direitos-humanos-quer-que-prefeitura-cubra-cruz-nazista-erguida-na-decada-de-30-no-amapa/",
-      "date": "2026-12-03T19:42:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "CMO aprova 16 relatórios setoriais do Orçamento de 2027",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/03/cmo-aprova-16-relatorios-setoriais-do-orcamento-de-2027",
       "date": "2026-12-03T19:32:31.000Z",
@@ -446,39 +505,12 @@
       "type": "oficial"
     },
     {
-      "title": "Vereadores acionam Ministério Público contra bonde de R$ 2,8 bi de Nunes sem nova licitação",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/vereadores-acionam-ministerio-publico-contra-bonde-de-r-28-bi-de-nunes-sem-nova-licitacao.shtml",
-      "date": "2026-12-03T19:30:00.000Z",
-      "summary": "Os vereadores paulistanos Nabil Bonduki (PT) e Renata Falzoni (PSB) levaram ao Ministério Público Estadual uma notícia de fato contra o Bonde São Paulo, projeto da gestão Ricardo Nunes (MDB) de VLE (veículo leve elétrico), que prevê investimentos de R$ 2,8 bil",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Alemanha quer ser capaz de travar \"guerra espacial\" até 2029",
       "link": "https://www.dw.com/pt-br/alemanha-quer-ser-capaz-de-travar-guerra-espacial-até-2029/a-80135903?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-03T19:28:00.000Z",
       "summary": "Governo alemão planeja investimento multibilionário em \"estratégia de segurança espacial\" para combater satélites inimigos a partir do solo e garantir locais para futuros lançamentos.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Empresa de esposa de Ney Bello, juiz cotado para o STF, recebeu R$ 11,7 milhões do Master",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/esposa-de-ney-bello-juiz-cotado-para-o-stf-recebeu-r-117-milhoes-do-master.shtml",
-      "date": "2026-12-03T19:13:00.000Z",
-      "summary": "A empresa de Gabriela Gaspar Bello, esposa do juiz federal Ney Bello, recebeu R$ 11,7 milhões do Banco Master. O magistrado do TRF-1 (Tribunal Regional Federal da 1ª Região) está entre os cotados para a vaga aberta no STF (Supremo Tribunal Federal). Leia mais ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin tenta evitar interferência de Andrei e diz que relatórios devem ser feitos por equipe técnica da PF",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-novos-relatorios-devem-ser-feitos-por-equipe-tecnica-da-pf.shtml",
-      "date": "2026-12-03T19:03:00.000Z",
-      "summary": "A decisão do presidente do STF (Supremo Tribunal Federal), Edson Fachin, de determinar à Polícia Federal a produção de relatórios complementares sobre suspeitas envolvendo ministros da corte buscou blindar os investigadores de possíveis interferências do diret",
-      "source": "Folha",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -491,33 +523,6 @@
       "type": "oficial"
     },
     {
-      "title": "Amazon encomenda 120 lançamentos à Blue Origin para acelerar projeto de internet via satélite",
-      "link": "https://g1.globo.com/inovacao/noticia/2026/12/03/amazon-encomenda-120-lancamentos-a-blue-origin-para-acelerar-projeto-de-internet-via-satelite.ghtml",
-      "date": "2026-12-03T18:47:53.000Z",
-      "summary": "Foguete New Glenn, da Blue Origin, decola em seu voo inaugural na Estação da Força Espacial de Cabo Canaveral, na Flórida, Estados Unidos, em 16 de janeiro de 2025. REUTERS/Joe Skipper/Arquivo A Amazon anunciou nesta quinta-feira (3) que fechou um acordo com a",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Petrobras completa 25 anos de listagem de ações em NY; veja o peso do mercado dos EUA para a estatal",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/03/petrobras-em-nova-york-veja-o-peso-do-mercado-americano-para-a-estatal.ghtml",
-      "date": "2026-12-03T17:15:05.000Z",
-      "summary": "Presidente da Petrobras, Magda Chambriard na refinaria da Petrobras Gabriel Passos (REGAP) Washington Alves/Reuters A Petrobras celebrou nesta quarta-feira (2) os 25 anos da conclusão da listagem de suas ações na Bolsa de Valores de Nova York (NYSE). A preside",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Meta vai restringir conteúdos feitos com IA sem identificação no Instagram e Facebook",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/03/instagram-restringe-recomendacoes-de-conteudo-realista-gerado-por-ia-sem-identificacao.ghtml",
-      "date": "2026-12-03T15:58:14.000Z",
-      "summary": "Facebook e Instagram AP Photo/Richard Drew A Meta, dona do Instagram e do Facebook, começou, na quarta-feira (2), a implementar novas regras para identificar conteúdos criados com inteligência artificial em seus aplicativos. Entre as mudanças, está a restrição",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Versões conflitantes da Nvidia ampliam pressão do Congresso dos EUA",
       "link": "https://www.dw.com/pt-br/versões-conflitantes-da-nvidia-ampliam-pressão-do-congresso-dos-eua/a-80133069?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-03T15:47:00.000Z",
@@ -527,12 +532,21 @@
       "type": "imprensa"
     },
     {
-      "title": "O que Musk pretende alcançar com fusão da Tesla e SpaceX",
-      "link": "https://www.dw.com/pt-br/o-que-musk-pretende-alcançar-com-fusão-da-tesla-e-spacex/a-80129774?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-03T14:29:00.000Z",
-      "summary": "Plano de fusão entre a empresa espacial e a montadora de veículos elétricos de Elon Musk pode ser concluído até o fim do ano. Mas qualquer acordo enfrentará forte resistência de acionistas e obstáculos regulatórios.",
-      "source": "DW Brasil",
-      "cat": "internacional",
+      "title": "Além da credibilidade de Trabuco, é preciso apresentar propostas com urgência, diz ex-Tesouro",
+      "link": "https://www.estadao.com.br/economia/entrevista-jeferson-bittencourt-credibilidade-trabuco-propostas-urgencia/",
+      "date": "2026-12-03T15:08:40.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Adiamento de escolha de ministro amplia tempo de vacância no STF; veja lista",
+      "link": "https://www.estadao.com.br/politica/adiamento-de-escolha-de-ministro-amplia-tempo-de-vacancia-no-stf-veja-lista-nprp/",
+      "date": "2026-12-03T13:35:16.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -644,15 +658,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Profissionais trans têm baixa presença na liderança; ‘onda de transfobia’ é vista como obstáculo",
-      "link": "https://www.estadao.com.br/economia/governanca/profissionais-trans-lideranca-onda-transfobia-obstaculo/",
-      "date": "2026-11-27T13:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Na ONU, Angola reafirma compromisso com reconciliação nacional e direitos humanos",
       "link": "https://news.un.org/feed/view/pt/story/2026/11/1855027",
       "date": "2026-11-27T12:00:00.000Z",
@@ -678,15 +683,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Lula abriu arquivos de Bolsonaro, mas mantém sigilo sobre gastos e decisões do próprio mandato",
-      "link": "https://www.bbc.com/portuguese/articles/cqdj1d3yd4pzo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-11-24T11:28:48.000Z",
-      "summary": "Governo federal abriu documentos da gestão anterior e reviu decisões de sigilo, mas continua negando informações com base na proteção de dados pessoais e da segurança presidencial, incluindo gastos do cartão corporativo.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     }
   ],
   "errors": [
