@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-04T19:41:02.015Z",
+  "updated": "2026-12-05T02:21:34.030Z",
   "market": {
     "ibov": {
-      "price": 170770.33,
-      "pct": 0.04,
-      "time": "2026-12-04T19:40:56.678Z",
+      "price": 170284.48,
+      "pct": -0.25,
+      "time": "2026-12-05T02:21:27.925Z",
       "history": [
-        {
-          "d": "2026-11-04",
-          "c": 167563.47
-        },
         {
           "d": "2026-11-05",
           "c": 166191.45
@@ -92,7 +88,7 @@
         },
         {
           "d": "2026-12-04",
-          "c": 170770.3281
+          "c": 170284.48
         }
       ]
     },
@@ -149,48 +145,372 @@
   },
   "news": [
     {
-      "title": "Comissão aprova projeto que prevê pena de 25 a 40 anos para feminicídio político",
-      "link": "https://www.camara.leg.br/noticias/1326181-comissao-aprova-projeto-que-preve-pena-de-25-a-40-anos-para-feminicidio-politico",
-      "date": "2026-12-04T19:32:00.000Z",
-      "summary": "Proposta continua em análise na Câmara dos Deputados",
-      "source": "Agência Câmara",
+      "title": "Definição de nova pena a Bolsonaro dependerá do STF após julgamento da Lei da Dosimetria",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/definicao-de-nova-pena-a-bolsonaro-dependera-do-stf-apos-julgamento-da-lei-da-dosimetria.shtml",
+      "date": "2026-12-05T02:00:00.000Z",
+      "summary": "Se validada pelo STF (Supremo Tribunal Federal), a Lei da Dosimetria reduzirá a pena de 27 anos e 3 meses imposta ao ex-presidente Jair Bolsonaro pela trama golpista, mas o tamanho desse abatimento ainda é incerto. Leia mais (12/04/2026 - 23h00)",
+      "source": "Folha",
       "cat": "politica",
-      "type": "oficial"
+      "type": "imprensa"
     },
     {
-      "title": "PGR denuncia ex-presidente do INSS por lavagem de dinheiro e organização criminosa",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pgr-denuncia-ex-presidente-do-inss-por-lavagem-de-dinheiro-e-organizacao-criminosa/",
-      "date": "2026-12-04T19:31:44.000Z",
+      "title": "Google descumpriu regras do TSE e divulgou propaganda eleitoral apesar de proibição",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/google-descumpriu-regras-do-tse-e-divulgou-propaganda-eleitoral-apesar-de-proibicao.shtml",
+      "date": "2026-12-05T02:00:00.000Z",
+      "summary": "O Google descumpriu nas eleições as regras estabelecidas pelo TSE (Tribunal Superior Eleitoral) ao permitir propaganda de candidatos em suas plataformas, inclusive no dia da votação, quando há vedação à publicidade. A empresa se recusou a cumprir as normas de ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "'Tudo Pode Ser Visto' pinta retrato impreciso de Elizabeth Holmes, fundadora da Theranos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tudo-pode-ser-visto-pinta-retrato-impreciso-de-elizabeth-holmes-fundadora-da-theranos.shtml",
+      "date": "2026-12-05T02:00:00.000Z",
+      "summary": "Condenada a 11 anos de prisão por fraude criminal, a ex-empresária Elizabeth Holmes, 42, teve seus últimos 34 dias em liberdade retratados no documentário \"Tudo Pode Ser Visto\", dirigido pela dupla Nathan Fielder e Lance Oppenheim. Leia mais (12/04/2026 - 23h0",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "A proteção do consumidor termina na fronteira?",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/sergio-zimerman/2026/12/a-protecao-do-consumidor-termina-na-fronteira.shtml",
+      "date": "2026-12-05T02:00:00.000Z",
+      "summary": "Tem uma contradição no Brasil que eu não consigo entender. Leia mais (12/04/2026 - 23h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Por unanimidade, TSE aprova contas da chapa de Lula e Alckmin",
+      "link": "https://www.poder360.com.br/poder-eleicoes-2026/por-unanimidade-tse-aprova-contas-da-chapa-de-lula-e-alckmin/",
+      "date": "2026-12-05T01:59:39.000Z",
+      "summary": "A aprovação das contas se deu sem ressalvas; a Corte Eleitoral também aprovou a totalização de votos das eleições de 2026",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula, Alckmin e Janones participam de jantar do grupo Prerrogativas em São Paulo",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/04/lula-alckmin-janones-prerrogativas.ghtml",
+      "date": "2026-12-05T01:58:54.000Z",
+      "summary": "Lula e primeira-dama, Janja da Silva, no evento do grupo Prerrogativas em SP nesta sexta-feira (4). Hadass Leventhal / g1 O presidente Luiz Inácio Lula da Silva (PT) participou, na noite desta sexta-feira (4), de um jantar promovido pelo grupo de advogados Pre",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nvidia adia balanço trimestral e admite falhas em investigação sobre CEO",
+      "link": "https://www.poder360.com.br/poder-tech/nvidia-adia-balanco-trimestral-e-admite-falhas-em-investigacao-sobre-ceo/",
+      "date": "2026-12-05T01:54:00.000Z",
+      "summary": "Apuração do conselho envolve relação de Jensen Huang com ex-executiva da Megaspeed, regras de exportação e falhas nos controles internos",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
+      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-05T01:49:33.000Z",
+      "summary": "Novas regras podem beneficiar ex-presidente e outros 454 condenados pela tentativa de golpe do 8 de janeiro. Se relatório de Alexandre de Moraes for acompanhado por mais um ministro, será formada maioria para chancelar lei criada pelo Congresso.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Janones é recebido com gritos de general e homenageado em festa do Prerrogativas com a presença de Lula",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-e-recebido-com-gritos-de-general-e-homenageado-em-festa-do-prerrogativas-com-a-presenca-de-lula.shtml",
+      "date": "2026-12-05T01:28:00.000Z",
+      "summary": "O deputado federal André Janones (Rede-MG) foi homenageado pelo grupo Prerrogativas na noite desta sexta-feira (4) durante a festa de fim de ano do coletivo jurídico de esquerda, que contou com a presença do presidente Lula (PT). Leia mais (12/04/2026 - 22h28)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula participa de jantar do Prerrogativas com homenagem a Janones e show de Zeca Pagodinho",
+      "link": "https://www.estadao.com.br/politica/lula-participa-de-jantar-do-prerrogativas-com-homenagem-a-janones-e-show-de-zeca-pagodinho/",
+      "date": "2026-12-05T01:10:45.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Senado fará na terça sessão especial em homenagem à trajetória de Paulo Paim",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senado-fara-na-terca-sessao-especial-em-homenagem-a-trajetoria-de-paulo-paim",
-      "date": "2026-12-04T19:16:16.000Z",
-      "summary": "O Senado promove uma sessão especial na terça-feira (8), às 9h, em homenagem à trajetória política do senador Paulo Paim (PT-RS). Em fevereiro de 2027, o parlamentar gaúcho encerra 40 anos de mandatos legislativos, iniciados na Assembleia Nacional Constituinte",
-      "source": "Agência Senado",
+      "title": "Lula diz que apoiadores de ministra negra para o STF ‘não podem ter pressa’; movimento reage",
+      "link": "https://www.estadao.com.br/politica/lula-diz-que-apoiadores-de-ministra-negra-para-o-stf-nao-podem-ter-pressa-nprp/",
+      "date": "2026-12-05T01:07:27.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "politica",
-      "type": "oficial"
+      "type": "imprensa"
     },
     {
-      "title": "Lula diz que ficou feliz com derrotas de Trump e Netanyahu",
-      "link": "https://www.poder360.com.br/poder-governo/lula-diz-que-ficou-feliz-com-derrotas-de-trump-e-netanyahu/",
-      "date": "2026-12-04T19:15:56.000Z",
-      "summary": "Presidente mencionou eleições nos Estados Unidos e em Israel ao receber prêmio no Uruguai; chamou resultados de 3 alegrias na mesma semana",
+      "title": "Afinal, por que gostávamos tanto de Warren Buffett?",
+      "link": "https://www.estadao.com.br/economia/fabio-gallo/afinal-por-que-gostavamos-tanto-de-warren-buffett/",
+      "date": "2026-12-05T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "O sucesso do futuro ministro da Fazenda exigirá total autonomia para decisões politicamente difíceis",
+      "link": "https://www.estadao.com.br/economia/jose-marcio-camargo/o-sucesso-do-futuro-ministro-da-fazenda-exigira-total-autonomia-para-decisoes-politicamente-dificeis/",
+      "date": "2026-12-05T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Responsabilidade fiscal deve estar a serviço da justiça social, diz Lula em discurso lido por Mauro Vieira",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/responsabilidade-fiscal-deve-estar-a-servico-da-justica-social-diz-lula-em-discurso-lido-por-mauro-vieira.shtml",
+      "date": "2026-12-05T00:52:00.000Z",
+      "summary": "O ministro das Relações Exteriores, Mauro Vieira, afirmou nesta sexta-feira (4) que \"a responsabilidade fiscal deve estar a serviço do desenvolvimento e da justiça social\" ao ler um discurso do presidente Luiz Inácio Lula da Silva (PT) no Uruguai, onde ocorria",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mercosul evita mencionar divergência entre Lula e Milei sobre acordos",
+      "link": "https://www.poder360.com.br/poder-internacional/mercosul-evita-mencionar-divergencia-entre-lula-e-milei-sobre-acordos/",
+      "date": "2026-12-05T00:41:46.000Z",
+      "summary": "Documento divulgado ao fim da cúpula não menciona a possibilidade de acordos comerciais negociados fora do bloco",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Cigarros apreendidos pela Receita vão virar fertilizante no Espírito Santo",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/cigarros-apreendidos-pela-receita-vao-virar-fertilizante-no-espirito-santo.shtml",
-      "date": "2026-12-04T19:12:00.000Z",
-      "summary": "A Receita Federal apreendeu em 2026 no Espírito Santo mais de 488 mil maços de cigarros, avaliados em aproximadamente R$ 3,2 milhões. O material apreendido vai virar fertlizante para ser usado nas plantações e contribuir para a pesquisa agrícola, graças a uma ",
+      "title": "China é apontada como responsável por invadir, com ajuda de IA, sistemas de várias agências dos EUA",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/china-e-apontada-como-responsavel-por-invadir-com-ajuda-de-ia-sistemas-de-varias-agencias-dos-eua.shtml",
+      "date": "2026-12-05T00:37:00.000Z",
+      "summary": "Hackers ligados à China são os prováveis responsáveis por várias invasões recentes a sistemas de computadores do governo americano, entre elas redes sensíveis usadas pela CIA e pelo FBI. Os ataques cibernéticos empregaram uma ferramenta avançada de invasão que",
       "source": "Folha",
       "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "OAB vai ao STF contra uso indiscriminado do sigilo de 100 anos",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/oab-vai-ao-stf-contra-uso-indiscriminado-do-sigilo-de-100-anos/",
+      "date": "2026-12-05T00:06:30.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Disputa por IA e terras-raras desafia autonomia do Brasil, diz Abin",
+      "link": "https://www.poder360.com.br/poder-tech/disputa-por-ia-e-terras-raras-desafia-autonomia-do-brasil-diz-abin/",
+      "date": "2026-12-05T00:05:17.000Z",
+      "summary": "Importações de bens de tecnologia da informação e comunicação foram 24 vezes maiores que as exportações na última década",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Demissionário, presidente do Memorial da América Latina cita divergência institucional com gestão Tarcísio",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/demissionario-presidente-do-memorial-da-america-latina-cita-divergencia-institucional-com-gestao-tarcisio.shtml",
+      "date": "2026-12-05T00:00:00.000Z",
+      "summary": "Pedro Machado Mastrobuono, que renunciou à presidência do Memorial da América Latina nesta quinta-feira (3), afirma que teve \"divergências institucionais\" com a gestão do governador Tarcísio de Freitas (Republicanos). Leia mais (12/04/2026 - 21h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Em discurso lido por Vieira, Lula defende responsabilidade fiscal ‘a serviço da justiça social’",
+      "link": "https://www.estadao.com.br/economia/em-discurso-lido-por-vieira-lula-defende-responsabilidade-fiscal-a-servico-a-da-justica-social/",
+      "date": "2026-12-04T23:57:13.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula vai sancionar com veto parcial projeto de lei das dívidas rurais, em ‘gesto’ ao agro",
+      "link": "https://www.estadao.com.br/economia/agronegocios/lula-vai-sancionar-com-veto-parcial-projeto-de-lei-das-dividas-rurais-em-gesto-ao-agro/",
+      "date": "2026-12-04T23:35:50.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comunicado conjunto do Mercosul não inclui divergência entre Lula e Milei sobre negociações fora do bloco",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/04/comunicado-conjunto-do-mercosul-deixa-de-fora-divergencia-entre-lula-e-milei-sobre-negociacoes-fora-do-bloco.ghtml",
+      "date": "2026-12-04T22:18:27.000Z",
+      "summary": "Javier Milei fala em cúpula do Mercosul REUTERS A cúpula do Mercosul acabou nesta sexta-feira (4) sem apontar uma conclusão sobre o tema que dominou o encontro: a possibilidade de os países-membros negociarem ou não acordos comerciais individualmente, sem a pa",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Suposta conversa entre Macron e Burnham acirra tensões com Rússia",
+      "link": "https://www.dw.com/pt-br/suposta-conversa-entre-macron-e-burnham-acirra-tensões-com-rússia/a-80147060?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-04T22:15:00.000Z",
+      "summary": "Moscou convoca embaixadores após transcrição de diálogo não comprovado entre francês Emmanuel Macron e inglês Andy Burnham; líderes europeus acusam Kremlin de fazer campanha de desinformação.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lei proíbe mamadeiras, bicos e chupetas com bisfenol-A na composição",
+      "link": "https://www.camara.leg.br/noticias/1326035-lei-proibe-mamadeiras-bicos-e-chupetas-com-bisfenol-a-na-composicao",
+      "date": "2026-12-04T21:46:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão debate impactos duradouros da pandemia sobre as mulheres",
+      "link": "https://www.camara.leg.br/noticias/1325975-comissao-debate-impactos-duradouros-da-pandemia-sobre-as-mulheres",
+      "date": "2026-12-04T21:38:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "EUA autorizam fuzilamento de autor de massacre em base militar",
+      "link": "https://www.dw.com/pt-br/eua-autorizam-fuzilamento-de-autor-de-massacre-em-base-militar/a-80147037?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-04T21:36:00.000Z",
+      "summary": "Mais de 17 anos após um dos ataques mais letais em uma instalação militar americana, condenado enfrentará pelotão de fuzilamento, a primeira execução do tipo desde a Segunda Guerra Mundial.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "PEC proíbe agressores de mulheres de assumirem cargos públicos",
+      "link": "https://www.estadao.com.br/politica/senadora-propoe-pec-proibe-agressores-de-mulheres-de-assumirem-cargos-publicos-nprp/",
+      "date": "2026-12-04T21:33:30.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova política permanente de combate ao feminicídio",
+      "link": "https://www.camara.leg.br/noticias/1326190-comissao-aprova-politica-permanente-de-combate-ao-feminicidio",
+      "date": "2026-12-04T21:22:00.000Z",
+      "summary": "Proposta segue em análise na Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Ministro de Vargas, Jango propôs dobrar salário mínimo e inflamou golpistas",
+      "link": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/ministro-de-vargas-jango-propos-dobrar-salario-minimo-e-inflamou-golpistas",
+      "date": "2026-12-04T21:14:36.000Z",
+      "summary": "",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "O que é \"looksmaxxing\", trend estética que pode ameaçar a saúde",
+      "link": "https://www.dw.com/pt-br/o-que-é-looksmaxxing-trend-estética-que-pode-ameaçar-a-saúde/a-80146876?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-04T20:55:00.000Z",
+      "summary": "Subcultura difundida nas redes sociais incentiva homens jovens a maximizar a aparência com práticas que vão de exercícios e dietas a jejuns extremos, uso de substâncias e até golpes nos ossos da face.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senado-cultural-abre-ao-publico-na-quinta-com-exposicao-sobre-os-200-anos-da-casa",
+      "date": "2026-12-04T20:46:15.000Z",
+      "summary": "Brasília ganhará nos próximos dias um novo espaço dedicado à arte, à cultura e à história do país. O Senado Cultural - Senador Eunício Oliveira será inaugurado na quarta-feira (9) e aberto à visitação pública na quinta-feira (10), com entrada gratuita. Localiz",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova oferta de tecnologias pelo SUS para diagnóstico precoce do autismo",
+      "link": "https://www.camara.leg.br/noticias/1326243-comissao-aprova-oferta-de-tecnologias-pelo-sus-para-diagnostico-precoce-do-autismo",
+      "date": "2026-12-04T20:33:00.000Z",
+      "summary": "Proposta segue em análise na Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Conselho de Comunicação Social debate regras para grandes plataformas digitais; participe",
+      "link": "https://www.camara.leg.br/noticias/1325953-conselho-de-comunicacao-social-debate-regras-para-grandes-plataformas-digitais-participe",
+      "date": "2026-12-04T20:21:00.000Z",
+      "summary": "Projeto já foi aprovado pela Câmara e agora será analisado pelo Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Senadores e prefeitos discutem pautas prioritárias para os municípios na terça",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senadores-e-prefeitos-discutem-pautas-prioritarias-para-os-municipios-na-terca",
+      "date": "2026-12-04T20:05:20.000Z",
+      "summary": "O Senado promove na terça-feira (8), às 13h, uma sessão de debates — com a participação de prefeitos — para discutir pautas consideradas prioritárias para os municípios. A sessão foi proposta pelo presidente do Senado, Davi Alcolumbre, por meio de um requerime",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "IA da Meta pode dedurar quem não te segue de volta no Instagram; veja como fazer",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/04/descobrir-quem-nao-segue-de-volta-instagram.ghtml",
+      "date": "2026-12-04T20:03:13.000Z",
+      "summary": "IA do Instagram mostra quem você segue, mas não te segue Arte/g1 O Muse, agente de inteligência artificial da Meta que executa tarefas em seu nome e chegou ao Brasil na última quinta-feira (3), também é capaz de \"dedurar\" quem não te segue de volta no Instagra",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Em sessão especial no Senado, delegados defendem autonomia para investigar",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/em-sessao-especial-no-senado-delegados-defendem-autonomia-para-investigar",
+      "date": "2026-12-04T19:59:59.000Z",
+      "summary": "Delegados de polícia defenderam nesta sexta-feira (4), em sessão especial no Senado, a garantia de autonomia profissional e o respeito às atribuições da categoria. Eles saudaram o aprimoramento da legislação, mas ressaltaram que investigar é um ato que às veze",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Os principais desafios do quarto mandato de Lula",
+      "link": "https://www.dw.com/pt-br/os-principais-desafios-do-quarto-mandato-de-lula/a-80093290?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-04T19:53:00.000Z",
+      "summary": "Presidente toma posse em janeiro tendo que lidar com novos e velhos problemas, entre eles garantir uma base com um Congresso que pendeu mais à direita, negociar com Trump e a crise do STF, além de preparar sucessor.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ela gastou milhões com o ex-marido e sua família, até que eles a mataram de forma macabra",
+      "link": "https://www.bbc.com/portuguese/articles/cqr7gjk5gnvvo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-04T19:42:20.000Z",
+      "summary": "O assassinato de Abby Choi se tornou um dos crimes mais notórios da história de Hong Kong.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "PGR faz a primeira denúncia da Operação Sem Desconto, que mirou fraudes no INSS",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/04/pgr-faz-a-primeira-denuncia-da-operacao-sem-desconto-que-mirou-fraudes-no-inss.ghtml",
+      "date": "2026-12-04T19:40:34.000Z",
+      "summary": "O ex-presidente do INSS, Alessandro Stefanutto; o ex-ministro do Trabalho e Previdência, Ahmed Mohamad (José Carlos) Oliveira; e o Dep. Euclydes Pettersen Divulgação/INSS, Geraldo Magela/Agência Senado e Vinicius Loures/Câmara dos Deputados A Procuradoria-Gera",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova suspensão da CNH por 12 meses para agressor que usar veículo em violência contra mulher",
+      "link": "https://www.camara.leg.br/noticias/1326015-comissao-aprova-suspensao-da-cnh-por-12-meses-para-agressor-que-usar-veiculo-em-violencia-contra-mulher",
+      "date": "2026-12-04T19:38:00.000Z",
+      "summary": "Proposta segue em análise na Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "A Alemanha está se preparando para uma guerra espacial?",
+      "link": "https://www.dw.com/pt-br/a-alemanha-está-se-preparando-para-uma-guerra-espacial/a-80146596?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-04T19:31:00.000Z",
+      "summary": "Berlim pretende aprovar ainda este ano pacote bilionário para proteger e atacar satélites em meio à crescente militarização do espaço; Rússia, China, EUA, Irã e Coreia do Norte ampliam capacidades na área.",
+      "source": "DW Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -203,42 +523,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Direitos para operadores de telemarketing",
-      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/direitos-para-operadores-de-telemarketing",
-      "date": "2026-12-04T19:10:50.000Z",
-      "summary": "",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Planalto confirma show de Roger Waters, ex-Pink Floyd, na posse de Lula",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/planalto-confirma-show-de-roger-waters-ex-pink-floyd-na-posse-de-lula.shtml",
-      "date": "2026-12-04T19:09:00.000Z",
-      "summary": "O Planalto confirmou nesta sexta-feira (4), por meio de nota da coordenação da cerimônia de posse do próximo mandato de Lula (PT), que o cantor britânico Roger Waters será uma das atrações musicais do evento. Waters foi baixista, vocalista e principal letrista",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Senado muda regras para contratação de jovens aprendizes e reduz à metade multa prevista pela Câmara",
-      "link": "https://www.estadao.com.br/economia/senado-muda-regras-para-contratacao-de-jovens-aprendizes-e-reduz-a-metade-multa-prevista-pela-camara/",
-      "date": "2026-12-04T19:06:39.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei cria Dia Nacional da Música Instrumental Hermeto Pascoal",
-      "link": "https://www.camara.leg.br/noticias/1326120-lei-cria-dia-nacional-da-musica-instrumental-hermeto-pascoal",
-      "date": "2026-12-04T19:06:00.000Z",
-      "summary": "A data será celebrada em 22 de junho, dia do nascimento do compositor e multi-instrumentista alagoano",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Jensen Huang admite que chips de IA da Nvidia podem ter entrado ilegalmente na China",
       "link": "https://www.bbc.com/portuguese/articles/c3n0lylvxqqjo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-04T19:00:44.000Z",
@@ -248,210 +532,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Europa 'difama' carne do Mercosul para mascarar baixa competitividade, diz Lula",
+      "title": "Lula acusa Europa de difamar carne do Mercosul para mascarar baixa competitividade",
       "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/04/lula-carne-mercosul.ghtml",
       "date": "2026-12-04T18:57:38.000Z",
-      "summary": "O presidente Lula durante discurso em Montevidéu, no Uruguai Reprodução/Canal Gov O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (4) que \"difamar a carne exportada pelo Mercosul só serve para mascarar a baixa competitividade do setor agr",
+      "summary": "Europa 'difama' carne do Mercosul para mascarar baixa competitividade, diz Lula O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (4) que \"difamar a carne exportada pelo Mercosul só serve para mascarar a baixa competitividade do setor agríc",
       "source": "g1",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Rei Charles reúne executivos de big techs para discutir limites da IA",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/rei-charles-reune-executivos-de-big-techs-para-discutir-limites-da-ia.shtml",
-      "date": "2026-12-04T18:55:00.000Z",
-      "summary": "O Rei Charles 3º reuniu executivos de algumas das principais empresas de IA (inteligência artificial) enquanto o Reino Unido busca participar da elaboração de diretrizes globais para o desenvolvimento da tecnologia e evitar seus efeitos mais prejudiciais. Leia",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula e Milei se evitam durante foto oficial do Mercosul",
-      "link": "https://www.poder360.com.br/poder-internacional/lula-e-milei-se-evitam-durante-foto-oficial-do-mercosul/",
-      "date": "2026-12-04T18:54:05.000Z",
-      "summary": "Separados pelo uruguaio Orsi, presidentes não se cumprimentam no 1º encontro entre ambos desde a reeleição do petista",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Conib condena presença de Roger Waters em posse de Lula e cita histórico antissemita",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/conib-condena-presenca-de-roger-waters-em-posse-de-lula-e-cita-historico-antissemita.shtml",
-      "date": "2026-12-04T18:49:00.000Z",
-      "summary": "Principal entidade judaica do país, a Confederação Israelita do Brasil (Conib) divulgou nota em que critica duramente o convite ao músico Roger Waters para participar de um show na posse do presidente Luiz Inácio Lula da Silva, no dia 5 de janeiro, em Brasília",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Christine Lagarde vai assumir a presidência do Fórum Econômico Mundial",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/christine-lagarde-vai-assumir-a-presidencia-do-forum-economico-mundial.shtml",
-      "date": "2026-12-04T18:49:00.000Z",
-      "summary": "O WEF (Conselho de Curadores do Fórum Econômico Mundial) elegeu a atual presidente do BCE (Banco Central Europeu), Christine Lagarde, para o cargo de presidente do Fórum Econômico Mundial nesta sexta-feira (4). A decisão foi unânime entre os conselheiros. Leia",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Conselho de Comunicação debate concorrência entre plataformas digitais",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/conselho-de-comunicacao-debate-concorrencia-entre-plataformas-digitais",
-      "date": "2026-12-04T18:48:48.000Z",
-      "summary": "O Conselho de Comunicação Social (CCS) do Congresso Nacional debate na segunda-feira (7) a regulação da concorrência entre as grandes plataformas digitais no Brasil. A audiência pública está marcada para as 9h30. Os conselheiros vão analisar o projeto de lei q",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "PF realiza operação para investigar compra de votos com combustível no Pará",
-      "link": "https://www.estadao.com.br/politica/pf-realiza-operacao-para-investigar-compra-de-votos-com-combustivel-no-para-nprp/",
-      "date": "2026-12-04T18:48:34.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Participantes de debate na Câmara cobram indicação de mulher negra para o Supremo",
-      "link": "https://www.camara.leg.br/noticias/1325861-participantes-de-debate-na-camara-cobram-indicacao-de-mulher-negra-para-o-supremo",
-      "date": "2026-12-04T18:45:00.000Z",
-      "summary": "Segundo dados apresentados na reunião, mulheres ocupam 28% dos cargos eletivos da magistratura e 12% dos postos de chefia",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Lula lê cartaz com pedido por ministra negra no STF, mas diz não estar com 'pressa' porque terá 4 indicações a fazer",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/04/em-montevideu-lula-le-placa-com-pedido-de-ministra-negra-e-diz-que-nao-e-necessario-pressa-porque-ele-tem-4-indicacoes-a-fazer.ghtml",
-      "date": "2026-12-04T18:43:16.000Z",
-      "summary": "Lula lê cartaz com pedido por ministra negra no STF e diz que 'não é necessário pressa' O presidente Luiz Inácio Lula da Silva (PT) afirmou nesta sexta-feira (4) que não precisa \"ter pressa\" para indicar uma mulher negra para o Supremo Tribunal Federal (STF), ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "País volta a ter Ministério da Segurança Pública",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/pais-volta-a-ter-ministerio-da-seguranca-publica",
-      "date": "2026-12-04T18:42:08.000Z",
-      "summary": "Foi publicada no Diário Oficial da União nesta sexta-feira (4) a medida provisória que recria o Ministério da Segurança Pública. A nova pasta passa a comandar a Polícia Federal (PF), a Polícia Rodoviária Federal (PRF) e a Polícia Penal Federal, que deixam o Mi",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Europa difama carne do Mercosul para mascarar sua baixa competitividade, diz Lula",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/europa-difama-carne-do-mercosul-para-mascarar-sua-baixa-competitividade-diz-lula.shtml",
-      "date": "2026-12-04T18:39:00.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (4) restrições impostas pela União Europeia a produtos do Mercosul. A declaração ocorreu em seu discurso na 69ª cúpula do bloco, em Montevidéu. Leia mais (12/04/2026 - 15h39)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Planalto confirma Roger Waters na posse de Lula; veja lista dos artistas que ainda estão em negociação",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/04/planalto-confirma-roger-waters-daniela-mercury-diogo-nogueira-na-posse-de-lula-veja-lista-dos-primeiros-nomes-da-posse.ghtml",
-      "date": "2026-12-04T18:35:29.000Z",
-      "summary": "Lula (PT) ao lado do britânico Roger Waters, um dos fundadores da banda Pink Floyd, em 2023. O músico anunciou apoio a reeleição do petista neste segundo turno. Reprodução/Facebook/Lula O Palácio do Planalto confirmou que o cantor Roger Waters será uma das atr",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Superavit da balança comercial sobe 33% e vai a US$ 7,66 bi",
-      "link": "https://www.poder360.com.br/poder-economia/superavit-da-balanca-comercial-sobe-33-e-vai-a-us-766-bi/",
-      "date": "2026-12-04T18:28:20.000Z",
-      "summary": "Exportações brasileiras batem recorde para novembro; saldo positivo no acumulado do ano chega a US$ 78,47 bilhões",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Balança comercial tem superávit de US$ 7,7 bilhões em novembro, alta de 33%",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/04/balanca-comercial-tem-superavit-de-us-77-bilhoes-em-novembro-alta-de-33percent.ghtml",
-      "date": "2026-12-04T18:26:09.000Z",
-      "summary": "A balança comercial brasileira registrou superávit de US$ 7,66 bilhões em novembro de 2026. O resultado é 33% maior que o saldo de US$ 5,76 bilhões registrado no mesmo mês do ano passado. As exportações somaram US$ 35,04 bilhões, com crescimento de 24,4% na co",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova inclusão de pessoas em situação de rua em programas de qualificação e crédito",
-      "link": "https://www.camara.leg.br/noticias/1326054-comissao-aprova-inclusao-de-pessoas-em-situacao-de-rua-em-programas-de-qualificacao-e-credito",
-      "date": "2026-12-04T18:24:00.000Z",
-      "summary": "Proposta também inclui adolescentes em acolhimento familiar e mulheres vítimas de violência no programa; texto segue em análise na Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Governo prorroga estrutura em Roraima para enfrentar crise dos yanomamis",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-prorroga-estrutura-em-roraima-para-enfrentar-crise-dos-yanomamis.shtml",
-      "date": "2026-12-04T18:22:00.000Z",
-      "summary": "Para atuar no enfrentamento à crise humanitária da terra indígena Yanomami, o governo federal decidiu prorrogar a atuação da \"Casa de Governo\", em Roraima. Leia mais (12/04/2026 - 15h22)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Passagens aéreas tiveram alta de 3,6% em outubro; preço do combustível de aviação subiu 70%",
-      "link": "https://www.estadao.com.br/viagem/passagens-aereas-tiveram-alta-de-36-em-outubro-preco-do-combustivel-de-aviacao-subiu-70/",
-      "date": "2026-12-04T18:15:41.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bastidores: Investigação sobre ministros do STF no caso Master fica para 2027; se ocorrer",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/bastidores-investigacao-sobre-ministros-do-stf-no-caso-master-fica-para-2027-se-ocorrer/",
-      "date": "2026-12-04T18:15:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Christine Lagarde é eleita presidente do Fórum Econômico Mundial",
-      "link": "https://www.estadao.com.br/economia/christine-lagarde-presidente-forum-economico-mundial-npr/",
-      "date": "2026-12-04T18:08:54.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ajufe diz que Justiça está pronta para decidir sobre reforma tributária a partir de janeiro",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ajufe-diz-que-justica-esta-pronta-para-decidir-sobre-reforma-tributaria-a-partir-de-janeiro.shtml",
-      "date": "2026-12-04T18:01:00.000Z",
-      "summary": "Apesar dos pedidos de adiamento da reforma tributária, a Ajufe (Associação dos Juízes Federais do Brasil) diz que a Justiça federal está pronta para julgar casos relacionados à cobrança da Contribuição sobre Bens e Serviços (CBS) a partir de 1º de janeiro de 2",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "STF tem quatro votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
-      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T18:00:45.000Z",
-      "summary": "Novas regras podem beneficiar ex-presidente e outros 454 condenados pela tentativa de golpe do 8 de janeiro.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Christine Lagarde é eleita presidente do Fórum Econômico Mundial após saída de Klaus Schwab",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/04/presidente-forum-economico-mundial.ghtml",
-      "date": "2026-12-04T17:37:36.000Z",
-      "summary": "Agora no g1 A presidente cessante do Banco Central Europeu (BCE), Christine Lagarde, foi eleita a próxima presidente do Fórum Econômico Mundial (WEF, na sigla em inglês), anunciou a organização nesta sexta-feira (4). Segundo o Fórum Econômico Mundial, a escolh",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cúpula do Mercosul é marcada por discurso duro de Lula e 'foto de família' sem interação",
-      "link": "https://g1.globo.com/mundo/ao-vivo/cupula-do-mercosul-em-montevideu.ghtml",
-      "date": "2026-12-04T17:33:26.000Z",
-      "summary": "Cúpula do Mercosul é marcada por discurso duro de Lula e 'foto de família' sem interação Mercosul vive uma encruzilhada, com Argentina e Uruguai pleiteando mais liberdade para fechar acordos por conta própria. Brasil acredita que negociações paralelas prejudic",
-      "source": "g1",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -464,75 +550,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Conselheiros ganham mais de R$ 240 mil por ano, mas dizem que remuneração não é o principal atrativo",
-      "link": "https://www.estadao.com.br/economia/governanca/conselheiros-ganham-mais-de-r-240-mil-por-ano-mas-dizem-que-remuneracao-nao-e-o-principal-atrativo/",
-      "date": "2026-12-04T17:27:56.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Como desenvolvimento da IA ameaça segurança da internet — e até que ponto devemos realmente nos preocupar?",
       "link": "https://www.bbc.com/portuguese/articles/cm7021n84pyko?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-04T17:16:33.000Z",
       "summary": "O governo dos Estados Unidos publicou um alerta para que as empresas atualizem suas medidas de cibersegurança, em resposta aos avanços cada vez mais rápidos da tecnologia.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Saiba como votou cada deputado para aprovar a PEC da 1ª infância",
-      "link": "https://www.poder360.com.br/poder-congresso/saiba-como-votou-cada-deputado-para-aprovar-a-pec-da-1a-infancia/",
-      "date": "2026-12-04T17:09:59.000Z",
-      "summary": "Texto relatado por Amanda Gentil amplia obrigações do Estado e cria regras de transparência; proposta segue ao Senado",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "AfD passa a comandar órgão que fiscaliza inteligência em estado alemão",
-      "link": "https://www.dw.com/pt-br/afd-passa-a-comandar-órgão-que-fiscaliza-inteligência-em-estado-alemão/a-80144409?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-04T16:50:00.000Z",
-      "summary": "Partido classificado como extremista de direita na Saxônia-Anhalt assume presidência do comitê parlamentar que supervisiona o serviço estadual responsável por monitorá-lo.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei flexibiliza férias escolares durante a Copa do Mundo Feminina de Futebol",
-      "link": "https://www.camara.leg.br/noticias/1326022-lei-flexibiliza-ferias-escolares-durante-a-copa-do-mundo-feminina-de-futebol",
-      "date": "2026-12-04T16:36:00.000Z",
-      "summary": "Evento será realizado no Brasil de 24 de junho a 25 de julho do ano que vem",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Não gostei das eleições no Brasil, mas gosto do Lula, diz Trump",
-      "link": "https://www.dw.com/pt-br/não-gostei-das-eleições-no-brasil-mas-gosto-do-lula-diz-trump/a-80144763?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-04T16:28:00.000Z",
-      "summary": "Presidente dos EUA volta a questionar resultado da disputa vencida por Lula, mas sinaliza disposição para diálogo dias antes da cúpula do G20; Brasil e EUA enfrentam atritos sobre tarifas e questões diplomáticas.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova reserva de vagas para pessoas com deficiência em instituições federais de ensino",
-      "link": "https://www.camara.leg.br/noticias/1325691-comissao-aprova-reserva-de-vagas-para-pessoas-com-deficiencia-em-instituicoes-federais-de-ensino",
-      "date": "2026-12-04T16:26:00.000Z",
-      "summary": "O projeto continua sendo analisado na Câmara dos Deputados",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "A aposta de Joesley Batista para Indonésia exportar proteína animal, após acordo com fundo soberano",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/a-aposta-de-joesley-batista-para-indonesia-exportar-proteina-animal-apos-acordo-com-fundo-soberano/",
-      "date": "2026-12-04T13:54:34.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -563,15 +586,6 @@
       "type": "oficial"
     },
     {
-      "title": "Escândalo na Nvidia expõe falhas no bloqueio tecnológico à China",
-      "link": "https://www.dw.com/pt-br/escândalo-na-nvidia-expõe-falhas-no-bloqueio-tecnológico-à-china/a-80139858?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-04T11:22:00.000Z",
-      "summary": "Audiência no Senado dos EUA colocou Jensen Huang sob pressão e reacendeu dúvidas sobre o destino de chips avançados e a eficácia dos controles americanos para impedir seu acesso pela China. Entenda o que está em jogo.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
       "link": "https://www.bcb.gov.br//detalhenoticia/21344/nota",
       "date": "2026-12-04T11:17:38.000Z",
@@ -590,15 +604,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Suíça tenta resolver mistério de corpo preso no gelo há 70 anos",
-      "link": "https://www.dw.com/pt-br/suíça-tenta-resolver-mistério-de-corpo-preso-no-gelo-há-70-anos/a-80138350?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-04T08:33:00.000Z",
-      "summary": "Corpo foi descoberto em agosto por alpinista. Moedas encontradas com corpo indicam que ele teria desaparecido entre 1925 e meados da década de 1950.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "BC aprova aperfeiçoamentos nas regras do Sistema de Pagamentos Brasileiro",
       "link": "https://www.bcb.gov.br//detalhenoticia/21342/nota",
       "date": "2026-12-03T21:04:32.000Z",
@@ -606,15 +611,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "STF julga Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
-      "link": "https://www.dw.com/pt-br/stf-julga-lei-da-dosimetria-que-pode-reduzir-pena-de-bolsonaro/a-80127433?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-03T20:16:00.000Z",
-      "summary": "Norma contestada por partidos pode beneficiar centenas de condenados pelos ataques de 8 de janeiro, com impacto no cálculo das sanções e na passagem para regimes menos rigorosos.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "BC publica Pesquisa de Estabilidade Financeira (PEF)",
@@ -639,15 +635,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cwvg2jm2959mo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-03T11:52:47.000Z",
       "summary": "Plenário do Senado aprovou projeto que veta alterações, adaptações ou supressões nos textos da Bíblia Sagrada.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Efeito Trabuco? Por que economistas estão mais otimistas com a economia apesar da queda do PIB",
-      "link": "https://www.bbc.com/portuguese/articles/cv8e09792623o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-02T12:09:28.000Z",
-      "summary": "A economia perdeu força no terceiro trimestre e deve crescer pouco em 2027, mas a indicação de Luiz Carlos Trabuco para a Fazenda é vista como sinal de compromisso com o ajuste das contas públicas e reduz risco de recessão.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
