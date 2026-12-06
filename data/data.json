@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-06T01:14:43.115Z",
+  "updated": "2026-12-06T08:58:25.686Z",
   "market": {
     "ibov": {
       "price": 170284.48,
       "pct": -0.25,
-      "time": "2026-12-06T01:14:39.022Z",
+      "time": "2026-12-06T08:58:20.138Z",
       "history": [
         {
           "d": "2026-11-06",
@@ -141,6 +141,195 @@
   },
   "news": [
     {
+      "title": "Senado analisa programa do SUS para pessoas com epilepsia",
+      "link": "https://www.poder360.com.br/poder-saude/senado-analisa-programa-do-sus-para-pessoas-com-epilepsia/",
+      "date": "2026-12-06T08:40:53.000Z",
+      "summary": "Texto aprovado pela Câmara garante acesso a remédios e terapias e treino de professores para identificar crises",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alto Escalão: mulheres dominam movimentações na alta liderança nesta semana",
+      "link": "https://www.estadao.com.br/economia/alto-escalao/alto-escalao-mulheres-dominam-movimentacoes-na-alta-lideranca-nesta-semana/",
+      "date": "2026-12-06T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ajuste fiscal, reformas, transição energética: o que Trabuco defendeu em 6 anos de coluna no Estadão",
+      "link": "https://www.estadao.com.br/economia/o-que-trabuco-defendeu-em-6-anos-coluna-estadao/",
+      "date": "2026-12-06T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bancos avaliam lançar conta de stablecoin da Mastercard no Brasil em 2027",
+      "link": "https://www.estadao.com.br/economia/coluna-da-broad/bancos-avaliam-lancar-conta-de-stablecoin-da-mastercard-no-brasil-em-2027/",
+      "date": "2026-12-06T08:04:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ficar ou voltar? Como a crise no Paraguai afeta os planos dos brasileiros que vivem no país",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml",
+      "date": "2026-12-06T08:00:01.000Z",
+      "summary": "Caso Ueno Bank: Polícia tenta abrir porta blindada escondida em casa de Santiago Peña Quando se mudou para o Paraguai, em 2005, a enfermeira e empresária Grecyane de Souza buscava melhores condições de vida para a família e para os negócios. Hoje, mora em Ciud",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "CSN negocia antecipar até R$ 8 bilhões da venda do negócio de cimentos",
+      "link": "https://www.estadao.com.br/economia/coluna-da-broad/csn-negocia-antecipar-ate-r-8-bilhoes-da-venda-do-negocio-de-cimentos/",
+      "date": "2026-12-06T08:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Produção de maracujá cresce perto de grandes cidades no ES e vira alternativa de renda para agricultores",
+      "link": "https://g1.globo.com/es/espirito-santo/agronegocios/noticia/2026/12/06/producao-de-maracuja-cresce-perto-de-grandes-cidades-no-es-e-vira-alternativa-de-renda-para-agricultores.ghtml",
+      "date": "2026-12-06T07:00:01.000Z",
+      "summary": "Produção de maracujá ganha destaque na Grande Vitória Tradicionalmente concentrada no Norte do Espírito Santo, a produção de maracujá vem ganhando espaço também na Região Metropolitana de Vitória. Perto de grandes cidades e do mercado consumidor, agricultores ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Empresa de aliado de Alcolumbre lucra com fraude em microcrédito da Caixa",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/empresa-de-aliado-de-alcolumbre-lucra-com-fraude-em-microcredito-da-caixa.shtml",
+      "date": "2026-12-06T07:00:00.000Z",
+      "summary": "A Cactvs, instituição de pagamentos ligada ao presidente do Senado, Davi Alcolumbre (União Brasil-AP), lucra milhões de reais com um esquema envolvendo o microcrédito produtivo da Caixa Econômica Federal. Leia mais (12/06/2026 - 04h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "China tenta proibir que pessoas se apaixonem por robôs",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/06/china-tenta-proibir-que-pessoas-se-apaixonem-por-robos.ghtml",
+      "date": "2026-12-06T06:00:00.000Z",
+      "summary": "'Terceirizar' a vida para a IA pode ser um problema? A China propôs novas regras para impedir que pessoas se apaixonem por robôs. De acordo com as propostas do Ministério da Indústria e Tecnologia da Informação (MIIT, na sigla em inglês), que buscam conter o q",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Como a Nvidia virou uma máquina de fazer dinheiro avaliada em trilhões de dólares",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/06/como-a-nvidia-virou-uma-maquina-de-fazer-dinheiro-avaliada-em-trilhoes-de-dolares.ghtml",
+      "date": "2026-12-06T06:00:00.000Z",
+      "summary": "Nvidia anuncia volta de Jensen Huang ao comando da empresa A Nvidia é uma das empresas de tecnologia mais influentes do mundo. Ela fornece os microchips e a tecnologia de computação responsáveis pelo boom da inteligência artificial (IA). Seu CEO (diretor-execu",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "No Conselhão de Lula, Trabuco defendeu ‘transformar pobres em consumidores’ e criticou custo do crédito",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/06/no-conselhao-de-lula-trabuco-defendeu-transformar-pobres-em-consumidores-e-criticou-custo-do-credito.ghtml",
+      "date": "2026-12-06T03:00:00.000Z",
+      "summary": "Ana Flor: novo pacote fiscal vai ter o aval de Trabuco O futuro ministro da Fazenda, Luiz Carlos Trabuco, defendeu em 2023 que a dívida externa do Brasil \"não é um problema\", fez críticas a taxa básica de juros, então em 13,75% ao ano, e pediu \"paciência\" aos ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Deputado federal José Rocha é encontrado após desaparecer em trilha",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-e-encontrado-apos-desaparecer-em-trilha.ghtml",
+      "date": "2026-12-06T02:53:55.000Z",
+      "summary": "Deputado federal José Rocha (União Brasil) Reprodução/Redes Sociais O deputado federal José Rocha (União Brasil) foi encontrado na noite deste sábado (5) após ter desaparecido em uma trilha de quadriciclo em Coribe, no oeste da Bahia. Segundo uma nota oficial ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula coloca possíveis presidenciáveis no governo e terá de administrar disputa por sucessão",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-coloca-possiveis-presidenciaveis-no-governo-e-tera-de-administrar-disputa-por-sucessao.shtml",
+      "date": "2026-12-06T02:00:00.000Z",
+      "summary": "Depois de vencer aquela que deve ser sua última eleição como candidato, o presidente Lula (PT) colocou possíveis sucessores em postos de destaque do futuro governo. Com isso, o petista terá de administrar a disputa por sua sucessão e já deu mostras de que não ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "A onda azul",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/a-onda-azul.shtml",
+      "date": "2026-12-06T02:00:00.000Z",
+      "summary": "Para se ter uma ideia do tamanho da onda azul que deu maiorias ao Partido Democrata e à agenda cultural antirracista e anti-homofóbica, o condado de Orange (algo parecido com o município brasileiro) resolveu cassar uma de suas marcas, o nome do ator John Wayne",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Pax Trabuco",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/pax-trabuco.shtml",
+      "date": "2026-12-06T02:00:00.000Z",
+      "summary": "Luiz Carlos Trabuco é uma pessoa jeitosa, conciliadora e agradável, mas a sua lua de mel com a artilharia petista termina no Carnaval ou, na melhor das hipóteses, com o final da Semana Santa. Leia mais (12/05/2026 - 23h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "CGU vê irregularidade em uso de R$ 1,5 milhão de emenda proposta por Boulos",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/cgu-ve-irregularidade-em-uso-de-r-15-milhao-de-emenda-proposta-por-boulos.shtml",
+      "date": "2026-12-06T02:00:00.000Z",
+      "summary": "Uma auditoria da CGU (Controladoria-Geral da União) constatou irregularidades na execução, pela ONG Capim Santo, de uma emenda de R$ 1,55 milhão de autoria do ministro-chefe da Secretaria-Geral da Presidência, Guilherme Boulos, quando ele era deputado federal.",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "CVM chega aos 50 anos sob sombra do caso Master e com orçamento inédito",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/cvm-chega-aos-50-anos-sob-sombra-do-caso-master-e-com-orcamento-inedito.shtml",
+      "date": "2026-12-06T02:00:00.000Z",
+      "summary": "A CVM (Comissão de Valores Mobiliários) chega aos 50 anos sob críticas de falta de atenção ao caso do Banco Master e com um orçamento inédito para contratar e reestruturar operações, garantido por decisão do ministro do STF (Supremo Tribunal Federal) Flávio Di",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Otto Lobo reestrutura CVM e gera preocupação em servidores e no mercado",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/otto-lobo-reestrutura-cvm-e-gera-preocupacao-em-servidores-e-no-mercado.shtml",
+      "date": "2026-12-06T02:00:00.000Z",
+      "summary": "Há seis meses à frente da CVM (Comissão de Valores Mobiliários), Otto Lobo vem promovendo na autarquia uma grande reestruturação organizacional que é alvo de questionamentos e insatisfações dentro e fora da autarquia. Leia mais (12/05/2026 - 23h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Restaurantes e padarias da capital paulista trocam 6x1 por 5x2 e planejam 4x3",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/restaurantes-e-padarias-da-capital-paulista-trocam-6x1-por-5x2-e-planejam-4x3.shtml",
+      "date": "2026-12-06T02:00:00.000Z",
+      "summary": "Restaurantes, padarias, cafés e confeitarias da capital paulista se anteciparam ao fim da escala 6x1 e implantaram jornadas de trabalho reduzidas. Em alguns casos, a nova jornada foi estabelecida há mais de um ano. Leia mais (12/05/2026 - 23h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Deputado federal José Rocha desaparece durante trilha na Bahia",
+      "link": "https://www.estadao.com.br/politica/deputado-federal-jose-rocha-desaparece-durante-trilha-na-bahia/",
+      "date": "2026-12-06T01:57:03.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Deputado federal José Rocha desaparece durante trilha no oeste da Bahia, diz assessoria",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/05/deputado-federal-jose-rocha-se-perde-na-bahia-diz-assessoria.ghtml",
+      "date": "2026-12-06T01:50:23.000Z",
+      "summary": "Deputado federal José Rocha (União Brasil) Reprodução/Redes Sociais O deputado federal José Rocha (União Brasil) desapareceu no sábado (5), durante uma trilha de quadriciclo em Coribe, no oeste da Bahia. Equipes do Corpo de Bombeiros foram acionadas para atend",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
       "title": "Bolsonaro seguirá com medicação oral e fisioterapia em casa",
       "link": "https://www.poder360.com.br/poder-gente/bolsonaro-seguira-com-medicacao-oral-e-fisioterapia-em-casa/",
       "date": "2026-12-05T23:56:47.000Z",
@@ -159,36 +348,9 @@
       "type": "imprensa"
     },
     {
-      "title": "Bolsonaro recebe alta do hospital e volta para prisão domiciliar após 16 dias",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaro-recebe-alta-do-hospital-e-volta-para-prisao-domiciliar-apos-16-dias.shtml",
-      "date": "2026-12-05T23:17:00.000Z",
-      "summary": "O ex-presidente Jair Bolsonaro recebeu alta hospitalar neste sábado (5) e voltará para prisão domiciliar após 16 dias internado. Ele estava no DF Star, em Brasília. Leia mais (12/05/2026 - 20h17)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Bolsonaro recebe alta hospitalar após 15 dias de internação em Brasília",
       "link": "https://www.estadao.com.br/politica/bolsonaro-recebe-alta-hospitalar-apos-15-dias-de-internacao-em-brasilia/",
       "date": "2026-12-05T23:11:15.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fundação FHC diz ver com preocupação projeto para acomodar políticos em agências",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/fundacao-fhc-diz-ver-com-preocupacao-projeto-para-acomodar-politicos-em-agencias.shtml",
-      "date": "2026-12-05T23:01:00.000Z",
-      "summary": "A Fundação FHC divulgou nota em que \"manifesta grande preocupação\" com um projeto de lei em discussão no Senado que facilita as indicações políticas em agências reguladoras. Leia mais (12/05/2026 - 20h01)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei da Dosimetria troca o The Macallan de Vorcaro por uma bela pizza",
-      "link": "https://www.estadao.com.br/politica/eliane-cantanhede/lei-da-dosimetria-troca-o-the-macallan-de-vorcaro-por-uma-bela-pizza/",
-      "date": "2026-12-05T23:00:00.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
@@ -204,93 +366,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Bolsonaro tem alta hospitalar após 15 dias internado em Brasília",
-      "link": "https://www.poder360.com.br/poder-brasil/bolsonaro-tem-alta-hospitalar-apos-15-dias-internado-em-brasilia/",
-      "date": "2026-12-05T22:54:04.000Z",
-      "summary": "Ex-presidente tratou suboclusão intestinal e broncopneumonia no Hospital DF Star, na capital federal",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "TRE mantém condenação de Ciro Gomes por violência política de gênero e o torna inelegível; cabe recurso",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tre-mantem-condenacao-de-ciro-gomes-por-violencia-politica-de-genero-e-o-torna-inelegivel-cabe-recurso.shtml",
-      "date": "2026-12-05T22:54:00.000Z",
-      "summary": "O TRE-CE (Tribunal Regional Eleitoral do Ceará) manteve na sexta-feira (4), por maioria de votos, a condenação do ex-ministro Ciro Gomes (PSDB) por violência política de gênero contra a então senadora Janaína Farias (PT), atual prefeita de Crateús (CE). Leia m",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula 4 está zerando lista de tarefas da frente ampla",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/lula-4-esta-zerando-lista-de-tarefas-da-frente-ampla.shtml",
-      "date": "2026-12-05T22:43:00.000Z",
-      "summary": "Muita gente achou que o terceiro mandato de Lula deveria ter tido mais cara de \"frente ampla\". Isto é, deveria ter incluído mais gente de fora da esquerda que ajudou a eleger Lula em 2022 para derrotar os golpistas de Bolsonaro. Leia mais (12/05/2026 - 19h43)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Éden Valadares nega convite à Secom; Gleisi é a favorita",
-      "link": "https://www.poder360.com.br/poder-governo/eden-valadares-nega-convite-a-secom-gleisi-e-a-favorita/",
-      "date": "2026-12-05T22:40:49.000Z",
-      "summary": "Secretário de Comunicação do PT diz que não houve conversas sobre cargos; ex-ministra ganha força para substituir Sidônio Palmeira",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "O que está por trás da ascensão de churrascarias na Coreia do Norte?",
       "link": "https://www.bbc.com/portuguese/articles/cwx2e4kk2re6o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T22:22:56.000Z",
       "summary": "A proliferação de novas churrascarias sinaliza o surgimento de uma classe consumidora e a recuperação da economia na Coreia do Norte. Mas de onde vem esse movimento?",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Anthropic e OpenAI confirmam quebra de parte da criptografia que protege a internet",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-e-openai-confirmam-quebra-de-parte-da-criptografia-que-protege-a-internet.shtml",
-      "date": "2026-12-05T22:15:00.000Z",
-      "summary": "Pesquisadores da Anthropic e da OpenAI encontraram, de forma independente, falhas em parte da criptografia que protege a internet com o uso de inteligência artificial, segundo artigo publicado no site da Anthropic neste sábado (5). Leia mais (12/05/2026 - 19h1",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula retira câncer de pele do braço e faz cirurgia plástica nas pálpebras em SP",
-      "link": "https://www.estadao.com.br/politica/lula-passa-por-cirurgia-nas-palpebras-e-retira-lesao-no-braco-em-sao-paulo/",
-      "date": "2026-12-05T21:30:29.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Vejam o show do incrível Alcolumbre e das mágicas que comandam o poder de fato",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/vejam-o-show-do-incrivel-alcolumbre-e-das-magicas-que-comandam-o-poder-de-fato.shtml",
-      "date": "2026-12-05T21:30:00.000Z",
-      "summary": "Davi Alcolumbre, 49, do União Brasil do Amapá, está em quase todas. Sendo presidente do Senado, era razoável esperar que tivesse grande relevância política. Quer ir ao infinito e além. Tem sido um sultão do sistema que comanda de fato a política. Pode cair no ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula faz procedimentos médicos para retirar lesão de pele no braço e excesso de pele na pálpebra, em São Paulo",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/05/lula-faz-procedimentos-medicos-para-retirar-lesao-na-pele-e-na-palpebra-em-sao-paulo.ghtml",
-      "date": "2026-12-05T21:29:19.000Z",
-      "summary": "Lula retira lesão na pele do braço e faz cirurgia na pálpebra em SP O presidente Luiz Inácio Lula da Silva fez um procedimento cirúrgico, neste sábado (5), para retirar lesões de pele no braço direito e também realizou intervenções para retirar excesso de pele",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "OpenAI e Anthropic intensificam esforços para prevenir ataques à criptografia",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/openai-e-anthropic-intensificam-esforcos-para-prevenir-ataques-a-criptografia.shtml",
-      "date": "2026-12-05T21:27:00.000Z",
-      "summary": "A Anthropic e a OpenAI anunciaram neste sábado (5) que estão acelerando a implementação de medidas de segurança em seus modelos de IA internos e disponíveis para clientes, a fim de impedir que sejam utilizados para atacar a criptografia que protege a internet.",
-      "source": "Folha",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -303,24 +384,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Três mitos sobre previdência privada que muitos investidores ainda acreditam",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/tres-mitos-sobre-previdencia-privada-que-muitos-investidores-ainda-acreditam.shtml",
-      "date": "2026-12-05T21:00:00.000Z",
-      "summary": "Você sabe qual é a tábua atuarial de seu plano de previdência privada? E a data prevista para sua aposentadoria? E se é melhor contratar um plano com renda vitalícia ou com prazo determinado? Muitos investidores se preocupam com essas informações, mas desconhe",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "A queda do PIB revela o esgotamento da política econômica",
-      "link": "https://www.estadao.com.br/economia/alexandre-schwartsman/a-queda-do-pib-revela-o-esgotamento-da-politica-economica/",
-      "date": "2026-12-05T20:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "EUA executam por fuzilamento o autor de massacre contra soldados",
       "link": "https://www.dw.com/pt-br/eua-executam-por-fuzilamento-o-autor-de-massacre-contra-soldados/a-80151275?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-05T19:55:00.000Z",
@@ -330,30 +393,21 @@
       "type": "imprensa"
     },
     {
-      "title": "Lula diz a aliados que precisaria vencer três eleições para encaixar todos os pedidos de ministérios",
-      "link": "https://www.estadao.com.br/politica/lula-diz-a-aliados-que-precisaria-vencer-tres-eleicoes-para-encaixar-todos-os-pedidos-de-ministerios/",
-      "date": "2026-12-05T17:55:00.000Z",
+      "title": "Nunes diz que fim da escala 6x1 aumentará custos de passagem, mas não sabe se haverá reajuste",
+      "link": "https://www.estadao.com.br/politica/nunes-diz-que-fim-da-escala-6x1-aumentara-custos-de-passagem-mas-nao-sabe-se-havera-reajuste/",
+      "date": "2026-12-05T19:00:00.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Mercado de criptomoedas perde mais de US$ 200 bilhões em um dia após alerta dos EUA sobre segurança digital",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/05/mercado-de-criptomoedas-derrete-e-perde-mais-de-us-200-bilhoes-em-um-dia-apos-alerta-dos-eua-sobre-seguranca-digital.ghtml",
-      "date": "2026-12-05T17:51:06.000Z",
-      "summary": "O mercado de criptomoedas perdeu US$ 242 bilhões em menos de 24 horas depois que o governo dos Estados Unidos alertou que ferramentas de inteligência artificial encontraram falhas nos sistemas que protegem dados na internet. 🗒️Tem alguma sugestão de reportage",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "The Economist: Se a Europa não tratar melhor as startups, perderá ainda mais para os Estados Unidos",
-      "link": "https://www.estadao.com.br/economia/the-economist-se-a-europa-nao-tratar-melhor-as-startups-perdera-ainda-mais-para-os-estados-unidos/",
-      "date": "2026-12-05T17:00:00.000Z",
+      "title": "Lula diz a aliados que precisaria vencer três eleições para encaixar todos os pedidos de ministérios",
+      "link": "https://www.estadao.com.br/politica/lula-diz-a-aliados-que-precisaria-vencer-tres-eleicoes-para-encaixar-todos-os-pedidos-de-ministerios/",
+      "date": "2026-12-05T17:55:00.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "economia",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -420,42 +474,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Binance anuncia programa de US$ 10 milhões para proteger criptomoedas de ameaças da IA",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/05/binance-anuncia-programa-de-us-10-milhoes-para-proteger-criptomoedas-de-ameacas-da-ia.ghtml",
-      "date": "2026-12-05T08:42:44.000Z",
-      "summary": "Binance teve US$ 6,3 bilhões em ativos de criptomoedas roubados. REUTERS/Dado Ruvic/Ilustração A Binance anunciou neste sábado (5) um programa de US$ 10 milhões (R$ 50 milhões) para ajudar o setor de criptomoedas a se preparar para possíveis ameaças aos sistem",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Um banqueiro na Fazenda: como Trabuco pode ajudar o governo a reduzir o endividamento?",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/05/um-banqueiro-na-fazenda-como-trabuco-pode-ajudar-o-governo-a-reduzir-o-endividamento.ghtml",
-      "date": "2026-12-05T08:00:01.000Z",
-      "summary": "Luiz Carlos Trabuco faz primeiro discurso depois de ser escolhido ministro da Fazenda A escolha de Luiz Carlos Trabuco como ministro da Fazenda repercutiu positivamente no mercado financeiro e entre economistas, que esperam maior atenção ao controle dos gastos",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "'Bombons' nos galhos? Conheça a técnica milenar usada para clonar pés de lichia; VÍDEO",
-      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/05/bombons-nos-galhos-conheca-a-tecnica-milenar-usada-para-clonar-pes-de-lichia-video.ghtml",
-      "date": "2026-12-05T07:00:01.000Z",
-      "summary": "Que bombom é esse no galho do pé de lichia? Já viu bolinhas em formato de bombom penduradas nos galhos de um pé de lichia? São feitas de musgo úmido embrulhado em plástico e fazem nascer raízes ainda na árvore, em cerca de dois meses. Mais de 90% desses galhos",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/05/fim-da-escala-6x1-veja-o-que-muda-para-telemarketing-motoristas-e-outras-profissoes.ghtml",
-      "date": "2026-12-05T06:00:01.000Z",
-      "summary": "Fim da escala 6x1: veja o que muda para telemarketing, motoristas e outras profissões Divulgação/Prefeitura de Mogi das Cruzes O Ministério do Trabalho e Emprego publicou na quinta-feira (3) uma portaria que estabelece regras de jornada de trabalho e descanso ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "STF tem cinco votos para manter lei da dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
       "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-05T01:49:33.000Z",
@@ -483,15 +501,6 @@
       "type": "oficial"
     },
     {
-      "title": "Entre desafios econômicos e avanços tecnológicos, empresários discutem estratégias de crescimento",
-      "link": "https://www.estadao.com.br/economia/negocios/entre-desafios-economicos-e-avancos-tecnologicos-empresarios-discutem-estrategias-de-crescimento/",
-      "date": "2026-12-04T21:35:35.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Comissão aprova política permanente de combate ao feminicídio",
       "link": "https://www.camara.leg.br/noticias/1326190-comissao-aprova-politica-permanente-de-combate-ao-feminicidio",
       "date": "2026-12-04T21:22:00.000Z",
@@ -508,15 +517,6 @@
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Casa Reserva se destaca, mais uma vez, no varejo nacional e vira modelo de negócio franqueável",
-      "link": "https://www.estadao.com.br/economia/casa-reserva-se-destaca-mais-uma-vez-no-varejo-nacional-e-vira-modelo-de-negocio-franqueavel/",
-      "date": "2026-12-04T20:54:56.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa",
