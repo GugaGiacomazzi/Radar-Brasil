@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07T08:36:21.710Z",
+  "updated": "2026-12-07T22:08:12.152Z",
   "market": {
     "ibov": {
-      "price": 170284.48,
-      "pct": -0.25,
-      "time": "2026-12-07T08:36:16.002Z",
+      "price": 168866.78,
+      "pct": -0.83,
+      "time": "2026-12-07T22:08:06.995Z",
       "history": [
         {
           "d": "2026-11-09",
@@ -81,6 +81,10 @@
         {
           "d": "2026-12-04",
           "c": 170284.48
+        },
+        {
+          "d": "2026-12-07",
+          "c": 168866.7813
         }
       ]
     },
@@ -137,175 +141,454 @@
   },
   "news": [
     {
-      "title": "MP que alterava Desenrola e Minha Casa, Minha Vida perde validade",
-      "link": "https://www.poder360.com.br/poder-congresso/mp-que-alterava-desenrola-e-minha-casa-minha-vida-perde-validade/",
-      "date": "2026-12-07T07:49:53.000Z",
-      "summary": "Congresso formaliza encerramento de medida que autorizava até R$ 3,5 bilhões para fundos de crédito e habitação",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo de Eisenkot é controlado por “inimigos”, diz partido de Netanyahu",
-      "link": "https://www.poder360.com.br/poder-internacional/governo-de-eisenkot-e-controlado-por-inimigos-diz-partido-de-netanyahu/",
-      "date": "2026-12-07T07:25:30.000Z",
-      "summary": "Eisenkot prometeu intensificar combate à violência praticada por colonos israelenses na Cisjordânia",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Chefe da Anthropic defende pausa global no desenvolvimento da IA se China aderir",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/chefe-da-anthropic-defende-pausa-global-no-desenvolvimento-da-ia-se-china-aderir.shtml",
-      "date": "2026-12-07T07:09:00.000Z",
-      "summary": "O presidente-executivo da Anthropic, Dario Amodei, afirmou neste domingo (6) que o mundo deveria buscar uma \"pausa verdadeiramente global e verificável\" no desenvolvimento da inteligência artificial caso a China concorde em participar. Leia mais (12/07/2026 - ",
+      "title": "Em carta a servidores, Otto Lobo promete 'reconstruir a supervisão' da CVM e pede união",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/em-carta-a-servidores-otto-lobo-promete-reconstruir-a-supervisao-da-cvm-e-pede-uniao.shtml",
+      "date": "2026-12-07T22:02:00.000Z",
+      "summary": "O presidente da CVM (Comissão de Valores Mobiliários), Otto Lobo, divulgou nesta segunda-feira (7) uma carta aos servidores em que pede união interna da autarquia e promete \"reconstruir a supervisão\" do mercado de capitais, abalada pela crise do Banco Master. ",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Líder da oposição em Israel anuncia acordo para formação de governo",
-      "link": "https://www.poder360.com.br/poder-internacional/lider-da-oposicao-em-israel-anuncia-acordo-para-formacao-de-governo/",
-      "date": "2026-12-07T07:06:00.000Z",
-      "summary": "Parlamento israelense votará proposta; se aprovada, atual primeiro-ministro Benjamin Netanyahu sairá do cargo",
+      "title": "Comissão debate desafios para implementação da reforma tributária do consumo",
+      "link": "https://www.camara.leg.br/noticias/1326406-comissao-debate-desafios-para-implementacao-da-reforma-tributaria-do-consumo",
+      "date": "2026-12-07T22:01:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "BYD assinará protocolo de intenções para fábrica de baterias em MG, diz futuro secretário do estado",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/byd-assinara-protocolo-de-intencoes-para-fabrica-de-baterias-em-mg-diz-futuro-secretario-do-estado.shtml",
+      "date": "2026-12-07T22:00:00.000Z",
+      "summary": "A montadora chinesa BYD deve assinar, em janeiro, um protocolo de intenções para a instalação de uma fábrica de baterias em Minas Gerais, informou à Reuters o futuro secretário da área econômica do estado, Thiago Toscano. Leia mais (12/07/2026 - 19h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Novos ricos, velhos valores",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/michael-franca/2026/12/novos-ricos-velhos-valores.shtml",
+      "date": "2026-12-07T22:00:00.000Z",
+      "summary": "Existem muitas diferenças entre nascer na elite e chegar até ela. Quem nasce em uma família socialmente favorecida tende a experimentar desde cedo determinadas regalias como parte da normalidade da vida. Por sua vez, quem ascende socialmente tende a perceber e",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "'Não acho que tenha de ser feito', diz Gilmar sobre Lula escolher mulher para o STF em 2027",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nao-acho-que-tenha-de-ser-feito-diz-gilmar-sobre-lula-escolher-mulher-para-o-stf-em-2027.shtml",
+      "date": "2026-12-07T21:59:00.000Z",
+      "summary": "O ministro do STF (Supremo Tribunal Federal) Gilmar Mendes afirmou que o presidente Lula (PT) não tem que indicar obrigatoriamente uma mulher para a corte já em 2027. Leia mais (12/07/2026 - 18h59)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Destaques da semana (30 de novembro a 4 de dezembro)",
+      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/destaques-da-semana-30-de-novembro-a-4-de-dezembro",
+      "date": "2026-12-07T21:48:07.000Z",
+      "summary": "",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Gonet feriu o código do clube do uísque vorcárico ao pedir relatórios da PF sem edições afetivas",
+      "link": "https://www.estadao.com.br/politica/carlos-andreazza/gonet-feriu-o-codigo-do-clube-do-uisque-vorcarico-ao-pedir-relatorios-da-pf-sem-edicoes-afetivas/",
+      "date": "2026-12-07T21:46:15.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Debatedores pedem mudanças em projeto que regula mercados digitais",
+      "link": "https://www.camara.leg.br/noticias/1326600-debatedores-pedem-mudancas-em-projeto-que-regula-mercados-digitais",
+      "date": "2026-12-07T21:46:00.000Z",
+      "summary": "Representante do Cade defende projeto por permitir ao órgão atuar de forma preventiva na atuação das grandes empresas do setor",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Senado lança filme em realidade virtual sobre violência doméstica contra mulheres",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-lanca-filme-em-realidade-virtual-sobre-violencia-domestica-contra-mulheres",
+      "date": "2026-12-07T21:42:07.000Z",
+      "summary": "Foi lançado nesta segunda-feira (7) o filme Dentro de Casa, primeiro documentário em realidade virtual produzido pelo Senado. O filme aborda a violência doméstica contra as mulheres a partir da trajetória de Juliana Domingues, que foi vítima de agressões do ex",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Bolsa cai 0,83% após anúncio de PEC de ajuste fiscal",
+      "link": "https://www.poder360.com.br/poder-economia/bolsa-cai-083-apos-anuncio-de-pec-de-ajuste-fiscal/",
+      "date": "2026-12-07T21:34:07.000Z",
+      "summary": "Ibovespa reverte alta e deixa os mais de 172 mil pontos para o patamar dos 168 mil; bancos lideram perdas",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Em última reunião do ano, 'Conselhão' de Lula deve propor novas políticas para idosos e impulso ao setor de infraestrutura",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/07/em-ultima-reuniao-do-ano-conselhao-de-lula-deve-propor-novas-politicas-para-idosos-e-impulso-ao-setor-de-infraestrutura.ghtml",
-      "date": "2026-12-07T07:00:00.000Z",
-      "summary": "Luiz Carlos Trabuco na primeira fila durante plenária do Conselhão, em junho de 2026 Gil Ferreira/Ascom SRI O Conselho de Desenvolvimento Econômico e Social Sustentável, o chamado \"Conselhão\", se reúne na quinta-feira (10), em Brasília, para a última reunião d",
+      "title": "BC anuncia leilões de swap cambial tradicional para fins de rolagem dos contratos vincendos em 1º de fevereiro de 2027",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21345/nota",
+      "date": "2026-12-07T21:30:10.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
+      "title": "Corretores dizem que projeto sobre registro digital de imóveis encarece custos em 0,5%",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/corretores-dizem-que-projeto-sobre-registro-digital-de-imoveis-encarece-custos-em-05.shtml",
+      "date": "2026-12-07T21:30:00.000Z",
+      "summary": "O Sistema Cofeci-Creci, que reúne os conselhos de corretores de imóveis, diz que o projeto de lei do deputado Leur Lomanto Júnior (União-BA), que regulamenta a representação digital de direitos ligados a imóveis, deve elevar em até 0,5% os custos com a compra ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste do Lula?",
+      "link": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T21:28:35.000Z",
+      "summary": "Governo projeta impacto de R$ 645,9 bilhões até 2030 com cortes de gastos e novos impostos; medidas precisam ser aprovadas no Congresso.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mello Araújo pede afastamento por duas semanas e diz que dará férias para Nunes",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mello-araujo-pede-afastamento-por-duas-semanas-e-diz-que-dara-ferias-para-nunes.shtml",
+      "date": "2026-12-07T21:26:00.000Z",
+      "summary": "A Prefeitura de São Paulo informou à Câmara Municipal que o vice, coronel Mello Araújo (PL), ficará afastado do cargo entre 17 e 30 de dezembro. Leia mais (12/07/2026 - 18h26)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Anvisa afasta diretor investigado por favorecer empresas",
+      "link": "https://www.poder360.com.br/poder-brasil/anvisa-afasta-diretor-investigado-por-favorecer-empresas/",
+      "date": "2026-12-07T21:24:38.000Z",
+      "summary": "Daniel Meirelles Fernandes Pereira é alvo de inquérito da PF sobre insumos de canetas emagrecedoras; diretor-presidente assume área",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Taxação de LCI e LCA gera reações negativas do setor imobiliário e do agronegócio",
+      "link": "https://www.estadao.com.br/economia/taxacao-de-lci-e-lca-gera-reacoes-negativas-do-setor-imobiliario-e-do-agronegocio/",
+      "date": "2026-12-07T21:23:44.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão debate regulamentação da enfermagem na atenção domiciliar",
+      "link": "https://www.camara.leg.br/noticias/1326545-comissao-debate-regulamentacao-da-enfermagem-na-atencao-domiciliar",
+      "date": "2026-12-07T21:13:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Seria 'importante' aproveitar a disposição do Congresso para avançar nas indicações ao BC, diz Durigan",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/07/seria-importante-aproveitar-a-disposicao-do-congresso-para-avancar-nas-indicacoes-ao-bc-diz-durigan.ghtml",
+      "date": "2026-12-07T21:06:00.000Z",
+      "summary": "'Tempos difíceis requerem medidas complexas', diz Trabuco sobre pacote fiscal O ministro da Fazenda, Dario Durigan, afirmou, nesta segunda-feira (07), que seria \"importante\" aproveitar a \"disposição\" do Congresso Nacional para avançar nas indicações para as du",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Medidas de novo ajuste fiscal foram rejeitadas há um ano pelo Congresso",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/medidas-de-novo-ajuste-fiscal-foram-rejeitadas-ha-um-ano-pelo-congresso.shtml",
+      "date": "2026-12-07T21:05:00.000Z",
+      "summary": "Algumas das medidas do novo ajuste fiscal proposto pelo governo Lula foram rejeitadas há pouco mais de um ano pela Câmara dos Deputados. Em outubro de 2025, a maioria dos parlamentares votou para retirar uma Medida Provisória da pauta e permitir que ela perdes",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão pode votar medida provisória do Desenrola Brasil 3.0",
+      "link": "https://www.camara.leg.br/noticias/1326535-comissao-pode-votar-medida-provisoria-do-desenrola-brasil-3-0",
+      "date": "2026-12-07T20:57:00.000Z",
+      "summary": "Divergência sobre multas de até R$ 500 milhões por práticas abusivas no mercado de combustíveis adiou a votação para esta terça-feira",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "‘A magistratura não requer holofotes ou vaidades’; conheça Érica, a 1.ª no concurso de juízes em SP",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/a-magistratura-nao-requer-holofotes-ou-vaidades-conheca-erica-a-1-no-concurso-de-juizes-em-sp/",
+      "date": "2026-12-07T20:55:56.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PEC de Lula corta 30% de emendas e fundo partidário se dívida subir",
+      "link": "https://www.poder360.com.br/poder-economia/pec-de-lula-corta-30-de-emendas-e-fundo-partidario-se-divida-subir/",
+      "date": "2026-12-07T20:54:48.000Z",
+      "summary": "O governo federal pretende diminuir despesas da União como parte do novo plano de ajuste fiscal, apresentado nesta 2ª feira (7.dez); proposta vai tramitar no Congresso Nacional",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão ouve ministro da Justiça sobre delegados afastados e relatórios da PF no caso Master",
+      "link": "https://www.estadao.com.br/politica/comissao-ouve-ministro-da-justica-sobre-delegados-afastados-e-relatorios-da-pf-nprp/",
+      "date": "2026-12-07T20:47:31.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ascensão da AfD coloca em xeque memória do nazismo na Alemanha",
+      "link": "https://www.dw.com/pt-br/ascensão-da-afd-coloca-em-xeque-memória-do-nazismo-na-alemanha/a-80157783?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-07T20:46:00.000Z",
+      "summary": "Partido de ultradireita alemão contesta atual política de lembrança de crimes do Terceiro Reich e defende uma abordagem mais patriótica da história nacional, preocupando sobreviventes do Holocausto.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Corte de emendas, freio nos gastos e aumento de impostos: entenda o novo pacote fiscal do governo",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/07/entenda-o-novo-pacote-fiscal-do-governo.ghtml",
+      "date": "2026-12-07T20:44:42.000Z",
+      "summary": "Moretti: Pacote fiscal propõe corte de 30% nas emendas e de 30% no fundo eleitoral O governo federal anunciou nesta segunda-feira (7) um novo pacote de ajuste fiscal, em um cenário de preocupação crescente com a dívida pública e de pressão do mercado financeir",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Violência contra mulheres e cotas foram destaques de debate sobre direitos humanos",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/violencia-contra-mulheres-e-cotas-foram-destaques-de-debate-sobre-direitos-humanos",
+      "date": "2026-12-07T20:38:01.000Z",
+      "summary": "O Senado promoveu nesta segunda-feira (7) uma sessão especial para marcar o Dia Internacional dos Direitos Humanos, que é celebrado em 10 de dezembro. A violência contra as mulheres e a política de cotas, além das proposta legislativas que tratam de direitos h",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Senado vai analisar PEC com novas medidas de ajuste fiscal",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/07/senado-vai-analisar-pec-com-novas-medidas-de-ajuste-fiscal",
+      "date": "2026-12-07T20:36:40.000Z",
+      "summary": "O Senado deve iniciar a discussão de uma nova proposta de emenda à Constituição (PEC) para o ajuste das contas públicas. Anunciadas pelo governo nesta segunda-feira (7), as medidas incluem a limitação do crescimento real das despesas a 1,8%, a proibição de nov",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Lula propõe elevar CSLL dos bancos de 20% para 25% com ajuste fiscal",
+      "link": "https://www.poder360.com.br/poder-economia/lula-propoe-elevar-csll-dos-bancos-de-20-para-25-com-ajuste-fiscal/",
+      "date": "2026-12-07T20:36:17.000Z",
+      "summary": "Governo estima R$ 5 bi extras em 2027 e R$ 21,2 bi até 2030; tributo sobre lucro dos bancos sobe 25% na mesma base de cálculo",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula apresenta novo pacote para ajuste fiscal de R$100 bilhões",
+      "link": "https://www.dw.com/pt-br/governo-lula-apresenta-novo-pacote-para-ajuste-fiscal-de-r-100-bilhões/a-80163215?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-07T20:36:00.000Z",
+      "summary": "Segunda leva de medidas inclui limite mais apertado para crescimento de gastos, corte de emendas parlamentares e taxação das big techs.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alckmin estuda criar secretarias para combate a facções e articulação com estados e municípios",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/alckmin-estuda-criar-secretarias-para-combate-a-faccoes-e-articulacao-com-estados-e-municipios.shtml",
+      "date": "2026-12-07T20:32:00.000Z",
+      "summary": "Vice-presidente e futuro ministro da Segurança, Geraldo Alckmin fez uma rodada de conversas com especialistas da área e aliados no último final de semana para definir a estrutura da nova pasta. Leia mais (12/07/2026 - 17h32)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões",
+      "link": "https://g1.globo.com/politica/ao-vivo/ajuste-fiscal-anuncio-governo-nova-etapa.ghtml",
+      "date": "2026-12-07T20:27:34.000Z",
+      "summary": "Governo apresenta novo pacote de ajuste fiscal para reduzir gastos públicos em R$ 100 bilhões",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Especialistas do direito divergem sobre validação da Lei da Dosimetria",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/especialistas-do-direito-divergem-sobre-validacao-da-lei-da-dosimetria.shtml",
-      "date": "2026-12-07T07:00:00.000Z",
-      "summary": "A validação da Lei da Dosimetria pelo STF (Supremo Tribunal Federal), que pode reduzir penas de condenados pela trama golpista e pelos ataques de 8 de Janeiro de 2023, incluindo a do ex-presidente Jair Bolsonaro (PL), divide opiniões entre especialistas. Leia ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "STF irá julgar prazo para famílias pedirem indenização por dano moral após morte de trabalhador; entenda",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/stf-ira-julgar-prazo-para-familias-pedirem-indenizacao-por-dano-moral-apos-morte-de-trabalhador-entenda.shtml",
-      "date": "2026-12-07T07:00:00.000Z",
-      "summary": "O STF (Supremo Tribunal Federal) irá julgar se famílias de trabalhadores mortos podem reivindicar danos morais das empregadoras em dois ou três anos. Leia mais (12/07/2026 - 04h00)",
-      "source": "Folha",
+      "title": "Trabuco: ‘Tempos difíceis requerem medidas complexas’; futuro ministro antevê controle da dívida",
+      "link": "https://www.estadao.com.br/economia/o-que-trabuco-falou-sobre-a-pec-do-ajuste-fiscal/",
+      "date": "2026-12-07T20:22:43.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Governo acelera compra de alimentos para estoques por risco de alta de preços com El Niño",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-acelera-compra-de-alimentos-para-estoques-por-risco-de-alta-de-precos-com-el-nino.shtml",
-      "date": "2026-12-07T07:00:00.000Z",
-      "summary": "A Presidência da República determinou que as compras federais de alimentos feitas pela Conab (Companhia Nacional de Abastecimento) priorizem produtos para reforçar os estoques públicos do país, diante da preocupação com o risco de desabastecimento e a alta de ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Contestação de Pix após golpe cresce; veja como fazer o pedido de devolução",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/contestacao-de-pix-apos-golpe-cresce-veja-como-fazer-o-pedido-de-devolucao.shtml",
-      "date": "2026-12-07T07:00:00.000Z",
-      "summary": "O número de processos abertos pelo MED (Mecanismo Especial de Devolução) do Pix mais do que dobrou entre janeiro e outubro de 2026. Foram 31,7 milhões de registros, ante 15 milhões no mesmo período de 2025, segundo a quarta edição da pesquisa Golpes com Pix, d",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Banco do Japão planeja elevar juros a 1,5%",
-      "link": "https://www.poder360.com.br/poder-economia/banco-do-japao-planeja-elevar-juros-a-15/",
-      "date": "2026-12-07T06:27:18.000Z",
-      "summary": "Alta de 0,25 ponto percentual é esperada para reunião de 17 e 18 de dezembro; taxa atual está em 1,25%",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Meta Muse e ChatGPT Dot: como funcionam as IAs que trabalham por você",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/07/meta-muse-e-chatgpt-dot-como-funcionam-as-ias-que-trabalham-por-voce.ghtml",
-      "date": "2026-12-07T06:00:00.000Z",
-      "summary": "Meta Muse e ChatGPT Dot: como funcionam as IAs que 'trabalham' por você Divulgação/Reprodução/OpenAI e Meta A Meta lançou o Muse no Brasil na quinta-feira (3), um dia depois de a OpenAI liberar o Dot para assinantes do ChatGPT Plus. Os dois são agentes de inte",
+      "title": "Governo propõe programa permanente para combater fraudes previdenciárias e diz que vai manter bônus para servidores",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/07/governo-propoe-programa-permanente-para-combater-fraudes-previdenciarias-e-diz-que-vai-manter-bonus-para-servidores.ghtml",
+      "date": "2026-12-07T20:22:03.000Z",
+      "summary": "Prédio do Instituto Nacional do Seguro Social (INSS) Rafa Neddermeyer/Agência Brasil A Proposta de Emenda Constitucional (PEC) anunciada pela equipe econômica nesta segunda-feira (7) para reduzir gastos prevê a criação de um programa permanente de monitorament",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Dia 8 de dezembro é feriado? Veja quais capitais terão folga na terça-feira",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/07/dia-8-de-dezembro-e-feriado-veja-quais-capitais-terao-folga.ghtml",
-      "date": "2026-12-07T03:00:00.000Z",
-      "summary": "Festa de Nossa Senhora da Conceição acontece nesta terça-feira em Manaus Catedral Metropolitana de Manaus Na próxima terça-feira (8), é celebrado o Dia de Nossa Senhora da Conceição, também conhecido como Dia da Imaculada Conceição. A data marca a crença na co",
+      "title": "Medida provisória recria Ministério da Segurança Pública",
+      "link": "https://www.camara.leg.br/noticias/1326663-medida-provisoria-recria-ministerio-da-seguranca-publica",
+      "date": "2026-12-07T20:19:00.000Z",
+      "summary": "Nova pasta assume o comando da Polícia Federal, da Polícia Rodoviária Federal e da Polícia Penal Federal e vai coordenar o Sistema Único de Segurança Pública",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Audiência debate condições de trabalho dos motoristas de transporte rodoviário de cargas",
+      "link": "https://www.camara.leg.br/noticias/1326531-audiencia-debate-condicoes-de-trabalho-dos-motoristas-de-transporte-rodoviario-de-cargas",
+      "date": "2026-12-07T20:08:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Ajuste fiscal: Congresso não deve aceitar corte de 30% em emendas, diz relator do Orçamento",
+      "link": "https://www.estadao.com.br/economia/ajuste-fiscal-congresso-nao-deve-aceitar-corte-de-30-em-emendas-diz-relator-do-orcamento/",
+      "date": "2026-12-07T20:07:01.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Inteligência artificial criará e destruirá milhões de vagas até 2032",
+      "link": "https://www.dw.com/pt-br/inteligência-artificial-criará-e-destruirá-milhões-de-vagas-até-2032/a-80161781?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-07T19:50:00.000Z",
+      "summary": "Estudo do Fórum Econômico Mundial prevê a criação de 217 milhões de empregos e a extinção de 128 milhões até 2032; agricultura, construção e enfermagem lideram os ganhos, enquanto funções administrativas perdem espaço.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Gilmar Mendes descarta que Lula seja obrigado a indicar mulher para vaga no STF em 2027",
+      "link": "https://www.estadao.com.br/politica/gilmar-mendes-descarta-que-lula-precise-indicar-mulher-para-vaga-no-stf-em-2027-nprp/",
+      "date": "2026-12-07T19:35:25.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "'Tempos difíceis requerem medidas complexas', diz Trabuco sobre novo pacote fiscal",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/07/tempos-dificeis-requerem-medidas-complexas-diz-trabuco-sobre-novo-pacote-fiscal.ghtml",
+      "date": "2026-12-07T19:12:01.000Z",
+      "summary": "O ministro da Fazenda, Dario Durigan, e o futuro ministro da Fazenda, Luiz Carlos Trabuco, no evento do governo de ajuste fiscal GloboNews O novo ministro da Fazenda, Luiz Carlos Trabuco, disse nesta segunda-feira (7) que \"tempos difíceis requerem medidas comp",
       "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governador de Alagoas, Paulo Dantas oficializa renúncia ao cargo",
-      "link": "https://www.estadao.com.br/politica/governador-de-alagoas-paulo-dantas-oficializa-renuncia-ao-cargo/",
-      "date": "2026-12-07T02:00:49.000Z",
-      "summary": "",
-      "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Conselhão do governo Lula lança livro com artigos sobre desafios e convergência em grandes temas",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/conselhao-do-governo-lula-lanca-livro-com-artigos-sobre-desafios-e-convergencia-em-grandes-temas.shtml",
-      "date": "2026-12-07T02:00:00.000Z",
-      "summary": "O Conselho de Desenvolvimento Econômico Social Sustentável, conhecido como Conselhão, lança na próxima quinta-feira (10) um livro sobre os desafios nacionais. Leia mais (12/06/2026 - 23h00)",
-      "source": "Folha",
+      "title": "André Mendonça nega prisão domiciliar para Deolane Bezerra",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/07/andre-mendonca-nega-domiciliar-para-deolane-bezerra.ghtml",
+      "date": "2026-12-07T18:58:26.000Z",
+      "summary": "O ministro André Mendonça, do Supremo Tribunal Federal (STF), negou nesta segunda-feira (7) a concessão de prisão domiciliar para a influenciadora e advogada Deolane Bezerra. Segundo o ministro, \"o recolhimento domiciliar, ainda que cumulado com outras medidas",
+      "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Bolsonaristas e petistas rejeitam dosimetria nas redes",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/bolsonaristas-e-petistas-rejeitam-dosimetria-nas-redes.shtml",
-      "date": "2026-12-07T02:00:00.000Z",
-      "summary": "O Supremo Tribunal Federal formou neste domingo maioria de 6 a 0 pela validade da Lei 15.402, a Lei da Dosimetria, que muda o cálculo das penas dos condenados pela trama golpista e pelo 8 de Janeiro e pode reduzir o tempo de Jair Bolsonaro em regime fechado. A",
-      "source": "Folha",
-      "cat": "politica",
+      "title": "Boom da energia verde nos EUA desafia retrocessos de Trump",
+      "link": "https://www.dw.com/pt-br/boom-da-energia-verde-nos-eua-desafia-retrocessos-de-trump/a-80162183?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-07T18:45:00.000Z",
+      "summary": "Apesar dos esforços do governo Trump para reduzir incentivos à energia solar e eólica, crise do petróleo e créditos fiscais ajudaram as fontes renováveis a superar os combustíveis fósseis nos EUA – ao menos por enquanto.",
+      "source": "DW Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
-      "title": "Relatório da PF omitiu atuação de Moraes a favor de Vorcaro em julgamento sobre cursos de medicina",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/relatorio-da-pf-omitiu-atuacao-de-moraes-a-favor-de-vorcaro-em-julgamento-sobre-cursos-de-medicina.shtml",
-      "date": "2026-12-07T02:00:00.000Z",
-      "summary": "O relatório da Polícia Federal enviado ao STF (Supremo Tribunal Federal) sobre Alexandre de Moraes omitiu a informação de que ele votou favoravelmente aos interesses do ex-banqueiro Daniel Vorcaro em um julgamento na corte sobre autorização de novos cursos de ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump volta a disparar contra o FED e pede ‘corte gigantesco’ às vésperas de decisão sobre juros",
-      "link": "https://www.estadao.com.br/economia/trump-volta-a-disparar-contra-o-fed-e-pede-corte-gigantesco-as-vesperas-de-decisao-sobre-juros/",
-      "date": "2026-12-06T23:15:48.000Z",
+      "title": "Teto de 1,8% para alta do gasto, taxação a bancos, agro e big tech: o novo pacote fiscal do governo",
+      "link": "https://www.estadao.com.br/economia/governo-apresenta-2-etapa-de-ajuste-com-pec-com-impacto-de-ate-r-78-bi-em-2027-veja-medidas/",
+      "date": "2026-12-07T18:39:49.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Argentina perde mais que o Brasil se Lula cumprir ultimato ao Mercosul",
-      "link": "https://www.estadao.com.br/politica/diogo-schelp/argentina-perde-mais-que-o-brasil-se-lula-cumprir-ultimato-ao-mercosul/",
-      "date": "2026-12-06T23:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
+      "title": "Tesla e SpaceX abandonam plano de megafusão trilionária",
+      "link": "https://www.dw.com/pt-br/tesla-e-spacex-abandonam-plano-de-megafusão-trilionária/a-80162036?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-07T17:05:00.000Z",
+      "summary": "Negociações entre empresas de Elon Musk foram encerradas após divergências sobre as condições do acordo e a avaliação das companhias.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Anvisa afasta Daniel Pereira do comando da fiscalização após denúncias de favorecimento a empresas",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/07/anvisa-afasta-daniel-pereira-do-comando-da-fiscalizacao-apos-denuncias-de-favorecimento-a-empresas.ghtml",
+      "date": "2026-12-07T16:21:07.000Z",
+      "summary": "Diretor da Anvisa Daniel Pereira Jacqueline Spotto/Anvisa A diretoria da Agência Nacional de Vigilância Sanitária (Anvisa) decidiu afastar Daniel Meirelles Fernandes Pereira do comando da área de fiscalização após o g1 revelar denúncias de um suposto esquema d",
+      "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Bolsonaro será solto? Veja quanto pode cair a pena do ex-presidente com a Lei da Dosimetria",
-      "link": "https://www.estadao.com.br/politica/bolsonaro-sera-solto-veja-quanto-pode-cair-a-pena-do-ex-presidente-com-a-lei-da-dosimetria/",
-      "date": "2026-12-06T22:20:10.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
+      "title": "Síria dois anos após Assad: entre a reforma e a concentração de poder",
+      "link": "https://www.dw.com/pt-br/síria-dois-anos-após-assad-entre-a-reforma-e-a-concentração-de-poder/a-80157867?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-07T14:58:00.000Z",
+      "summary": "Governo interino recebe reconhecimento e ajuda internacional para a reconstrução. Contudo, persistem conflitos internos não resolvidos, bem como lacunas no que diz respeito ao Estado de direito e à proteção das minorias.",
+      "source": "DW Brasil",
+      "cat": "internacional",
       "type": "imprensa"
+    },
+    {
+      "title": "3 dicas para gastar menos em dezembro",
+      "link": "https://www.bbc.com/portuguese/articles/cv5y1w9pxnlwo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-07T12:04:09.000Z",
+      "summary": "Respeitar um orçamento não significa abrir mão de nada. Três especialistas compartilham suas dicas sobre como manter seus gastos sob controle.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Após decisão da CIJ, ONU reúne dois conselhos sobre Mianmar",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855097",
+      "date": "2026-12-07T12:00:00.000Z",
+      "summary": "Órgãos se reúnem nesta segunda-feira para tratar da crise que afeta os rohingya; 98 países exigem cumprimento no Conselho de Direitos Humanos; Conselho de Segurança ouve sobre 114 ataques aéreos que aconteceram em nove dias.",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "As regras da guerra estão sendo “pisoteadas”, afirma Guterres",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855096",
+      "date": "2026-12-07T12:00:00.000Z",
+      "summary": "Em conferência na Jordânia, líder da ONU declarou que o Direito internacional humanitário está sob ataque em conflitos que se pautam pela lógica da destruição máxima; António Guterres pediu aos líderes mundiais que preservem os princípios que representam “a úl",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Dia da Aviação Civil reforça compromisso global por voos seguros e carbono zero",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855089",
+      "date": "2026-12-07T12:00:00.000Z",
+      "summary": "Até 2050, espera-se que tráfego aéreo global chegue a 12,4 bilhões de passageiros; agência especializada das Nações Unidas reafirma que é preciso padronização, fiscalização e inovação para crescer com segurança sem prejudicar o clima.",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Fome atinge recorde histórico nos países árabes e afeta até 79 milhões de pessoas",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855090",
+      "date": "2026-12-07T12:00:00.000Z",
+      "summary": "Crise cresceu 74% em uma década; um terço dos habitantes da região não consegue pagar por uma dieta saudável; causas incluem conflitos prolongados e aumento dos custos dos alimentos; ONU defende urgência na transformação dos sistemas agroalimentares e na prote",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
     },
     {
       "title": "Eisenkot anuncia que está preparado para formar novo governo em Israel e substituir Netanyahu como premiê",
@@ -317,155 +600,11 @@
       "type": "imprensa"
     },
     {
-      "title": "Bolsonaristas ainda querem anistia e PT vê ‘retrocesso’ em maioria no STF para validar dosimetria",
-      "link": "https://www.estadao.com.br/politica/bolsonaristas-ainda-querem-anistia-e-pt-ve-retrocesso-em-maioria-no-stf-para-validar-dosimetria/",
-      "date": "2026-12-06T21:01:55.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Oposicionista anuncia acordo para formar governo minoritário em Israel",
-      "link": "https://www.dw.com/pt-br/oposicionista-anuncia-acordo-para-formar-governo-minoritário-em-israel/a-80154110?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-06T20:48:00.000Z",
-      "summary": "Gadi Eisenkot promete ampliar base caso assuma o poder, após semanas de negociações com todo o espectro político. Se obtiver aprovação do Parlamento, ele tirará Benjamin Netanyahu do poder.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Só o ajuste fiscal leva ao grau de investimento",
-      "link": "https://www.estadao.com.br/economia/henrique-meirelles/so-o-ajuste-fiscal-leva-ao-grau-de-investimento/",
-      "date": "2026-12-06T20:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quando juros elevados alimentam juros elevados",
-      "link": "https://www.estadao.com.br/economia/claudio-adilson-goncalez/quando-juros-elevados-alimentam-juros-elevados/",
-      "date": "2026-12-06T20:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Susep: aos 60 anos, o xerife do mercado de seguros tem muito a comemorar",
-      "link": "https://www.estadao.com.br/economia/antonio-penteado-mendonca/susep-60-anos-xerife-mercado-seguros/",
-      "date": "2026-12-06T20:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "O que pode mudar para imigrantes na Espanha com vitória da direita nas eleições",
-      "link": "https://www.bbc.com/portuguese/articles/cm15e0j214xyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-06T19:48:20.000Z",
-      "summary": "A imigração ocupou posição de destaque durante a recente campanha eleitoral espanhola. E o partido Vox - que deve compor com o vencedor, o Partido Popular - já adiantou que, entre suas linhas básicas para formar uma coalizão de governo, estarão a \"prioridade n",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Milei acusa Lula de se unir aos que 'puseram duas bombas' na Argentina e critica discurso do petista no Mercosul",
-      "link": "https://g1.globo.com/mundo/noticia/2026/12/06/milei-acusa-lula-de-se-unir-aos-que-puseram-duas-bombas-na-argentina.ghtml",
-      "date": "2026-12-06T19:17:11.000Z",
-      "summary": "Milei durante a Cúpula do Mercosul no Uruguai EITAN ABRAMOVICH / AFP O presidente da Argentina, Javier Milei, publicou neste domingo (6) uma série de mensagens nas redes sociais com críticas ao presidente Luiz Inácio Lula da Silva (PT). Em uma delas, ao republ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "De óculos escuros após cirurgia, Lula diz que tirou 'cinco manchas no corpo' e que está livre de câncer de pele",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/06/de-oculos-escuros-lula-diz-que-tirou-cinco-manchas-no-corpo-e-que-esta-livre-de-cancer-de-pele.ghtml",
-      "date": "2026-12-06T17:47:32.000Z",
-      "summary": "Lula aparece de chapéu e óculos escuros em live após procedimentos médicos YouTube/Reprodução O presidente Luiz Inácio Lula da Silva (PT) apareceu em uma transmissão ao vivo neste domingo (6) usando óculos escuros. Na véspera, Lula passou por uma blefaroplasti",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Assistir a filhotes por horas ao vivo pode acalmar o cérebro",
-      "link": "https://www.dw.com/pt-br/assistir-a-filhotes-por-horas-ao-vivo-pode-acalmar-o-cérebro/a-80153604?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-06T17:05:00.000Z",
-      "summary": "Transmissões monótonas na internet viram uma febre. Segundo neurologista, esta pode ser uma ferramenta contra estresse e depressão, em oposição aos vídeos curtos no TikTok.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/06/por-que-filho-de-jango-apoia-tese-de-que-ex-presidente-foi-envenenado-50-anos-apos-sua-morte.ghtml",
-      "date": "2026-12-06T15:58:38.000Z",
-      "summary": "Jango (foto) assumiu a Presidência em meio a uma crise política, depois da renúncia de Jânio Quadros. Arquivo nacional via BBC Último presidente civil antes da ditadura que vigorou no Brasil entre 1964 e 1985, João Belchior Marques Goulart (1919-1976), o Jango",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "STF tem maioria a favor de lei que pode reduzir pena de Bolsonaro",
-      "link": "https://www.dw.com/pt-br/stf-tem-maioria-a-favor-de-lei-que-pode-reduzir-pena-de-bolsonaro/a-80127433?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-06T15:09:00.000Z",
-      "summary": "Norma contestada por partidos pode beneficiar centenas de condenados pelos ataques de 8 de janeiro, com impacto no cálculo das sanções e na passagem para regimes menos rigorosos.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Mega-Sena 3095: aposta simples do Ceará leva quase R$ 130 milhões; confira os números sorteados",
-      "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/06/mega-sena-3095-confira-os-numeros-sorteados.ghtml",
-      "date": "2026-12-06T14:02:44.000Z",
-      "summary": "Aposta do interior do Ceará ganha R$ 128 milhões na Mega-Sena O sorteio do concurso 3.095 da Mega-Sena foi realizado na manhã deste domingo (6), em São Paulo. O prêmio para as apostas que acertassem as seis dezenas é de R$ 128.180.747,88. Uma aposta simples de",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
       "link": "https://www.bbc.com/portuguese/articles/cm3wgl6zj2pvo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-06T12:11:57.000Z",
       "summary": "Livro de João Goulart Filho e do jornalista Alex Solnik reúne indícios de que Jango teria sido envenenado em uma ação da ditadura brasileira com apoio de regimes vizinhos.",
       "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "O caminho da AfD para chegar ao poder no estado da Saxônia-Anhalt",
-      "link": "https://www.dw.com/pt-br/o-caminho-da-afd-para-chegar-ao-poder-no-estado-da-saxônia-anhalt/a-80152416?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-06T11:49:00.000Z",
-      "summary": "Depois de vencer a eleição de setembro, partido da ultradireita alemã tentará eleger seu candidato ao governo estadual, Ulrich Siegmund, mesmo sem a maioria absoluta no parlamento.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bonsai: aposentado de São José do Rio Preto cultiva 150 árvores em miniatura",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/bonsai-aposentado-de-sao-jose-do-rio-preto-cultiva-150-arvores-em-miniatura.ghtml",
-      "date": "2026-12-06T10:30:01.000Z",
-      "summary": "Aposentado de São José do Rio Preto cultiva bonsais Reprodução / TV TEM Criada na China e popularizada pelos japoneses, a arte do bonsai não corresponde a uma espécie específica, mas sim a um estilo de cultivo e poda em vasos pequenos. Qualquer espécie pode to",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Jair Bolsonaro tem alta e regressa à prisão domiciliar",
-      "link": "https://www.dw.com/pt-br/jair-bolsonaro-tem-alta-e-regressa-à-prisão-domiciliar/a-80152211?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-06T10:08:00.000Z",
-      "summary": "Ex-presidente passou 16 dias internado devido a uma obstrução intestinal e a uma pneumonia e ficará sob cuidados médicos em casa.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "O objetivo do Kremlin com a falsa conversa entre Macron e Burnham",
-      "link": "https://www.dw.com/pt-br/o-objetivo-do-kremlin-com-a-falsa-conversa-entre-macron-e-burnham/a-80150470?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-05T16:07:00.000Z",
-      "summary": "Rússia age como se suposta transcrição de uma conversa entre o presidente francês e o primeiro-ministro britânico fosse autêntica.",
-      "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
@@ -497,118 +636,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Lei proíbe mamadeiras, bicos e chupetas com bisfenol-A na composição",
-      "link": "https://www.camara.leg.br/noticias/1326035-lei-proibe-mamadeiras-bicos-e-chupetas-com-bisfenol-a-na-composicao",
-      "date": "2026-12-04T21:46:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão debate impactos duradouros da pandemia sobre as mulheres",
-      "link": "https://www.camara.leg.br/noticias/1325975-comissao-debate-impactos-duradouros-da-pandemia-sobre-as-mulheres",
-      "date": "2026-12-04T21:38:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão aprova política permanente de combate ao feminicídio",
-      "link": "https://www.camara.leg.br/noticias/1326190-comissao-aprova-politica-permanente-de-combate-ao-feminicidio",
-      "date": "2026-12-04T21:22:00.000Z",
-      "summary": "Proposta segue em análise na Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Ministro de Vargas, Jango propôs dobrar salário mínimo e inflamou golpistas",
-      "link": "https://www12.senado.leg.br/noticias/especiais/arquivo-s/ministro-de-vargas-jango-propos-dobrar-salario-minimo-e-inflamou-golpistas",
-      "date": "2026-12-04T21:14:36.000Z",
-      "summary": "",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Senado Cultural abre ao público na quinta com exposição sobre os 200 anos da Casa",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senado-cultural-abre-ao-publico-na-quinta-com-exposicao-sobre-os-200-anos-da-casa",
-      "date": "2026-12-04T20:46:15.000Z",
-      "summary": "Brasília ganhará nos próximos dias um novo espaço dedicado à arte, à cultura e à história do país. O Senado Cultural - Senador Eunício Oliveira será inaugurado na quarta-feira (9) e aberto à visitação pública na quinta-feira (10), com entrada gratuita. Localiz",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão aprova oferta de tecnologias pelo SUS para diagnóstico precoce do autismo",
-      "link": "https://www.camara.leg.br/noticias/1326243-comissao-aprova-oferta-de-tecnologias-pelo-sus-para-diagnostico-precoce-do-autismo",
-      "date": "2026-12-04T20:33:00.000Z",
-      "summary": "Proposta segue em análise na Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Conselho de Comunicação Social debate regras para grandes plataformas digitais; participe",
-      "link": "https://www.camara.leg.br/noticias/1325953-conselho-de-comunicacao-social-debate-regras-para-grandes-plataformas-digitais-participe",
-      "date": "2026-12-04T20:21:00.000Z",
-      "summary": "Projeto já foi aprovado pela Câmara e agora será analisado pelo Senado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Senadores e prefeitos discutem pautas prioritárias para os municípios na terça",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/senadores-e-prefeitos-discutem-pautas-prioritarias-para-os-municipios-na-terca",
-      "date": "2026-12-04T20:05:20.000Z",
-      "summary": "O Senado promove na terça-feira (8), às 13h, uma sessão de debates — com a participação de prefeitos — para discutir pautas consideradas prioritárias para os municípios. A sessão foi proposta pelo presidente do Senado, Davi Alcolumbre, por meio de um requerime",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Em sessão especial no Senado, delegados defendem autonomia para investigar",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/04/em-sessao-especial-no-senado-delegados-defendem-autonomia-para-investigar",
-      "date": "2026-12-04T19:59:59.000Z",
-      "summary": "Delegados de polícia defenderam nesta sexta-feira (4), em sessão especial no Senado, a garantia de autonomia profissional e o respeito às atribuições da categoria. Eles saudaram o aprimoramento da legislação, mas ressaltaram que investigar é um ato que às veze",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão aprova suspensão da CNH por 12 meses para agressor que usar veículo em violência contra mulher",
-      "link": "https://www.camara.leg.br/noticias/1326015-comissao-aprova-suspensao-da-cnh-por-12-meses-para-agressor-que-usar-veiculo-em-violencia-contra-mulher",
-      "date": "2026-12-04T19:38:00.000Z",
-      "summary": "Proposta segue em análise na Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "ONU pede liberação de ajuda em Gaza para salvar vítimas de inundações",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855086",
       "date": "2026-12-04T12:00:00.000Z",
       "summary": "Fortes tempestades que assolam a área desde quarta-feira alagaram e danificaram milhares de abrigos onde vivem famílias deslocadas pela guerra; líder da ONU pede que Israel libere entrada de tendas e maquinário para proteger as pessoas da tragédia.&nbsp;",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Avanço do sarampo nas Américas exige vacinação urgente, alerta Opas",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855079",
-      "date": "2026-12-04T12:00:00.000Z",
-      "summary": "Persistência da doença na região ameaça perda de status de eliminação como nos EUA, México e Bolívia; Brasil monitora casos importados e cadeias ativas; vacinar com duas doses até a meta de 95% e manter vigilância rápida freiam surtos.",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Moçambique: Governo prepara novo plano estratégico para impulsionar pequenos agricultores",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855068",
-      "date": "2026-12-04T12:00:00.000Z",
-      "summary": "País busca virada no campo após queda histórica no orçamento agrícola.&nbsp; Análise da FAO indica que verba direta para o setor caiu de 6,2% para 3,1% entre 2009 e 2024.",
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
@@ -632,15 +663,6 @@
       "type": "oficial"
     },
     {
-      "title": "Por que quase nada mudou 6 meses após classificação do PCC e CV como terroristas pelos EUA",
-      "link": "https://www.bbc.com/portuguese/articles/ck879lqpyrgpo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-04T08:45:24.000Z",
-      "summary": "Medida ampliou instrumentos para sanções e rastreamento financeiro, mas especialistas dizem que ainda não há evidências de enfraquecimento operacional das facções.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "BC aprova aperfeiçoamentos nas regras do Sistema de Pagamentos Brasileiro",
       "link": "https://www.bcb.gov.br//detalhenoticia/21342/nota",
       "date": "2026-12-03T21:04:32.000Z",
@@ -659,36 +681,9 @@
       "type": "oficial"
     },
     {
-      "title": "Sudão: Ataque de drone atinge alojamento humanitário em Nyala e deixa feridos",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855069",
-      "date": "2026-12-03T12:00:00.000Z",
-      "summary": "ONU levou auxílio com equipes de ONGs parceiras após ofensiva; chefe humanitária alerta que setor deve ser protegido assim como os civis e funcionários; nação africana está em guerra desde abril de 2023.",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Unesco declara expressões do Brasil e de Angola Patrimônios Culturais Imateriais",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855058",
-      "date": "2026-12-02T12:00:00.000Z",
-      "summary": "Maracatu Nação e Semba foram inscritos nesta quarta-feira na lista da agência da ONU por seus valores tradicionais e culturais para a humanidade; relação contém ainda práticas de artesanato, natureza e gastronomia de países como Azerbaijão, Camboja, Espanha, M",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
       "title": "BC divulga Ata da 67ª reunião do Comef",
       "link": "https://www.bcb.gov.br//detalhenoticia/21340/nota",
       "date": "2026-12-02T11:02:36.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "BC divulga Estatísticas Fiscais à imprensa",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21339/nota",
-      "date": "2026-11-30T11:33:49.000Z",
       "summary": "",
       "source": "Banco Central",
       "cat": "economia",
