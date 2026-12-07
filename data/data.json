@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-07T00:01:45.721Z",
+  "updated": "2026-12-07T08:36:21.710Z",
   "market": {
     "ibov": {
       "price": 170284.48,
       "pct": -0.25,
-      "time": "2026-12-07T00:01:37.935Z",
+      "time": "2026-12-07T08:36:16.002Z",
       "history": [
         {
           "d": "2026-11-09",
@@ -137,21 +137,147 @@
   },
   "news": [
     {
-      "title": "Pan Am planeja voltar a operar em 2027 com só um avião e voos fretados",
-      "link": "https://www.poder360.com.br/poder-infra/pan-am-planeja-voltar-a-operar-em-2027-com-so-um-aviao-e-voos-fretados/",
-      "date": "2026-12-07T00:00:37.000Z",
-      "summary": "Companhia aérea que encerrou suas atividades há 35 anos solicita autorização ao governo dos EUA para realizar voos fretados domésticos e internacionais",
+      "title": "MP que alterava Desenrola e Minha Casa, Minha Vida perde validade",
+      "link": "https://www.poder360.com.br/poder-congresso/mp-que-alterava-desenrola-e-minha-casa-minha-vida-perde-validade/",
+      "date": "2026-12-07T07:49:53.000Z",
+      "summary": "Congresso formaliza encerramento de medida que autorizava até R$ 3,5 bilhões para fundos de crédito e habitação",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Trabuco prepara time de transição com Felipe Salto e quer procuradora na equipe",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-prepara-time-de-transicao-com-felipe-salto-e-quer-procuradora-na-equipe.shtml",
-      "date": "2026-12-06T23:26:00.000Z",
-      "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, terá alguns assessores designados oficialmente para auxiliá-lo durante o período de transição. Depois, eles deverão integrar a equipe do Ministério da Fazenda, a partir de janeiro de 2027. Leia mais (12/06/202",
+      "title": "Governo de Eisenkot é controlado por “inimigos”, diz partido de Netanyahu",
+      "link": "https://www.poder360.com.br/poder-internacional/governo-de-eisenkot-e-controlado-por-inimigos-diz-partido-de-netanyahu/",
+      "date": "2026-12-07T07:25:30.000Z",
+      "summary": "Eisenkot prometeu intensificar combate à violência praticada por colonos israelenses na Cisjordânia",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Chefe da Anthropic defende pausa global no desenvolvimento da IA se China aderir",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/chefe-da-anthropic-defende-pausa-global-no-desenvolvimento-da-ia-se-china-aderir.shtml",
+      "date": "2026-12-07T07:09:00.000Z",
+      "summary": "O presidente-executivo da Anthropic, Dario Amodei, afirmou neste domingo (6) que o mundo deveria buscar uma \"pausa verdadeiramente global e verificável\" no desenvolvimento da inteligência artificial caso a China concorde em participar. Leia mais (12/07/2026 - ",
       "source": "Folha",
       "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Líder da oposição em Israel anuncia acordo para formação de governo",
+      "link": "https://www.poder360.com.br/poder-internacional/lider-da-oposicao-em-israel-anuncia-acordo-para-formacao-de-governo/",
+      "date": "2026-12-07T07:06:00.000Z",
+      "summary": "Parlamento israelense votará proposta; se aprovada, atual primeiro-ministro Benjamin Netanyahu sairá do cargo",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Em última reunião do ano, 'Conselhão' de Lula deve propor novas políticas para idosos e impulso ao setor de infraestrutura",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/07/em-ultima-reuniao-do-ano-conselhao-de-lula-deve-propor-novas-politicas-para-idosos-e-impulso-ao-setor-de-infraestrutura.ghtml",
+      "date": "2026-12-07T07:00:00.000Z",
+      "summary": "Luiz Carlos Trabuco na primeira fila durante plenária do Conselhão, em junho de 2026 Gil Ferreira/Ascom SRI O Conselho de Desenvolvimento Econômico e Social Sustentável, o chamado \"Conselhão\", se reúne na quinta-feira (10), em Brasília, para a última reunião d",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Especialistas do direito divergem sobre validação da Lei da Dosimetria",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/especialistas-do-direito-divergem-sobre-validacao-da-lei-da-dosimetria.shtml",
+      "date": "2026-12-07T07:00:00.000Z",
+      "summary": "A validação da Lei da Dosimetria pelo STF (Supremo Tribunal Federal), que pode reduzir penas de condenados pela trama golpista e pelos ataques de 8 de Janeiro de 2023, incluindo a do ex-presidente Jair Bolsonaro (PL), divide opiniões entre especialistas. Leia ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF irá julgar prazo para famílias pedirem indenização por dano moral após morte de trabalhador; entenda",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/stf-ira-julgar-prazo-para-familias-pedirem-indenizacao-por-dano-moral-apos-morte-de-trabalhador-entenda.shtml",
+      "date": "2026-12-07T07:00:00.000Z",
+      "summary": "O STF (Supremo Tribunal Federal) irá julgar se famílias de trabalhadores mortos podem reivindicar danos morais das empregadoras em dois ou três anos. Leia mais (12/07/2026 - 04h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo acelera compra de alimentos para estoques por risco de alta de preços com El Niño",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-acelera-compra-de-alimentos-para-estoques-por-risco-de-alta-de-precos-com-el-nino.shtml",
+      "date": "2026-12-07T07:00:00.000Z",
+      "summary": "A Presidência da República determinou que as compras federais de alimentos feitas pela Conab (Companhia Nacional de Abastecimento) priorizem produtos para reforçar os estoques públicos do país, diante da preocupação com o risco de desabastecimento e a alta de ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Contestação de Pix após golpe cresce; veja como fazer o pedido de devolução",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/contestacao-de-pix-apos-golpe-cresce-veja-como-fazer-o-pedido-de-devolucao.shtml",
+      "date": "2026-12-07T07:00:00.000Z",
+      "summary": "O número de processos abertos pelo MED (Mecanismo Especial de Devolução) do Pix mais do que dobrou entre janeiro e outubro de 2026. Foram 31,7 milhões de registros, ante 15 milhões no mesmo período de 2025, segundo a quarta edição da pesquisa Golpes com Pix, d",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Banco do Japão planeja elevar juros a 1,5%",
+      "link": "https://www.poder360.com.br/poder-economia/banco-do-japao-planeja-elevar-juros-a-15/",
+      "date": "2026-12-07T06:27:18.000Z",
+      "summary": "Alta de 0,25 ponto percentual é esperada para reunião de 17 e 18 de dezembro; taxa atual está em 1,25%",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Meta Muse e ChatGPT Dot: como funcionam as IAs que trabalham por você",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/07/meta-muse-e-chatgpt-dot-como-funcionam-as-ias-que-trabalham-por-voce.ghtml",
+      "date": "2026-12-07T06:00:00.000Z",
+      "summary": "Meta Muse e ChatGPT Dot: como funcionam as IAs que 'trabalham' por você Divulgação/Reprodução/OpenAI e Meta A Meta lançou o Muse no Brasil na quinta-feira (3), um dia depois de a OpenAI liberar o Dot para assinantes do ChatGPT Plus. Os dois são agentes de inte",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dia 8 de dezembro é feriado? Veja quais capitais terão folga na terça-feira",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/07/dia-8-de-dezembro-e-feriado-veja-quais-capitais-terao-folga.ghtml",
+      "date": "2026-12-07T03:00:00.000Z",
+      "summary": "Festa de Nossa Senhora da Conceição acontece nesta terça-feira em Manaus Catedral Metropolitana de Manaus Na próxima terça-feira (8), é celebrado o Dia de Nossa Senhora da Conceição, também conhecido como Dia da Imaculada Conceição. A data marca a crença na co",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governador de Alagoas, Paulo Dantas oficializa renúncia ao cargo",
+      "link": "https://www.estadao.com.br/politica/governador-de-alagoas-paulo-dantas-oficializa-renuncia-ao-cargo/",
+      "date": "2026-12-07T02:00:49.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Conselhão do governo Lula lança livro com artigos sobre desafios e convergência em grandes temas",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/conselhao-do-governo-lula-lanca-livro-com-artigos-sobre-desafios-e-convergencia-em-grandes-temas.shtml",
+      "date": "2026-12-07T02:00:00.000Z",
+      "summary": "O Conselho de Desenvolvimento Econômico Social Sustentável, conhecido como Conselhão, lança na próxima quinta-feira (10) um livro sobre os desafios nacionais. Leia mais (12/06/2026 - 23h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bolsonaristas e petistas rejeitam dosimetria nas redes",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/bolsonaristas-e-petistas-rejeitam-dosimetria-nas-redes.shtml",
+      "date": "2026-12-07T02:00:00.000Z",
+      "summary": "O Supremo Tribunal Federal formou neste domingo maioria de 6 a 0 pela validade da Lei 15.402, a Lei da Dosimetria, que muda o cálculo das penas dos condenados pela trama golpista e pelo 8 de Janeiro e pode reduzir o tempo de Jair Bolsonaro em regime fechado. A",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Relatório da PF omitiu atuação de Moraes a favor de Vorcaro em julgamento sobre cursos de medicina",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/relatorio-da-pf-omitiu-atuacao-de-moraes-a-favor-de-vorcaro-em-julgamento-sobre-cursos-de-medicina.shtml",
+      "date": "2026-12-07T02:00:00.000Z",
+      "summary": "O relatório da Polícia Federal enviado ao STF (Supremo Tribunal Federal) sobre Alexandre de Moraes omitiu a informação de que ele votou favoravelmente aos interesses do ex-banqueiro Daniel Vorcaro em um julgamento na corte sobre autorização de novos cursos de ",
+      "source": "Folha",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -173,15 +299,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Trabuco deve sinalizar que PEC de ajuste não esgota medidas e prepara conselho fiscal",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabuco-deve-sinalizar-que-pec-de-ajuste-nao-esgota-medidas-e-prepara-conselho-fiscal.shtml",
-      "date": "2026-12-06T22:22:00.000Z",
-      "summary": "O futuro ministro da Fazenda, Luiz Carlos Trabuco, deve sinalizar nesta segunda-feira (7), no anúncio da PEC (proposta de emenda à Constituição) de ajustes das contas públicas, que as novas medidas têm potência fiscal, mas que não esgotam a busca do equilíbrio",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Bolsonaro será solto? Veja quanto pode cair a pena do ex-presidente com a Lei da Dosimetria",
       "link": "https://www.estadao.com.br/politica/bolsonaro-sera-solto-veja-quanto-pode-cair-a-pena-do-ex-presidente-com-a-lei-da-dosimetria/",
       "date": "2026-12-06T22:20:10.000Z",
@@ -191,7 +308,7 @@
       "type": "imprensa"
     },
     {
-      "title": "Opositor de Netanyahu, Gadi Eisenkot afirma ter conseguido acordo para formar novo governo em Israel",
+      "title": "Eisenkot anuncia que está preparado para formar novo governo em Israel e substituir Netanyahu como premiê",
       "link": "https://www.bbc.com/portuguese/articles/ck7v2qev3jvpo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-06T22:07:43.000Z",
       "summary": "Anúncio foi feito horas antes do fim do prazo de 28 dias para que Eisenkot conseguisse formar uma coalizão e se tornar primeiro-ministro. Seu governo ainda precisará passar por uma votação no Parlamento, o Knesset.",
@@ -200,74 +317,11 @@
       "type": "imprensa"
     },
     {
-      "title": "Lula mostra olho depois de cirurgia; veja vídeo",
-      "link": "https://www.poder360.com.br/poder-gente/lula-mostra-olho-depois-de-cirurgia-veja-video/",
-      "date": "2026-12-06T22:07:08.000Z",
-      "summary": "Em transmissão com Janones, presidente exibiu região avermelhada das pálpebras e brincou ao falar que treinou boxe na juventude",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Mais de 70% dos autônomos sem CNPJ consideram se formalizar em até um ano, diz levantamento",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/mais-de-70-dos-autonomos-sem-cnpj-consideram-se-formalizar-em-ate-um-ano-diz-levantamento.shtml",
-      "date": "2026-12-06T22:00:00.000Z",
-      "summary": "Sete em cada dez profissionais autônomos que trabalham sem CNPJ pretendem ou consideram abrir uma empresa nos próximos 12 meses. É o que aponta uma pesquisa realizada on-line pela plataforma GetNinjas entre 22 de outubro e 13 de dezembro com trabalhadores bras",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "De elogio às instituições a críticas à imoralidade, juristas divergem sobre validação da dosimetria",
-      "link": "https://www.estadao.com.br/politica/de-elogio-as-instituicoes-a-criticas-a-imoralidade-juristas-divergem-sobre-validacao-da-dosimetria/",
-      "date": "2026-12-06T21:58:32.000Z",
+      "title": "Bolsonaristas ainda querem anistia e PT vê ‘retrocesso’ em maioria no STF para validar dosimetria",
+      "link": "https://www.estadao.com.br/politica/bolsonaristas-ainda-querem-anistia-e-pt-ve-retrocesso-em-maioria-no-stf-para-validar-dosimetria/",
+      "date": "2026-12-06T21:01:55.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Milei diz que Lula “abraçou” os que puseram duas bombas na Argentina",
-      "link": "https://www.poder360.com.br/poder-internacional/milei-diz-que-lula-abracou-os-que-puseram-duas-bombas-na-argentina/",
-      "date": "2026-12-06T21:53:20.000Z",
-      "summary": "Presidente do Brasil se reuniu com Masoud Pezeshkian, do Irã, país apontado pela Justiça argentina como responsável por 2 atentados em Buenos Aires na década de 1990",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alcolumbre pauta projeto para punir discriminação de bancos contra políticos",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-pauta-projeto-para-punir-discriminacao-de-bancos-contra-politicos.shtml",
-      "date": "2026-12-06T21:48:00.000Z",
-      "summary": "O presidente do Senado, Davi Alcolumbre (União-AP), pautou para esta terça-feira (8) a votação do projeto que criminaliza a discriminação de instituições financeiras a pessoas politicamente expostas. A proposta foi aprovada pela Câmara em junho de 2023, mas se",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bolsonaristas manterão cerco a Moraes, enquanto ala do PL vê ganho para Alcolumbre com dosimetria",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/bolsonaristas-manterao-cerco-a-moraes-enquanto-ala-do-pl-ve-ganho-para-alcolumbre-com-dosimetria.shtml",
-      "date": "2026-12-06T21:04:00.000Z",
-      "summary": "Senadores de direita afirmam que seguirão sua ofensiva contra o ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes, mesmo após seu voto favorável à validação da Lei da Dosimetria. A Corte formou maioria neste domingo (6) para a aplicação da nova re",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Vale a pena resgatar sua previdência privada ao atingir a alíquota de 10%?",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/vale-a-pena-resgatar-sua-previdencia-privada-ao-atingir-a-aliquota-de-10.shtml",
-      "date": "2026-12-06T21:00:00.000Z",
-      "summary": "Muitos investidores ficam contando os dias para que os recursos aplicados em previdência privada atinjam a alíquota de 10% do IR (Imposto de Renda). Assim que isso ocorre, querem resgatar o dinheiro e transferi-lo para outra aplicação, como se, enquanto estive",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Presidente do BB diz que banco melhorará resultados até 1º tri de 2027",
-      "link": "https://www.poder360.com.br/poder-economia/presidente-do-bb-diz-que-banco-melhorara-resultados-ate-1o-tri-de-2027/",
-      "date": "2026-12-06T20:58:27.000Z",
-      "summary": "Estatal registrou queda de 66,5% no lucro do 3º trimestre; Tarciana Medeiros projeta um ano de cautela em 2027 e retomada do crescimento em 2028",
-      "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -278,15 +332,6 @@
       "summary": "Gadi Eisenkot promete ampliar base caso assuma o poder, após semanas de negociações com todo o espectro político. Se obtiver aprovação do Parlamento, ele tirará Benjamin Netanyahu do poder.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Tinha que ser Bradesco?",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/marcus-melo/2026/12/tinha-que-ser-bradesco.shtml",
-      "date": "2026-12-06T20:45:00.000Z",
-      "summary": "Em plena crise, Carlos Menem entregou a pasta da Fazenda a Miguel Roig, vice-presidente da Bunge y Born. Seis dias depois da posse, Roig morreu de infarto. Menem chamou Néstor Rapanelli, do mesmo grupo! Em 2014, Dilma convidou Luiz Carlos Trabuco, presidente d",
-      "source": "Folha",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -335,15 +380,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Governo Tarcísio repassou R$ 3,86 bilhões a municípios durante o mandato",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-tarcisio-repassou-r-386-bilhoes-a-municipios-durante-o-mandato.shtml",
-      "date": "2026-12-06T18:00:00.000Z",
-      "summary": "O governo de São Paulo repassou R$ 3,86 bilhões aos municípios do estado no atual mandato de Tarcísio de Freitas (Republicanos), uma média anual de R$ 965 milhões. As transferências são coordenadas pela Secretaria de Governo e Relações Institucionais. Leia mai",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "De óculos escuros após cirurgia, Lula diz que tirou 'cinco manchas no corpo' e que está livre de câncer de pele",
       "link": "https://g1.globo.com/politica/noticia/2026/12/06/de-oculos-escuros-lula-diz-que-tirou-cinco-manchas-no-corpo-e-que-esta-livre-de-cancer-de-pele.ghtml",
       "date": "2026-12-06T17:47:32.000Z",
@@ -367,24 +403,6 @@
       "date": "2026-12-06T15:58:38.000Z",
       "summary": "Jango (foto) assumiu a Presidência em meio a uma crise política, depois da renúncia de Jânio Quadros. Arquivo nacional via BBC Último presidente civil antes da ditadura que vigorou no Brasil entre 1964 e 1985, João Belchior Marques Goulart (1919-1976), o Jango",
       "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula critica 'lambe-botas' no Mercosul e chama de 'asneira' fala de Macron sobre carne brasileira",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/06/lula-mercosul-trump-macron-live.ghtml",
-      "date": "2026-12-06T15:37:03.000Z",
-      "summary": "Lula aparece de chapéu e óculos escuros em live após procedimentos médicos YouTube/Reprodução O presidente Luiz Inácio Lula da Silva reafirmou, em transmissão neste domingo (6), críticas a líderes políticos como Emmanuel Macron (França), Javier Milei (Argentin",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula diz estar ‘livre de câncer de pele’ após remover ‘cinco manchas’ do corpo",
-      "link": "https://www.estadao.com.br/politica/lula-livre-cancer-pele-apos-remover-manchas/",
-      "date": "2026-12-06T15:15:24.000Z",
-      "summary": "",
-      "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -434,30 +452,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Produtores de pêssego em Itatiba mantêm qualidade da safra mesmo com excesso de chuvas",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/06/produtores-de-pessego-em-itatiba-mantem-qualidade-da-safra-mesmo-com-excesso-de-chuvas.ghtml",
-      "date": "2026-12-06T10:30:00.000Z",
-      "summary": "Produtores de pêssego em Itatiba mantêm qualidade da safra mesmo com excesso de chuvas Reprodução / TV TEM Mesmo com o excesso de chuvas dificultando o manejo no campo, os produtores de pêssego de Itatiba (SP) mantêm a qualidade da fruta para a safra de fim de",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Jair Bolsonaro tem alta e regressa à prisão domiciliar",
       "link": "https://www.dw.com/pt-br/jair-bolsonaro-tem-alta-e-regressa-à-prisão-domiciliar/a-80152211?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-06T10:08:00.000Z",
       "summary": "Ex-presidente passou 16 dias internado devido a uma obstrução intestinal e a uma pneumonia e ficará sob cuidados médicos em casa.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ficar ou voltar? Como a crise no Paraguai afeta os planos dos brasileiros que vivem no país",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/06/ficar-ou-voltar-como-a-crise-no-paraguai-afeta-os-planos-dos-brasileiros-que-vivem-no-pais.ghtml",
-      "date": "2026-12-06T08:00:01.000Z",
-      "summary": "Caso Ueno Bank: Polícia tenta abrir porta blindada escondida em casa de Santiago Peña Quando se mudou para o Paraguai, em 2005, a enfermeira e empresária Grecyane de Souza buscava melhores condições de vida para a família e para os negócios. Hoje, mora em Ciud",
-      "source": "g1",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
