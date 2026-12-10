@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-09T18:45:46.193Z",
+  "updated": "2026-12-10T08:09:07.390Z",
   "market": {
     "ibov": {
-      "price": 168637.25,
-      "pct": 0.54,
-      "time": "2026-12-09T18:45:16.750Z",
+      "price": 168112.33,
+      "pct": 0.23,
+      "time": "2026-12-10T08:09:00.486Z",
       "history": [
-        {
-          "d": "2026-11-09",
-          "c": 172236.05
-        },
         {
           "d": "2026-11-10",
           "c": 171336.99
@@ -92,7 +88,7 @@
         },
         {
           "d": "2026-12-09",
-          "c": 168637.25
+          "c": 168112.33
         }
       ]
     },
@@ -116,7 +112,7 @@
   },
   "indicators": {
     "selic": {
-      "date": "2026-12-09",
+      "date": "2027-01-27",
       "value": 13.75
     },
     "ipca12m": {
@@ -149,93 +145,381 @@
   },
   "news": [
     {
-      "title": "Relator da LDO de 2027 propõe proibir congelamento de pagamento de emendas pelo governo",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-da-ldo-de-2027-propoe-proibir-congelamento-de-pagamento-de-emendas-pelo-governo.ghtml",
-      "date": "2026-12-09T18:35:55.000Z",
-      "summary": "Eduardo Gomes é senador pelo Tocantins Waldemir Barreto/Agência Senado O relator da Lei de Diretrizes Orçamentária (LDO), senador Eduardo Gomes (PL-TO), propôs em seu parecer proibir o governo de congelar temporariamente gastos com emendas de bancada e individ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "CSP aprova prisão domiciliar monitorada quando faltar vaga no semiaberto",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/csp-aprova-prisao-domiciliar-monitorada-quando-faltar-vaga-no-semiaberto",
-      "date": "2026-12-09T18:35:54.000Z",
-      "summary": "A Comissão de Segurança Pública (CSP) aprovou nesta quarta-feira (9) um projeto de lei que permite prisão domiciliar com monitoramento eletrônico quando faltarem vagas nos regimes semiaberto e aberto. O PL 844/2024, que segue para decisão terminativa na Comiss",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Senado deve votar PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
-      "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
-      "date": "2026-12-09T18:35:10.000Z",
-      "summary": "Senado deve votar PEC que prevê corte de emendas parlamentares e redução de gastos públicos Proposta faz parte do novo pacote de ajuste fiscal do governo e estabelece mecanismos para conter o avanço da dívida pública. Impacto estimado nas despesas é de R$ 78,4",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Heloísa Bolsonaro critica Nikolas e propõe encontro nos EUA",
-      "link": "https://www.poder360.com.br/poder-gente/heloisa-bolsonaro-critica-nikolas-e-propoe-encontro-nos-eua/",
-      "date": "2026-12-09T18:34:30.000Z",
-      "summary": "Mulher de Eduardo diz que deputado se distanciou do bolsonarismo e afirma que marido tentou uma reaproximação",
+      "title": "Camilo recua e retira trecho da PEC fiscal que alterava regra da 5 X 2",
+      "link": "https://www.poder360.com.br/poder-congresso/camilo-recua-e-retira-trecho-da-pec-fiscal-que-alterava-regra-da-5-x-2/",
+      "date": "2026-12-10T07:57:55.000Z",
+      "summary": "Senador disse que emenda incorporada ao relatório \"buscava dar segurança jurídica a setores específicos da economia\"",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Câmara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda",
-      "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-      "date": "2026-12-09T18:32:54.000Z",
-      "summary": "Câmara deve votar projeto que aumenta impostos de big techs, bancos e produtores rurais de alta renda Proposta faz parte do novo pacote de ajuste fiscal do governo e prevê aumento de arrecadação de R$ 18 bilhões em 2027. Deputados aprovaram a urgência do texto",
+      "title": "Motta e Van Hattem discutem durante votação do ajuste fiscal",
+      "link": "https://www.poder360.com.br/poder-congresso/motta-e-van-hattem-discutem-durante-votacao-do-ajuste-fiscal/",
+      "date": "2026-12-10T07:12:40.000Z",
+      "summary": "\"Os gritos de Vossa Excelência não nos assustam\", disse o presidente da Câmara ao deputado federal",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Após pressão, relator altera projeto que proíbe bancos de recusar conta e crédito a políticos só pelo cargo",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/10/apos-pressao-relator-altera-projeto-que-proibe-bancos-de-recusar-conta-e-credito-a-politicos-so-pelo-cargo.ghtml",
+      "date": "2026-12-10T07:00:01.000Z",
+      "summary": "O relator do projeto no Senado, senador Cid Gomes (PSB-CE) Carlos Moura/Agência Senado O senador Cid Gomes (PSB-CE) fez alterações no projeto de lei que proíbe bancos de recusar a abertura ou a manutenção de conta, ou a concessão de crédito, apenas porque o cl",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "PEC de ajuste de Lula trava repasses a estados e municípios mesmo que a arrecadação suba",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-de-ajuste-de-lula-trava-repasses-a-estados-e-municipios-mesmo-que-a-arrecadacao-suba.shtml",
-      "date": "2026-12-09T18:31:00.000Z",
-      "summary": "A PEC (proposta de emenda à Constituição) de ajuste do governo Luiz Inácio Lula da Silva (PT) prevê uma trava para os repasses constitucionais devidos a estados e municípios ficarão limitados aos valores previstos no Orçamento, mesmo que a arrecadação federal ",
+      "title": "Redução da maioridade penal é fetiche populista persistente",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/marcosaugustogoncalves/2026/12/reducao-da-maioridade-penal-e-fetiche-populista-persistente.shtml",
+      "date": "2026-12-10T07:00:00.000Z",
+      "summary": "Pouco depois de o Fórum Brasileiro de Segurança Pública ter revelado um retrato preocupante do crime organizado na Amazônia, uma comissão especial da Câmara aprovou a proposta de redução da maioridade penal de 18 para 16 anos. Leia mais (12/10/2026 - 04h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula recebe diploma de eleito no TSE; entenda cerimônia e significado do ato",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-diploma-de-eleito-no-tse-entenda-cerimonia-e-significado-do-ato.shtml",
+      "date": "2026-12-10T07:00:00.000Z",
+      "summary": "O presidente Lula (PT) e o vice Geraldo Alckmin (PSB) receberão na tarde desta quinta-feira (10) os diplomas de eleitos no pleito presidencial de 2026. Leia mais (12/10/2026 - 04h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula será diplomado em evento com segurança reforçada, acompanhado de Janones e ministros do PT",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-sera-diplomado-em-evento-com-seguranca-reforcada-acompanhado-de-janones-e-ministros-do-pt.shtml",
+      "date": "2026-12-10T07:00:00.000Z",
+      "summary": "O presidente reeleito Luiz Inácio Lula da Silva (PT) será diplomado nesta quinta-feira (10) no TSE (Tribunal Superior Eleitoral) em cerimônia que terá segurança reforçada. Leia mais (12/10/2026 - 04h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Multimercados têm maior saída em mais de um ano após eleição",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/multimercados-tem-maior-saida-em-mais-de-um-ano-apos-eleicao.shtml",
+      "date": "2026-12-10T07:00:00.000Z",
+      "summary": "Os fundos multimercados tiveram a maior saída de recursos em mais de um ano no mês passado, encerrando um período brutal para uma indústria ainda abalada pela derrocada dos mercados provocada pela reeleição do presidente Luiz Inácio Lula da Silva (PT). Leia ma",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Governo do DF obtém R$ 3 mi da Caixa e R$ 1 mi de lei de incentivo à cultura para Réveillon e posse de Lula",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-do-df-obtem-r-3-mi-da-caixa-e-r-1-mi-de-lei-de-incentivo-a-cultura-para-reveillon-e-posse-de-lula.shtml",
-      "date": "2026-12-09T18:30:00.000Z",
-      "summary": "O Governo do Distrito Federal obteve R$ 3 milhões de patrocínio da Caixa Econômica Federal e R$ 1 milhão de uma lei de incentivo à cultura para bancar a estrutura que será usada nos shows do Réveillon e posse do presidente Lula. Leia mais (12/09/2026 - 15h30)",
+      "title": "Acordo da Mercedes para suspender jornada semanal de 35 horas oferece modelo para a indústria alemã",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/acordo-da-mercedes-para-suspender-jornada-semanal-de-35-horas-oferece-modelo-para-a-industria-alema.shtml",
+      "date": "2026-12-10T07:00:00.000Z",
+      "summary": "O acordo entre a Mercedes e o sindicato IG Metall para suspender a jornada semanal de 35 horas poderá virar um modelo para reativar os investimentos em todo o combalido setor industrial da Alemanha, afirmam economistas. Leia mais (12/10/2026 - 04h00)",
       "source": "Folha",
-      "cat": "politica",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Jorge Oliveira toma posse como presidente do TCU",
-      "link": "https://www.poder360.com.br/poder-justica/jorge-oliveira-toma-posse-como-presidente-do-tcu/",
-      "date": "2026-12-09T18:26:33.000Z",
-      "summary": "Cerimônia contou com a presença de Carlos Bolsonaro, ministros do governo Lula e magistrados do Supremo",
+      "title": "Fiat e Volkswagen lideram enquanto chinesas avançam; conheça os 20 carros mais vendidos no país",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fiat-e-volkswagen-lideram-enquanto-chinesas-avancam-conheca-os-20-carros-mais-vendidos-no-pais.shtml",
+      "date": "2026-12-10T07:00:00.000Z",
+      "summary": "Fiat e Volkswagen se destacam no ranking de vendas em 2026. Modelos de ambas as marcas ocupam as cinco primeiras colocações no acumulado até novembro, mas os números também confirmam o avanço de marcas chinesas entre os carros mais licenciados no Brasil. Leia ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Só 37% dos executivos no Brasil dizem estar muito preparados para enfrentar riscos climáticos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/so-37-dos-executivos-no-brasil-dizem-estar-muito-preparados-para-enfrentar-riscos-climaticos.shtml",
+      "date": "2026-12-10T07:00:00.000Z",
+      "summary": "O avanço das mudanças climáticas ainda não se reflete em uma capacitação maior das lideranças empresariais brasileiras: apenas 37% dos executivos dizem estar muito preparados para enfrentar os riscos de sustentabilidade. Outros 42% afirmam ter alguma prontidão",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo cita parágrafo inexistente da Constituição em PL que cria tributo",
+      "link": "https://www.poder360.com.br/poder-governo/governo-cita-paragrafo-inexistente-da-constituicao-em-pl-que-cria-tributo/",
+      "date": "2026-12-10T06:47:04.000Z",
+      "summary": "Novo trecho do artigo 149 está na PEC do ajuste fiscal, que não tinha sido votada quando projeto de lei foi protocolado",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "CDH propõe medidas para reforçar buscas por crianças desaparecidas",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/cdh-propoe-medidas-para-reforcar-buscas-por-criancas-desaparecidas",
-      "date": "2026-12-09T18:25:29.000Z",
-      "summary": "O aprimoramento das políticas de busca e localização de crianças desaparecidas está entre as principais recomendações de um relatório de diligência externa aprovado nesta quarta-feira (9) pela Comissão de Direitos Humanos (CDH). O documento, apresentado pela p",
+      "title": "Festa da firma: pode beber, flertar e dançar? Veja como evitar gafes",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/10/festa-da-firma-como-evitar-gafes.ghtml",
+      "date": "2026-12-10T06:00:01.000Z",
+      "summary": "A confraternização da empresa é um evento social para integrar e motivar colaboradores fora do ambiente de trabalho. Freepik/ Reprodução O convite para a festa da firma chegou? As confraternizações de fim de ano são uma oportunidade de celebrar as conquistas d",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Aprovado na Câmara, projeto com medidas fiscais chega ao Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/aprovado-na-camara-projeto-com-medidas-fiscais-chega-ao-senado",
+      "date": "2026-12-10T04:39:18.000Z",
+      "summary": "A Câmara dos Deputados concluiu nesta quarta-feira (9) a votação do projeto de lei que integra o pacote de medidas de ajuste fiscal anunciado pelo governo federal. Com foco no aumento da arrecadação, o PL 6.155/2026, que agora será analisado pelo Senado, cria ",
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
     },
     {
-      "title": "Relator atende ao governo e inclui MP do 'imposto do pecado' em projeto sobre big techs",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/09/relator-atende-ao-governo-e-inclui-mp-do-imposto-do-pecado-em-projeto-sobre-big-techs.ghtml",
-      "date": "2026-12-09T18:24:48.000Z",
-      "summary": "O relator do projeto que cria um imposto para as big techs, deputado Claudio Cajado (PP-BA), atendeu a um pedido do governo do presidente Luiz Inácio Lula da Silva (PT) e incluiu em seu parecer as regras para cobrança do Imposto Seletivo, também conhecido como",
+      "title": "Votação da PEC do ajuste fiscal deve ser retomada às 10h desta quinta-feira",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/votacao-da-pec-do-ajuste-fiscal-deve-ser-retomada-as-10h-desta-quinta-feira",
+      "date": "2026-12-10T04:37:29.000Z",
+      "summary": "A votação da proposta de emenda à Constituição do ajuste fiscal (PEC 26/2026) deve ser retomada nesta quinta-feira (10), às 10h, com a análise do texto-base e de dois destaques. O presidente do Senado, Davi Alcolumbre, suspendeu a sessão na madrugada, depois d",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Relator tira uso de Fundeb para transporte e merenda e votação da PEC do ajuste fiscal é adiada",
+      "link": "https://www.estadao.com.br/economia/relator-tira-uso-de-fundeb-para-transporte-e-alimentacao-e-votacao-da-pec-do-ajuste-e-adiada/",
+      "date": "2026-12-10T04:35:26.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "A fase 2 do ajuste fiscal de Lula - O Assunto #1863",
+      "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/10/a-fase-2-do-ajuste-fiscal-de-lula-o-assunto-1863.ghtml",
+      "date": "2026-12-10T04:20:40.000Z",
+      "summary": "Menos de 20 dias depois da reeleição de Lula, o governo apresentou sua primeira medida para equilibrar as contas públicas. O chamado Plano Moretti – uma referência ao autor do projeto, o ministro Bruno Moretti, do Planejamento – foi aprovado no Congresso ainda",
       "source": "g1",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Senado adia PEC fiscal, que reduz corte em emendas e flexibiliza 5 X 2",
+      "link": "https://www.poder360.com.br/poder-congresso/senado-adia-pec-fiscal-que-reduz-corte-em-emendas-e-flexibiliza-5-x-2/",
+      "date": "2026-12-10T04:16:13.000Z",
+      "summary": "Texto também autoriza doações de empresas a campanhas eleitorais quando acionado o gatilho fiscal e mantém corte de 30% no Fundo Eleitoral",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Davi cancela sessão do Congresso prevista para quinta-feira",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/davi-cancela-sessao-do-congresso-prevista-para-quinta-feira",
+      "date": "2026-12-10T04:13:44.000Z",
+      "summary": "O presidente do Senado, Davi Alcolumbre, cancelou a sessão conjunta do Congresso Nacional prevista para a manhã desta quinta-feira (10). Senadores e deputados iriam votar o projeto da Lei de Diretrizes Orçamentárias (LDO) do próximo ano (PLN 2/2026), além de 2",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Câmara aprova regime de urgência para cinco propostas",
+      "link": "https://www.camara.leg.br/noticias/1328102-camara-aprova-regime-de-urgencia-para-cinco-propostas",
+      "date": "2026-12-10T04:12:00.000Z",
+      "summary": "Os projetos poderão ser votados diretamente no Plenário",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Senado adia votação da PEC que prevê corte de emendas parlamentares e redução de gastos públicos",
+      "link": "https://g1.globo.com/politica/ao-vivo/senado-pec-ajuste-fical.ghtml",
+      "date": "2026-12-10T04:11:44.000Z",
+      "summary": "Senado adia votação da PEC que prevê corte de emendas parlamentares e redução de gastos públicos Proposta faz parte do novo pacote de ajuste fiscal do governo e estabelece mecanismos para conter o avanço da dívida pública. Impacto estimado nas despesas é de R$",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ajuste fiscal: Senado adia votação da PEC que prevê limite menor para crescimento das despesas",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/10/ajuste-fiscal-senado-adia-votacao-da-pec-que-preve-limite-menor-para-crescimento-das-despesas.ghtml",
+      "date": "2026-12-10T04:06:10.000Z",
+      "summary": "Congresso Nacional discute pacote de medidas de ajuste fiscal O Senado adiou para a manhã desta quinta-feira (10) a votação da Proposta de Emenda à Constituição (PEC) que compõe o novo pacote fiscal do governo, com ações de contenção de gastos. A proposta enfr",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova perda automática de cargo público em casos de condenação por estupro",
+      "link": "https://www.camara.leg.br/noticias/1328059-camara-aprova-perda-automatica-de-cargo-publico-em-casos-de-condenacao-por-estupro",
+      "date": "2026-12-10T03:41:00.000Z",
+      "summary": "Texto será enviado ao Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Bolsa Família 2026: pagamentos de dezembro são realizados nesta quinta",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/10/bolsa-familia-2026-pagamentos-de-dezembro-sao-realizados-nesta-quinta.ghtml",
+      "date": "2026-12-10T03:00:01.000Z",
+      "summary": "Bolsa Família terá pagamento unificado para beneficiários em 10 de dezembro A Caixa Econômica Federal realiza todos os pagamentos do Bolsa Família referentes a dezembro de 2026 nesta quinta-feira (10), independentemente do final do Número de Identificação Soci",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova isenções tributárias a bens e serviços relacionados à Copa do Mundo de Futebol Feminino",
+      "link": "https://www.camara.leg.br/noticias/1328076-camara-aprova-isencoes-tributarias-a-bens-e-servicos-relacionados-a-copa-do-mundo-de-futebol-feminino",
+      "date": "2026-12-10T02:58:00.000Z",
+      "summary": "Texto será enviado ao Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Câmara aprova projeto do ajuste fiscal que taxa big techs e rejeita liberação de cigarros eletrônicos",
+      "link": "https://www.camara.leg.br/noticias/1328054-camara-aprova-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-rejeita-liberacao-de-cigarros-eletronicos",
+      "date": "2026-12-10T02:47:00.000Z",
+      "summary": "Texto vai ao Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Proposta de liberação da venda de vapes no país gera críticas em Plenário",
+      "link": "https://www.camara.leg.br/noticias/1328064-proposta-de-liberacao-da-venda-de-vapes-no-pais-gera-criticas-em-plenario",
+      "date": "2026-12-10T02:18:00.000Z",
+      "summary": "Deputados rejeitaram a medida, que havia sido incluída pelo relator em projeto de ajuste fiscal do governo",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Lula recebe presidente do União Brasil e fala em zerar relação com sigla que havia rompido com governo",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-recebe-presidente-do-uniao-brasil-e-fala-em-zerar-relacao-com-sigla-que-havia-rompido-com-governo.shtml",
+      "date": "2026-12-10T02:00:00.000Z",
+      "summary": "O presidente Luiz Inácio Lula da Silva (PT) recebeu na semana passada o presidente do União Brasil, Antônio Rueda. Segundo interlocutores do petista e pessoas próximas ao dirigente partidário, a conversa foi positiva e selou o embarque da legenda na Esplanada ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Deputados aprovam texto-base de projeto do ajuste fiscal que taxa big techs; acompanhe",
+      "link": "https://www.camara.leg.br/noticias/1327986-deputados-aprovam-texto-base-de-projeto-do-ajuste-fiscal-que-taxa-big-techs-acompanhe",
+      "date": "2026-12-10T01:30:00.000Z",
+      "summary": "Proposta segue em análise no Plenário da Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Câmara Legislativa do DF aprova projeto que autoriza federalização ou privatização do BRB",
+      "link": "https://www.estadao.com.br/economia/camara-legislativa-aprova-1-turno-de-projeto-que-autoriza-federalizacao-ou-privatizacao-do-brb/",
+      "date": "2026-12-10T01:25:15.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova projeto de ajuste fiscal que tributa bancos e big techs e cobra IR de LCI e LCA",
+      "link": "https://www.estadao.com.br/economia/camara-aprova-texto-base-de-projeto-que-tributa-bancos-e-big-techs-e-cobra-ir-de-lci-e-lca/",
+      "date": "2026-12-10T01:21:06.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Master: PF entrega ao STF relatórios com indícios de crimes de Moraes, Dias Toffoli e Nunes Marques",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-entrega-a-fachin-relatorios-com-indicios-de-crimes-de-moraes-dias-toffoli-e-nunes-marques/",
+      "date": "2026-12-10T01:18:36.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula deve indicar governador do Piauí para comandar Educação",
+      "link": "https://www.estadao.com.br/politica/lula-deve-indicar-governador-do-piaui-para-comandar-educacao/",
+      "date": "2026-12-10T00:42:19.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Cid Gomes admite mudar projeto que pune bancos por encerrar conta de político investigado",
+      "link": "https://www.estadao.com.br/politica/cid-gomes-admite-mudar-projeto-que-pune-bancos-por-encerrar-conta-de-politico-investigado/",
+      "date": "2026-12-09T23:49:04.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova 1º turno de projeto que prepara caixa do DF para federalização ou privatização do BRB",
+      "link": "https://www.estadao.com.br/economia/camara-aprova-texto-base-que-prepara-caixa-do-df-para-federalizacao-ou-privatizacao-do-brb/",
+      "date": "2026-12-09T23:46:09.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Por que Irã decretou paralisação nacional de serviços públicos",
+      "link": "https://www.bbc.com/portuguese/articles/c6x2912551w8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T23:16:13.000Z",
+      "summary": "Representantes do governo iranianos alertaram que este inverno será pior devido aos ataques dos EUA à sua infraestrutura de gás.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Protestos pró-Hezbollah elevam tensão no Líbano",
+      "link": "https://www.dw.com/pt-br/protestos-pró-hezbollah-elevam-tensão-no-líbano/a-80185827?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-09T22:38:00.000Z",
+      "summary": "Milícia libanesa realiza protestos há mais de uma semana, bloqueando estradas, queimando pneus e ferindo agentes de segurança. Há chance de os protestos se transformem em um conflito mais amplo e perigoso?",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Atentado contra helicóptero de presidente da Colômbia mata uma pessoa",
+      "link": "https://www.dw.com/pt-br/atentado-contra-helicóptero-de-presidente-da-colômbia-mata-uma-pessoa/a-80185705?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-09T21:54:00.000Z",
+      "summary": "Abelardo de la Espriella afirmou que ataque com drone no departamento de Nariño tinha ele como alvo. \"Não me intimidam\", disse em recado a \"narcoterroristas\".",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Copom mantém a taxa Selic em 13,75% a.a.",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21352/nota",
+      "date": "2026-12-09T21:44:17.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
+      "title": "'Em quase 5 anos de guerra, nunca me senti tão apavorada': o relato dramático de uma jornalista em meio aos combates na Ucrânia",
+      "link": "https://www.bbc.com/portuguese/articles/c6n83p99v279o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T21:43:42.000Z",
+      "summary": "Nos últimos cinco anos, desde que o presidente russo, Vladimir Putin, deu início à invasão da Ucrânia, a jornalista da BBC Daria Taradai mora e trabalha em Lviv e na capital ucraniana, Kiev. Mas, no início de dezembro, ela participou da história da invasão da ",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "PF descarta ilícitos por parte de Mendonça em novo relatório sobre conteúdo do celular de Vorcaro",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-descarta-ilicitos-por-parte-de-mendonca-em-novo-relatorio-sobre-conteudo-do-celular-de-vorcaro/",
+      "date": "2026-12-09T20:23:06.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "O brutal assassinato de chef chinês no metrô de Nova York",
+      "link": "https://www.bbc.com/portuguese/articles/cqj9mpxnvggro?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T19:31:53.000Z",
+      "summary": "O chef de cozinha Liang Jie Cai, imigrante chinês de 42 anos, viajava de metrô de volta para casa depois de um dia de trabalho quando três adolescentes o atacaram.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Parlamento de Israel derruba reforma judicial de Netanyahu",
+      "link": "https://www.dw.com/pt-br/parlamento-de-israel-derruba-reforma-judicial-de-netanyahu/a-80184483?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-09T18:42:00.000Z",
+      "summary": "Às vésperas de votação sobre novo governo, deputados revogam pontos centrais de reforma que ampliava poder do Executivo sobre o Judiciário. Iniciativa de Netanyahu havia provocado intensos protestos no país",
+      "source": "DW Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -248,204 +532,6 @@
       "type": "oficial"
     },
     {
-      "title": "Projeto proíbe qualquer tipo de perdão a condenados por crimes contra crianças",
-      "link": "https://www.camara.leg.br/noticias/1307034-projeto-proibe-qualquer-tipo-de-perdao-a-condenados-por-crimes-contra-criancas",
-      "date": "2026-12-09T18:22:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "PCdoB entra na disputa pelo Meio Ambiente, após perda iminente da Ciência e Tecnologia",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pcdob-entra-na-disputa-pelo-meio-ambiente-apos-perda-iminente-da-ciencia-e-tecnologia.shtml",
-      "date": "2026-12-09T18:11:00.000Z",
-      "summary": "O PCdoB entrou na disputa pelo Ministério do Meio Ambiente, que seria uma compensação para a perda provável da pasta da Ciência e Tecnologia para o PSB. Leia mais (12/09/2026 - 15h11)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cosan levanta R$ 8,5 bi ao se desfazer de fatias na Rumo, Compass e Radar e planeja novas vendas",
-      "link": "https://www.estadao.com.br/economia/negocios/cosan-venda-fatias-rumo-compass-radar/",
-      "date": "2026-12-09T18:10:58.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Senador apresenta emenda à PEC do Ajuste Fiscal para acabar com Fundo Eleitoral",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/senador-apresenta-emenda-a-pec-do-ajuste-fiscal-para-acabar-com-fundo-eleitoral/",
-      "date": "2026-12-09T18:08:10.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Redução da alíquota de CBS para 10,5% é considerada tímida por representantes de empresas",
-      "link": "https://www.estadao.com.br/economia/senado-reducao-timida-cbs-repercussao/",
-      "date": "2026-12-09T18:07:27.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Incertezas com UE, EUA e China tornam 2027 desafiador para o agronegócio no exterior",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/incertezas-com-ue-eua-e-china-tornam-2027-desafiador-para-o-agronegocio-no-exterior.shtml",
-      "date": "2026-12-09T18:05:00.000Z",
-      "summary": "O Brasil entra em um dos anos mais desafiadores para o agronegócio, principalmente devido às incertezas geradas por medidas de importantes participantes do mercado brasileiro, como União Europeia, Estados Unidos e China. Leia mais (12/09/2026 - 15h05)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Só uma Corte Especial de Julgamento acabará com os superpoderes do STF",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/so-uma-corte-especial-de-julgamento-acabara-com-os-superpoderes-do-stf/",
-      "date": "2026-12-09T18:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova Dia Nacional do Gestor de Frotas; texto vai à Câmara",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-aprova-dia-nacional-do-gestor-de-frotas-texto-vai-a-camara",
-      "date": "2026-12-09T17:58:11.000Z",
-      "summary": "A Comissão de Educação e Cultura do Senado (CE) aprovou nesta quarta-feira (9) o projeto de lei que cria o Dia Nacional do Gestor de Frotas, a ser celebrado anualmente em 22 de outubro. O projeto (PL 5.383/2025) foi aprovado pela comissão em decisão terminativ",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Congresso articula diminuir corte de emendas; mudança reduz economia proposta pelo governo",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/09/congresso-articula-cortar-emendas-de-bancada-em-70percent-mudanca-reduz-economia-proposta-pelo-governo.ghtml",
-      "date": "2026-12-09T17:57:20.000Z",
-      "summary": "Motta diz estar ‘disposto’ a discutir corte de emendas A cúpula do Congresso articula um acordo para cortar R$ 11,5 bilhões das emendas de bancada – 70% do valor total desta modalidade – na proposta de emenda à Constituição (PEC) que compõe o pacote de ajuste ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão debate preservação do Galo Mura como patrimônio cultural brasileiro",
-      "link": "https://www.camara.leg.br/noticias/1327125-comissao-debate-preservacao-do-galo-mura-como-patrimonio-cultural-brasileiro",
-      "date": "2026-12-09T17:55:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Lei estabelece regras para compartilhamento de postes entre empresas de energia e de telecomunicações",
-      "link": "https://www.camara.leg.br/noticias/1326495-lei-estabelece-regras-para-compartilhamento-de-postes-entre-empresas-de-energia-e-de-telecomunicacoes",
-      "date": "2026-12-09T17:54:00.000Z",
-      "summary": "Texto surgiu de projeto aprovado pela Câmara e pelo Senado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Nova lei cria incentivo à contratação de mulheres com câncer de mama",
-      "link": "https://www.camara.leg.br/noticias/1327072-nova-lei-cria-incentivo-a-contratacao-de-mulheres-com-cancer-de-mama",
-      "date": "2026-12-09T17:54:00.000Z",
-      "summary": "A norma teve origem em projeto de lei da deputada Maria Rosas",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "TCU recomenda paralisação de repasses para o VLT de Teresina no Orçamento de 2027",
-      "link": "https://www.camara.leg.br/noticias/1327758-tcu-recomenda-paralisacao-de-repasses-para-o-vlt-de-teresina-no-orcamento-de-2027",
-      "date": "2026-12-09T17:53:00.000Z",
-      "summary": "Tribunal identificou sobrepreço na compra de trilhos e pagamento antecipado sem obra realizada",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Fazenda confirma acordo sobre alíquota de 10,5% da CBS",
-      "link": "https://www.poder360.com.br/poder-economia/fazenda-confirma-acordo-sobre-aliquota-de-105-da-cbs/",
-      "date": "2026-12-09T17:52:44.000Z",
-      "summary": "Ministério descartou mudanças no PLOA (Projeto de Lei Orçamentária Anual)",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Senado aprova projeto que cria regras para táxis aéreos elétricos",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/senado-aprova-projeto-que-cria-regras-para-taxis-aereos-eletricos.shtml",
-      "date": "2026-12-09T17:52:00.000Z",
-      "summary": "A proposta que estabelece normas para o uso de aeronaves elétricas de decolagem e pouso vertical no transporte urbano foi aprovada na última quarta-feira (2) pela CCJ (Comissão de Constituição e Justiça) do Senado. Essas aeronaves são conhecidas pela sigla em ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Conselho recomenda a apps de delivery tirarem propagandas prometendo entrega rápida",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/conselho-recomenda-a-apps-de-delivery-tirarem-propagandas-prometendo-entrega-rapida.shtml",
-      "date": "2026-12-09T17:48:00.000Z",
-      "summary": "A 1ª Câmara do Conselho de Ética do Conar (Conselho Nacional de Autorregulamentação Publicitária), conselho de regulamentação da propaganda, recomendou a alteração de campanhas de aplicativos de delivery que prometem entregas rápidas. Leia mais (12/09/2026 - 1",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "“Brasil está ao lado do povo de Cuba”, diz jornal do regime cubano",
-      "link": "https://www.poder360.com.br/poder-internacional/brasil-esta-ao-lado-do-povo-de-cuba-diz-jornal-do-regime-cubano/",
-      "date": "2026-12-09T17:47:20.000Z",
-      "summary": "Veículo do Partido Comunista destaca visita do ministro Alexandre Padilha (Saúde) e encontro com o presidente Miguel Díaz-Canel",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão do Senado aprova Contribuição sobre Bens e Serviços de 10,5% para 2027",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-do-senado-aprova-contribuicao-sobre-bens-e-servicos-de-10-5-para-2027",
-      "date": "2026-12-09T17:45:24.000Z",
-      "summary": "A alíquota de referência da nova Contribuição sobre Bens e Serviços (CBS) deve ser de 10,5% em 2027, segundo proposta aprovada nesta quarta-feira (9) pela Comissão de Assuntos Econômicos (CAE) do Senado. O percentual é inferior aos 11,3% calculados pelo Tribun",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Janja defende mulheres no STF e a criação de secretaria de combate a violência de gênero",
-      "link": "https://www.estadao.com.br/politica/janja-defende-mulheres-no-stf-e-a-criacao-de-secretaria-de-combate-a-violencia-de-genero-nprp/",
-      "date": "2026-12-09T17:43:24.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão debate participação social no acompanhamento de recomendações da ONU ao Brasil",
-      "link": "https://www.camara.leg.br/noticias/1327051-comissao-debate-participacao-social-no-acompanhamento-de-recomendacoes-da-onu-ao-brasil",
-      "date": "2026-12-09T17:43:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "PSOL oferece a Erika Hilton 'todo espaço de que precisar' para mantê-la no partido",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/psol-oferece-a-erika-hilton-todo-espaco-que-precisar-para-mante-la-no-partido.shtml",
-      "date": "2026-12-09T17:39:00.000Z",
-      "summary": "Após a saída anunciada do grupo ligado ao ministro Guilherme Boulos (Secretaria Geral), o PSOL prioriza agora manter a deputada federal Erika Hilton (SP) e aliados. O partido diz não ter desistido de demovê-la da desfiliação e vem mantendo conversas com ela. L",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bancos fecham só 0,03% das contas de políticos; projeto no Senado enfraquece combate a fraudes",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/bancos-fecham-so-003-das-contas-de-politicos-projeto-no-senado-enfraquece-combate-a-fraudes/",
-      "date": "2026-12-09T17:33:05.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "​BC divulga IC-Br de novembro",
       "link": "https://www.bcb.gov.br//detalhenoticia/21350/nota",
       "date": "2026-12-09T17:31:22.000Z",
@@ -453,15 +539,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Congresso abre mão de calendário, mas livra emendas de congelamento para cumprir centro da meta",
-      "link": "https://www.estadao.com.br/economia/congresso-abre-mao-de-calendario-mas-livra-emendas-de-congelamento-para-cumprir-centro-da-meta/",
-      "date": "2026-12-09T17:29:32.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Partidos alemães trocam acusações sobre quem apoiou a ultradireita",
@@ -473,39 +550,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Volkswagen oferece bônus de até € 50 mil para funcionários que aceitarem pedir demissão",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/09/volkswagen-oferece-bonus-de-ate-euro-50-mil-para-funcionarios-que-aceitarem-pedir-demissao.ghtml",
-      "date": "2026-12-09T16:47:09.000Z",
-      "summary": "Volkswagen Tiguan na linha de produção de Wolfsburg, Alemanha. Divulgação / VW A Volkswagen anunciou nesta quarta-feira (9) um bônus adicional de até € 50 mil brutos (R$ 300 mil) para funcionários alemães de áreas administrativas e outras funções fora da produ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Novo presidente do TCU toma posse sem presença de Lula e com agradecimento a Bolsonaro",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sem-presenca-de-lula-ex-ministro-de-bolsonaro-jorge-oliveira-toma-posse-na-presidencia-do-tcu.shtml",
-      "date": "2026-12-09T16:11:00.000Z",
-      "summary": "O ministro Jorge Oliveira tomou posse nesta quarta-feira (9) na presidência do TCU (Tribunal de Contas da União), sem a presença do presidente da República, Luiz Inácio Lula da Silva (PT). Leia mais (12/09/2026 - 13h11)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Como a guerra da Rússia contra a Ucrânia mudou a vida em Kaliningrado",
       "link": "https://www.dw.com/pt-br/como-a-guerra-da-rússia-contra-a-ucrânia-mudou-a-vida-em-kaliningrado/a-80182138?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-09T15:30:00.000Z",
       "summary": "Considerado pelos moradores um dos lugares mais agradáveis da Rússia, território na costa do Mar Báltico está se tornando cada vez mais isolado em meio ao aumento de tensão na região.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão no Senado aprova alíquota de referência da CBS em 10,5%; texto vai ao plenário",
-      "link": "https://www.estadao.com.br/economia/senado-fazenda-acordo-aliquota-referencia-cbs/",
-      "date": "2026-12-09T14:06:20.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -536,46 +586,10 @@
       "type": "imprensa"
     },
     {
-      "title": "França vê erosão do cordão sanitário contra a ultradireita",
-      "link": "https://www.dw.com/pt-br/frança-vê-erosão-do-cordão-sanitário-contra-a-ultradireita/a-80173990?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-08T23:06:00.000Z",
-      "summary": "Líderes empresariais se reúnem com Marine Le Pen, e a abertura para a ultradireita nos ministérios franceses está crescendo, acompanhando as apostas de uma vitória eleitoral em 2027.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "EUA acusam rede ligada à Megaspeed de desviar chips da Nvidia à China",
-      "link": "https://www.dw.com/pt-br/eua-acusam-rede-ligada-à-megaspeed-de-desviar-chips-da-nvidia-à-china/a-80173795?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-08T21:12:00.000Z",
-      "summary": "Processo criminal acusa executivo chinês de ocultar destino de servidores com chips avançados da Nvidia destinados ao mercado chinês, mas não cita Alice Huang, suposta espiã com quem CEO da empresa americana teve caso.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Qual é o impacto da chegada da AfD ao poder no Leste da Alemanha?",
-      "link": "https://www.dw.com/pt-br/qual-é-o-impacto-da-chegada-da-afd-ao-poder-no-leste-da-alemanha/a-80170109?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-08T20:18:00.000Z",
-      "summary": "Primeiro governo estadual da AfD deve transformar Saxônia-Anhalt em \"laboratório político\" da ultradireita, além de afetar cooperação entre os estados da Alemanha e o futuro do governo do chanceler Friedrich Merz.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "'Cortar R$ 3 trilhões em dez anos': ajuste fiscal defendido pela Faria Lima prevê revisão de benefícios e mudanças em educação e saúde",
       "link": "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-08T17:38:56.000Z",
       "summary": "Agentes do mercado financeiro brasileiro propõem mudar a lógica do salário mínimo e dos programas ligados a ele, trocando os reajustes feitos a partir do crescimento do PIB pela correção da inflação.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Direita radical da Alemanha chega ao poder em um Estado pela 1ª vez desde a derrota dos nazistas na 2ª Guerra",
-      "link": "https://www.bbc.com/portuguese/articles/cqy4j2nmvppwo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T14:57:07.000Z",
-      "summary": "Os adversários da AfD estão se mobilizando para impedir que a sigla forme seu primeiro governo regional na Saxônia-Anhalt.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -653,36 +667,9 @@
       "type": "oficial"
     },
     {
-      "title": "Por que filho de Jango apoia tese de que ex-presidente foi envenenado, 50 anos após sua morte",
-      "link": "https://www.bbc.com/portuguese/articles/cm3wgl6zj2pvo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-06T12:11:57.000Z",
-      "summary": "Livro de João Goulart Filho e do jornalista Alex Solnik reúne indícios de que Jango teria sido envenenado em uma ação da ditadura brasileira com apoio de regimes vizinhos.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "STF forma maioria para manter Lei da Dosimetria, que pode reduzir pena de Bolsonaro; acompanhe o julgamento",
-      "link": "https://www.bbc.com/portuguese/articles/cm782v0qwyd4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-05T01:49:33.000Z",
-      "summary": "Novas regras podem beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro. Com o voto de Flávio Dino neste domingo, o placar chegou a 6 a 0 para manter a lei aprovada pelo Congresso.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Banco Central decreta liquidação extrajudicial da Conta Pronta Instituição de Pagamento Ltda.",
       "link": "https://www.bcb.gov.br//detalhenoticia/21343/nota",
       "date": "2026-12-04T11:27:24.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "Banco Central decreta Liquidação Extrajudicial de Sociedade de Crédito ao Microempreendedor e à Empresa de Pequeno Porte Ltda (SCMEPP) e de Sociedade de Crédito Direto (SCD)",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21344/nota",
-      "date": "2026-12-04T11:17:38.000Z",
       "summary": "",
       "source": "Banco Central",
       "cat": "economia",
