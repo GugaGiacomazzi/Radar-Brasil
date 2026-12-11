@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-11T01:40:57.595Z",
+  "updated": "2026-12-11T17:53:37.107Z",
   "market": {
     "ibov": {
-      "price": 165566.44,
-      "pct": -1.51,
-      "time": "2026-12-11T01:40:48.167Z",
+      "price": 165249.81,
+      "pct": -0.19,
+      "time": "2026-12-11T17:53:25.152Z",
       "history": [
         {
           "d": "2026-11-11",
@@ -89,6 +89,10 @@
         {
           "d": "2026-12-10",
           "c": 165566.43
+        },
+        {
+          "d": "2026-12-11",
+          "c": 165383.8906
         }
       ]
     },
@@ -116,8 +120,8 @@
       "value": 13.75
     },
     "ipca12m": {
-      "date": "2026-10-01",
-      "value": 4.63
+      "date": "2026-11-01",
+      "value": 4.82
     },
     "debtPct": {
       "date": "2026-10-01",
@@ -145,255 +149,417 @@
   },
   "news": [
     {
-      "title": "Fachin se reúne com Trabuco e diz que fiscal precisa respeitar equilibrio institucional",
-      "link": "https://g1.globo.com/economia/blog/ana-flor/post/2026/12/10/fachin-se-reune-com-trabuco-e-diz-que-fiscal-precisa-respeitar-equilibrio-institucional.ghtml",
-      "date": "2026-12-11T01:34:24.000Z",
-      "summary": "O ministro Edson Fachin, presidente do Supremo Tribunal Federal (STF), se reuniu com o futuro ministro da Fazenda, Luiz Carlos Trabuco, o atual, Dário Durigan, e o ministro do Planejamento, Bruno Moretti, para tratar do ajuste fiscal e da colaboração que o Jud",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo vê perda de R$ 8 bi com mudanças do pacote fiscal; Congresso estima desidratação de R$ 30 bi",
-      "link": "https://www.estadao.com.br/economia/governo-ve-perda-de-r-8-bi-com-mudancas-do-pacote-fiscal-congresso-estima-desidratacao-de-r-30-bi/",
-      "date": "2026-12-11T01:05:39.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin devolve caso Master à relatoria de André Mendonça",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-devolve-caso-master-a-relatoria-de-andre-mendonca.shtml",
-      "date": "2026-12-11T01:02:00.000Z",
-      "summary": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin, devolveu nesta quinta-feira (10) os processos referentes à investigação do Banco Master ao ministro André Mendonça. De acordo com Fachin, não há mais justificativa para manter o caso na Presidência ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bastidor da diplomação de Lula tem governador chamado de ministro e fofoca sobre nova Esplanada",
-      "link": "https://www.estadao.com.br/politica/vera-rosa/bastidores-da-diplomacao-de-lula-tem-governador-chamado-de-ministro-e-fofoca-sobre-nova-esplanada/",
-      "date": "2026-12-11T01:01:49.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin devolve caso Master a André Mendonça",
-      "link": "https://www.poder360.com.br/poder-justica/fachin-devolve-caso-master-a-andre-mendonca/",
-      "date": "2026-12-11T01:01:02.000Z",
-      "summary": "Presidente do STF havia mantido investigação sob sua responsabilidade de forma provisória desde setembro",
+      "title": "Marcelo Portugal Gouvêa é eleito presidente do São Paulo",
+      "link": "https://www.poder360.com.br/poder-sportsmkt/marcelo-portugal-gouvea-e-eleito-presidente-do-sao-paulo/",
+      "date": "2026-12-11T17:51:20.000Z",
+      "summary": "Advogado de 44 anos recebeu 225 votos, a maior votação da história do clube, e assumirá o cargo em janeiro de 2027",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Fachin marca sessão para discutir proposta de proibir policiais e militares como funcionários de gabinetes de ministros do STF",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-marca-sessao-para-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros-do-stf.ghtml",
-      "date": "2026-12-11T01:00:14.000Z",
-      "summary": "O ministro Edson Fachin, presidente do Supremo Tribunal Federal (STF), marcou para segunda-feira (14) a análise de uma proposta que busca proibir que policiais e militares possam atuar nos gabinetes dos ministros, como servidores cedidos. A discussão será feit",
-      "source": "g1",
-      "cat": "politica",
+      "title": "EUA pressionam líderes de Cuba a deixar ilha e se exilar, diz jornal",
+      "link": "https://www.dw.com/pt-br/eua-pressionam-líderes-de-cuba-a-deixar-ilha-e-se-exilar-diz-jornal/a-80204047?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-11T17:45:00.000Z",
+      "summary": "Oferta de exílio na Turquia a integrantes da cúpula cubana faria parte de estratégia dos EUA para promover uma transição política no país, segundo o \"New York Times\". Havana classifica notícia como \"fábulas\".",
+      "source": "DW Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
-      "title": "Risco de fim da bolha de IA é mais ameaça para a bola murcha da economia brasileira",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/risco-de-fim-da-bolha-de-ia-e-mais-ameaca-para-a-bola-murcha-da-economia-brasileira.shtml",
-      "date": "2026-12-11T01:00:00.000Z",
-      "summary": "\"Wall Street teme que a alta do mercado seja um dano colateral na luta do Fed contra a inflação\", lia-se na manchete do \"Wall Street Journal\" no fim desta quinta (10), ruim para as ações de empresas americanas, pequenas ou grandes, \"tech\" ou não. Foi mais um d",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula terá de liderar a mudança e deixar de distribuir benesses; será um desafio",
-      "link": "https://www.estadao.com.br/economia/fabio-giambiagi/lula-tera-de-liderar-a-mudanca-e-deixar-de-distribuir-benesses-sera-um-desafio/",
-      "date": "2026-12-11T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ficar na Bolsa não está valendo a pena, diz fundador da Unifique",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/ficar-na-bolsa-nao-esta-valendo-a-pena-diz-fundador-da-unifique/",
-      "date": "2026-12-11T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Turismo em SP deve fechar 2026 com alta de 3,35% e movimentar R$ 370 bi",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/turismo-em-sp-deve-fechar-2026-com-alta-de-335-e-movimentar-r-370-bi/",
-      "date": "2026-12-11T00:59:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin devolve relatoria do caso do Banco Master a André Mendonça",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-devolve-relatoria-do-caso-do-banco-master-a-andre-mendonca/",
-      "date": "2026-12-11T00:53:44.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Leia a íntegra do discurso de Lula na diplomação no TSE",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/leia-a-integra-do-discurso-de-lula-na-diplomacao-no-tse.shtml",
-      "date": "2026-12-11T00:46:00.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) foi diplomado pelo TSE (Tribunal Superior Eleitoral) nesta quinta-feira (10) para o seu quarto mandato. Leia mais (12/10/2026 - 21h46)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin envia relatório da PF sobre ministros Mendonça,Moraes, Nunes Marques e Toffoli para PGR",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-envia-relatorio-da-pf-sobre-o-ministro-andre-mendonca-para-procuradora-geral-da-republica.ghtml",
-      "date": "2026-12-11T00:45:06.000Z",
-      "summary": "PF entrega ao STF novo relatório sobre Mendonça; delegados dizem não ver indícios O ministro Edson Fachin, presidente do Supremo Tribunal Federal (STF), enviou os relatórios da Polícia Federal (PF) sobre as relações dos ministros André Mendonça, Alexandre de M",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin devolve caso Master ao ministro André Mendonça",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/10/fachin-devolve-caso-master-ao-ministro-andre-mendonca.ghtml",
-      "date": "2026-12-11T00:44:58.000Z",
-      "summary": "Fachin devolve caso Master ao ministro André Mendonça O presidente do Supremo Tribunal Federal (STF), Edson Fachin, decidiu nesta quinta-feira (10) devolver as investigações do caso Master ao ministro André Mendonça. \"A progressiva autonomização dos procedimen",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "ABL elege Antonio Carlos Secchin como novo presidente",
-      "link": "https://www.poder360.com.br/poder-cultura/abl-elege-antonio-carlos-secchin-como-novo-presidente/",
-      "date": "2026-12-11T00:38:19.000Z",
-      "summary": "Atual secretário-geral sucederá o jornalista Merval Pereira; posse da nova diretoria será em 18 de dezembro",
+      "title": "Fachin vota a favor de súmula do STF contra pautas-bomba",
+      "link": "https://www.poder360.com.br/poder-justica/fachin-vota-a-favor-de-sumula-do-stf-contra-pautas-bomba/",
+      "date": "2026-12-11T17:44:24.000Z",
+      "summary": "Proposta considera inconstitucionais leis que criem despesas obrigatórias ou impliquem renúncia de receitas sem estimativa de impacto fiscal",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "PEC do ajuste fiscal: Motta anuncia acordo para retirar limite a repasses aos estados",
-      "link": "https://www.camara.leg.br/noticias/1328515-pec-do-ajuste-fiscal-motta-anuncia-acordo-para-retirar-limite-a-repasses-aos-estados",
-      "date": "2026-12-11T00:31:00.000Z",
-      "summary": "A proposta está em análise no Plenário da Câmara",
-      "source": "Agência Câmara",
+      "title": "Mina de cobre contamina rio e paralisa abastecimento de água no Chile",
+      "link": "https://www.dw.com/pt-br/mina-de-cobre-contamina-rio-e-paralisa-abastecimento-de-água-no-chile/a-80203354?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-11T17:41:00.000Z",
+      "summary": "Despejos de mina da Anglo American impõem riscos ao meio ambiente e à saúde humana. Autoridades abriram investigação, enquanto administradora afirma que incidentes se devem a acúmulo de neve ligado ao El Niño.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Portaria do Ministério do Trabalho permite que mais profissionais possam negociar folga após fim da 6x1",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/portaria-do-ministerio-do-trabalho-permite-que-mais-profissionais-possam-negociar-folga-apos-fim-da-6x1.shtml",
+      "date": "2026-12-11T17:40:00.000Z",
+      "summary": "Nova portaria do Ministério do Trabalho sobre o fim da escala 6x1 expande a todos os profissionais que trabalhem em locais distantes de casa a possibilidade de usufruir de seus dias de folga quando retornarem à base domiciliar. Nesses casos, será possível que ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Encarceramento transfeminino, seletividade penal e as múltiplas exclusões",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/encarceramento-transfeminino-seletividade-penal-e-as-multiplas-exclusoes/",
+      "date": "2026-12-11T17:35:28.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Acordo rápido não é acordo justo",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/acordo-rapido-nao-e-acordo-justo/",
+      "date": "2026-12-11T17:34:28.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Flávio xinga Moraes em live com Eduardo: “Vai tomar no cu”",
+      "link": "https://www.poder360.com.br/poder-justica/flavio-xinga-moraes-em-live-com-eduardo/",
+      "date": "2026-12-11T17:33:22.000Z",
+      "summary": "Senador reagiu a pedido de quebra de sigilo que incluiria suas filhas em investigação sobre advogado Willer Tomaz",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fim da escala 6x1: portaria define regras para manter salários e compensar folgas",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/11/fim-da-escala-6x1-portaria-detalha-regras-para-manter-salario-e-compensar-folgas.ghtml",
+      "date": "2026-12-11T17:23:08.000Z",
+      "summary": "Fim da escala 6x1: como empresas antecipam mudanças na jornada de trabalho. Reprodução/EPTV O Ministério do Trabalho e Emprego (MTE) publicou nesta sexta-feira (11) uma portaria que muda regras sobre o descanso semanal e o pagamento de trabalhadores. A medida ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Veja como cada deputado votou na PEC do ajuste fiscal",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/veja-como-cada-deputado-votou-na-pec-do-ajuste-fiscal.shtml",
+      "date": "2026-12-11T17:11:00.000Z",
+      "summary": "A Câmara dos Deputados aprovou nesta sexta-feira (11) a PEC (proposta de emenda à Constituição) do ajuste fiscal, com 362 votos a favor, 121 contra e duas abstenções. Para ser aprovada na Câmara, a proposta precisava receber ao menos 308 votos favoráveis, entr",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova PEC do ajuste fiscal; texto vai à promulgação",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-texto-vai-a-promulgacao",
+      "date": "2026-12-11T17:09:46.000Z",
+      "summary": "A Câmara dos Deputados aprovou nesta sexta-feira (11) a Proposta de Emenda à Constituição 26/2026 (PEC do ajuste fiscal). O texto será promulgado também nesta sexta-feira, às 17h. Os deputados federais retiraram trechos do texto que havia sido aprovado ontem p",
+      "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
     },
     {
-      "title": "Nikolas reage a Eduardo e diz que não sairá do PL: ‘Só vão parar quando eu for escravo deles'",
-      "link": "https://www.estadao.com.br/politica/nikolas-reage-eduardo-diz-nao-saira-pl-so-vao-parar-quando-eu-for-escravo-nprp/",
-      "date": "2026-12-11T00:18:16.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Diplomação de Lula no TSE reúne mais de 50 ministros e políticos",
-      "link": "https://www.poder360.com.br/poder-governo/diplomacao-de-lula-no-tse-reune-mais-de-50-ministros-e-politicos/",
-      "date": "2026-12-11T00:18:12.000Z",
-      "summary": "Cerimônia na sede do Tribunal teve presença de ministros de Estado, integrantes do Judiciário, deputados e senadores",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Mega-Sena 3.097 acumula e prêmio vai a R$ 12 milhões; veja os números sorteados",
-      "link": "https://g1.globo.com/loterias/mega-sena/noticia/2026/12/10/mega-sena-concurso-3097-veja-os-numeros-sorteados.ghtml",
-      "date": "2026-12-11T00:17:16.000Z",
-      "summary": "Mega-Sena, concurso 3097: confira os números sorteados O sorteio do concurso 3.097 da Mega-Sena foi realizado na noite desta quinta-feira (10), em São Paulo. O prêmio para as apostas que acertassem as seis dezenas era de R$ 6.591.031,83. No entanto, ninguém le",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Posse presidencial: Senacon diz que encontrou diárias em Brasília até 8.000% acima do valor de mercado",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/10/posse-presidencial-senacon-diz-que-encontrou-diarias-em-brasilia-ate-8000percent-acima-do-valor-de-mercado.ghtml",
-      "date": "2026-12-11T00:09:34.000Z",
-      "summary": "Ricardo Morishita, da Senacon, fala sobre preços para a posse de Lula em Brasília Monitoramento feito pela Secretaria Nacional do Consumidor (Senacon) identificou valores de diárias de até R$ 67,5 mil em Brasília para o período da posse presidencial, marcada p",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Flávio Bolsonaro recomenda arquivamento do projeto que pune milícias; veja o que diz o texto",
-      "link": "https://www.estadao.com.br/politica/flavio-bolsonaro-recomenda-arquivamento-projeto-pune-milicias-o-que-diz-o-texto-nprp/",
-      "date": "2026-12-11T00:04:36.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "'É esse o grande homem que Lula quer no Planalto?', diz sindicalista, após emenda de Camilo sobre escala",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/e-esse-o-grande-homem-que-lula-quer-no-planalto-diz-sindicalista-apos-emenda-de-camilo-sobre-escala.shtml",
-      "date": "2026-12-10T23:56:00.000Z",
-      "summary": "A inclusão de uma emenda definindo que um dia do descanso semanal da nova escala 5x2 não seria remunerado irritou sindicalistas, que passaram a criticar o futuro ministro da Casa Civil, o senador Camilo Santana (PT-CE). Leia mais (12/10/2026 - 20h56)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Deputados analisam PEC do ajuste fiscal vinda do Senado; acompanhe",
-      "link": "https://www.camara.leg.br/noticias/1328416-deputados-analisam-pec-do-ajuste-fiscal-vinda-do-senado-acompanhe",
-      "date": "2026-12-10T23:54:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Transferência internacional: como enviar dinheiro para outros países pelo celular?",
-      "link": "https://g1.globo.com/economia/especial-publicitario/western-union/noticia/2026/12/10/transferencia-internacional-como-enviar-dinheiro-para-outros-paises-pelo-celular.ghtml",
-      "date": "2026-12-10T23:45:08.000Z",
-      "summary": "Transfira dinheiro pela Western Union Divulgação Enviar dinheiro para familiares que vivem no exterior, realizar pagamentos em outros países ou movimentar recursos entre diferentes moedas são situações que fazem parte da rotina de quem mantém vínculos financei",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado",
+      "title": "Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos",
       "link": "https://g1.globo.com/politica/ao-vivo/camara-novo-pacote-ajuste-fiscal.ghtml",
-      "date": "2026-12-10T23:44:43.000Z",
-      "summary": "Câmara começa a discutir PEC do ajuste fiscal aprovada pelo Senado Senadores aprovaram proposta após relator anunciar série de mudanças no texto. Entre elas, a alteração de regras de financiamento de fundo de investimentos. A Câmara dos Deputados discute a pro",
+      "date": "2026-12-11T17:08:38.000Z",
+      "summary": "Ajuste fiscal: Câmara aprova em 2º turno a PEC do corte de gastos Foram 362 votos a favor, 121 contrários e duas abstenções. Parlamentares também aprovaram a volta do financiamento privado de campanhas sem limites. A Câmara dos Deputados aprovou em 2º turno, n",
       "source": "g1",
-      "cat": "economia",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Câmara inicia votação de PEC do ajuste, e economia de despesas cai de R$ 78 bi para R$ 70 bi ao ano",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/camara-comeca-a-analisar-pec-do-ajuste-fiscal-apos-desidratacao-em-corte-de-emendas.shtml",
-      "date": "2026-12-10T23:40:00.000Z",
-      "summary": "A Câmara dos Deputados começou a analisar a PEC (proposta de emenda à Constituição) de ajuste fiscal do governo Lula (PT) na noite desta quinta-feira (10), pouco mais de sete horas após o Senado aprovar o texto em dois turnos, com mudanças que desidrataram o c",
+      "title": "Grupo que discute reforma do Judiciário adia apresentação de proposta para abril",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/11/grupo-que-discute-reforma-do-judiciario-adia-apresentacao-de-proposta-para-abril.ghtml",
+      "date": "2026-12-11T17:01:36.000Z",
+      "summary": "Sessão plenária do STF. Em destaque na foto, Edson Fachin, presidente do STF Alejandro Zambrana/STF O grupo de trabalho que discute a reforma do Poder Judiciário adiou para abril de 2027 a conclusão dos trabalhos e a apresentação de uma proposta para o tema à ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Motta manobra para liberar doações de empresas e manda PEC à promulgação mesmo após Câmara alterá-la",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/motta-manobra-para-liberar-doacoes-de-empresas-e-manda-pec-a-promulgacao-mesmo-apos-camara-altera-la.shtml",
+      "date": "2026-12-11T16:58:00.000Z",
+      "summary": "O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), fez uma manobra legislativa e enviou à promulgação a PEC (Proposta de Emenda à Constituição) do novo ajuste fiscal enviada pelo governo com a volta do financiamento empresarial de campanhas el",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Tomate dispara 43% em novembro e tem maior alta desde 2018; veja o que mais subiu ou baixou",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/tomate-dispara-43-em-novembro-e-tem-maior-alta-desde-2018-veja-o-que-mais-subiu-ou-baixou.shtml",
+      "date": "2026-12-11T16:56:00.000Z",
+      "summary": "Os preços do tomate dispararam 43,36% em novembro, apontam dados do índice oficial de inflação do Brasil divulgados nesta sexta-feira (11) pelo IBGE (Instituto Brasileiro de Geografia e Estatística). Leia mais (12/11/2026 - 13h56)",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Lula brinca sobre disputar eleições até os 120 anos",
-      "link": "https://www.poder360.com.br/poder-governo/lula-brinca-sobre-disputar-eleicoes-ate-os-120-anos/",
-      "date": "2026-12-10T23:34:11.000Z",
-      "summary": "Apesar da brincadeira, presidente afirmou que não pretende disputar novas eleições durante cerimônia de diplomação no TSE",
+      "title": "Caso Refit: promotores descobrem ‘braços’ de Ricardo Magro na Fazenda do Rio",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/caso-refit-promotores-descobrem-bracos-de-ricardo-magro-na-fazenda-do-rio/",
+      "date": "2026-12-11T16:54:52.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dino vê indícios contra Mendonça e envia para Fachin caso sobre investigação de instituto",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/11/dino-ve-indicios-contra-mendonca-e-envia-para-fachin-caso-sobre-investigacao-de-instituto.ghtml",
+      "date": "2026-12-11T16:49:14.000Z",
+      "summary": "PGR quer que PF investigue instituto ligado ao ministro do STF André Mendonça O ministro Flávio Dino, do Supremo Tribunal Federal (STF), entendeu que os elementos de uma investigação da Polícia Federal (PF) sobre exploração de prestígio podem alcançar o minist",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova PEC do ajuste fiscal em segundo turno; proposta será promulgada hoje",
+      "link": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-proposta-sera-promulgada-hoje",
+      "date": "2026-12-11T16:48:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "O que o governo brasileiro espera de Israel após queda de Netanyahu",
+      "link": "https://www.bbc.com/portuguese/articles/cmgrek8qdjq9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-11T16:36:39.000Z",
+      "summary": "Saída de Benjamin Netanyahu e chegada ao poder de Gadi Eisenkot abrem possibilidade de reaproximação, segundo diplomatas.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF julga se mantém prisão de Augusto Lima, ex-sócio do Master",
+      "link": "https://www.estadao.com.br/politica/stf-julgar-se-mantem-prisao-de-augusto-lima-ex-socio-do-master-nprp/",
+      "date": "2026-12-11T16:29:59.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Senado retoma projeto que pode adicionar R$ 1,5 tri na conta de luz",
+      "link": "https://www.poder360.com.br/poder-congresso/senado-retoma-projeto-que-pode-adicionar-r-15-tri-na-conta-de-luz/",
+      "date": "2026-12-11T16:17:12.000Z",
+      "summary": "Texto que faz \"minirreforma\" no setor elétrico volta a avançar com pedidos de urgência e novo relatório",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Presidente do PT diz que governo não deu aval a financiamento privado de campanha e defende discutir tema no futuro",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/presidente-do-pt-diz-que-governo-nao-deu-aval-a-financiamento-privado-de-campanha-e-defende-discutir-tema-no-futuro.shtml",
-      "date": "2026-12-10T23:29:00.000Z",
-      "summary": "O presidente do PT, Edinho Silva, disse nesta quinta-feira (10) que a volta do financiamento privado de campanhas não teve aval do governo Lula e que o tema deveria ser discutido em outro momento. De acordo com Edinho, o ideal seria debater o assunto em um pro",
+      "title": "ANTT suspende leilão da Rota Agro Central, em RO e MT, para analisar riscos ambientais",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/antt-suspende-leilao-da-rota-agro-central-em-ro-e-mt-para-analisar-riscos-ambientais.shtml",
+      "date": "2026-12-11T16:16:00.000Z",
+      "summary": "A ANTT (Agência Nacional de Transportes Terrestres) suspendeu o leilão da Rota Agro Central, que abrange trechos das rodovias BR-070, BR-174 e BR-364, em Rondônia e Mato Grosso, após um pedido do Ministério dos Transportes que identificou a necessidade de apro",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão debate inclusão de doulas no Sistema Único de Saúde",
+      "link": "https://www.camara.leg.br/noticias/1328198-comissao-debate-inclusao-de-doulas-no-sistema-unico-de-saude",
+      "date": "2026-12-11T16:14:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Falta de diversidade nos tribunais superiores é anomalia ética e política, diz ministro do STJ",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/falta-de-diversidade-nos-tribunais-superiores-e-anomalia-etica-e-politica-diz-ministro-do-stj.shtml",
+      "date": "2026-12-11T16:09:00.000Z",
+      "summary": "O ministro Herman Benjamin, do STJ (Superior Tribunal de Justiça), afirmou nesta sexta-feira (11) que a predominância de homens brancos nos tribunais superiores é uma \"anomalia ética e política\". Leia mais (12/11/2026 - 13h09)",
       "source": "Folha",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PEC do ajuste pega 'carona' em reforma da Previdência de Temer para passar mais rápido na Câmara",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pec-do-ajuste-pega-carona-em-reforma-da-previdencia-de-temer-para-passar-mais-rapido-na-camara.shtml",
+      "date": "2026-12-11T16:00:00.000Z",
+      "summary": "A PEC do ajuste fiscal do governo Lula pegou carona na reforma da Previdência, proposta pelo então presidente Michel Temer (MDB), em 2016. A manobra foi feita para acelerar a tramitação da proposta econômica na Câmara dos Deputados. Leia mais (12/11/2026 - 13h",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dino envia a Fachin pedido de investigação de instituto fundado por Mendonça",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/dino-envia-a-fachin-pedido-de-investigacao-de-instituto-fundado-por-mendonca.shtml",
+      "date": "2026-12-11T15:54:00.000Z",
+      "summary": "O ministro Flávio Dino, do STF (Supremo Tribunal Federal), enviou nesta sexta-feira (11), ao presidente da corte, Edson Fachin, pedido de investigação contra o Instituto Iter, fundado por André Mendonça, por suposta venda de influência em tribunais superiores.",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alemanha prepara ampla reforma de suas Forças Armadas",
+      "link": "https://www.dw.com/pt-br/alemanha-prepara-ampla-reforma-de-suas-forças-armadas/a-80201096?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-11T15:43:00.000Z",
+      "summary": "Impulsionado pela ameaça da Rússia, plano do governo alemão prevê mais soldados, novas unidades militares e reforço de áreas como defesa antidrone, inteligência artificial e operações espaciais.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Deputados retiram da PEC do ajuste fiscal limite para repasses de fundos a estados e municípios; acompanhe",
+      "link": "https://www.camara.leg.br/noticias/1328746-deputados-retiram-da-pec-do-ajuste-fiscal-limite-para-repasses-de-fundos-a-estados-e-municipios-acompanhe",
+      "date": "2026-12-11T15:40:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova proposta de punição para desafios de consumo excessivo de alimentos",
+      "link": "https://www.camara.leg.br/noticias/1328713-comissao-aprova-proposta-de-punicao-para-desafios-de-consumo-excessivo-de-alimentos",
+      "date": "2026-12-11T15:23:00.000Z",
+      "summary": "O projeto segue em análise na Câmara dos Deputados",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Câmara conclui votação da PEC do ajuste fiscal e libera doações de empresas a campanhas",
+      "link": "https://www.estadao.com.br/economia/camara-pec-ajuste-fiscal-derruba-travas-financiamento-empresarial/",
+      "date": "2026-12-11T15:20:28.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Limite para doações de empresas em campanhas sai da PEC do ajuste fiscal; acompanhe",
+      "link": "https://www.camara.leg.br/noticias/1328691-limite-para-doacoes-de-empresas-em-campanhas-sai-da-pec-do-ajuste-fiscal-acompanhe",
+      "date": "2026-12-11T15:12:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova regras para facilitar matrícula de irmãos na mesma escola pública",
+      "link": "https://www.camara.leg.br/noticias/1328577-comissao-aprova-regras-para-facilitar-matricula-de-irmaos-na-mesma-escola-publica",
+      "date": "2026-12-11T15:10:00.000Z",
+      "summary": "O texto continua sendo analisada na Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Governo assina novos contratos para expandir acesso a luz elétrica em 6 estados",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/11/governo-assina-novos-contratos-para-expandir-acesso-a-luz-eletrica-em-6-estados.ghtml",
+      "date": "2026-12-11T15:03:49.000Z",
+      "summary": "copel sem luz sem energia manutenção poste paraná Valdenir Daniel Cavalheiro/Prefeitura de Curitiba O Ministério de Minas e Energia (MME) assinou, nesta sexta-feira (11), sete novos contratos do programa Luz para Todos, que preveem levar energia elétrica a 8,6",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "China habilita três novos frigoríficos do Brasil para exportação de carne bovina",
+      "link": "https://www.estadao.com.br/economia/agronegocios/china-habilita-frigorificos-brasil-exportacao-carne-bovina/",
+      "date": "2026-12-11T15:01:53.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Galpões logísticos buscam automação para conter custos da reforma tributária, diz executivo",
+      "link": "https://www.estadao.com.br/economia/negocios/galpoes-logisticos-automacao-custos-reforma-tributaria-cbre/",
+      "date": "2026-12-11T14:31:51.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara libera financiamento empresarial de campanhas eleitorais e derruba teto para doações",
+      "link": "https://www.estadao.com.br/politica/camara-libera-financiamento-empresarial-de-campanhas-eleitorais-e-derruba-teto-para-doacoes/",
+      "date": "2026-12-11T14:30:36.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil lidera oposição a propostas de Trump sobre energia e comércio e acirra disputa econômica com os EUA no G20",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/11/brasil-g20-eua.ghtml",
+      "date": "2026-12-11T14:24:00.000Z",
+      "summary": "'O povo disse: o futuro do Brasil pertence a nós', diz Lula citando Trump e big techs Brasil e Estados Unidos caminham para um novo confronto na cúpula do G20, que será realizada na próxima semana, em Miami, nos Estados Unidos. As divergências entre os dois pa",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Os principais pontos da PEC do ajuste fiscal aprovada no Congresso",
+      "link": "https://www.dw.com/pt-br/os-principais-pontos-da-pec-do-ajuste-fiscal-aprovada-no-congresso/a-80199771?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-11T14:05:00.000Z",
+      "summary": "Texto estabelece trava para gastos públicos, a fim de equilibrar as contas, quando subir a dívida pública. Cortes afetam administração, emendas parlamentares, e fundo eleitoral, mas não o fundo partidário.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "BC divulgará a Pesquisa Firmus do 4º trimestre de 2026 em 14 de dezembro",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21357/nota",
+      "date": "2026-12-11T14:00:06.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
+      "title": "Entenda como vai funcionar o novo imposto sobre big techs",
+      "link": "https://www.dw.com/pt-br/entenda-como-vai-funcionar-o-novo-imposto-sobre-big-techs/a-80199415?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-11T12:17:00.000Z",
+      "summary": "Contribuição deve atingir cerca de 20 plataformas digitais, como Google, Meta e Uber, com arrecadação prevista de R$ 7 bilhões em 2027. Empresas criticam alíquota e não descartam aumento de preços aos consumidores.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "BC divulga o IBC-Br de outubro de 2026",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21354/nota",
+      "date": "2026-12-11T12:00:49.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
+      "title": "América Latina e no Caribe desaceleram criação de vagas em meio à informalidade",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855143",
+      "date": "2026-12-11T12:00:00.000Z",
+      "summary": "Desemprego diminui mais lentamente e criação de empregos perde ritmo na região; novo relatório da Organização Internacional do Trabalho, OIT, também alerta para persistência da informalidade e destaca necessidade de antecipar mudanças.",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Morre Punch, macaco que encontrou conforto em orangotango de pelúcia após ser rejeitado pela mãe",
+      "link": "https://www.bbc.com/portuguese/articles/c6y0x4z8x8pgo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-11T11:47:40.000Z",
+      "summary": "O bicho de pelúcia favorito de Punch foi colocado ao lado do macaco após sua morte, segundo o prefeito de Ichikawa.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Cidadania espanhola ficará mais distante para brasileiros com novo governo de direita?",
+      "link": "https://www.bbc.com/portuguese/articles/cq80894gvkyko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-11T10:53:38.000Z",
+      "summary": "Com a possível coalizão do PP e do Vox para governar o país, especialistas analisam o que pode acontecer com pedidos em andamento e nacionalidades já concedidas.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quem é o ex-general que se tornou o novo primeiro-ministro de Israel",
+      "link": "https://www.dw.com/pt-br/quem-é-o-ex-general-que-se-tornou-o-novo-primeiro-ministro-de-israel/a-80155719?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-11T10:51:00.000Z",
+      "summary": "Ex-chefe militar que perdeu um filho na guerra em Gaza ocupa o mais importante cargo em Israel. Eisenkot não representa uma ruptura radical com Benjamin Netanyahu, mas algumas divergências se destacam.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Número de argentinos morando no Brasil mais que dobra no governo Milei",
+      "link": "https://www.bbc.com/portuguese/articles/cmedq45yyyl2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-11T10:04:38.000Z",
+      "summary": "Deterioração do mercado de trabalho argentino e maior mobilidade de pessoas entre os países estão entre as causas apontadas por especialistas ouvidos pela BBC News Brasil.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -406,123 +572,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Projeto do ajuste fiscal que taxa big techs e aumenta tributo de bancos volta à Câmara",
-      "link": "https://www.camara.leg.br/noticias/1328496-projeto-do-ajuste-fiscal-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
-      "date": "2026-12-10T22:50:00.000Z",
-      "summary": "Proposta foi aprovada com alterações no Senado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Davi participa da diplomação eleitoral de Lula e Alckmin no TSE",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/davi-participa-da-diplomacao-eleitoral-de-lula-e-alckmin-no-tse",
-      "date": "2026-12-10T22:36:17.000Z",
-      "summary": "O presidente do Senado, Davi Alcolumbre, participou da cerimônia de diplomação do presidente da República, Luiz Inácio Lula da Silva, e do vice-presidente, Geraldo Alckmin, nesta quinta-feira (10) no Tribunal Superior Eleitoral (TSE). A diplomação é o fechamen",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "UE sancionará o Irã por ciberataque contra refrigeradores de supermercados",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/ue-sancionara-o-ira-por-ciberataque-contra-refrigeradores-de-supermercados.shtml",
-      "date": "2026-12-10T22:35:00.000Z",
-      "summary": "A União Europeia se prepara para aprovar sanções contra o Irã por um ataque cibernético a refrigeradores de supermercados que a França atribui a Teerã, informaram fontes diplomáticas nesta quinta-feira (10). Leia mais (12/10/2026 - 19h35)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Izalci exalta trabalho dos auditores independentes em sessão especial",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/izalci-exalta-trabalha-dos-auditores-independentes-em-sessao-especial",
-      "date": "2026-12-10T22:30:47.000Z",
-      "summary": "Os desafios da contabilidade diante da inteligência artificial, da transformação digital, das exigências de sustentabilidade e da reforma tributária marcaram a sessão especial do Senado desta quinta-feira (10), que celebrou os 55 anos do Instituto de Auditoria",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Rigorosa com parceiros, União Europeia terá década com doenças na pecuária",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/vaivem/2026/12/rigorosa-com-parceiros-uniao-europeia-tera-decada-com-doencas-na-pecuaria.shtml",
-      "date": "2026-12-10T22:23:00.000Z",
-      "summary": "A exigente União Europeia, tão rigorosa com seus parceiros comerciais e fornecedores de produtos alimentícios, acaba de fazer as projeções de produção e de consumo para os próximos dez anos. Entre os desafios que o bloco deve enfrentar, e que afetam a oferta i",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Marco legal das finanças abertas avança no Senado",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/marco-legal-das-financas-abertas-avanca-no-senado",
-      "date": "2026-12-10T21:48:20.000Z",
-      "summary": "A Comissão de Ciência e Tecnologia do Senado (CCT) aprovou na quarta-feira (9) o projeto que estabelece o marco legal das finanças abertas (Open Finance). O projeto (PLP 207/2023) regula o compartilhamento de dados e serviços financeiros com o objetivo de esti",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Ambientalistas e órgãos públicos defendem saídas para animais silvestres em canais artificiais",
-      "link": "https://www.camara.leg.br/noticias/1328459-ambientalistas-e-orgaos-publicos-defendem-saidas-para-animais-silvestres-em-canais-artificiais",
-      "date": "2026-12-10T21:47:00.000Z",
-      "summary": "Manifesto de 103 entidades pede lei federal; estudo mapeou 504 km de canais de irrigação na divisa entre Bahia, Minas Gerais e Goiás",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Projeto protege herdeiro excluído da divisão de bens ocultos em holdings",
-      "link": "https://www.camara.leg.br/noticias/1307036-projeto-protege-herdeiro-excluido-da-divisao-de-bens-ocultos-em-holdings",
-      "date": "2026-12-10T21:38:00.000Z",
-      "summary": "Texto está em análise na Câmara dos Deputados",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Eisenkot toma posse em Israel e encerra era Netanyahu",
-      "link": "https://www.dw.com/pt-br/eisenkot-toma-posse-em-israel-e-encerra-era-netanyahu/a-80195511?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-10T21:32:00.000Z",
-      "summary": "Frágil coalizão ascende com apoio de parlamentares árabes e judeus ultraortodoxos. Ex-general afirma que pretende \"restaurar a posição internacional\" do país entre democracias e europeus.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "CRA aprova título de Capital Nacional da Proteína Animal para Toledo (PR)",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/cra-aprova-titulo-de-capital-nacional-da-proteina-animal-para-toledo-pr",
-      "date": "2026-12-10T21:30:20.000Z",
-      "summary": "O município de Toledo, no Paraná, pode receber o título de Capital Nacional da Proteína Animal. A proposta foi aprovada nesta quarta-feira (9) pela Comissão de Agricultura e Reforma Agrária (CRA) do Senado e segue para sanção presidencial, se não houver recurs",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Ajuste fiscal: projeto que taxa big techs e aumenta tributo de bancos volta à Câmara",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/10/ajuste-fiscal-projeto-que-taxa-big-techs-e-aumenta-tributo-de-bancos-volta-a-camara",
-      "date": "2026-12-10T21:24:24.000Z",
-      "summary": "O Senado aprovou nesta quinta-feira (10) o projeto de lei que taxa as big techs, aumenta imposto pago pelos bancos e tributa investimentos hoje isentos. O PL 6.155/2026 faz parte do pacote fiscal proposto pelo governo federal para buscar maior equilíbrio das c",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "A guerra ao narcotráfico no México, 20 anos depois",
-      "link": "https://www.dw.com/pt-br/a-guerra-ao-narcotráfico-no-méxico-20-anos-depois/a-80190875?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-10T21:04:00.000Z",
-      "summary": "Iniciada após uma onda de violência em 2006, ofensiva envolveu a militarização da segurança, mudanças na atuação dos cartéis e uma cooperação cada vez mais estreita com os EUA.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "AfD começa a agir para enfraquecer mídia pública no leste da Alemanha",
-      "link": "https://www.dw.com/pt-br/afd-começa-a-agir-para-enfraquecer-mídia-pública-no-leste-da-alemanha/a-80195225?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-10T21:03:00.000Z",
-      "summary": "Novo governo da Saxônia-Anhalt quer cancelar contrato com emissora de radiodifusão. Partido também tem planos para exigir que artistas se comprometam a \"não desprezar a Alemanha e sua cultura\" em troca de financiamento",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "BC publica metodologia do indicador de Liquidez de Curto Prazo Simplificado (LCRS) para instituições dos segmentos S3 e S4",
       "link": "https://www.bcb.gov.br//detalhenoticia/21355/nota",
       "date": "2026-12-10T21:01:54.000Z",
@@ -530,51 +579,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Gadi Eisenkot substitui Netanyahu como primeiro-ministro de Israel após novo governo vencer votação no Parlamento",
-      "link": "https://www.bbc.com/portuguese/articles/c60mdylx9nv8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-10T20:47:54.000Z",
-      "summary": "A escolha tira do poder o mais longevo líder israelense. Netanyahu serviu como primeiro-ministro por 19 anos, em três períodos diferentes.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "As polêmicas de Roger Waters, que vai se apresentar na posse de Lula",
-      "link": "https://www.dw.com/pt-br/as-polêmicas-de-roger-waters-que-vai-se-apresentar-na-posse-de-lula/a-80189062?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-10T20:36:00.000Z",
-      "summary": "Fundador do Pink Floyd tem histórico de ativismo político, embates com governos e acusações de antissemitismo, que ele rejeita. Anúncio de show na posse presidencial reacendeu controvérsias em torno do músico britânico.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova fim de contribuição social de 0,2% das empresas destinada ao Incra",
-      "link": "https://www.camara.leg.br/noticias/1328279-comissao-aprova-fim-de-contribuicao-social-de-02-das-empresas-destinada-ao-incra",
-      "date": "2026-12-10T20:35:00.000Z",
-      "summary": "Projeto segue em análise na Câmara dos Deputados",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Inflação pressiona bancos centrais na Europa e nos EUA",
-      "link": "https://www.dw.com/pt-br/inflação-pressiona-bancos-centrais-na-europa-e-nos-eua/a-80192488?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-10T19:42:00.000Z",
-      "summary": "Os índices de preços na zona do euro e nos Estados Unidos permanecem elevados, levando o Banco Central Europeu e o Federal Reserve a recalibrar estratégias para reconduzir a inflação à meta",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Judeus alertam para riscos de avanço da AfD na Alemanha",
-      "link": "https://www.dw.com/pt-br/judeus-alertam-para-riscos-de-avanço-da-afd-na-alemanha/a-80194284?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-10T19:30:00.000Z",
-      "summary": "Chegada da ultradireita ao governo do estado da Saxônia-Anhalt intensifica preocupações sobre proteção de minorias. Organizações pedem compromissos explícitos, em vista de responsabilidade histórica.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Gabriel Galípolo e Paulo Picchetti participam da coletiva de imprensa do Relatório de Política Monetária no dia 17/12",
@@ -622,42 +626,6 @@
       "type": "oficial"
     },
     {
-      "title": "​BC divulga IC-Br de novembro",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21350/nota",
-      "date": "2026-12-09T17:31:22.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "BC divulga Relatório de Poupança de novembro",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21349/nota",
-      "date": "2026-12-09T11:25:13.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "Por que o envelhecimento da população é oportunidade para o Brasil crescer",
-      "link": "https://www.bbc.com/portuguese/articles/cm3rg4n7d3v4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-09T08:37:36.000Z",
-      "summary": "Com a população idosa prestes a superar a de crianças e adolescentes, especialistas dizem que o país perdeu parte do bônus demográfico, mas ainda pode transformar produtividade, tecnologia e a economia da longevidade em motores de crescimento.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "'Cortar R$ 3 trilhões em dez anos': ajuste fiscal defendido pela Faria Lima prevê revisão de benefícios e mudanças em educação e saúde",
-      "link": "https://www.bbc.com/portuguese/articles/cx30grqp6qm6o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T17:38:56.000Z",
-      "summary": "Agentes do mercado financeiro brasileiro propõem mudar a lógica do salário mínimo e dos programas ligados a ele, trocando os reajustes feitos a partir do crescimento do PIB pela correção da inflação.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Conflito centro-africano lança 1,9 milhão de pessoas em insegurança alimentar aguda",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855116",
       "date": "2026-12-08T12:00:00.000Z",
@@ -689,24 +657,6 @@
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855103",
       "date": "2026-12-08T12:00:00.000Z",
       "summary": "Ao completar 50 anos nas Nações Unidas, chefe da diplomacia angolana reitera a aplicação da Resolução 2719 para financiar a prevenção de conflitos na região; Téte António defende que quem viveu 42 anos de guerra sabe o preço de não agir.",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Produtores rurais ricos, bancos e Big Techs: quem vai pagar mais imposto com novo pacote de ajuste de Lula?",
-      "link": "https://www.bbc.com/portuguese/articles/cm0l3ey62408o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-08T00:44:22.000Z",
-      "summary": "Governo projeta impacto de R$ 645,9 bilhões até 2030 com cortes de gastos e novos impostos; medidas precisam ser aprovadas no Congresso.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "RD Congo: investigadores da ONU pedem proteção imediata a civis após piora da violência",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855100",
-      "date": "2026-12-07T12:00:00.000Z",
-      "summary": "Milhares de deslocados e relatos de ataques deliberados contra a população marcam avanço dos combates no leste; Comissão quer fim do recrutamento de crianças e da violência sexual, além do implemento dos Acordos de Washington.",
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
