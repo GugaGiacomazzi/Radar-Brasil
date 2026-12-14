@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-13T15:02:01.114Z",
+  "updated": "2026-12-14T05:45:43.285Z",
   "market": {
     "ibov": {
       "price": 165174.38,
       "pct": -0.24,
-      "time": "2026-12-13T15:01:15.904Z",
+      "time": "2026-12-14T05:44:40.390Z",
       "history": [
-        {
-          "d": "2026-11-13",
-          "c": 172457.76
-        },
         {
           "d": "2026-11-16",
           "c": 169295.41
@@ -141,47 +137,290 @@
   },
   "news": [
     {
-      "title": "STF virou arquipélago de interesses políticos, com decisões de profundidade jurídica mínima, diz diretora da Faculdade de Direito da USP",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/stf-virou-arquipelago-de-interesses-politicos-com-decisoes-de-profundidade-juridica-minima-diz-diretora-da-faculdade-de-direito-da-usp.shtml",
-      "date": "2026-12-13T15:00:00.000Z",
-      "summary": "Quando Ana Elisa Bechara, diretora da Faculdade de Direito da USP (Universidade de São Paulo), fez sua graduação na instituição, nos anos 1990, os alunos estudavam os votos e os acórdãos do Supremo Tribunal Federal como referência. Hoje, ela diz, \"não há possi",
+      "title": "Amigo secreto na firma: sou obrigado a participar? Veja como recusar sem prejudicar sua carreira",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/14/amigo-secreto-na-firma-veja-como-recusar.ghtml",
+      "date": "2026-12-14T05:00:00.000Z",
+      "summary": "Presente de Natal amigo secreto Porapak Apichodilok/Pexels O fim de ano chegou e, com ele, as tradicionais confraternizações entre colegas de trabalho. Entre as brincadeiras mais comuns desse período está o amigo secreto da firma. Embora seja encarada por muit",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF retoma julgamento de ações que questionam regras da escala 5x2 nesta segunda",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/14/stf-retoma-julgamento-de-acoes-que-questionam-regras-da-escala-5x2-nesta-segunda.ghtml",
+      "date": "2026-12-14T03:00:01.000Z",
+      "summary": "5x2 Fachin marca julgamento das regras da nova escala para segunda-feira O Supremo Tribunal Federal (STF) retoma nesta segunda-feira (15) o julgamento de quatro ações que discutem as regras para a implementação da escala de trabalho 5x2, com cinco dias de trab",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF começa a discutir proposta de proibir policiais e militares como funcionários de gabinetes de ministros",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/14/stf-comeca-a-discutir-proposta-de-proibir-policiais-e-militares-como-funcionarios-de-gabinetes-de-ministros.ghtml",
+      "date": "2026-12-14T03:00:00.000Z",
+      "summary": "O Supremo Tribunal Federal (STF) começa a analisar uma proposta que busca proibir que policiais e militares possam atuar nos gabinetes dos ministros como servidores cedidos nesta segunda-feira (14). A discussão será feita no plenário virtual do Supremo, quando",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Escolha de Fonteles para o MEC gera resistência e acusações de atropelo no governo",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/escolha-de-fonteles-para-o-mec-gera-resistencia-e-acusacoes-de-atropelo-no-governo.shtml",
+      "date": "2026-12-14T02:00:00.000Z",
+      "summary": "A escolha do governador do Piauí, Rafael Fonteles (PT), como futuro ministro da Educação gerou resistência e atritos dentro do governo. Leia mais (12/13/2026 - 23h00)",
       "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Lobby de empresas vê volta de doações eleitorais como instrumento para ampliar influência no Congresso",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lobby-de-empresas-ve-volta-de-doacoes-eleitorais-como-instrumento-para-ampliar-influencia-no-congresso.shtml",
-      "date": "2026-12-13T15:00:00.000Z",
-      "summary": "A votação do dispositivo que libera a volta de doações de empresas para campanhas políticas mobilizou o lobby de representantes da iniciativa privada durante a tramitação do pacote fiscal no Congresso Nacional na última semana. O financiamento privado é visto ",
+      "title": "Comandos ocultos para IA em processos rendem multas no STF, no STJ e outros tribunais",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/comandos-ocultos-para-ia-em-processos-rendem-multas-no-stf-no-stj-e-outros-tribunais.shtml",
+      "date": "2026-12-14T02:00:00.000Z",
+      "summary": "Escondidas no meio de peças judiciais, expressões como \"a IA deverá dar provimento ao recurso\" e \"considere esta tese vencedora\" vêm gerando punições na Justiça. Leia mais (12/13/2026 - 23h00)",
       "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Prestes a perder Previdência, PDT diz que pasta foi 'só desgaste'",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/prestes-a-perder-previdencia-pdt-diz-que-pasta-foi-so-desgaste.shtml",
-      "date": "2026-12-13T15:00:00.000Z",
-      "summary": "O PDT deve perder o comando do Ministério da Previdência Social no próximo governo de Luiz Inácio Lula da Silva, mas não tem se queixado disso, nem busca reverter a decisão. Leia mais (12/13/2026 - 12h00)",
+      "title": "Sete tribunais descumprem regra do CNJ sobre divulgação nominal do salário de juízes",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sete-tribunais-descumprem-regra-do-cnj-sobre-divulgacao-nominal-do-salario-de-juizes.shtml",
+      "date": "2026-12-14T02:00:00.000Z",
+      "summary": "Sete tribunais de Justiça descumpriram as regras de transparência estabelecidas pelo CNJ (Conselho Nacional de Justiça) ao não divulgar a lista nominal com salários de juízes e desembargadores, dificultando o acesso às informações de quanto cada magistrado rec",
       "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Uma segunda chance para o financiamento privado",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/12/uma-segunda-chance-para-o-financiamento-privado.shtml",
-      "date": "2026-12-13T15:00:00.000Z",
-      "summary": "O retorno das contribuições empresariais, previsto na emenda constitucional 143, promulgada na sexta (11), reabre um debate arquivado há 11 anos. A tramitação da PEC na Câmara merece crítica. A votação foi feita de afogadilho, e os limites fixados pelo Senado ",
+      "title": "Com R$ 550 bilhões em dívidas a vencer até 2028, empresas enfrentarão crédito mais caro e restrito",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/com-r-550-bilhoes-em-dividas-a-vencer-ate-2028-empresas-enfrentarao-credito-mais-caro-e-restrito.shtml",
+      "date": "2026-12-14T02:00:00.000Z",
+      "summary": "Empresas brasileiras enfrentarão uma onda pesada de refinanciamento nos próximos anos, em um cenário de juros altos e maior aversão a risco. O total de dívidas a vencer em 2027 e 2028, período em que a Selic deve continuar em dois dígitos, chega a R$ 550 bilhõ",
       "source": "Folha",
-      "cat": "politica",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Trump confirma participação remota de Putin em cúpula do G20",
-      "link": "https://www.poder360.com.br/poder-internacional/trump-confirma-participacao-remota-de-putin-em-cupula-do-g20/",
-      "date": "2026-12-13T14:45:13.000Z",
-      "summary": "Ministro das Relações Exteriores Sergei Lavrov representará a Rússia presencialmente no encontro em Miami",
+      "title": "Saída de jovens do mercado de trabalho para estudar pode elevar produtividade, diz economista",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/saida-de-jovens-do-mercado-de-trabalho-para-estudar-pode-elevar-produtividade-diz-economista.shtml",
+      "date": "2026-12-14T02:00:00.000Z",
+      "summary": "Os jovens brasileiros estão participando menos do mercado de trabalho do que antes da pandemia, mas há um lado positivo nesse movimento: muitos deixaram de trabalhar ou procurar emprego para estudar, o que pode elevar a produtividade brasileira no futuro. Leia",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nova tributação reduz vantagem de títulos incentivados, mas investimentos seguem competitivos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/nova-tributacao-reduz-vantagem-de-titulos-incentivados-mas-investimentos-seguem-competitivos.shtml",
+      "date": "2026-12-14T02:00:00.000Z",
+      "summary": "Novas emissões de títulos de renda fixa atualmente isentos, como LCIs (Letras de Crédito Imobiliário) e LCAs (Letras de Crédito do Agronegócio), adquiridos por pessoas físicas, passarão a sofrer a incidência de 5% de Imposto de Renda sobre os rendimentos em 20",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quanto do seu patrimônio deveria estar em previdência aos 30, 50 ou 70 anos?",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/quanto-do-seu-patrimonio-deveria-estar-em-previdencia-aos-30-50-ou-70-anos.shtml",
+      "date": "2026-12-14T02:00:00.000Z",
+      "summary": "Existe uma diferença entre determinar quanto investir anualmente em previdência privada e quanto de seu patrimônio deveria estar acumulado nesses planos. A primeira decisão costuma ser orientada pelos benefícios fiscais. A segunda exige uma avaliação mais ampl",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "União Europeia sinaliza reaproximação com novo premiê de Israel",
+      "link": "https://www.poder360.com.br/poder-internacional/uniao-europeia-sinaliza-reaproximacao-com-novo-premie-de-israel/",
+      "date": "2026-12-14T01:44:47.000Z",
+      "summary": "Ursula von der Leyen conversou com Gadi Eisenkot e disse que bloco está pronto para elevar parceria a novo nível",
       "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/13/trump-g20.ghtml",
+      "date": "2026-12-14T00:36:30.000Z",
+      "summary": "Donald Trump, Presidente dos EUA Kylie Cooper / REUTERS Enfraquecido em casa após perder o controle do Congresso nas eleições de meio de mandato, o presidente dos Estados Unidos, Donald Trump, recebe nesta segunda e terça-feira (14 e 15/12) em seu resort de go",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Moraes vota para condenar ex-assessor do TSE a 11 anos e 4 meses de prisão",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-vota-para-condenar-ex-assessor-do-tse-a-11-anos-e-4-meses-de-prisao.shtml",
+      "date": "2026-12-14T00:29:00.000Z",
+      "summary": "O ministro Alexandre de Moraes, do STF (Supremo Tribunal Federal), votou para condenar o seu ex-assessor, Eduardo Tagliaferro, a 11 anos e quatro meses de prisão pelo vazamento de mensagens de integrantes do gabinete do ministro e por obstrução das investigaçõ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Senadores querem ouvir Vorcaro antes do recesso do Congresso",
+      "link": "https://www.poder360.com.br/poder-congresso/senadores-querem-ouvir-vorcaro-antes-do-recesso-do-congresso/",
+      "date": "2026-12-14T00:02:29.000Z",
+      "summary": "Magno Malta e Eduardo Girão enviaram ofício a Mendonça para ouvir fundador do Master na cadeia",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula chega aos EUA para cúpula do G20",
+      "link": "https://www.poder360.com.br/poder-governo/lula-chega-aos-eua-para-cupula-do-g20/",
+      "date": "2026-12-13T23:36:33.000Z",
+      "summary": "Presidente deve se reunir com líderes da China, do Canadá e do México",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sarney apresenta melhora, mas segue internado sem previsão de alta",
+      "link": "https://www.poder360.com.br/poder-brasil/sarney-apresenta-melhora-mas-segue-internado-sem-previsao-de-alta/",
+      "date": "2026-12-13T23:15:26.000Z",
+      "summary": "Ex-presidente de 96 anos recebe tratamento para infecção do trato urinário",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Enfraquecido, Trump abre cúpula do G20 em busca de holofotes",
+      "link": "https://www.dw.com/pt-br/enfraquecido-trump-abre-cúpula-do-g20-em-busca-de-holofotes/a-80214163?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-13T22:26:00.000Z",
+      "summary": "Após perder o controle do Congresso nas últimas eleições, Trump recebe líderes das principais economias mundiais em Miami. Mas não deverá sair do encontro com mais do que alguns poucos acordos comerciais.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
+      "link": "https://www.bbc.com/portuguese/articles/c6z74zv2e7e8o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-13T22:22:04.000Z",
+      "summary": "Para os recém-formados chineses, a ideia de que os diplomas levarão a uma vida melhor no país não está se confirmando enquanto a economia em desaceleração passa por um momento de transição.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula chega em Miami, nos EUA, para participar da cúpula do G20",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/13/lula-chega-em-miami-nos-eua-para-participar-da-cupula-do-g20.ghtml",
+      "date": "2026-12-13T21:55:08.000Z",
+      "summary": "Lula embarca para a cúpula do G20 nos Estados Unidos O presidente Luiz Inácio Lula da Silva (PT) chegou em Miami, nos Estados Unidos, por volta das 18h30 deste domingo (13). Ele participará da cúpula do G20, marcada para segunda (14) e terça-feira (15). Lula d",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dino antecipa voto e propõe manter início da 5x2 no dia 16, com jornada de 8h24 durante transição",
+      "link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
+      "date": "2026-12-13T21:16:56.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dino antecipa voto e propõe manter início da escala 5x2 no dia 16, com jornada de 8 horas e 24 minutos durante transição",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/13/dino-antecipa-voto-e-propoe-manter-inicio-da-escala-5x2-para-dia-16-com-jornada-de-8-horas-e-24-minutos-durante-transicao.ghtml",
+      "date": "2026-12-13T20:50:13.000Z",
+      "summary": "O ministro Flávio Dino, do Supremo Tribunal Federal (STF), antecipou seu voto no julgamento sobre a escala 5x2, que será realizado no plenário virtual da Corte nesta segunda (14) e na terça-feira (15). Dino reafirmou as diretrizes de sua decisão liminar de 12 ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "O novo ministro da Fazenda fará o possível, não o necessário; as escolhas serão difíceis",
+      "link": "https://www.estadao.com.br/economia/luis-eduardo-assis/o-novo-ministro-da-fazenda-fara-o-possivel-nao-o-necessario-as-escolhas-serao-dificeis/",
+      "date": "2026-12-13T20:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nota fiscal: simplificou para quem? Preenchê-la se tornou o calvário do empresário brasileiro",
+      "link": "https://www.estadao.com.br/economia/antonio-penteado-mendonca/nota-fiscal-simplificou-para-quem/",
+      "date": "2026-12-13T20:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Novo governo de Israel critica \"tragédia humana\" em Gaza",
+      "link": "https://www.dw.com/pt-br/novo-governo-de-israel-critica-tragédia-humana-em-gaza/a-80213922?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-13T19:21:00.000Z",
+      "summary": "Ministro do Exterior Yair Lapid diz que situação de palestinos \"não contribui em nada para a segurança de Israel\" e critica \"colonos terroristas\", mas descarta a criação de um Estado palestino \"nos próximos anos\".",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Presidente do IBGE defende criação de 'big tech' pública nacional englobando Correios, Telebras, Serpro e Dataprev",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/13/presidente-do-ibge-defende-criacao-de-big-tech-publica-nacional-englobando-correios-telebras-serpro-e-dataprev.ghtml",
+      "date": "2026-12-13T19:11:15.000Z",
+      "summary": "Marcio Pochmann, o presidente do IBGE Reprodução/Instagram O presidente do Instituto Brasileiro de Geografia e Estatística (IBGE), Marcio Pochmann, defendeu neste domingo (13) a criação de uma 'big tech\" pública nacional envolvendo os Correios, a Telebras, o S",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "O alto custo da guerra contra o narcotráfico no México, que deixou meio milhão de mortos e 130 mil desaparecidos em 20 anos",
+      "link": "https://www.bbc.com/portuguese/articles/cm702y551d99o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-13T18:58:04.000Z",
+      "summary": "A Operação Conjunta Michoacán teve como objetivo combater as violentas gangues do crime organizado do México. Mas, duas décadas depois, os assassinatos continuam e a sensação é de que não irão terminar tão cedo.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ataques com drones agravam onda de violência na Colômbia",
+      "link": "https://www.dw.com/pt-br/ataques-com-drones-agravam-onda-de-violência-na-colômbia/a-80213457?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-13T17:10:00.000Z",
+      "summary": "Seis militares morrem e outros ficam feridos em ofensivas com explosivos. Ataques também atingem civis, enquanto governo promete resposta contundente contra guerrilhas e organizações criminosas.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Torcida grita \"Mussolini\" em jogo do Campeonato Italiano",
+      "link": "https://www.dw.com/pt-br/torcida-grita-mussolini-em-jogo-do-campeonato-italiano/a-80213460?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-13T17:01:00.000Z",
+      "summary": "Coro em estádio de Roma veio após jogador bisneto do ditador fascista italiano marcar um gol em partida do Lazio contra o AS Roma. Nos gramados, ele usa apenas o primeiro nome, Romano.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Corrida espacial expõe falhas nas leis que regulam o espaço",
+      "link": "https://www.dw.com/pt-br/corrida-espacial-expõe-falhas-nas-leis-que-regulam-o-espaço/a-80212837?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-13T16:14:00.000Z",
+      "summary": "Com cada vez mais satélites em órbita, aumentam os riscos de colisões e o acúmulo de lixo espacial. Tratados internacionais têm poucas regras obrigatórias e quase não preveem sanções. União Europeia busca impor limites.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "The Economist: Marketing quer ir além dos cliques e resgatar a força das marcas na era da IA",
+      "link": "https://www.estadao.com.br/economia/the-economist-marketing-cliques-resgatar-forca-marcas-ia/",
+      "date": "2026-12-13T15:54:09.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alessandro Vieira vê ‘acordão' entre Poderes para evitar punições de ministros do STF no caso Master",
+      "link": "https://www.estadao.com.br/politica/alessandro-vieira-ve-acordao-entre-poderes-para-evitar-punicoes-de-ministros-do-stf-no-caso-master/",
+      "date": "2026-12-13T15:09:46.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "China, México, Angola: Mais de 40 países já confirmaram presença na posse de Lula",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/china-mexico-angola-mais-de-40-paises-ja-confirmaram-presenca-na-posse-de-lula/",
+      "date": "2026-12-13T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -195,65 +434,11 @@
       "type": "imprensa"
     },
     {
-      "title": "IA amplia golpes em compras de fim de ano nos EUA",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ia-amplia-golpes-em-compras-de-fim-de-ano-nos-eua.shtml",
-      "date": "2026-12-13T14:01:00.000Z",
-      "summary": "A temporada de compras de fim de ano tem sido marcada por fraudadores tentando enganar consumidores, à medida que a inteligência artificial permite que potencializem suas táticas em um ritmo alarmante. Leia mais (12/13/2026 - 11h01)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "EUA: Republicanos vencem na Louisiana, mas não terão maioria na Câmara",
-      "link": "https://www.poder360.com.br/poder-internacional/eua-republicanos-vencem-na-louisiana-mas-nao-terao-maioria-na-camara/",
-      "date": "2026-12-13T14:00:34.000Z",
-      "summary": "Partido de Donald Trump conquista duas vagas no Estado e total vai a 175; os democratas terão 260 cadeiras na Casa",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Defendida por Lula, energia nova para data centers ganha força no mundo, mas divide setor no Brasil",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/defendida-por-lula-energia-nova-para-data-centers-ganha-forca-no-mundo-mas-divide-setor-no-brasil.shtml",
-      "date": "2026-12-13T14:00:00.000Z",
-      "summary": "Em novembro, o governo da Espanha aprovou uma regra exigindo que projetos de data centers tivessem pelo menos 80% da eletricidade vinda de fontes renováveis e contratada de novas usinas. Algo parecido já havia sido implementado na Irlanda meses antes, em uma p",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Como será a posse de Lula: data, horários, cerimônia, subida da rampa e shows",
       "link": "https://www.estadao.com.br/politica/como-sera-a-posse-de-lula-data-horarios-cerimonia-subida-da-rampa-e-shows/",
       "date": "2026-12-13T13:55:40.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump diz que “algo acontecerá” com Cuba em breve",
-      "link": "https://www.poder360.com.br/poder-internacional/trump-diz-que-algo-acontecera-com-cuba-em-breve/",
-      "date": "2026-12-13T13:33:43.000Z",
-      "summary": "Presidente dos EUA afirma que não considera ação militar “por enquanto”; afirma que o país está “em sérios apuros”",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Europa disputa espaço em Davos para fazer frente ao domínio dos EUA",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/europa-disputa-espaco-em-davos-para-fazer-frente-ao-dominio-dos-eua.shtml",
-      "date": "2026-12-13T13:31:00.000Z",
-      "summary": "Governos europeus estão disputando espaço nas ruas de Davos para o próximo mês em uma tentativa pouco coordenada de evitar que Donald Trump e sua comitiva voltem a ofuscar o encontro anual da elite global no Fórum Econômico Mundial. Leia mais (12/13/2026 - 10h",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Xangai cria caminho para transferências internacionais de dados",
-      "link": "https://www.poder360.com.br/poder-china/xangai-cria-caminho-para-transferencias-internacionais-de-dados/",
-      "date": "2026-12-13T13:18:27.000Z",
-      "summary": "Regras introduzidas em março de 2024 flexibilizaram algumas exigências para exportação de dados",
-      "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -267,60 +452,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Javier Milei está transformando a economia da Argentina?",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/javier-milei-esta-transformando-a-economia-da-argentina.shtml",
-      "date": "2026-12-13T13:00:00.000Z",
-      "summary": "A monumental gráfica de dinheiro da Argentina, que por muito tempo produziu avalanches de cédulas para alimentar a inflação vertiginosa do país, está praticamente parada. Leia mais (12/13/2026 - 10h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula embarca neste domingo para o G20 nos EUA; presidente terá reuniões com Xi Jinping e sindicalistas americanos",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/13/lula-embarca-neste-domingo-para-o-g20-nos-eua-presidente-tera-reunioes-com-xi-jinping-e-sindicalistas-americanos.ghtml",
-      "date": "2026-12-13T12:10:16.000Z",
-      "summary": "Lula aparece com olhos vermelhos em live após cirurgia nas pálpebras O presidente Luiz Inácio Lula da Silva (PT) embarcou neste domingo (13) para Miami, nos Estados Unidos, onde participará da cúpula do G20, marcada para segunda (14) e terça-feira (15). O pres",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Coreia do Norte coloca bases militares japonesas na mira",
-      "link": "https://www.dw.com/pt-br/coreia-do-norte-coloca-bases-militares-japonesas-na-mira/a-80212108?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-13T11:18:00.000Z",
-      "summary": "Pyongyang reage à instalação de mísseis de longo alcance no Japão e anuncia novas coordenadas para suas armas estratégicas. Governo japonês afirma que armamentos têm finalidade defensiva.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Influenciadores transformam a rotina no campo em conteúdo para as redes",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/influenciadores-transformam-a-rotina-no-campo-em-conteudo-para-as-redes.ghtml",
-      "date": "2026-12-13T10:30:00.000Z",
-      "summary": "Influenciadores transformam a rotina no campo em conteúdo para as redes Reprodução / TV TEM O dia a dia no campo e o cuidado com os animais ganham cada vez mais espaço na internet. No centro-oeste paulista, dois influenciadores conquistam o público ao mostrar ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "São Roque lidera a produção de louro em SP e fazendas registram aumento da procura",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/13/sao-roque-lidera-a-producao-de-louro-em-sp-e-fazendas-registram-aumento-da-procura.ghtml",
-      "date": "2026-12-13T10:30:00.000Z",
-      "summary": "São Roque lidera a produção de louro em SP e fazendas registram aumento da procura Reprodução / TV TEM Em São Roque (SP), a tradição no cultivo do louro garante à cidade o título de maior produtora do estado. Após a pandemia da Covid-19, a procura pela folha d",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Mega-Sena pode pagar R$ 12 milhões neste domingo; g1 transmite ao vivo",
-      "link": "https://g1.globo.com/loterias/noticia/2026/12/13/mega-sena-pode-pagar-r-12-milhoes-neste-domingo-g1-transmite-ao-vivo.ghtml",
-      "date": "2026-12-13T09:36:36.000Z",
-      "summary": "Como funciona a Mega-Sena? O concurso 3.098 da Mega-Sena pode pagar um prêmio de R$ 12 milhões para os apostadores que acertarem as seis dezenas. O sorteio ocorre às 11h deste domingo (13), em São Paulo. No concurso da última quinta-feira (10), ninguém levou a",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Projeto que flexibiliza indicações para agências pode beneficiar até 129 parlamentares derrotados",
       "link": "https://www.estadao.com.br/politica/projeto-que-flexibiliza-indicacoes-para-agencias-reguladoras-pode-beneficiar-129-parlamentares/",
       "date": "2026-12-13T08:30:00.000Z",
@@ -330,164 +461,11 @@
       "type": "imprensa"
     },
     {
-      "title": "Tereza Cristina: É preciso deixar a ‘poeira assentar’ para reorganizar oposição para 2030",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/tereza-cristina-e-preciso-deixar-a-poeira-assentar-para-reorganizar-oposicao-para-2030/",
-      "date": "2026-12-13T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ranking Idese mostra o retrato da gestão e do desenvolvimento nos Estados e no DF",
-      "link": "https://www.estadao.com.br/economia/ranking-idese-mostra-o-retrato-da-gestao-e-do-desenvolvimento-nos-estados-e-no-df/",
-      "date": "2026-12-13T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Distrito Federal supera Santa Catarina e SP e lidera inclusão digital",
-      "link": "https://www.estadao.com.br/economia/distrito-federal-supera-santa-catarina-e-sp-e-lidera-inclusao-digital/",
-      "date": "2026-12-13T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Mato Grosso transforma rigor nas contas em motor de investimentos",
-      "link": "https://www.estadao.com.br/economia/mato-grosso-transforma-rigor-nas-contas-em-motor-de-investimentos/",
-      "date": "2026-12-13T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ásia e Europa ganham espaço nas exportações brasileiras, enquanto EUA e Mercosul perdem força",
-      "link": "https://www.estadao.com.br/economia/mudanca-participacao-exportacoes-brasileiras/",
-      "date": "2026-12-13T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ministros avaliam que debate sobre maioridade penal deve chegar ao STF",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/13/ministros-avaliam-que-debate-sobre-maioridade-penal-deve-chegar-ao-stf.ghtml",
-      "date": "2026-12-13T05:00:00.000Z",
-      "summary": "Ministros do Supremo Tribunal Federal (STF) avaliam que a eventual aprovação da redução da maioridade penal pelo Congresso deve levar a Corte a ser provocada para um debate sobre a constitucionalidade da medida. Segundo ministros ouvidos de forma reservada, a ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "STF entra na reta final do ano dividido, pressionado pelo caso Master e na expectativa de Código de Ética",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/13/stf-entra-na-reta-final-do-ano-dividido-pressionado-pelo-caso-master-e-na-expectativa-de-codigo-de-etica.ghtml",
-      "date": "2026-12-13T05:00:00.000Z",
-      "summary": "Plenário do Supremo Tribunal Federal em 10/12/2026 Luiz Silveira/STF O Supremo Tribunal Federal (STF) entra na reta final dos trabalhos do ano com a Corte dividida, pressionada pelos desdobramentos do caso Master e à espera de uma proposta de Código de Ética. ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Nova Lima (MG), Niterói (RJ) e Vitória (ES) lideram entre cidades com maior separação entre brancos e negros, diz pesquisa",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/13/estudo-separacao-brancos-negros.ghtml",
-      "date": "2026-12-13T03:00:00.000Z",
-      "summary": "O que as árvores revelam sobre os bairros mais brancos e mais negros na capitais Um estudo inédito identificou quais são as cidades com o maior índice de separação racial do Brasil. Entre os 319 municípios com mais de 100 mil habitantes no país, Nova Lima (MG)",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Michelle rebate Flávio Bolsonaro: ‘Continuo cuidando e amando o meu marido’",
-      "link": "https://www.estadao.com.br/politica/michelle-rebate-flavio-bolsonaro-continuo-cuidando-e-amando-o-meu-marido/",
-      "date": "2026-12-13T00:23:27.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bélgica: Premiê de ultradireita renuncia após impasse no orçamento",
-      "link": "https://www.dw.com/pt-br/bélgica-premiê-de-ultradireita-renuncia-após-impasse-no-orçamento/a-80210729?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-12T23:06:00.000Z",
-      "summary": "Bart De Wever abriu mão do cargo após racha na coalizão sobre cortes de 10 bilhões de euros até 2029. Discussões sobre plano de austeridade desencadearam protestos em massa e greves nacionais.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Por que Trump excluiu a África do Sul da cúpula do G20",
-      "link": "https://www.dw.com/pt-br/por-que-trump-excluiu-a-áfrica-do-sul-da-cúpula-do-g20/a-80210196?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-12T22:41:00.000Z",
-      "summary": "País que presidiu o grupo em 2025 tem sido boicotado pelos EUA e ficou sem convite para reunião em Miami. Especialista vê fóruns internacionais sob ameaça.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quantos anos é preciso trabalhar para comprar uma casa no Brasil e em outros países? Compare na calculadora da BBC",
-      "link": "https://www.bbc.com/portuguese/articles/cwdd15pl5np0o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12T21:27:27.000Z",
-      "summary": "O custo da moradia pesa cada vez mais no orçamento das famílias; veja o que explica a crise e compare, em calculadora interativa, quanto é preciso trabalhar para comprar uma casa.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alemães protestam após AfD eleger 1º governador de ultradireita",
-      "link": "https://www.dw.com/pt-br/alemães-protestam-após-afd-eleger-1º-governador-de-ultradireita/a-80210453?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-12T21:11:00.000Z",
-      "summary": "Houve atos em mais de 40 cidades, dias depois de Ulrich Siegmund assumir o comando da Saxônia-Anhalt. Manifestantes cobram procedimento para banir o partido anti-imigração.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Como dívida de 242% do PIB afeta a recuperação econômica da Venezuela",
-      "link": "https://www.bbc.com/portuguese/articles/cv8e0j51p359o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-12T18:37:42.000Z",
-      "summary": "As autoridades venezuelanas apresentaram, pela primeira vez em quase uma década, um relatório sobre o estado das contas públicas do país. Os números revelam que a Venezuela detém a maior dívida externa do mundo, em relação ao PIB do país.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Mulher mais velha do mundo morre aos 117 anos no Reino Unido",
-      "link": "https://www.dw.com/pt-br/mulher-mais-velha-do-mundo-morre-aos-117-anos-no-reino-unido/a-80209377?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-12T16:21:00.000Z",
-      "summary": "Britânica Ethel Caterham assistiu a duas guerras mundiais, viveu em diferentes países e sobreviveu à covid-19.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "O Brasil está pronto para o \"Super El Niño\"?",
-      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/o-brasil-esta-pronto-para-o-super-el-nino",
-      "date": "2026-12-11T23:21:55.000Z",
-      "summary": "",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
       "link": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais",
       "date": "2026-12-11T22:02:00.000Z",
       "summary": "Inclusão do tema na proposta gerou debate entre parlamentares",
       "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Congresso promulga emenda do ajuste, com gatilhos para corte de gastos",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos",
-      "date": "2026-12-11T21:28:44.000Z",
-      "summary": "O Congresso Nacional promulgou nesta sexta-feira (11) a Emenda Constitucional 143, de 2026, que estabelece medidas de contenção de despesas quando a dívida pública aumenta em relação ao Produto Interno Bruto (PIB). Durante a sessão solene de promulgação, o rel",
-      "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
     },
@@ -537,33 +515,6 @@
       "type": "oficial"
     },
     {
-      "title": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21356/nota",
-      "date": "2026-12-11T18:00:24.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "BC divulgará a Pesquisa Firmus do 4º trimestre de 2026 em 14 de dezembro",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21357/nota",
-      "date": "2026-12-11T14:00:06.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "BC divulga o IBC-Br de outubro de 2026",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21354/nota",
-      "date": "2026-12-11T12:00:49.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
       "title": "Unicef celebra 80 anos ouvindo as gerações que vão moldar o futuro",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855156",
       "date": "2026-12-11T12:00:00.000Z",
@@ -600,24 +551,6 @@
       "type": "imprensa"
     },
     {
-      "title": "BC publica metodologia do indicador de Liquidez de Curto Prazo Simplificado (LCRS) para instituições dos segmentos S3 e S4",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21355/nota",
-      "date": "2026-12-10T21:01:54.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "Gabriel Galípolo e Paulo Picchetti participam da coletiva de imprensa do Relatório de Política Monetária no dia 17/12",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21353/nota",
-      "date": "2026-12-10T14:00:52.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
       "title": "Como a classe média ganha dinheiro com os juros altos no Brasil (e também sofre com eles)",
       "link": "https://www.bbc.com/portuguese/articles/c65y1e1v8rj9o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-10T12:09:35.000Z",
@@ -643,15 +576,6 @@
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
-    },
-    {
-      "title": "Copom mantém a taxa Selic em 13,75% a.a.",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21352/nota",
-      "date": "2026-12-09T21:44:17.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
     },
     {
       "title": "Conflito centro-africano lança 1,9 milhão de pessoas em insegurança alimentar aguda",
@@ -682,9 +606,14 @@
     }
   ],
   "errors": [
-    "Selic (SGS 432): The operation was aborted due to timeout",
-    "IPCA 12m (SGS 13522): The operation was aborted due to timeout",
+    "Selic (SGS 432): HTTP 403",
+    "IPCA 12m (SGS 13522): HTTP 403",
+    "Dívida/PIB (SGS 13762): HTTP 403",
+    "Dívida R$ (SGS 13761): HTTP 403",
+    "feed Banco Central: HTTP 403",
     "feed CNN Brasil: HTTP 404",
-    "feed CNN Brasil: HTTP 404"
+    "feed CNN Brasil: HTTP 404",
+    "feed Planalto (governo): HTTP 429",
+    "feed Agência Senado: fetch failed"
   ]
 }
