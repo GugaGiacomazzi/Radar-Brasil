@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-15T20:26:11.414Z",
+  "updated": "2026-12-16T09:20:30.201Z",
   "market": {
     "ibov": {
-      "price": 163025.45,
-      "pct": -0.32,
-      "time": "2026-12-15T20:26:04.178Z",
+      "price": 162465.66,
+      "pct": -0.66,
+      "time": "2026-12-16T09:20:24.741Z",
       "history": [
         {
           "d": "2026-11-16",
@@ -88,7 +88,7 @@
         },
         {
           "d": "2026-12-15",
-          "c": 163025.4531
+          "c": 162465.66
         }
       ]
     },
@@ -145,229 +145,355 @@
   },
   "news": [
     {
-      "title": "Comissão externa propõe novas medidas para combater violência sexual contra crianças",
-      "link": "https://www.camara.leg.br/noticias/1329868-comissao-externa-propoe-novas-medidas-para-combater-violencia-sexual-contra-criancas",
-      "date": "2026-12-15T20:24:00.000Z",
-      "summary": "Relatório aprovado sugere a criação de uma comissão permanente da Câmara para defesa dos direitos de crianças e adolescentes",
+      "title": "Conselho de Segurança analisa sanções aos que financiam gangues no Haiti",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855185",
+      "date": "2026-12-16T12:00:00.000Z",
+      "summary": "Ofensiva em Carrefour com tropas salvadorenhas deixa ao menos 297 mortos e 16 mil deslocados; alto comissário da ONU Volker Turk pede investigação independente e rigor no embargo de armas lembrando que “nenhum armamento é fabricado no país”.",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Investimento em saúde nos países ricos é 300 vezes maior que nos de renda baixa",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855181",
+      "date": "2026-12-16T12:00:00.000Z",
+      "summary": "Enquanto economias desenvolvidas alocam US$ 2.814 por pessoa, nações mais pobres destinam apenas US$ 9; em muitos contextos, dívida pública limita capacidade de investimento na saúde.",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Saiba quais ações estão na pauta do Congresso nesta 4ª feira",
+      "link": "https://www.poder360.com.br/?p=2670195",
+      "date": "2026-12-16T09:15:18.000Z",
+      "summary": "Senado e Câmara analisam projetos sobre agências reguladoras, mercados digitais, misoginia, inteligência artificial e finanças",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula: leia a agenda de ministros do governo nesta 4ª feira",
+      "link": "https://www.poder360.com.br/poder-governo/governo-lula-leia-a-agenda-de-ministros-do-governo-nesta-4a-feira-21/",
+      "date": "2026-12-16T09:15:11.000Z",
+      "summary": "Ministros têm reuniões com integrantes do governo, entrevistas e compromissos em Brasília, no Rio de Janeiro e em Salvador",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Plenário do STF: saiba quais ações estão na pauta desta 4ª feira",
+      "link": "https://www.poder360.com.br/poder-justica/plenario-do-stf-saiba-quais-acoes-estao-na-pauta-desta-4a-feira-17/",
+      "date": "2026-12-16T09:15:06.000Z",
+      "summary": "Ministros do Supremo julgam critérios para esterilização voluntária e competência da Anvisa para proibir cigarros com aditivos",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Anvisa discute nesta 4ª novas regras para canetas emagrecedoras",
+      "link": "https://www.poder360.com.br/poder-saude/anvisa-discute-nesta-4a-novas-regras-para-canetas-emagrecedoras/",
+      "date": "2026-12-16T09:00:57.000Z",
+      "summary": "Proposta restringe a origem das matérias-primas e estabelece exigências para a importação de insumos e a manipulação dos medicamentos",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bancada do PSOL encolhe em SP em meio a saída de Boulos para o PT",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/bancada-do-psol-encolhe-em-sp-em-meio-a-saida-de-boulos-para-o-pt.shtml",
+      "date": "2026-12-16T09:00:00.000Z",
+      "summary": "A decisão da corrente Revolução Solidária, ligada ao ministro Guilherme Boulos e à deputada federal Erika Hilton, de deixar o PSOL e migrar para o PT deve provocar uma mudança expressiva na composição da bancada do partido na Câmara Municipal de São Paulo. Lei",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Estanho da Amazônia sob suspeita abastece gigante alemã Thyssenkrupp",
+      "link": "https://www.dw.com/pt-br/estanho-da-amazônia-sob-suspeita-abastece-gigante-alemã-thyssenkrupp/a-80231253?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-16T08:30:00.000Z",
+      "summary": "Investigação da DW e Repórter Brasil mostra que siderúrgica alemã continuou importando minério mesmo após denúncias de contaminação de rios em território indígena.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Gonet usará recesso para analisar investigações contra Moraes, Kassio e Toffoli no caso Master",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/gonet-usara-recesso-para-analisar-investigacoes-contra-moraes-kassio-e-toffoli-no-caso-master/",
+      "date": "2026-12-16T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Crise na PF: permanência de Andrei amplia temor de debandada de delegados em Brasília",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/crise-na-pf-permanencia-de-andrei-amplia-temor-de-debandada-de-delegados-em-brasilia/",
+      "date": "2026-12-16T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Crime digital tira até R$ 45,8 bilhões das empresas brasileiras por ano",
+      "link": "https://www.estadao.com.br/economia/camila-farani/crime-digital-tira-ate-r-458-bilhoes-das-empresas-brasileiras-por-ano/",
+      "date": "2026-12-16T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fim da 6x1: Veja o que muda a partir desta quarta-feira, 1ª etapa da transição com escala 5x2",
+      "link": "https://www.estadao.com.br/economia/fim-da-6x1-veja-o-que-muda-a-partir-desta-quarta-feira-1-etapa-da-transicao-com-escala-5x2/",
+      "date": "2026-12-16T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Douglas Ruas elogia Alckmin e Trabuco e quer se reunir com Lula",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-elogia-alckmin-e-trabuco-e-quer-se-reunir-com-lula.shtml",
+      "date": "2026-12-16T07:03:00.000Z",
+      "summary": "O governador eleito do Rio de Janeiro, Douglas Ruas, 37, prepara seu início de mandato escolhendo suas batalhas. Leia mais (12/16/2026 - 04h03)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Entre jovens, mulheres superaram homens no comparecimento do 2º turno",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/entre-jovens-mulheres-superaram-homens-no-comparecimento-do-2o-turno.shtml",
+      "date": "2026-12-16T07:00:00.000Z",
+      "summary": "A cientista social Lorena Caiuby, 24, votou pela primeira vez em 2020, nas eleições municipais, quando completou 18 anos. Dois anos antes, aos 16, ela já poderia ter tirado o título de eleitor para a disputa presidencial, mas diz que não se interessava tanto p",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Venda de 'vestido da vingança' de princesa Diana coroa ano recorde para leilões de artigos de luxo",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/venda-de-vestido-da-vinganca-de-princesa-diana-coroa-ano-recorde-para-leiloes-de-artigos-de-luxo.shtml",
+      "date": "2026-12-16T07:00:00.000Z",
+      "summary": "A venda por US$ 7,2 milhões (R$ 41,6 mi) do famoso \"vestido da vingança\" da princesa Diana a um museu chileno neste mês coroa um ano recorde para os leilões de artigos de luxo colecionáveis. O aumento da riqueza dos super-ricos e o desejo crescente por peças ú",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "China reformula política econômica diante da crise imobiliária e do consumo fraco",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/china-reformula-politica-economica-diante-da-crise-imobiliaria-e-do-consumo-fraco.shtml",
+      "date": "2026-12-16T07:00:00.000Z",
+      "summary": "Elaborado ao longo de mais de uma década, um plano de reforma tributária da China que integra os esforços para reorientar o modelo de crescimento econômico para o consumo finalmente tomou forma na noite de segunda-feira (14). Horas mais tarde, um retrato da ec",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo vai leiloar ferrovia por R$ 1 após estudo apontar saldo negativo de R$ 708 mi em operação",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/governo-vai-leiloar-ferrovia-por-r-1-apos-estudo-apontar-saldo-negativo-de-r-708-mi-em-operacao.shtml",
+      "date": "2026-12-16T07:00:00.000Z",
+      "summary": "O governo Luiz Inácio Lula da Silva (PT) vai realizar nesta quinta-feira (17) o primeiro leilão federal de uma ferrovia de cargas após cinco anos e oito meses de jejum do setor ferroviário. Leia mais (12/16/2026 - 04h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Credor pede à Justiça que sócios da Inepar sejam responsáveis por dívidas da empresa",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/credor-pede-a-justica-que-socios-da-inepar-sejam-responsaveis-por-dividas-da-empresa.shtml",
+      "date": "2026-12-16T07:00:00.000Z",
+      "summary": "Um credor pediu à Justiça que o patrimônio dos sócios da Inepar seja usado para arcar com dívidas da empresa. Segundo o escritório de advocacia BMBZ (Bergamaschi e Bozzo), autor do pedido, os representantes desviam, de forma reiterada, valores da companhia par",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bolsonaro, generais e outros condenados por atos golpistas podem pedir redução de penas após aval do STF à Lei da Dosimetria",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/bolsonaro-generais-e-outros-condenados-por-atos-golpistas-podem-pedir-reducao-de-penas-apos-aval-do-stf-a-lei-da-dosimetria.ghtml",
+      "date": "2026-12-16T05:00:00.000Z",
+      "summary": "Começa julgamento sobre constitucionalidade da Lei de Dosimetria, que pode reduzir pena do ex-presidente Bolsonaro Com o aval do Supremo Tribunal Federal (STF) à Lei da Dosimetria, as defesas dos condenados pelos atos golpistas em 8 de janeiro de 2023 poderão ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mensagens de ex-presidente do BRB e Vorcaro apontam envolvimento de Ibaneis em transações com o Master",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/mensagens-de-ex-presidente-do-brb-e-vorcaro-apontam-envolvimento-de-ibaneis-em-transacoes-com-o-master.ghtml",
+      "date": "2026-12-16T05:00:00.000Z",
+      "summary": "Fazenda ligada a Ibaneis Rocha no Piauí é alvo de busca da PF em operação sobre o caso Master Reprodução Diálogos entre o ex-presidente do Banco de Brasília (BRB) Paulo Henrique Costa e o ex-dono do Banco Master Daniel Vorcaro mostram que o aumento de capital ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Senadores tentam emplacar PEC que acaba com reeleição e prevê mandatos de 5 anos",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/senadores-tentam-emplacar-pec-que-acaba-com-reeleicao-e-preve-mandatos-de-5-anos.ghtml",
+      "date": "2026-12-16T05:00:00.000Z",
+      "summary": "Presidente do Senado Federal, senador Davi Alcolumbre (União-AP), Waldemir Barreto/Agência Senado Os senadores defenderam nesta terça-feira (15) a votação, ainda nesta semana, da proposta que acaba com a reeleição para presidente, governadores e prefeitos, est",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Senado aprova projeto que endurece regras para empresas de criptomoedas no Brasil",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-projeto-que-endurece-regras-para-empresas-de-criptomoedas-no-brasil.ghtml",
+      "date": "2026-12-16T04:36:56.000Z",
+      "summary": "Fachada do Congresso Nacional Saulo Cruz/Agência Senado O Senado aprovou nesta terça-feira (15) um projeto com regras mais rígidas para corretoras e plataformas que negociam criptomoedas, como o bitcoin, no Brasil. O texto seguirá para sanção do presidente Lui",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF mantém decisão que removeu de site reportagem sobre cruzeiro clandestino na pandemia",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-mantem-decisao-que-removeu-de-site-reportagem-sobre-cruzeiro-clandestino-na-pandemia.shtml",
+      "date": "2026-12-16T03:24:00.000Z",
+      "summary": "A Segunda Turma do STF (Supremo Tribunal Federal) manteve, por unanimidade, uma decisão da Justiça do Amazonas para retirar do ar uma reportagem sobre um cruzeiro clandestino durante a pandemia da Covid-19 no estado. Leia mais (12/16/2026 - 00h24)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova punição para quem induzir ao suicídio mulher em situação de violência doméstica",
+      "link": "https://www.camara.leg.br/noticias/1330136-camara-aprova-punicao-para-quem-induzir-ao-suicidio-mulher-em-situacao-de-violencia-domestica",
+      "date": "2026-12-16T03:13:00.000Z",
+      "summary": "Proposta será enviada ao Senado",
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
     },
     {
-      "title": "Casa Branca divulga declaração do G20 sem assinatura do Brasil",
-      "link": "https://www.poder360.com.br/poder-internacional/casa-branca-divulga-declaracao-do-g20-sem-assinatura-do-brasil/",
-      "date": "2026-12-15T20:21:58.000Z",
-      "summary": "Documento da cúpula em Miami destaca crescimento econômico, energia e inovação sob presidência de Trump",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "MPs sobre crédito habitacional e pequenos negócios perdem validade",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/mps-sobre-credito-habitacional-e-pequenos-negocios-perdem-validade",
-      "date": "2026-12-15T20:10:02.000Z",
-      "summary": "Duas medidas provisórias perderam a validade: a MP 1.350/2026, que ampliava a atuação do Fundo Garantidor da Habitação Popular, e a MP 1.385/2026, que abriu crédito extraordinário de R$ 3,5 bilhões para reforçar fundos garantidores de empréstimos. O ato do pre",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Gil Paraibano, suplente de Ciro Nogueira, assume mandato de senador pelo Piauí",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/gil-paraibano-suplente-de-ciro-nogueira-assume-mandato-de-senador-pelo-piaui",
-      "date": "2026-12-15T20:09:28.000Z",
-      "summary": "O senador Gil Paraibano (PP-PI) tomou posse nesta terça-feira (15). Ele assume a vaga deixada pelo senador Ciro Nogueira (PI), que se licenciou do mandato para assumir o cargo de secretário de Articulação Institucional de Teresina. O empresário Gil Marques de ",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Hugo Motta pauta ampliação do Simples, e Fazenda tenta barrar perda estimada em R$ 50 bilhões por ano",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/hugo-motta-pauta-ampliacao-do-simples-e-fazenda-tenta-barrar-perda-de-r-50-bilhoes-por-ano.shtml",
-      "date": "2026-12-15T20:01:00.000Z",
-      "summary": "A Câmara dos Deputados incluiu na pauta desta terça-feira (15) o projeto que amplia os limites de faturamento para empresas se enquadrarem no Simples Nacional, apesar da resistência do Ministério da Fazenda à medida. A equipe econômica tenta segurar o avanço d",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin passa mal em reunião do CNJ e vai a hospital",
-      "link": "https://www.poder360.com.br/poder-justica/fachin-passa-mal-em-reuniao-do-cnj-e-vai-a-hospital/",
-      "date": "2026-12-15T20:00:30.000Z",
-      "summary": "Presidente do STF foi levado ao DF Star, em Brasília, por recomendação médica para fazer exames",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "CECyber treina grandes bancos contra ataques cibernéticos",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/cecyber-treina-grandes-bancos-contra-ataques-ciberneticos.shtml",
-      "date": "2026-12-15T20:00:00.000Z",
-      "summary": "A onda de invasões cibernéticas ao redor do mundo, que cresceu ainda mais nos últimos meses, tem impulsionado a demanda no setor financeiro pelos serviços da empresa brasileira CECyber (Centro de Excelência em Cibersegurança), que tem na carteira de clientes b",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "PGR se manifesta contra visitas de políticos a Jair Bolsonaro",
-      "link": "https://www.estadao.com.br/midia-mkt/pgr-se-manifesta-contra-visitas-de-politicos-a-jair-bolsonaro/",
-      "date": "2026-12-15T19:55:37.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Caça Gripen encerra campanha de testes no Brasil após 6 anos",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/caca-gripen-encerra-campanha-de-testes-no-brasil-apos-6-anos.shtml",
-      "date": "2026-12-15T19:55:00.000Z",
-      "summary": "O primeiro caça Gripen entregue ao Brasil encerrou sua campanha de testes, pouco mais de seis anos após seu voo inaugural no país, em 24 de setembro de 2020. Leia mais (12/15/2026 - 16h55)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula critica G20 por ignorar clima e pede fim de guerras no Irã e Ucrânia",
-      "link": "https://www.poder360.com.br/poder-governo/lula-critica-g20-por-ignorar-clima-e-pede-fim-de-guerras-no-ira-e-ucrania/",
-      "date": "2026-12-15T19:54:53.000Z",
-      "summary": "Presidente associa dependência de petróleo à instabilidade geopolítica e cobra mudanças na matriz energética global",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Chico Rodrigues defende exploração de terras-raras em Roraima",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/chico-rodrigues-defende-exploracao-de-terras-raras-em-roraima",
-      "date": "2026-12-15T19:54:41.000Z",
-      "summary": "Em pronunciamento no Plenário nesta terça-feira (15), o senador Chico Rodrigues (PSB-RR) defendeu a exploração de terras-raras em Roraima — estado que ele representa. Rodrigues afirmou que isso pode impulsionar o desenvolvimento econômico da região. Ele lembro",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Izalci faz balanço de mandato no Senado e se despede da Casa",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/izalci-faz-balanco-de-mandato-no-senado-e-se-despede-da-casa",
-      "date": "2026-12-15T19:49:03.000Z",
-      "summary": "Em pronunciamento no Plenário nesta terça-feira (15), o senador Izalci Lucas (PL-DF) fez um balanço dos oito anos de mandato. Ao se despedir do Senado, destacou a atuação em defesa do Fundo Constitucional do Distrito Federal (FCDF), a fiscalização de descontos",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Zenaide Maia alerta para casos de sífilis em gestantes",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/zenaide-maia-alerta-para-casos-de-sifilis-em-gestantes",
-      "date": "2026-12-15T19:48:54.000Z",
-      "summary": "A senadora Zenaide Maia (PSD-RN) chamou atenção para os casos de sífilis no país — e, especialmente, para o diagnóstico dessa doença em gestantes. Em pronunciamento nesta terça-feira (15), ela afirmou que, em 2025, mais de 6 mil gestantes não receberam tratame",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Cármen Lúcia defende em voto que Lei da dosimetria não pode ser utilizada como anistia",
-      "link": "https://www.estadao.com.br/politica/carmen-lucia-defende-que-lei-da-dosimetria-nao-pode-ser-utilizada-como-anistia-nprp/",
-      "date": "2026-12-15T19:47:18.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "CUT se prepara para ir à Justiça contra empresas que não adotarem fim da escala 6x1",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/cut-se-prepara-para-ir-a-justica-contra-empresas-que-nao-adotarem-fim-da-escala-6x1.shtml",
-      "date": "2026-12-15T19:42:00.000Z",
-      "summary": "A CUT (Central Única dos Trabalhadores) se prepara para ir à Justiça contra empresas e empregadores que não adotarem o fim da escala 6x1. A partir desta quarta-feira (16), a carga horária de trabalho será reduzida de 44 horas semanais para 42 horas, com adoção",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bloqueio dos EUA agrava crise alimentar e derruba produção agrícola em Cuba",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/bloqueio-dos-eua-agrava-crise-alimentar-e-derruba-producao-agricola-em-cuba.shtml",
-      "date": "2026-12-15T19:40:00.000Z",
-      "summary": "No leste de Cuba, agricultores que trabalham em plantações de arroz trocaram colheitadeiras movidas a diesel por foices de ferro, o que levou à pior safra já registrada. Leia mais (12/15/2026 - 16h40)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão do Congresso aprova medida provisória que cria o Desenrola Brasil 3.0",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/15/comissao-do-congresso-aprova-medida-provisoria-que-cria-o-desenrola-brasil-30.ghtml",
-      "date": "2026-12-15T19:35:08.000Z",
-      "summary": "Desenrola Divulgação Uma comissão mista formada por deputados e senadores aprovou nesta terça-feira (15) a medida provisória que cria o programa Desenrola Brasil 3.0. O texto segue agora para análise do plenário da Câmara e pode ser analisado pelos deputados a",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fux adia análise do afastamento de Andrei após ausência de Gilmar",
-      "link": "https://www.poder360.com.br/poder-justica/fux-adia-analise-do-afastamento-de-andrei-apos-ausencia-de-gilmar/",
-      "date": "2026-12-15T19:33:07.000Z",
-      "summary": "Presidente da 2ª Turma alfinetou faltas do decano nas sessões; colegiado tem maioria para manter diretor-geral afastado",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "No G20, Lula diz que recursos energéticos não podem ser usados como instrumento de coerção",
-      "link": "https://g1.globo.com/mundo/ao-vivo/cupula-g20-florida-eua.ghtml",
-      "date": "2026-12-15T19:32:51.000Z",
-      "summary": "No G20, Lula diz que recursos energéticos não podem ser usados como instrumento de coerção Mais cedo, presidente brasileiro fez uma reunião trilateral com o líderes do México e do Canadá. Há também a previsão de uma bilateral com o presidente da China, Xi Jinp",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "STF adia julgamento que pode tornar Marcel van Hattem réu por injúria contra delegado da PF",
-      "link": "https://www.estadao.com.br/politica/stf-adia-julgamento-marcel-van-hattem-injuria-delegado-pf-nprp/",
-      "date": "2026-12-15T19:31:33.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin tem indisposição e é levado a hospital para fazer exames",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-tem-indisposicao-e-e-internado-em-hospital-para-fazer-exames.shtml",
-      "date": "2026-12-15T19:29:00.000Z",
-      "summary": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin, sentiu uma indisposição nesta terça-feira (15) e foi levado ao hospital para exames de saúde depois de recomendação médica. Leia mais (12/15/2026 - 16h29)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "'Parece que muita gente esqueceu do acordo de Paris', diz Lula em reunião do G20",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/15/parece-que-muita-gente-esqueceu-do-acordo-de-paris-diz-lula-em-reuniao-do-g20.ghtml",
-      "date": "2026-12-15T19:28:03.000Z",
-      "summary": "'Parece que muita gente esqueceu do acordo de Paris', diz Lula em reunião do G20 O presidente Luiz Inácio Lula da Silva (PT) fez um apelo pela redução do uso de combustíveis fósseis em discurso a líderes do G20. \"A palavra de ordem deve ser diversificar\", afir",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Escala 5x2 começa a valer amanhã: veja perguntas e respostas sobre as novas regras",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/escala-5x2-duvidas.ghtml",
-      "date": "2026-12-15T19:24:50.000Z",
-      "summary": "Agora no g1 A contagem regressiva chegou ao fim. Com o aval do Supremo Tribunal Federal (STF), que formou maioria nesta terça-feira (15) para manter as regras e prazos aprovados pelo Congresso, a primeira etapa da escala 5x2 entra em vigor já nesta quarta-feir",
+      "title": "Escala 5x2: hora extra fica mais cara a partir desta quarta; calculadora do g1 mostra como fica",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/hora-extra-calculadora-5x2.ghtml",
+      "date": "2026-12-16T03:00:01.000Z",
+      "summary": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) A escala 5x2 começa a valer nesta quarta-feira (16) e promete mudar não apenas a rotina de trabalho, mas também o bolso dos brasileiros. Com a redução da jornada semanal de 44 para 42 h",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Acordo mantém aliado de Tarcísio e petista no comando de consórcio do ABC, berço político de Lula",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/acordo-mantem-aliado-de-tarcisio-e-petista-no-comando-de-consorcio-do-abc-berco-politico-de-lula.shtml",
-      "date": "2026-12-15T19:24:00.000Z",
-      "summary": "Os prefeitos das cidades do ABC paulista, berço político de Lula (PT), acertaram um rodízio na presidência do consórcio intermunicipal que representa as cidades da região que passa pelo PL, por um aliado de Tarcísio de Freitas (Republicanos) e pelo PT. O rodíz",
-      "source": "Folha",
-      "cat": "politica",
+      "title": "Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/16/fim-da-escala-6x1-trabalha-de-segunda-a-sexta.ghtml",
+      "date": "2026-12-16T03:00:00.000Z",
+      "summary": "A partir desta quarta-feira (16), quase 15 milhões de trabalhadores brasileiros terão uma nova rotina com o fim da escala 6x1, que dará lugar ao modelo 5x2, com cinco dias de trabalho e dois de descanso remunerado por semana. Outros 21 milhões de profissionais",
+      "source": "g1",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Comissão aprova criação de programa para reduzir desigualdades em áreas urbanas",
-      "link": "https://www.camara.leg.br/noticias/1329080-comissao-aprova-criacao-de-programa-para-reduzir-desigualdades-em-areas-urbanas",
-      "date": "2026-12-15T19:18:00.000Z",
-      "summary": "Proposta segue em análise na Câmara dos Deputados",
+      "title": "Novas contratações, mais custos e funcionários mais satisfeitos: as experiências de empresas que já adotaram a 5x2",
+      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/16/novas-contratacoes-mais-custos-e-funcionarios-mais-satisfeitos-as-experiencias-de-empresas-que-ja-adotaram-a-5x2.ghtml",
+      "date": "2026-12-16T03:00:00.000Z",
+      "summary": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira (16) No Palácio Tangará, hotel de luxo em São Paulo, uma experiência que ainda gera desconfiança em boa parte do empresariado já é realidade há mais de um ano. Desde setembro de 2025, garçon",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Deputados aprovam regime de urgência para criação de programa de incentivo à leitura na primeira infância",
+      "link": "https://www.camara.leg.br/noticias/1330124-deputados-aprovam-regime-de-urgencia-para-criacao-de-programa-de-incentivo-a-leitura-na-primeira-infancia",
+      "date": "2026-12-16T02:50:00.000Z",
+      "summary": "Projeto poderá ser votado diretamente no Plenário",
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
+    },
+    {
+      "title": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
+      "link": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T02:43:14.000Z",
+      "summary": "Novas regras podem beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro. STF concluiu julgamento da legislação nesta terça-feira (15/12).",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova inclusão de escolas comunitárias entre beneficiárias do Programa Nacional de Alimentação Escolar",
+      "link": "https://www.camara.leg.br/noticias/1330121-camara-aprova-inclusao-de-escolas-comunitarias-entre-beneficiarias-do-programa-nacional-de-alimentacao-escolar",
+      "date": "2026-12-16T02:35:00.000Z",
+      "summary": "Proposta será enviada ao Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "PEC que acaba com reeleição pode ser votada nesta quarta, diz Davi",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/pec-que-acaba-com-reeleicao-pode-ser-votada-nesta-quarta-diz-davi",
+      "date": "2026-12-16T02:34:45.000Z",
+      "summary": "O presidente do Senado, Davi Alcolumbre, afirmou que o Plenário pode votar nesta quarta-feira (16) a proposta de emenda à Constituição que acaba com a reeleição no Brasil. O texto (PEC 12/2022), do senador Jorge Kajuru (PSB-GO), é relatado pelo senador Marcelo",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Senado autoriza empréstimo de US$ 278 milhões para o Ministério da Fazenda",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/15/senado-autoriza-emprestimo-de-us-278-milhoes-para-o-ministerio-da-fazenda",
+      "date": "2026-12-16T02:27:26.000Z",
+      "summary": "O Plenário do Senado aprovou nesta terça-feira (15) um projeto de resolução que autoriza o Brasil a contratar operação de crédito externo de US$ 278 milhões no Banco Interamericano de Desenvolvimento (BID). Os recursos serão usados para financiar o Programa de",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Câmara aprova projeto que prevê medidas de prevenção da depressão e do suicídio de pessoas com TEA",
+      "link": "https://www.camara.leg.br/noticias/1330109-camara-aprova-projeto-que-preve-medidas-de-prevencao-da-depressao-e-do-suicidio-de-pessoas-com-tea",
+      "date": "2026-12-16T02:23:00.000Z",
+      "summary": "Texto segue para votação no Senado; proposta vai dar origem à Lei Fernanda Fialho",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Câmara aprova projeto que institui a campanha Setembro Dourado de conscientização sobre o câncer infantojuvenil",
+      "link": "https://www.camara.leg.br/noticias/1330104-camara-aprova-projeto-que-institui-a-campanha-setembro-dourado-de-conscientizacao-sobre-o-cancer-infantojuvenil",
+      "date": "2026-12-16T02:08:00.000Z",
+      "summary": "Proposta será enviada ao Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Câmara aprova projeto que beneficia estados com repasses de taxa de serviços metrológicos",
+      "link": "https://www.camara.leg.br/noticias/1330073-camara-aprova-projeto-que-beneficia-estados-com-repasses-de-taxa-de-servicos-metrologicos",
+      "date": "2026-12-16T01:57:00.000Z",
+      "summary": "Proposta será enviada ao Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Câmara aproveita brecha em PEC do ajuste e amplia benefícios fiscais sem compensação",
+      "link": "https://www.estadao.com.br/economia/congresso-pode-votar-pautas-bomba-sobre-as-contas-publicas-e-conta-de-luz-apos-ajuste-fiscal/",
+      "date": "2026-12-16T00:36:45.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula cita fuga de Flávio e diz que é ‘desagradável’ abrigo dos EUA a ‘milicianos e sonegadores’",
+      "link": "https://www.estadao.com.br/politica/lula-cita-fuga-de-flavio-e-diz-que-e-desagradavel-abrigo-dos-eua-a-milicianos-e-sonegadores/",
+      "date": "2026-12-16T00:34:22.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Senado aprova punição a bancos por discriminação de políticos, mas exclui investigados e réus",
+      "link": "https://www.estadao.com.br/politica/senado-aprova-punicao-a-bancos-por-discriminacao-de-politicos-mas-exclui-investigados-e-reus/",
+      "date": "2026-12-16T00:16:30.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula critica G20 e Brasil não assina declaração final da cúpula",
+      "link": "https://www.dw.com/pt-br/lula-critica-g20-e-brasil-não-assina-declaração-final-da-cúpula/a-80235150?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-15T22:56:00.000Z",
+      "summary": "Governo brasileiro contesta texto divulgado pelos EUA alegando falta de consenso entre os países do grupo. Presidente denuncia exclusão das mudanças climáticas da pauta do encontro e cobra fim da guerra no Irã.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
     },
     {
       "title": "Brasil, México e Canadá anunciam parceria estratégica no G20",
@@ -376,105 +502,6 @@
       "summary": "Países vão cooperar em comércio, minerais críticos, segurança alimentar, clima e combate ao crime organizado. Projeto desafia planos de Trump para assegurar hegemonia dos EUA nas Américas.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão debate implementação de recomendações da ONU sobre direitos humanos",
-      "link": "https://www.camara.leg.br/noticias/1329655-comissao-debate-implementacao-de-recomendacoes-da-onu-sobre-direitos-humanos",
-      "date": "2026-12-15T19:10:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "MP do Desenrola é aprovada na Comissão Mista e entra na pauta da Câmara desta terça-feira",
-      "link": "https://www.estadao.com.br/economia/mp-do-desenrola-e-aprovada-na-comissao-mista-e-entra-na-pauta-da-camara-desta-terca-feira/",
-      "date": "2026-12-15T19:02:27.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Saúde mental por um fio: os cubanos atingidos pelo endurecimento do bloqueio dos EUA",
-      "link": "https://www.bbc.com/portuguese/articles/c81dvwr0l179o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-15T19:00:52.000Z",
-      "summary": "A política de 'máxima pressão' contra Cuba, imposta pelo governo Donald Trump, agravou uma crise de energia que já era dramática na ilha, possivelmente causando também uma crise de saúde mental.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova medida provisória do Desenrola Brasil 3.0 com inclusão de MEIs",
-      "link": "https://www.camara.leg.br/noticias/1329832-comissao-aprova-medida-provisoria-do-desenrola-brasil-3-0-com-inclusao-de-meis",
-      "date": "2026-12-15T18:59:00.000Z",
-      "summary": "Texto será votado agora pelo Plenário da Câmara dos Deputados e depois pelo Plenário do Senado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Fachin tem mal-estar e vai ao hospital para fazer exames",
-      "link": "https://www.estadao.com.br/politica/fachin-passa-mal-e-vai-ao-hospital-fazer-exames/",
-      "date": "2026-12-15T18:53:59.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei prevê inclusão digital entre ações de proteção à saúde da pessoa idosa",
-      "link": "https://www.camara.leg.br/noticias/1329580-lei-preve-inclusao-digital-entre-acoes-de-protecao-a-saude-da-pessoa-idosa",
-      "date": "2026-12-15T18:48:00.000Z",
-      "summary": "Norma facilita acesso a tecnologias de informação e comunicação e capacitação para pessoas idosas",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Fux adia análise de afastamento de Andrei, critica ausência de Gilmar e cita deferência a Fachin",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fux-adia-analise-de-afastamento-de-andrei-critica-ausencia-de-gilmar-e-cita-deferencia-a-fachin.shtml",
-      "date": "2026-12-15T18:42:00.000Z",
-      "summary": "O presidente da Segunda Turma do STF (Supremo Tribunal Federal), Luiz Fux, anunciou nesta terça-feira (15) o adiamento da análise da ação sobre o afastamento do diretor-geral da Polícia Federal, Andrei Rodrigues. Leia mais (12/15/2026 - 15h42)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão externa discute e vota relatório sobre enfrentamento da tuberculose",
-      "link": "https://www.camara.leg.br/noticias/1329186-comissao-externa-discute-e-vota-relatorio-sobre-enfrentamento-da-tuberculose",
-      "date": "2026-12-15T18:22:00.000Z",
-      "summary": "Texto recomenda ampliar o financiamento, facilitar o diagnóstico e reduzir a interrupção do tratamento da doença",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Empresa russa usou IA para recrutar estrangeiros para guerra na Ucrânia, dizem OpenAI, Meta e Anthropic",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/15/empresa-russa-usou-ia-para-recrutar-estrangeiros-para-guerra-na-ucrania-dizem-openai-e-anthropic.ghtml",
-      "date": "2026-12-15T18:20:02.000Z",
-      "summary": "Rússia teria milhares de militares na zona de guerra com a Ucrânia. Alexander Zemlianichenko/AFP Uma empresa russa de software utilizou indevidamente ferramentas de inteligência artificial e outros serviços tecnológicos da Anthropic, da OpenAI e da Meta para a",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Delator do Master simulou ganhar na loteria 920 vezes, diz PF; montante foi usado em propina a Ibaneis, diz PGR",
-      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/15/delator-do-master-e-dark-horse-simulou-ganhar-na-loteria-920-vezes-diz-pf.ghtml",
-      "date": "2026-12-15T18:19:54.000Z",
-      "summary": "Delator do Master simulou 920 prêmios na loteria Antônio Carlos Freixo Júnior, delator com papel central na investigação sobre as fraudes do Banco Master, simulou ter ganhado na loteria 920 vezes em um intervalo de três meses, segundo representação da Polícia ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "União Europeia quer proibir demissões decididas por inteligência artificial",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-artificial.ghtml",
-      "date": "2026-12-15T18:04:59.000Z",
-      "summary": "Trabalhador Freepik A União Europeia (UE) propôs nesta terça-feira (15) proibir que sistemas de inteligência artificial decidam sobre a demissão de trabalhadores. A medida faz parte de um conjunto de novas regras para ampliar a proteção dos funcionários, que t",
-      "source": "g1",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -487,19 +514,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Como Lula negocia acordos no G20 com México e Canadá para 'driblar' tarifaço de Trump: 'Não estamos apenas chorando'",
+      "title": "Como Lula negocia acordos no G20 com México e Canadá para 'driblar' o tarifaço de Trump",
       "link": "https://www.bbc.com/portuguese/articles/c38x0kxl87lro?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-15T17:03:04.000Z",
       "summary": "Nesta terça-feira (15/12), líderes do Brasil, Canadá e México terão encontro em meio ao G20. Entenda o que isso pode mudar na relação desses países com os EUA de Donald Trump.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cúpula do G20: como Trump transformou Miami no centro da política mundial",
-      "link": "https://www.bbc.com/portuguese/articles/c8wy5zz553wdo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-15T16:57:34.000Z",
-      "summary": "Desde o retorno de Trump à Casa Branca, o sul da Flórida se tornou um centro de poder político e diplomático norte-americano, além de um reduto conservador.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -511,15 +529,6 @@
       "summary": "Assim como Brasil, país tem ampla reserva de elementos estratégicos, mas não capacidade de processamento. Governo indiano procura parceiros alternativos na região.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Itália quer trocar apoio a frango do Brasil na UE por exportação de queijos; governo vê chantagem",
-      "link": "https://www.estadao.com.br/economia/agronegocios/italia-frango-brasil-ue-exportacao-queijos/",
-      "date": "2026-12-15T14:07:18.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -541,31 +550,13 @@
       "type": "imprensa"
     },
     {
-      "title": "Colômbia corta laços com Cuba e Nicarágua em aceno aos EUA de Trump",
-      "link": "https://www.dw.com/pt-br/colômbia-corta-laços-com-cuba-e-nicarágua-em-aceno-aos-eua-de-trump/a-80229053?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-15T11:55:00.000Z",
-      "summary": "Ao romper relações, presidente Abelardo de la Espriella cita violações de direitos humanos em \"regimes autoritários\". Ultradireitista vem redesenhando alianças de Bogotá com apoio da Casa Branca.",
-      "source": "DW Brasil",
+      "title": "Fórum de Governança da Internet aborda rápido avanço da IA",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855178",
+      "date": "2026-12-15T12:00:00.000Z",
+      "summary": "Encontro em Nairobi reúne mais de 11 mil participantes; na abertura, secretário-geral da ONU disse que nenhum governo ou empresa consegue governar a rede digital global sozinho.",
+      "source": "ONU News",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "BC divulga Ata da 283ª reunião do Copom",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21360/nota",
-      "date": "2026-12-15T11:01:15.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Líderes do G20 alertam para catástrofe iminente relacionada à IA",
-      "link": "https://www.dw.com/pt-br/líderes-do-g20-alertam-para-catástrofe-iminente-relacionada-à-ia/a-80227758?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-15T10:24:00.000Z",
-      "summary": "Premiê britânico diz que mundo pode estar \"a semanas de um incidente bastante perigoso\". Para Lula, desregulamentação é \"receita para a catástrofe\" e Merz cita ataque a Pearl Harbor ao falar de cenário de risco",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial",
@@ -595,40 +586,13 @@
       "type": "oficial"
     },
     {
-      "title": "STF forma maioria para manter início da escala 5x2 nesta quarta-feira",
-      "link": "https://www.estadao.com.br/economia/dino-antecipa-voto-e-propoe-manter-inicio-da-5x2-no-dia-16-com-jornada-de-8h24-durante-transicao/",
-      "date": "2026-12-13T21:16:56.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
+      "title": "Lula e Trump: as arestas entre os presidentes que irão se encontrar no G20",
+      "link": "https://www.bbc.com/portuguese/articles/cr894jw1j95eo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-14T09:35:27.000Z",
+      "summary": "Presidentes de Brasil e EUA chegam à Flórida em momentos distintos e com impasses persistentes; diplomatas e especialistas dizem ver espaço para normalização da relação bilateral.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
       "type": "imprensa"
-    },
-    {
-      "title": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21356/nota",
-      "date": "2026-12-11T18:00:24.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "BC divulgará a Pesquisa Firmus do 4º trimestre de 2026 em 14 de dezembro",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21357/nota",
-      "date": "2026-12-11T14:00:06.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "BC divulga o IBC-Br de outubro de 2026",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21354/nota",
-      "date": "2026-12-11T12:00:49.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
     },
     {
       "title": "Unicef celebra 80 anos ouvindo as gerações que vão moldar o futuro",
@@ -647,64 +611,15 @@
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
-    },
-    {
-      "title": "BC publica metodologia do indicador de Liquidez de Curto Prazo Simplificado (LCRS) para instituições dos segmentos S3 e S4",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21355/nota",
-      "date": "2026-12-10T21:01:54.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "Gabriel Galípolo e Paulo Picchetti participam da coletiva de imprensa do Relatório de Política Monetária no dia 17/12",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21353/nota",
-      "date": "2026-12-10T14:00:52.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "No Dia dos Direitos Humanos, ONU ressalta “bússola moral” pela justiça e paz",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855134",
-      "date": "2026-12-10T12:00:00.000Z",
-      "summary": "Mensagem pela data enfatiza ataques deliberados e pede união global em defesa de valores fundamentais; vigilância crescente, repressão a protestos e retrocessos na igualdade de gênero e racial ameaçam bilhões de pessoas; chamado de António Guterres defende pro",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Conflito centro-africano lança 1,9 milhão de pessoas em insegurança alimentar aguda",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855116",
-      "date": "2026-12-08T12:00:00.000Z",
-      "summary": "Nações Unidas observam na República Centro-Africana uma realidade em que piora da violência armada fecha mercados, afeta a renda e força deslocamentos; novo relatório prevê agravamento na época de escassez, mas a ajuda mobilizada cobre apenas 8% de quem precis",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Alto comissário da ONU lamenta piora da situação no Irã um ano após protestos",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855114",
-      "date": "2026-12-08T12:00:00.000Z",
-      "summary": "Em comunicado, Volker Turk falou sobre agravamento das condições de vida dos iranianos em meio à repressão, a conflitos e dificuldades econômicas; pelo menos 770 pessoas teriam sido executadas no país somente este ano.",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Passagens aéreas tiveram alta de 3,6% em outubro; preço do combustível de aviação subiu 70%",
-      "link": "https://www.estadao.com.br/viagem/passagens-aereas-tiveram-alta-de-36-em-outubro-preco-do-combustivel-de-aviacao-subiu-70/",
-      "date": "2026-12-04T18:15:41.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     }
   ],
   "errors": [
+    "Selic (SGS 432): Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "IPCA 12m (SGS 13522): Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "Dívida/PIB (SGS 13762): Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "Dívida R$ (SGS 13761): Unexpected token '<', \"<?xml vers\"... is not valid JSON",
     "feed CNN Brasil: HTTP 404",
-    "feed CNN Brasil: HTTP 404"
+    "feed CNN Brasil: HTTP 404",
+    "feed Banco Central: nenhum item no feed (endereço mudou?)"
   ]
 }
