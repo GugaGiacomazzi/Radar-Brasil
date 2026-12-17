@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-16T19:38:55.266Z",
+  "updated": "2026-12-17T01:06:32.784Z",
   "market": {
     "ibov": {
-      "price": 163371.27,
-      "pct": 0.56,
-      "time": "2026-12-16T19:38:49.018Z",
+      "price": 163610,
+      "pct": 0.7,
+      "time": "2026-12-17T01:06:26.603Z",
       "history": [
-        {
-          "d": "2026-11-16",
-          "c": 169295.41
-        },
         {
           "d": "2026-11-17",
           "c": 169816.64
@@ -92,7 +88,7 @@
         },
         {
           "d": "2026-12-16",
-          "c": 163396.7188
+          "c": 163610
         }
       ]
     },
@@ -149,58 +145,346 @@
   },
   "news": [
     {
-      "title": "Ivete cita exemplo de Santa Catarina para pedir mais poder aos municípios",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/ivete-cita-exemplo-de-santa-catarina-para-pedir-mais-poder-aos-municipios",
-      "date": "2026-12-16T19:31:36.000Z",
-      "summary": "A senadora Ivete da Silveira (MDB-SC) pediu nesta quarta-feira (16), em pronunciamento no Plenário, a descentralização da administração pública como forma de ampliar a participação dos municípios nas decisões governamentais e estimular o desenvolvimento region",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "PT leva 3 casos contra Quaquá à Comissão de Ética do partido",
-      "link": "https://www.poder360.com.br/poder-partidos-politicos/pt-leva-3-casos-contra-quaqua-a-comissao-de-etica-do-partido/",
-      "date": "2026-12-16T19:30:18.000Z",
-      "summary": "Vice-presidente da sigla e prefeito de Maricá (RJ) responde por falas sobre o caso Marielle e por foto com Pazuello; a comissão não aplica punições e a palavra final é do Diretório Nacional",
+      "title": "MDB declara apoio à reeleição de Alcolumbre",
+      "link": "https://www.poder360.com.br/poder-congresso/mdb-declara-apoio-a-reeleicao-de-alcolumbre/",
+      "date": "2026-12-17T01:05:06.000Z",
+      "summary": "Bancada afirma que senador tem experiência na condução dos trabalhos legislativos e capacidade de articulação entre diferentes forças políticas",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Câmara aprova projeto que reestrutura carreiras da Defensoria Pública da União",
-      "link": "https://www.camara.leg.br/noticias/1330406-camara-aprova-projeto-que-reestrutura-carreiras-da-defensoria-publica-da-uniao",
-      "date": "2026-12-16T19:29:00.000Z",
-      "summary": "Proposta reajusta a remuneração dos servidores e cria cargos em comissão",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
+      "title": "Senado aprova isenção de IBS e CBS para catadores de recicláveis",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/senado-aprova-isencao-de-ibs-e-cbs-para-catadores-de-reciclaveis.shtml",
+      "date": "2026-12-17T00:59:00.000Z",
+      "summary": "O Senado aprovou nesta quarta-feira (16) um projeto de lei complementar para isentar catadores de materiais recicláveis do pagamento de IBS (Imposto sobre Bens e Serviços) e CBS (Contribuição sobre Bens e Serviços), os tributos criados pela reforma tributária.",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
     },
     {
-      "title": "CE: projeto facilita reconhecimento de diplomas estrangeiros de pós-graduação",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/ce-projeto-facilita-reconhecimento-de-diplomas-estrangeiros-de-pos-graduacao",
-      "date": "2026-12-16T19:28:42.000Z",
-      "summary": "A Comissão de Educação do Senado (CE) aprovou nesta quarta-feira (16) um projeto de lei que simplifica o processo de reconhecimento, no Brasil, de diplomas de mestrado e doutorado obtidos em instituições de excelência no exterior. O projeto (PL 6.156/2026) é d",
+      "title": "A bolha de IA agora preocupa os chefes dos juros e do dinheiro do mundo",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/a-bolha-de-ia-agora-preocupa-os-chefes-dos-juros-e-do-dinheiro-do-mundo.shtml",
+      "date": "2026-12-17T00:50:00.000Z",
+      "summary": "Conversa sobre a bolha da IA se ouve desde que um índice americano de ações lotado de empresas de tecnologia (o Nasdaq Composto) começou a crescer perto de 40% ao ano, entre 2023 e 2024. A imagem \"pop\" de um estouro de bolha é uma baixa drástica de Bolsas, que",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Senado aprova projeto que impede aumento de tributos sobre filantrópicas",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-aprova-projeto-que-impede-aumento-de-tributos-sobre-filantropicas",
+      "date": "2026-12-17T00:49:31.000Z",
+      "summary": "O Senado aprovou nesta quarta-feira (16) um projeto de lei complementar que impede, durante a implementação da reforma tributária, o aumento da carga tributária sobre instituições filantrópicas de saúde, educação e assistência social. Estão incluídas nesse gru",
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
     },
     {
-      "title": "Senado vota nesta quarta regulamentação econômica das big techs, sem moderação de conteúdo",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-vota-nesta-quarta-regulamentacao-economica-das-big-techs-sem-moderacao-de-conteudo.ghtml",
-      "date": "2026-12-16T19:17:53.000Z",
-      "summary": "Projeto de lei cria condições para que Cade fiscalize cumprimento das regras de concorrência pelas big techs Jornal Nacional/ Reprodução O Senado pautou para esta quarta-feira (16) o projeto do governo do presidente Luiz Inácio Lula da Silva (PT) que regulamen",
+      "title": "Senado estende incentivo tributário a reciclagem, Copa 2027 e outros setores",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/senado-estende-incentivo-tributario-a-reciclagem-copa-2027-e-outros-setores",
+      "date": "2026-12-17T00:48:45.000Z",
+      "summary": "Catadores, cooperativas e empresas de reciclagem, companhias aéreas e os setores de cultura e esporte poderão pagar menos tributos. O Senado aprovou nesta quarta-feira (16) o Projeto de Lei Complementar (PLP) 321/2026, que amplia incentivos para a compra de ma",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Proteção a trabalhadores de refeitórios e cozinhas industriais vai à sanção",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/protecao-a-trabalhadores-de-refeitorios-e-cozinhas-industriais-vai-a-sancao",
+      "date": "2026-12-17T00:47:30.000Z",
+      "summary": "Trabalhadores responsáveis pela produção, manipulação e distribuição de refeições em grande escala poderão contar com regras específicas de proteção trabalhista. O Senado aprovou projeto que estabelece direitos para profissionais de unidades de fornecimento de",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Carro elétrico dá choque ao passar por alagamento? Saiba o que pode acontecer",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/carro-eletrico-da-choque-ao-passar-por-alagamento-saiba-o-que-pode-acontecer.shtml",
+      "date": "2026-12-17T00:45:00.000Z",
+      "summary": "As vendas de carros eletrificados têm crescido rapidamente no Brasil. Entre janeiro e novembro, foram emplacadas 560 mil unidades, e já há mais de 1 milhão desses modelos nas ruas -incluindo aquelas que ficam debaixo d'água em tempos de super El Niño. Leia mai",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula sugere Quaest para definir territórios ucranianos; Kiev rebate",
+      "link": "https://www.poder360.com.br/poder-governo/lula-sugere-quaest-para-definir-territorios-ucranianos-kiev-rebate/",
+      "date": "2026-12-17T00:42:24.000Z",
+      "summary": "Presidente propõe consulta sobre preferência por Rússia ou Ucrânia; governo ucraniano diz que população já decidiu em referendo em 1991",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Senado aprova MP do Desenrola 3.0; medida também prorroga Gás do Povo por cinco anos",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/senado-aprova-mp-do-desenrola-30-medida-tambem-prorroga-gas-do-povo-por-cinco-anos.ghtml",
+      "date": "2026-12-17T00:36:10.000Z",
+      "summary": "O Senado Federal aprovou nesta quarta-feira (16) a medida provisória (MP) que cria o programa Desenrola Brasil 3.0, voltado à renegociação de dívidas de consumidores inadimplentes. O texto também prevê a prorrogação por cinco anos do programa Gás do Povo, que ",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Câmara aprova regulamentação de negociação trabalhista e representação sindical no setor público",
-      "link": "https://www.camara.leg.br/noticias/1330499-camara-aprova-regulamentacao-de-negociacao-trabalhista-e-representacao-sindical-no-setor-publico",
-      "date": "2026-12-16T19:15:00.000Z",
-      "summary": "Texto garante representação sindical e prevê licença remunerada para mandato em entidades sindicais",
+      "title": "Câmara aprova multa para quem discriminar profissionais de limpeza pública",
+      "link": "https://www.camara.leg.br/noticias/1330711-camara-aprova-multa-para-quem-discriminar-profissionais-de-limpeza-publica",
+      "date": "2026-12-17T00:35:00.000Z",
+      "summary": "Texto será enviado ao Senado",
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
+    },
+    {
+      "title": "Congresso aprova renovação até 2030 de linha subsidiada do BNDES para inovação com recursos do FAT",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-renova-ate-2030-linha-subsidiada-do-bndes-para-inovacao-com-recursos-do-fat.shtml",
+      "date": "2026-12-17T00:34:00.000Z",
+      "summary": "O BNDES (Banco Nacional de Desenvolvimento Econômico e Social) ganhou mais quatro anos para oferecer linhas de financiamento com custo subsidiado para projetos de inovação tecnológica e digitalização vinculados à nova política industrial do governo Lula (PT), ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "CNJ cria grupo para mapear ações de risco fiscal à União",
+      "link": "https://www.poder360.com.br/poder-justica/cnj-cria-grupo-para-mapear-acoes-de-risco-fiscal-a-uniao/",
+      "date": "2026-12-17T00:28:32.000Z",
+      "summary": "Coordenado por conselheiro do CNJ, grupo reúne AGU, PGFN e MPF e tem 180 dias para entregar diagnóstico",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova projeto que anula o tempo diminuído de pena em caso de falta grave do preso",
+      "link": "https://www.camara.leg.br/noticias/1330700-camara-aprova-projeto-que-anula-o-tempo-diminuido-de-pena-em-caso-de-falta-grave-do-preso",
+      "date": "2026-12-17T00:17:00.000Z",
+      "summary": "Texto será enviado ao Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Leia a íntegra do PL que regulamenta a IA",
+      "link": "https://www.poder360.com.br/poder-integras/leia-a-integra-do-pl-que-regulamenta-a-ia/",
+      "date": "2026-12-17T00:15:11.000Z",
+      "summary": "Câmara aprovou urgência por 298 votos a 154; texto do Senado tem 80 artigos e pode mudar com o parecer do relator",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PT e MDB declaram apoio à reeleição de Alcolumbre para a Presidência do Senado",
+      "link": "https://www.estadao.com.br/politica/pt-mdb-declaram-apoio-reeleicao-davi-alcolumbre-presidencia-senado-nprp/",
+      "date": "2026-12-17T00:12:59.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova regras sobre cobrança de tarifa para recompor equilíbrio financeiro de concessionárias de saneamento",
+      "link": "https://www.camara.leg.br/noticias/1330649-camara-aprova-regras-sobre-cobranca-de-tarifa-para-recompor-equilibrio-financeiro-de-concessionarias-de-saneamento",
+      "date": "2026-12-17T00:08:00.000Z",
+      "summary": "Projeto de lei será enviado ao Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Sustentação oral em julgamento de habeas corpus segue para sanção",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sustentacao-oral-em-julgamento-de-habeas-corpus-segue-para-sancao",
+      "date": "2026-12-16T23:41:05.000Z",
+      "summary": "O Plenário do Senado aprovou, nesta quarta-feira (16), o projeto que permite a realização de sustentação oral no julgamento de habeas corpus. A matéria foi apresentada pela senadora Professora Dorinha Seabra (União-TO) em 2012, quando ela era deputada. Relatad",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Justiça dos EUA autoriza venda da Character.AI por US$ 25 mi; chats privados entram em disputa e Brasil é um dos maiores mercados",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/justica-dos-eua-autoriza-venda-da-characterai-por-us-25-milhoes-em-meio-a-disputa-sobre-chats-privados-de-usuarios.ghtml",
+      "date": "2026-12-16T23:33:14.000Z",
+      "summary": "Character.AI, plataforma de inteligência artificial para criar personagens que se passam por pessoas reais Divulgação/Character.AI A Justiça dos Estados Unidos autorizou, nesta quarta-feira (16), a venda do negócio de aplicativos e chatbots da Character.AI por",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Depois de aprovar pacote de ajuste, Congresso ameaça entrar em ‘modo gastança’ no fim do ano",
+      "link": "https://www.estadao.com.br/economia/alvaro-gribel/depois-de-aprovar-pacote-de-ajuste-congresso-ameaca-entrar-em-modo-gastanca-no-fim-do-ano/",
+      "date": "2026-12-16T23:30:29.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Defesa pede ao STF a redução de pena do general Braga Netto para 14 anos",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/defesa-pede-ao-stf-a-reducao-de-pena-do-general-braga-netto-para-14-anos.ghtml",
+      "date": "2026-12-16T23:29:10.000Z",
+      "summary": "14 de dezembro - Walter Souza Braga Netto é preso pela Polícia Federal. General da reserva e candidato a vice-presidente na chapa com Jair Bolsonaro na eleição de 2022, ele é alvo do inquérito que apura uma tentativa de golpe de estado. Braga Netto foi levado ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova projeto que cria regras para patrocínio de eventos com recursos públicos",
+      "link": "https://www.camara.leg.br/noticias/1330390-comissao-aprova-projeto-que-cria-regras-para-patrocinio-de-eventos-com-recursos-publicos",
+      "date": "2026-12-16T23:24:00.000Z",
+      "summary": "Projeto ainda será analisado pelo Plenário",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Relatórios da CDH cobram apuração de sumiço e explicação sobre doença rara",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/16/relatorios-da-cdh-cobram-apuracao-de-sumico-e-explicacao-sobre-doenca-rara",
+      "date": "2026-12-16T23:14:40.000Z",
+      "summary": "A Comissão de Direitos Humanos (CDH) do Senado aprovou nesta quarta-feira (16) cinco relatórios de trabalhos internos: dois sobre os ianomâmis, e outros três sobre o desaparecimento de crianças, a proteção aos ciganos e o acesso a medicamentos. Os documentos p",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Senado dos EUA aprova proibição de carros chineses no país até pelo menos 2042",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/16/senado-dos-eua-aprova-proibicao-de-carros-chineses-no-pais-ate-pelo-menos-2042.ghtml",
+      "date": "2026-12-16T23:14:23.000Z",
+      "summary": "Toyota nacionaliza montagem de baterias de híbrido no Brasil com criação de centro técnico em Sorocaba (SP) Marcel Scinocca/g1 O Senado dos Estados Unidos aprovou por unanimidade, nesta quarta-feira (16), um projeto de lei que proíbe a presença de carros chine",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Camex prorroga por mais dois meses imposto de 12% de exportação para petróleo",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/16/camex-prorroga-por-mais-dois-meses-imposto-de-12percent-de-exportacao-para-petroleo.ghtml",
+      "date": "2026-12-16T23:12:26.000Z",
+      "summary": "A Câmara de Comércio Exterior (Camex) prorrogou, por mais dois meses, a cobrança do imposto de 12% sobre a exportação de óleos brutos de petróleo ou de minerais betuminosos. 🔎O Comitê-Executivo de Gestão (Gecex) é o órgão da Câmara de Comércio Exterior (Camex",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova proposta de inclusão de bloqueio a telemarketing entre direitos do consumidor",
+      "link": "https://www.camara.leg.br/noticias/1330376-comissao-aprova-proposta-de-inclusao-de-bloqueio-a-telemarketing-entre-direitos-do-consumidor",
+      "date": "2026-12-16T23:05:00.000Z",
+      "summary": "Texto poderá seguir para o Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova projeto que proíbe afretamento de embarcação estrangeira em hidrovia nacional",
+      "link": "https://www.camara.leg.br/noticias/1330421-comissao-aprova-projeto-que-proibe-afretamento-de-embarcacao-estrangeira-em-hidrovia-nacional",
+      "date": "2026-12-16T22:19:00.000Z",
+      "summary": "Texto poderá seguir para o Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "TSE julgará caso Deltan após novo conflito de decisões no STF",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-marca-julgamento-sobre-deltan-apos-novo-conflito-de-decisoes-no-stf.shtml",
+      "date": "2026-12-16T22:10:00.000Z",
+      "summary": "A posse do senador eleito Deltan Dallagnol (Novo-PR) provocou um novo conflito de decisões de ministros do STF (Supremo Tribunal Federal), e as divergências entre integrantes de duas turmas levaram o presidente do TSE (Tribunal Superior Eleitoral), Kassio Nune",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Justiça Militar mantém condenação de militares e civis envolvidos em desvio de armas em SP",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/justica-militar-mantem-condenacao-de-militares-e-civis-envolvidos-em-desvio-de-armas-em-sp.shtml",
+      "date": "2026-12-16T22:05:00.000Z",
+      "summary": "O STM (Superior Tribunal Militar) manteve a maior parte das condenações impostas a militares e civis envolvidos no desvio de 22 armas de guerra do Arsenal de Guerra de São Paulo. Leia mais (12/16/2026 - 19h05)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mendonça será relator no STF de ação da OAB contra emenda do ajuste fiscal",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/mendonca-sera-relator-no-stf-de-acao-da-oab-contra-emenda-do-ajuste-fiscal.shtml",
+      "date": "2026-12-16T22:00:00.000Z",
+      "summary": "A ação contra a emenda constitucional do ajuste fiscal, proposta pela OAB (Ordem dos Advogados do Brasil) no STF (Supremo Tribunal Federal), será relatada pelo ministro André Mendonça. Leia mais (12/16/2026 - 19h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova punição a bancos que restringirem serviços a políticos e amplia benefício a investigados",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/camara-aprova-punicao-a-bancos-que-restringirem-servicos-a-politicos-e-parentes.shtml",
+      "date": "2026-12-16T21:43:00.000Z",
+      "summary": "A Câmara aprovou nesta quarta-feira (16) o projeto que impõe restrições à atuação das instituições financeiras em relação a pessoas consideradas politicamente expostas e seus familiares, submetidas a procedimentos especiais de prevenção à corrupção e à lavagem",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova projeto que proíbe a recusa de abertura de conta e crédito a políticos, inclusive investigados",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-projeto-que-proibe-a-recusa-de-abertura-de-conta-e-credito-a-politicos-inclusive-investigados.ghtml",
+      "date": "2026-12-16T21:41:22.000Z",
+      "summary": "Câmara aprova projeto que proíbe a recusa de abertura de conta e crédito a políticos A Câmara dos Deputados aprovou nesta quarta-feira (16) um projeto de lei que proíbe que bancos recusem a abertura de contas e liberação de crédito a \"pessoas expostas politica",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Empresas engatinham em testes de IA por falta de profissionais qualificados, diz pesquisa",
+      "link": "https://www.estadao.com.br/economia/empresas-engatinham-em-testes-de-ia-por-falta-de-profissionais-qualificados-diz-pesquisa/",
+      "date": "2026-12-16T21:39:44.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nunes Marques atende pedido de Fachin e vai julgar caso de Deltan no TSE nesta quinta",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/16/nunes-marques-atende-pedido-de-fachin-e-vai-incluir-o-caso-do-deltan-na-pauta-de-quinta-do-tse.ghtml",
+      "date": "2026-12-16T21:30:29.000Z",
+      "summary": "O presidente do Tribunal Superior Eleitoral (TSE), ministro Kassio Nunes Marques, decidiu colocar em julgamento na quinta-feira (17) a validade do registro de candidatura do senador eleito Deltan Dallagnol (Novo-PR). Nunes Marques atendeu a um pedido do presid",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Argentina entra em recessão técnica após PIB cair 1,6%",
+      "link": "https://www.dw.com/pt-br/argentina-entra-em-recessão-técnica-após-pib-cair-1-6/a-80245740?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-16T21:20:00.000Z",
+      "summary": "Apesar da queda da inflação e do equilíbrio das contas públicas, governo Milei enfrenta retração da indústria e do comércio, aumento do desemprego e dificuldades para reativar a economia.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula vê riscos em ajuda ao BRB, mas avalia socorro em troca de apoio político; leia bastidor",
+      "link": "https://www.estadao.com.br/economia/governo-lula-ve-riscos-em-ajuda-ao-brb-mas-avalia-socorro-em-troca-de-apoio-politico-leia-bastidor/",
+      "date": "2026-12-16T21:16:53.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF tem nova guerra de liminares com embate entre turmas por diplomação de Dallagnol",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/stf-tem-nova-guerra-de-liminares-com-embate-entre-turmas-por-diplomacao-de-dallagnol/",
+      "date": "2026-12-16T21:08:37.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/16/como-a-argentina-de-milei-foi-do-crescimento-sem-emprego-a-recessao-sem-emprego.ghtml",
+      "date": "2026-12-16T20:50:19.000Z",
+      "summary": "Milei assumiu em 2023 e disputa reeleição em 2027 Jonathan Ernst/Reuters via BBC A Argentina entrou recessão técnica no terceiro trimestre de 2026, conforme os dados divulgados nesta quarta-feira (16/12) pelo Instituto Nacional de Estadística y Censos de la Re",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara muda texto após pressão do governo e cita taxação de big techs para compensar benefícios",
+      "link": "https://www.estadao.com.br/economia/governo-nega-brecha-em-pacote-fiscal-e-fala-em-medidas-legais-apos-aprovacao-de-jabutis-na-camara/",
+      "date": "2026-12-16T19:32:06.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
     },
     {
       "title": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
@@ -212,201 +496,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Justiça condena empresários acusados de fraudar milhares de vendas no Mercado Livre",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/11/justica-condena-empresarios-acusados-de-fraudar-milhares-de-vendas-no-mercado-livre.shtml",
-      "date": "2026-12-16T19:07:00.000Z",
-      "summary": "Um casal de empresários do interior de São Paulo foi condenado pela Justiça sob acusação de ter fraudado o sistema de cálculo de fretes do Mercado Livre. Leia mais (12/16/2026 - 16h07)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Muse, agente de IA da Meta, ganha voz em português no Brasil",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/muse-agente-de-ia-da-meta-ganha-voz-em-portugues-no-brasil.ghtml",
-      "date": "2026-12-16T19:01:31.000Z",
-      "summary": "Muse, agente de IA da Meta, ganha voz em português no Brasil. Divulgação A Meta lançou, nesta quarta-feira (16), o Muse Voz, recurso que permite aos usuários conversar com o agente de inteligência artificial (IA) por meio de chamadas telefônicas. Segundo a emp",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Prêmio Jovem Cientista reconhece pesquisas que usam IA em prol da sociedade; conheça os projetos",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/premio-jovem-cientista-2026.ghtml",
-      "date": "2026-12-16T19:00:01.000Z",
-      "summary": "Eloá Vitória da Silva, Manuela Antonelli e Amanda Yumi Ambriola, vencedoras da edição do 32º Prêmio Jovem Cientista Divulgação O Prêmio Jovem Cientista revelou nesta quarta-feira (16) os vencedores de sua 32ª edição. Neste ano, a premiação apresenta o tema \"In",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ibaneis interferiu no BRB e recebeu repasses em espécie, diz PF",
-      "link": "https://www.poder360.com.br/poder-justica/ibaneis-interferiu-no-brb-e-recebeu-repasses-em-especie-diz-pf/",
-      "date": "2026-12-16T18:57:57.000Z",
-      "summary": "Investigação mostra que ex-governador atuou em tratativas com Vorcaro e orientou o então presidente do Banco de Brasília; defesa nega responsabilidade nas decisões referentes ao BRB",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Padilha chama de “balbúrdia” formação médica nos governos Temer e Bolsonaro",
-      "link": "https://www.poder360.com.br/poder-saude/padilha-chama-de-balburdia-formacao-medica-nos-governos-temer-e-bolsonaro/",
-      "date": "2026-12-16T18:51:27.000Z",
-      "summary": "Ministro diz que governo Lula reorganiza a formação médica e cita novas regras e retomada de investimentos na área",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quando a recuperação judicial vira o segundo ato da fraude",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/quando-a-recuperacao-judicial-vira-o-segundo-ato-da-fraude/",
-      "date": "2026-12-16T18:50:27.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Queda de turistas chineses obriga lojas de luxo europeias a mudar estratégia",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/queda-de-turistas-chineses-obriga-lojas-de-luxo-europeias-a-mudar-estrategia.shtml",
-      "date": "2026-12-16T18:50:00.000Z",
-      "summary": "O térreo da loja de departamentos La Samaritaine, em Paris, estava movimentado, com consumidores escolhendo presentes e lembranças de Natal em uma tarde de fim de semana no final de novembro. Mas, nos andares superiores do imponente edifício em estilo \"art nou",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Agro tem novembro recorde com US$ 15,4 bilhões em exportações",
-      "link": "https://www.poder360.com.br/poder-agro/agro-tem-novembro-recorde-com-us-154-bilhoes-em-exportacoes/",
-      "date": "2026-12-16T18:49:49.000Z",
-      "summary": "Vendas cresceram 16,3% em relação a novembro de 2025, com destaque para farelo de soja, milho, sorgo e celulose",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Desconectar não é punir: é banir",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/desconectar-nao-e-punir-e-banir/",
-      "date": "2026-12-16T18:49:43.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Endividamento e dificuldade de crédito lideram riscos para empresas em 2027, alertam conselheiros",
-      "link": "https://www.estadao.com.br/economia/governanca/endividamento-credito-riscos-empresas-2027-conselheiros/",
-      "date": "2026-12-16T18:45:37.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Câmara inaugura nova maquete do Congresso, para substituir a que foi quebrada no 8 de janeiro",
-      "link": "https://www.camara.leg.br/noticias/1330430-camara-inaugura-nova-maquete-do-congresso-para-substituir-a-que-foi-quebrada-no-8-de-janeiro",
-      "date": "2026-12-16T18:45:00.000Z",
-      "summary": "Também será inaugurada a exposição Monumentais, sobre a construção de Brasília",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Justiça dá à Braskem mais 180 dias de proteção contra credores",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/justica-da-a-braskem-mais-180-dias-de-protecao-contra-credores.shtml",
-      "date": "2026-12-16T18:36:00.000Z",
-      "summary": "Nesta terça-feira (15), a Justiça de São Paulo concedeu à Braskem mais 180 dias de proteção contra credores da recuperação extrajudicial. O juiz Henrique Inoue entendeu que a extensão do prazo é necessária para evitar que a proteção do patrimônio se encerre an",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova proposta que amplia transparência dos gastos públicos com esporte",
-      "link": "https://www.camara.leg.br/noticias/1330370-comissao-aprova-proposta-que-amplia-transparencia-dos-gastos-publicos-com-esporte",
-      "date": "2026-12-16T18:35:00.000Z",
-      "summary": "O projeto de lei pode seguir para análise do Senado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Líderes decidem não votar neste ano a proposta de redução da maioridade penal para 16 anos",
-      "link": "https://www.camara.leg.br/noticias/1330428-lideres-decidem-nao-votar-neste-ano-a-proposta-de-reducao-da-maioridade-penal-para-16-anos",
-      "date": "2026-12-16T18:35:00.000Z",
-      "summary": "Também não houve acordo para votar agora o projeto que equipara a misoginia ao crime de racismo",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "AfD aprova plano de desmonte da mídia pública alemã na Saxônia-Anhalt",
       "link": "https://www.dw.com/pt-br/afd-aprova-plano-de-desmonte-da-mídia-pública-alemã-na-saxônia-anhalt/a-80244188?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-16T18:35:00.000Z",
       "summary": "Novo governo de ultradireita consegue aprovar moção que abre caminho para reforma do sistema público local de rádio e TV, mas enfrenta obstáculos constitucionais.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Estatuto do Aprendiz é aprovado no Congresso com exceções para agro, transporte e segurança",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/estatuto-do-aprendiz-e-aprovado-no-congresso-com-excecoes-para-agro-transporte-e-seguranca.shtml",
-      "date": "2026-12-16T18:30:00.000Z",
-      "summary": "A Câmara dos Deputados manteve nesta quarta-feira (16) as exceções às regras do Estatuto do Aprendiz que foram aprovadas pelo Senado. Leia mais (12/16/2026 - 15h30)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Pressão do governo Lula faz Câmara adiar votação da PEC da Maioridade Penal para o próximo ano",
-      "link": "https://www.estadao.com.br/brasil/pressao-do-governo-lula-faz-camara-adiar-votacao-da-pec-da-maioridade-penal-para-o-proximo-ano/",
-      "date": "2026-12-16T18:22:09.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula avalia mover PC do B para Meio Ambiente e manter ministra alvo do MST no Desenvolvimento Agrário",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-avalia-mover-pc-do-b-para-meio-ambiente-e-manter-ministra-alvo-do-mst-no-desenvolvimento-agrario.shtml",
-      "date": "2026-12-16T18:19:00.000Z",
-      "summary": "O presidente Lula (PT) avalia incluir o Ministério do Meio Ambiente nas negociações partidárias na montagem do seu quarto mandato. Antes chefiada por Marina Silva, a pasta deverá ser ocupada pelo PC do B. Leia mais (12/16/2026 - 15h19)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "É #FAKE que Janja tenha sido excluída de foto oficial com primeiras-damas do G20",
-      "link": "https://g1.globo.com/fato-ou-fake/noticia/2026/12/16/e-fake-que-janja-tenha-sido-excluida-de-foto-oficial-com-primeiras-damas-do-g20.ghtml",
-      "date": "2026-12-16T18:07:36.000Z",
-      "summary": "É #FAKE Janja tenha sido excluída de foto oficial com primeiras-damas do G20 Reprodução Circulam nas redes sociais publicações alegando que a primeira-dama Janja da Silva teria sido barrada da foto oficial das primeiras-damas no G20, nos Estados Unidos. É #FAK",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão de Constituição e Justiça aprova divulgação de advertência sobre doping antes de competições esportivas",
-      "link": "https://www.camara.leg.br/noticias/1330297-comissao-de-constituicao-e-justica-aprova-divulgacao-de-advertencia-sobre-doping-antes-de-competicoes-esportivas",
-      "date": "2026-12-16T18:02:00.000Z",
-      "summary": "O projeto de lei ainda será analisado pelo Senado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Câmara aprova Estatuto do Aprendiz com multa de R$ 1,5 mil para empresas que não cumprirem cota",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-aprova-estatuto-do-aprendiz-com-multa-de-r-15-mil-para-empresas-que-nao-cumprirem-cota.ghtml",
-      "date": "2026-12-16T17:47:24.000Z",
-      "summary": "Câmara dos Deputados votou nesta quarta-feira (16) o Estatuto do Aprendiz Thiago Cristino/Câmara dos Deputados A Câmara dos Deputados aprovou nesta quarta-feira (15) o projeto de lei que cria o Estatuto do Aprendiz. Com as regras, empresas que descumprirem o m",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Janones sugere que apoiadores processem jornalistas por chamarem 'Exército do Lula' de milícia digital",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/janones-sugere-que-apoiadores-processem-jornalistas-por-chamarem-exercito-do-lula-de-milicia-digital.shtml",
-      "date": "2026-12-16T17:47:00.000Z",
-      "summary": "O deputado federal André Janones (Rede-MG) sugeriu em postagem no X que apoiadores acionem a Justiça contra aqueles que chamarem o canal do WhatsApp \"Exército do Lula\" de \"milícia digital\". Leia mais (12/16/2026 - 14h47)",
-      "source": "Folha",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -428,15 +523,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Câmara rejeita urgência para projeto que abre caminho para turbinar Fundo Partidário",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/16/camara-rejeita-urgencia-para-projeto-que-abre-caminho-para-turbinar-fundo-partidario.ghtml",
-      "date": "2026-12-16T17:32:54.000Z",
-      "summary": "Fachada do Congresso Nacional, a sede das duas Casas do Poder Legislativo brasileiro, durante o amanhecer Pedro França/Agência Senado A Câmara dos Deputados rejeitou nesta quarta-feira (16) a urgência para um projeto de lei que altera regras do Fundo Partidári",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "BC divulga Fluxo cambial mensal e IBCR de outubro",
       "link": "https://www.bcb.gov.br//detalhenoticia/21361/nota",
       "date": "2026-12-16T17:32:19.000Z",
@@ -444,51 +530,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Grupo de Boulos fecha lista e leva 5 deputados federais e 5 estaduais do PSOL para o PT",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/grupo-de-boulos-fecha-lista-e-leva-5-deputados-federais-e-5-estaduais-do-psol-para-pt.shtml",
-      "date": "2026-12-16T17:26:00.000Z",
-      "summary": "O grupo de integrantes do PSOL que migrará para o PT com o ministro Guilherme Boulos (Secretaria-Geral) foi fechado e conta com cinco deputados estaduais, de São Paulo e do Rio, e cinco federais, além de vereadores da capital paulista, de Guarulhos, do Rio e d",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fux suspende decisão de Dino e mantém diplomação de Deltan Dallagnol no Senado",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fux-suspende-decisao-de-dino-e-mantem-diplomacao-de-deltan-dallagnol-no-senado.shtml",
-      "date": "2026-12-16T17:20:00.000Z",
-      "summary": "O ministro Luiz Fux suspendeu a decisão de Flávio Dino, seu colega de STF (Supremo Tribunal Federal), e manteve a diplomação de Deltan Dallagnol (Novo-PR) como senador. Leia mais (12/16/2026 - 14h20)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fux acusa Dino de desrespeitar decisão do STF e libera diplomação de Dallagnol ao Senado",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fux-suspende-decisao-de-dino-e-libera-diplomacao-de-deltan-dallagnol-ao-senado/",
-      "date": "2026-12-16T17:13:26.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Google pagará acordo de US$ 1 bilhão e escolas dos EUA poderão fazer buscas sem modo de IA",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/16/google-buscas-sem-ia-escolas-eua.ghtml",
-      "date": "2026-12-16T17:06:13.000Z",
-      "summary": "Google faz acordo e escolas dos Estados Unidos poderão fazer buscas sem usar modo de IA. REUTERS / Dado Ruvic O Google vai pagar US$1 bilhão e permitir que pais e escolas dos Estados Unidos utilizem seu mecanismo de busca online sem o modo de inteligência arti",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cade aprova compra da Medley, gigante dos genéricos, pela dona da EMS, mas exige venda de dois medicamentos",
-      "link": "https://g1.globo.com/economia/negocios/noticia/2026/12/16/cade-aprova-compra-da-medley-gigante-dos-genericos-pela-dona-da-ems-mas-exige-venda-de-dois-medicamentos.ghtml",
-      "date": "2026-12-16T17:03:43.000Z",
-      "summary": "Cade aprova compra da Medley pela Novamed com restrições. Divulgação O Conselho Administrativo de Defesa Econômica (Cade) aprovou nesta quarta-feira (16) a compra da Medley, uma das principais marcas de medicamentos genéricos do Brasil, pelo Grupo NC, dono do ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Ucrânia endurece regras para convocação à guerra",
@@ -509,15 +550,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Startup Enter virou 1º unicórnio de IA em 3 anos e desafia OAB; conheça a empresa",
-      "link": "https://www.estadao.com.br/economia/negocios/startup-enter-primeiro-unicornio-ia-3-anos-desafia-oab-conheca/",
-      "date": "2026-12-16T16:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "BC comunica ocorrência em entidade pública",
       "link": "https://www.bcb.gov.br//detalhenoticia/21362/nota",
       "date": "2026-12-16T14:02:46.000Z",
@@ -525,15 +557,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Toffoli mantém cronograma da reforma tributária, que entra em vigor em 1º de janeiro",
-      "link": "https://www.estadao.com.br/economia/toffoli-mantem-cronograma-reforma-tributaria/",
-      "date": "2026-12-16T13:42:24.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "\"Não pode ter empresa superior ao Estado\", diz Lula sobre big techs",
@@ -577,15 +600,6 @@
       "date": "2026-12-16T11:18:01.000Z",
       "summary": "Além da jogadora Letícia Villar, outros três brasileiros foram condenados por crimes ligados a drogas, com penas que chegam a 12 anos de prisão.",
       "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Burnham diz que \"UE está mudando\" e recua sobre retorno do Reino Unido",
-      "link": "https://www.dw.com/pt-br/burnham-diz-que-ue-está-mudando-e-recua-sobre-retorno-do-reino-unido/a-80238739?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-16T10:55:00.000Z",
-      "summary": "Diante de avanço da ultradireita, em especial na França, premiê britânico se diz agora incerto se retornar à União Europeia seria melhor opção para o Reino Unido.",
-      "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
@@ -635,15 +649,6 @@
       "type": "oficial"
     },
     {
-      "title": "Super El Niño deve impulsionar vendas de ar-condicionado no Brasil",
-      "link": "https://www.estadao.com.br/economia/negocios/super-el-nino-deve-impulsionar-vendas-de-ar-condicionado-no-brasil/",
-      "date": "2026-12-14T11:01:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "BC amplia estatísticas de pagamentos e passa a incluir operações via TED",
       "link": "https://www.bcb.gov.br//detalhenoticia/21356/nota",
       "date": "2026-12-11T18:00:24.000Z",
@@ -687,6 +692,24 @@
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
+    },
+    {
+      "title": "‘Não quero receber no meu nome’: ex-sócio da Fictor pediu conta de laranja a suposto operador do CV",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/nao-quero-receber-no-meu-nome-ex-socio-da-fictor-pediu-conta-de-laranja-a-suposto-operador-do-cv/",
+      "date": "2026-11-27T17:59:10.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fictor é alvo do MP por suposta fraude bilionária; Justiça bloqueia R$ 4,3 bi de 233 investigados",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/grupo-fictor-e-alvo-de-operacao-do-mp-por-suspeita-de-fraude-bilionaria/",
+      "date": "2026-11-26T10:26:21.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
     }
   ],
   "errors": [
