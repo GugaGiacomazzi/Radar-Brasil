@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-17T14:38:22.873Z",
+  "updated": "2026-12-17T19:20:21.002Z",
   "market": {
     "ibov": {
-      "price": 164901.2,
-      "pct": 0.79,
-      "time": "2026-12-17T14:37:01.437Z",
+      "price": 165213.2,
+      "pct": 0.98,
+      "time": "2026-12-17T19:20:07.288Z",
       "history": [
         {
           "d": "2026-11-17",
@@ -92,7 +92,7 @@
         },
         {
           "d": "2026-12-17",
-          "c": 164752.9375
+          "c": 165179.0156
         }
       ]
     },
@@ -149,137 +149,353 @@
   },
   "news": [
     {
-      "title": "Relação com Trabuco “é a melhor possível”, diz Galípolo",
-      "link": "https://www.poder360.com.br/poder-economia/relacao-com-trabuco-e-a-melhor-possivel-diz-galipolo/",
-      "date": "2026-12-17T14:34:26.000Z",
-      "summary": "Em fala a jornalistas nesta 5ª feira, o presidente do BC afirma que o futuro ministro da Fazenda é \"educado e gentil\"",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Anthropic recebe classificação de alto risco em governança socioambiental",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/anthropic-recebe-classificacao-de-alto-risco-em-governanca-socioambiental.shtml",
-      "date": "2026-12-17T14:32:00.000Z",
-      "summary": "A Morningstar atribuiu à Anthropic a classificação de alto risco em ESG, sigla em inglês para ambiental, social e governança, devido à falta de relatórios públicos sobre o tema e a uma gestão considerada frágil da privacidade de dados. Leia mais (12/17/2026 - ",
+      "title": "Inframerica arremata bloco com aeroporto de Brasília em leilão sem concorrentes",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/inframerica-arremata-bloco-com-aeroporto-de-brasilia-em-leilao-sem-concorrentes.shtml",
+      "date": "2026-12-17T19:18:00.000Z",
+      "summary": "A Inframerica, atual concessionária do aeroporto de Brasília, arrematou o leilão de repactuação do terminal. A empresa passará a operar também outros dez aeroportos regionais que foram incluídos pelo governo federal na concessão. Leia mais (12/17/2026 - 16h18)",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Fachin envia caso Moraes à PGR antes de retomar julgamento",
-      "link": "https://www.poder360.com.br/poder-justica/fachin-envia-caso-moraes-a-pgr-antes-de-retomar-julgamento/",
-      "date": "2026-12-17T14:31:44.000Z",
-      "summary": "O processo que discute a possibilidade de investigar o ministro Alexandre de Moraes no caso do Banco Master",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ao vivo: Congresso analisa Orçamento e vetos presidenciais",
-      "link": "https://www.poder360.com.br/poder-congresso/ao-vivo-congresso-analisa-orcamento-e-vetos-presidenciais/",
-      "date": "2026-12-17T14:30:49.000Z",
-      "summary": "Sessão é às 12h; comissão permanente de proteção de dados e inteligência artificial também está na pauta dos congressistas",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Galípolo diz que diretores de fiscalização e política monetária ficam até decisão de Lula sobre nomes do BC",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/galipolo-diz-que-firetores-de-fiscalizacao-e-politica-monetaria-ficam-ate-decisao-de-lula-sobre-nomes-do-bc.shtml",
-      "date": "2026-12-17T14:29:00.000Z",
-      "summary": "O presidente do Banco Central, Gabriel Galípolo, afirmou nesta quinta-feira (17) que os diretores Ailton de Aquino (Fiscalização) e Nilton David (Política Monetária), cujos mandatos terminam em fevereiro do próximo ano, seguirão nos respectivos cargos até a de",
+      "title": "Receita no agro está melhor do que o esperado em janeiro",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/vaivem/2026/12/receita-no-agro-esta-melhor-do-que-o-esperado-em-janeiro.shtml",
+      "date": "2026-12-17T19:15:00.000Z",
+      "summary": "As receitas obtidas pelos produtores agropecuários estão melhores do que se imaginava no início do ano. Em janeiro, o Ministério da Agricultura estimava um VBP (Valor Bruto de Produção) de R$ 1,37 trilhão para este ano. Os dados mais recentes, de novembro, pre",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Fachin determina que PGR se manifeste sobre rito para abertura de investigação sobre ministros",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-determina-que-pgr-se-manifeste-sobre-rito-para-abertura-de-investigacao-sobre-ministros.shtml",
-      "date": "2026-12-17T14:26:00.000Z",
-      "summary": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin, determinou nesta quinta-feira (17) à PGR (Procuradoria-Geral da República) que se manifeste sobre qual deve ser o rito de abertura de eventuais investigações criminais sobre ministros da corte. Leia",
-      "source": "Folha",
+      "title": "Dallagnol diz ter chances pequenas no TSE após pedido de vista",
+      "link": "https://www.poder360.com.br/poder-justica/dallagnol-diz-ter-chances-pequenas-no-tse-apos-pedido-de-vista/",
+      "date": "2026-12-17T19:14:11.000Z",
+      "summary": "Senador eleito associa julgamento à eleição para presidente do Senado; Corte tem 4 votos pela inelegibilidade",
+      "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "BRB tem participação pequena no sistema, mas impacto em entes públicos preocupa, diz Galípolo",
-      "link": "https://www.estadao.com.br/economia/brb-tem-participacao-pequena-no-sistema-mas-impacto-em-entes-publicos-preocupa-diz-galipolo/",
-      "date": "2026-12-17T14:25:46.000Z",
+      "title": "Governo de SP fecha contrato de tags de pedágio e estima poupar R$ 24 mi",
+      "link": "https://www.poder360.com.br/poder-brasil/governo-de-sp-fecha-contrato-de-tags-de-pedagio-e-estima-poupar-r-24-mi/",
+      "date": "2026-12-17T19:13:14.000Z",
+      "summary": "Contratação define 47.600 tags mensais por R$ 0,94 cada; antes, órgãos estaduais pagavam pelo menos R$ 15,90 pelo serviço",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Raízen avalia oferta de ações em paralelo à possível venda de unidade de combustíveis",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/raizen-avalia-oferta-de-acoes-em-paralelo-a-possivel-venda-de-unidade-de-combustiveis.shtml",
+      "date": "2026-12-17T19:09:00.000Z",
+      "summary": "Após concluir a principal etapa de seu plano de reestruturação, a Raízen avalia fazer uma oferta de ações de que abriria espaço para a entrada de um novo investidor no negócio de distribuição de combustíveis. A estimativa é que uma eventual capitalização movim",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Padilha diz que Bolsonaro era contra remédios para HIV",
+      "link": "https://www.poder360.com.br/poder-governo/padilha-diz-que-bolsonaro-era-contra-remedios-para-hiv/",
+      "date": "2026-12-17T19:04:56.000Z",
+      "summary": "Ministro criticou mudanças na estrutura da área durante a gestão anterior e foi confirmado por Lula para mais 4 anos na Saúde",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "TSE aprova o registro da federação entre PSB e PDT",
+      "link": "https://www.estadao.com.br/politica/tse-aprova-o-registro-da-federacao-entre-psb-e-pdt-nprp/",
+      "date": "2026-12-17T18:55:42.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Celina Leão diz que BRB seguirá “100% público” após acordo",
+      "link": "https://www.poder360.com.br/poder-economia/celina-leao-diz-que-brb-seguira-100-publico-apos-acordo/",
+      "date": "2026-12-17T18:50:06.000Z",
+      "summary": "Governadora do DF garante pagamento integral dos depósitos judiciais e diz esperar aval do STF ainda nesta 5ª feira",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Acuado no Brasil, Lula só pode ser ousado na área internacional",
+      "link": "https://www.estadao.com.br/politica/fabiano-lana/acuado-no-brasil-lula-so-pode-ser-ousado-na-area-internacional/",
+      "date": "2026-12-17T18:43:32.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Celina Leão diz que há acordo com governo federal sobre BRB e que banco seguirá estatal",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/celina-leao-diz-que-ha-acordo-com-governo-federal-sobre-brb-e-que-banco-seguira-estatal.shtml",
+      "date": "2026-12-17T18:38:00.000Z",
+      "summary": "A governadora do Distrito Federal, Celina Leão (PP), afirmou nesta quinta-feira (17) que existe um acordo com o governo federal para salvar o BRB (Banco de Brasília) e que o banco seguirá público. Leia mais (12/17/2026 - 15h38)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
+      "link": "https://www.camara.leg.br/noticias/1331116-comissao-mista-de-orcamento-aprova-lei-orcamentaria-de-2027-texto-sera-votado-agora-pelo-plenario-do-congresso-nacional",
+      "date": "2026-12-17T18:36:00.000Z",
+      "summary": "Proposta prevê despesas de R$ 7,5 trilhões e salário-mínimo de R$ 1.741",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Deputados dos EUA vão investigar doação de US$ 5 milhões da JBS à posse de Trump, diz jornal",
+      "link": "https://www.estadao.com.br/economia/deputados-eua-investigar-doacao-jbs-posse-trump/",
+      "date": "2026-12-17T18:34:33.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "TSE aprova federação entre PDT e PSB, e siglas atuarão em conjunto por 4 anos",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-aprova-federacao-entre-pdt-e-psb-e-siglas-atuarao-em-conjunto-por-4-anos.shtml",
-      "date": "2026-12-17T14:23:00.000Z",
-      "summary": "O TSE (Tribunal Superior Eleitoral) aprovou nesta quinta-feira (17), por unanimidade, a formação de uma federação entre PDT e PSB. Leia mais (12/17/2026 - 11h23)",
-      "source": "Folha",
-      "cat": "politica",
+      "title": "Comissão do Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas parlamentares",
+      "link": "https://www.estadao.com.br/economia/comissao-do-congresso-aprova-orcamento-2027-com-recorde-de-r-69-bilhoes-em-emendas-parlamentares/",
+      "date": "2026-12-17T18:13:05.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Novo pacote fiscal do governo representa melhora, diz Galípolo",
-      "link": "https://www.poder360.com.br/poder-economia/novo-pacote-fiscal-do-governo-representa-melhora-diz-galipolo/",
-      "date": "2026-12-17T14:20:18.000Z",
-      "summary": "\"Passos na direção correta\", afirma o presidente do Banco Central sobre o tema em entrevista a jornalistas nesta 5ª feira",
-      "source": "Poder360",
-      "cat": "politica",
+      "title": "Ataque russo a museu ucraniano destrói navios de guerra do século 18",
+      "link": "https://www.dw.com/pt-br/ataque-russo-a-museu-ucraniano-destrói-navios-de-guerra-do-século-18/a-80256777?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-17T18:11:00.000Z",
+      "summary": "Embarcações recuperadas do rio Dnipro após décadas de trabalho foram destruídas. Documentação digital é agora o principal registro das peças históricas. Funcionários relatam que o edifício foi um \"alvo deliberado\".",
+      "source": "DW Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
-      "title": "Governo deve priorizar segurança pública, incluir municípios e fazer parceria com Ministério da Defesa, diz Alckmin",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/governo-deve-priorizar-seguranca-publica-incluir-municipios-e-fazer-parceria-com-ministerio-da-defesa-diz-alckmin.ghtml",
-      "date": "2026-12-17T14:17:14.000Z",
-      "summary": "O vice-presidente Geraldo Alckmin, que será ministro do novo Ministério da Segurança Pública no ano que vem, afirmou nesta quinta (17) que o governo federal deve priorizar essa área, trazer os municípios para as ações de segurança pública e fazer parcerias com",
+      "title": "Comissão do Congresso aprova Orçamento com R$ 68,7 bilhões para emendas e reforço no Bolsa Família",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/comissao-do-congresso-aprova-orcamento-com-r-687-bi-para-emendas-e-reforco-no-bolsa-familia.ghtml",
+      "date": "2026-12-17T18:10:31.000Z",
+      "summary": "senador Eduardo Braga (MDB-AM). Ton Molina/Agência Senado A Comissão Mista de Orçamento (CMO) aprovou nesta quinta-feira (17) o Orçamento de 2027. Com previsão de direcionar R$ 68,7 bilhões para emendas parlamentares a ampliação de recursos para os programas s",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Mais da metade dos brasileiros acha que a economia vai melhorar com Trabuco na Fazenda, diz pesquisa",
-      "link": "https://www.estadao.com.br/economia/pesquisa-indexa-broadcast-economia-vai-melhorar-trabuco-fazenda/",
-      "date": "2026-12-17T14:16:11.000Z",
+      "title": "Orçamento 2027: Congresso infla orçamento de ministérios negociados com o Centrão no Lula 4",
+      "link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-infla-orcamento-de-ministerios-negociados-com-o-centrao-no-lula-4/",
+      "date": "2026-12-17T17:53:16.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Maioria dos brasileiros quer que Lula reduza gastos públicos, aponta pesquisa",
-      "link": "https://www.estadao.com.br/politica/maioria-dos-brasileiros-quer-que-lula-reduza-gastos-publicos-aponta-pesquisa/",
-      "date": "2026-12-17T14:13:47.000Z",
+      "title": "Governo decidiu não enviar projeto dos supersalários após resistência do Congresso, afirma Durigan",
+      "link": "https://www.estadao.com.br/politica/governo-decidiu-nao-enviar-projeto-dos-supersalarios-apos-resistencia-do-congresso-afirma-durigan/",
+      "date": "2026-12-17T17:42:20.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Menor taxação no Brasil favorece gigantes de e-commerce em meio a restrições nos EUA e UE",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/menor-taxacao-no-brasil-favorece-gigantes-de-e-commerce-em-meio-a-restricoes-nos-eua-e-ue.shtml",
-      "date": "2026-12-17T14:12:00.000Z",
-      "summary": "Os brasileiros intensificaram as compras internacionais em plataformas de comércio eletrônico após o fim do imposto de importação sobre pedidos de até US$ 50 (R$ 288), mostram dados do governo, trazendo alívio para empresas globais lidando com restrições nos E",
+      "title": "TRE do Paraná mantém diplomação de Deltan Dallagnol após pedido de vista de André Mendonça",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tre-do-parana-mantem-diplomacao-de-deltan-dallagnol-apos-pedido-de-vista-de-andre-mendonca.shtml",
+      "date": "2026-12-17T17:38:00.000Z",
+      "summary": "A diplomação do ex-procurador da República Deltan Dallagnol (Novo) como senador eleito pelo Paraná será realizada na tarde desta quinta-feira (17) pelo TRE (Tribunal Regional Eleitoral), em Curitiba. Leia mais (12/17/2026 - 14h38)",
       "source": "Folha",
-      "cat": "economia",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "BRB reduziu de tamanho e virou problema menor para sistema financeiro, diz Galípolo",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/brb-reduziu-de-tamanho-e-virou-problema-menor-para-sistema-financeiro-diz-galipolo.shtml",
-      "date": "2026-12-17T14:10:00.000Z",
-      "summary": "O presidente do Banco Central, Gabriel Galípolo, afirmou nesta quinta-feira (17) que o BRB (Banco de Brasília) reduziu de tamanho desde o início da crise, após o rombo deixado pelo caso Master, e representa um risco menor para o sistema financeiro nacional. Le",
+      "title": "PT vê Lula repetir erros de Dilma 2 ao antecipar nomes da direita no governo",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-ve-lula-repetir-erros-de-dilma-dois-ao-antecipar-nomes-da-direita-no-governo.shtml",
+      "date": "2026-12-17T17:35:00.000Z",
+      "summary": "O PT tem reclamado nos bastidores que o presidente Lula está repetindo o que fez a ex-presidente Dilma Rousseff no segundo mandato na Presidência e anunciado nomes para o mercado e da direita antes de atender aos aliados. Leia mais (12/17/2026 - 14h35)",
       "source": "Folha",
-      "cat": "economia",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Orçamento 2027: Bancada do Amazonas, Estado do relator, será campeã de emendas parlamentares",
-      "link": "https://www.estadao.com.br/economia/orcamento-2027-bancada-do-amazonas-estado-do-relator-sera-campea-de-emendas-parlamentares/",
-      "date": "2026-12-17T14:09:51.000Z",
+      "title": "Governo pode discutir devolução de outorgas para aprovar proibição das bets, diz Durigan",
+      "link": "https://www.estadao.com.br/economia/governo-pode-discutir-devolucao-de-outorgas-para-aprovar-proibicao-das-bets-diz-durigan/",
+      "date": "2026-12-17T17:30:35.000Z",
       "summary": "",
       "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "TSE tem maioria para impedir posse de Deltan Dallagnol no Senado, mas Mendonça suspende julgamento com pedido de vista",
+      "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T17:28:21.000Z",
+      "summary": "Sem decisão definitiva, não está claro se ex-procurador será diplomado no TRE do Paraná",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova projeto que federaliza trecho da rodovia TO-080 no Tocantins",
+      "link": "https://www.camara.leg.br/noticias/1331011-comissao-aprova-projeto-que-federaliza-trecho-da-rodovia-to-080-no-tocantins",
+      "date": "2026-12-17T17:03:00.000Z",
+      "summary": "Texto poderá ir a sanção presidencial",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Moraes prioriza penas menores ao aplicar Lei da Dosimetria e deve analisar a de Bolsonaro por último",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-prioriza-penas-menores-ao-aplicar-lei-da-dosimetria-e-deve-analisar-a-de-bolsonaro-por-ultimo.shtml",
+      "date": "2026-12-17T17:01:00.000Z",
+      "summary": "O ministro Alexandre de Moraes, do STF (Supremo Tribunal Federal), iniciou a revisão das penas dos condenados pela trama golpista e pelo 8 de Janeiro depois da validação da Lei da Dosimetria pela corte, que encerrou o julgamento na última terça-feira (15). Lei",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nelsinho Trad defende novo marco legal da inteligência como prioridade para 2027",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/nelsinho-trad-defende-novo-marco-legal-da-inteligencia-como-prioridade-para-2027",
+      "date": "2026-12-17T16:55:49.000Z",
+      "summary": "A aprovação de um novo marco legal para a atividade de inteligência no Brasil deve permanecer entre as prioridades do Congresso Nacional em 2027. A avaliação é do presidente da Comissão Mista de Controle das Atividades de Inteligência (CCAI), senador Nelsinho ",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Premier britânico propõe trocar Câmara dos Lordes por Senado eleito",
+      "link": "https://www.dw.com/pt-br/premier-britânico-propõe-trocar-câmara-dos-lordes-por-senado-eleito/a-80257985?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-17T16:53:00.000Z",
+      "summary": "Trabalhista Andy Burnham dá passo em reforma legislativa, que argumenta por maior representatividade de regiões e nações. Casa remonta à Idade Média e tinha assentos hereditários até março.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T16:42:16.000Z",
+      "summary": "O presidente Lula já anunciou quatro ministros para o seu quarto mandato, a partir de janeiro de 2027",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "CDH aprova garantia de atendimento presencial a idosos em serviços essenciais",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cdh-aprova-garantia-de-atendimento-presencial-a-idosos-em-servicos-essenciais",
+      "date": "2026-12-17T16:35:15.000Z",
+      "summary": "A Comissão de Direitos Humanos (CDH) aprovou, nesta quinta-feira (17), um projeto de lei que altera o Estatuto da Pessoa Idosa para garantir atendimento presencial e suporte humano no acesso a serviços essenciais, como bancos, saúde, previdência social, água e",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Marcos Rogério ressalta avanços na infraestrutura em despedida do Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/marcos-rogerio-ressalta-avancos-na-infraestrutura-em-despedida-do-senado-1",
+      "date": "2026-12-17T16:32:18.000Z",
+      "summary": "Em pronunciamento no Plenário nesta quinta-feira (17), o senador Marcos Rogério (PL-RO) fez um balanço dos oito anos de mandato. Ao se despedir da Casa, ele destacou sua atuação como presidente da Comissão de Infraestrutura (CI), cargo que exerceu por duas vez",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Mendonça revoga medidas de Moraes contra auditor da Receita no inquérito das fake news",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/mendonca-revoga-medidas-de-moraes-contra-auditor-da-receita-no-inquerito-das-fake-news.shtml",
+      "date": "2026-12-17T16:29:00.000Z",
+      "summary": "O ministro do STF (Supremo Tribunal Federal) André Mendonça revogou nesta quarta-feira (16) medidas cautelares impostas por Alexandre de Moraes contra o auditor fiscal da Receita Federal Ricardo Mansano de Moraes, investigado em um desdobramento do inquérito d",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Inquérito das Fake News: Mendonça revoga medidas cautelares impostas por Moraes contra auditor da Receita",
+      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/17/inquerito-das-fake-news-mendonca-revoga-medidas-cautelares-impostas-por-moraes-contra-auditor-da-receita.ghtml",
+      "date": "2026-12-17T16:26:58.000Z",
+      "summary": "O ministro do STF, André Mendonça Antonio Augusto/STF O ministro André Mendonça, do Supremo Tribunal Federal (STF), revogou, na noite de quarta-feira (16), as principais medidas cautelares impostas ao auditor fiscal da Receita Federal Ricardo Mansano de Moraes",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas pedido de vista suspende julgamento",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/tse-mendonca-pede-vista-e-suspende-julgamento-da-candidatura-de-deltan-dallagnol.ghtml",
+      "date": "2026-12-17T16:08:48.000Z",
+      "summary": "O Tribunal Superior Eleitoral (TSE) formou maioria nesta quinta-feira (17) para negar o registro de candidatura de Deltan Dallagnol (Novo-PR), eleito senador pelo Paraná. O julgamento, no entanto, foi suspenso após um pedido de vista do ministro André Mendonça",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova inclusão de novos dados no Relatório Anual Socioeconômico da Mulher",
+      "link": "https://www.camara.leg.br/noticias/1331035-comissao-aprova-inclusao-de-novos-dados-no-relatorio-anual-socioeconomico-da-mulher",
+      "date": "2026-12-17T16:06:00.000Z",
+      "summary": "O texto segue em análise na Câmara dos Deputados",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Teto Simples Nacional: Durigan estima impacto de até R$ 100 bilhões com ampliação do limite de faturamento",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/teto-simples-nacional-durigan-estima-impacto-de-ate-r-100-bilhoes-com-ampliacao-do-limite-de-faturamento.ghtml",
+      "date": "2026-12-17T16:00:30.000Z",
+      "summary": "Dario Durigan, atual ministro da Fazenda. Washington Costa/MF O ministro da Fazenda, Dario Durigan, estimou que a ampliação do limite de faturamento do Simples Nacional, discutida pelo Congresso Nacional, pode provocar um impacto de até R$ 100 bilhões anuais n",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova criação de fundo para financiar atividades da Polícia Rodoviária Federal",
+      "link": "https://www.camara.leg.br/noticias/1330978-comissao-aprova-criacao-de-fundo-para-financiar-atividades-da-policia-rodoviaria-federal",
+      "date": "2026-12-17T15:50:00.000Z",
+      "summary": "O projeto segue em análise na Câmara dos Deputados",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova projeto que corrige redação de regra sobre venda de bens entre parentes",
+      "link": "https://www.camara.leg.br/noticias/1330987-comissao-aprova-projeto-que-corrige-redacao-de-regra-sobre-venda-de-bens-entre-parentes",
+      "date": "2026-12-17T15:45:00.000Z",
+      "summary": "Texto poderá seguir para o Senado, a menos que haja recurso para análise pelo Plenário da Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova pena mais severa para quem oferece drogas a pessoas em situação de rua",
+      "link": "https://www.camara.leg.br/noticias/1330916-comissao-aprova-pena-mais-severa-para-quem-oferece-drogas-a-pessoas-em-situacao-de-rua",
+      "date": "2026-12-17T15:34:00.000Z",
+      "summary": "Projeto de lei ainda será analisado pelo Plenário",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Como o populismo de Trump e da AfD ameaça a ciência",
+      "link": "https://www.dw.com/pt-br/como-o-populismo-de-trump-e-da-afd-ameaça-a-ciência/a-80224240?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-17T15:29:00.000Z",
+      "summary": "Ataques do governo dos EUA às universidades agradam a muitos no partido alemão de ultradireita AfD. A ciência e o populismo não costumam andar lado a lado, e há bons motivos para isso.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo deve fechar 2026 com déficit de até R$ 60 bilhões, estima Durigan",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/17/governo-deve-fechar-2026-com-deficit-de-ate-r-60-bilhoes-estima-durigan.ghtml",
+      "date": "2026-12-17T15:25:08.000Z",
+      "summary": "Dario Durigan, atual ministro da Fazenda, participa de coletiva sobre o novo ajuste fiscal. Washington Costa/MF O ministro da Fazenda, Dario Durigan, estima que as contas do governo federal vão fechar 2026 com déficit primário entre R$ 50 bilhões e R$ 60 bilhõ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Banco Central não descarta 'risco de recessão' na economia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/17/banco-central-nao-descarta-risco-de-recessao-na-economia.ghtml",
+      "date": "2026-12-17T15:09:12.000Z",
+      "summary": "O diretor de Política Econômica do Banco Central, Paulo Picchetti, não descartou a possibilidade de recessão na economia brasileira neste final de ano, ou começo de 2027. Questionado por jornalistas, Picchetti afirmou que a economia brasileira deve passar por ",
+      "source": "g1",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -293,211 +509,22 @@
       "type": "imprensa"
     },
     {
-      "title": "Roberta Acioly pede continuidade de projetos em despedida do Senado",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/roberta-acioly-pede-continuidade-de-projetos-em-despedida-do-senado",
-      "date": "2026-12-17T14:00:43.000Z",
-      "summary": "A senadora Roberta Acioly (Republicanos-RR), em pronunciamento no Plenário nesta quarta-feira (16), fez um balanço de seus nove meses de mandato e ressaltou a apresentação de propostas voltadas à saúde pública, à proteção das mulheres e aos direitos das pessoa",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Quem vai capturar o valor econômico da floresta?",
-      "link": "https://www.estadao.com.br/economia/renata-piazzon/quem-vai-capturar-o-valor-economico-da-floresta/",
-      "date": "2026-12-17T14:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Encontrar solução para o BRB visa preservar clientes e credores, diz presidente do Banco Central",
+      "title": "Galípolo diz que solução para crise do BRB deve priorizar clientes e credores",
       "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/encontrar-solucao-para-o-brb-visa-preservar-clientes-e-credores-diz-presidente-do-banco-central.ghtml",
       "date": "2026-12-17T13:55:51.000Z",
-      "summary": "O presidente do Banco Central, Gabriel Galípolo, afirmou nesta quinta-feira (17) que encontrar soluções para o Banco Regional de Brasília (BRB) passa, primordialmente, por preservar recursos dos correntistas e credores. Em contraponto, Galípolo afirmou que a b",
+      "summary": "O presidente do Banco Central (BC), Gabriel Galípolo, afirmou nesta quinta-feira (17) que a busca por uma solução para a crise do Banco de Brasília (BRB) deve ter como principal objetivo proteger o dinheiro dos clientes e os recursos de quem tem valores a rece",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Galípolo diz que equilibrar contas públicas é 'muito difícil', mas vê melhora após pacotes fiscais",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/17/presidente-do-banco-central-diz-desafio-de-reequilibrar-contas-publicas-e-dificil-mas-aponta-melhora-com-os-pacotes-fiscais.ghtml",
-      "date": "2026-12-17T13:55:42.000Z",
-      "summary": "O presidente do Banco Central (BC), Gabriel Galípolo, avaliou nesta quinta-feira (17) que o desafio de reequilibrar as contas públicas no Brasil é \"muito difícil\", porque a maior parte do Orçamento já está comprometida com despesas obrigatórias, o que deixa po",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova proposta que agrava penas de crimes sexuais praticados por parceiros íntimos",
-      "link": "https://www.camara.leg.br/noticias/1330944-comissao-aprova-proposta-que-agrava-penas-de-crimes-sexuais-praticados-por-parceiros-intimos",
-      "date": "2026-12-17T13:49:00.000Z",
-      "summary": "Texto segue para votação no Plenário da Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Carlos Viana faz balanço dos oito anos de mandato no Senado",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/carlos-viana-faz-balanco-dos-oito-anos-de-mandato-no-senado",
-      "date": "2026-12-17T13:42:44.000Z",
-      "summary": "Ao se despedir do Senado, nesta quarta-feira (16), o senador Carlos Viana (PSD-MG) destacou os oito anos de atuação parlamentar e defendeu o diálogo e o respeito entre diferentes posições políticas. Em discurso no Plenário, ele agradeceu aos eleitores mineiros",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Novo ministro da Defesa é celebrado pelas Forças Armadas",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/17/novo-ministro-da-defesa-e-celebrado-pelas-forcas-armadas.ghtml",
-      "date": "2026-12-17T13:41:31.000Z",
-      "summary": "Lula anuncia Márcio Elias Rosa como ministro da Defesa O novo ministro da Defesa, Márcio Elias Rosa, agradou e foi celebrado positivamente pelas Forças Armadas. Este é o terceiro nome a ser oficializado pelo presidente Luiz Inácio Lula da Silva (PT) para sua f",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Deputados de SP quintuplicam valor das emendas Pix no Orçamento de 2027",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/deputados-de-sp-quintuplicam-valor-das-emendas-pix-no-orcamento-de-2027.shtml",
-      "date": "2026-12-17T13:40:00.000Z",
-      "summary": "Os deputados estaduais paulistas mais do que quintuplicaram a previsão de gastos com transferências especiais, as chamadas \"emendas Pix\", ao aprovar o Orçamento do governo Tarcísio de Freitas (Republicanos), nesta quarta-feira (16). Leia mais (12/17/2026 - 10h",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo Lula torna permanente a Força Nacional do SUS",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/governo-lula-torna-permanente-a-forca-nacional-do-sus.ghtml",
-      "date": "2026-12-17T13:35:42.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) sancionou nesta quinta-feira (17) o projeto que torna a Força Nacional do Sistema Único de Saúde (FN-SUS) uma estrutura permanente do SUS. A força foi criada em 2011, por meio de um decreto presidencial, para atuar n",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Relator do Orçamento propõe recorde de R$ 68,7 bilhões emendas parlamentares",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/relator-do-orcamento-propoe-recorde-de-r-687-bilhoes-emendas-parlamentares.ghtml",
-      "date": "2026-12-17T13:32:15.000Z",
-      "summary": "O relator do Orçamento, senador Eduardo Braga (MDB-AM), propôs um valor recorde para emendas parlamentares para o próximo ano: R$ 68,7 bilhões. A proposta ainda precisa ser aprovada pela Comissão Mista de Orçamento (CMO) e no Congresso. As votações estão previ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ford do Brasil faz recall do SUV Territory por risco de incêndio",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/17/recall-ford-territory.ghtml",
-      "date": "2026-12-17T13:31:42.000Z",
-      "summary": "Ford Territory 2024. Divulgação / Ford A Ford anunciou nesta quinta-feira (17) um recall do Territory, modelos 2024 e 2025, por risco de incêndio no compartimento do motor. Uma falha na montagem pode provocar uma trinca no tubo de alta pressão do sistema de co",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dra. Eudócia encerra mandato com balanço de oito leis aprovadas",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/dra-eudocia-encerra-mandato-com-balanco-de-oito-leis-aprovadas",
-      "date": "2026-12-17T13:30:51.000Z",
-      "summary": "Em pronunciamento no Plenário na quarta-feira (16), a senadora Dra. Eudócia (PSDB-AL) fez um balanço de um ano e dez meses de mandato no Senado. Nesse período, apresentou 70 proposições legislativas, das quais oito se transformaram em leis. A parlamentar desta",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Lei amplia número de desembargadores no Tribunal Regional do Trabalho com sede em Goiânia",
-      "link": "https://www.camara.leg.br/noticias/1329558-lei-amplia-numero-de-desembargadores-no-tribunal-regional-do-trabalho-com-sede-em-goiania",
-      "date": "2026-12-17T13:29:00.000Z",
-      "summary": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Itália aprova lei que proíbe acesso de menores de 13 anos às redes sociais",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/17/italia-proibe-redes-sociais-para-menores-de-13-anos.ghtml",
-      "date": "2026-12-17T13:28:16.000Z",
-      "summary": "Imagem ilustrativa jovens usando o celular Reprodução/ RBS TV A Itália aprovou uma lei que proíbe o acesso de menores de 13 anos às redes sociais. A medida segue a tendência de outros países que vêm adotando restrições ao uso dessas plataformas diante das preo",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão de Constituição e Justiça aprova prazo de 24 horas para emissão da permissão de dirigir",
-      "link": "https://www.camara.leg.br/noticias/1330350-comissao-de-constituicao-e-justica-aprova-prazo-de-24-horas-para-emissao-da-permissao-de-dirigir",
-      "date": "2026-12-17T13:26:00.000Z",
-      "summary": "Projeto de lei ainda será analisado pelo Senado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Redução da conta de luz na Amazônia Legal avança no Senado",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/reducao-da-conta-de-luz-na-amazonia-legal-avanca-no-senado",
-      "date": "2026-12-17T13:23:31.000Z",
-      "summary": "A Comissão de Serviços de Infraestrutura (CI) aprovou, nesta quarta-feira (16), um projeto que destina parte dos recursos pagos pela Eletrobras à redução das contas de luz em estados da Amazônia Legal. Pelo texto, poderão ser beneficiados consumidores de estad",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Márcio Elias Rosa aceita convite de Lula e será o próximo ministro da Defesa",
-      "link": "https://www.estadao.com.br/politica/marcio-elias-rosa-foi-convidado-por-lula-e-sera-o-proximo-ministro-da-defesa/",
-      "date": "2026-12-17T13:19:13.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Câmara pode retomar votação de projeto sobre registro digital de imóveis",
-      "link": "https://www.camara.leg.br/noticias/1330911-camara-pode-retomar-votacao-de-projeto-sobre-registro-digital-de-imoveis",
-      "date": "2026-12-17T13:12:00.000Z",
-      "summary": "Pauta desta quinta-feira também inclui propostas sobre inteligência artificial, misoginia e limites para microempreendedores",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Lula confirma Márcio Elias Rosa, aliado de Alckmin, como ministro da Defesa",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-marcio-elias-rosa-aliado-de-alckmin-como-ministro-da-defesa.shtml",
-      "date": "2026-12-17T13:08:00.000Z",
-      "summary": "O presidente Lula (PT) confirmou em nota nesta quinta-feira (17) que Márcio Elias Rosa será ministro da Defesa a partir de janeiro do ano que vem. Ele assumirá no lugar de José Mucio Monteiro, que tem a confiança do petista, mas quer sair do governo. Leia mais",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Projeto aprovado estabelece regras de formação e contratação de brigadistas florestais",
-      "link": "https://www.camara.leg.br/noticias/1330888-projeto-aprovado-estabelece-regras-de-formacao-e-contratacao-de-brigadistas-florestais",
-      "date": "2026-12-17T13:06:00.000Z",
-      "summary": "Proposta que também prevê proteção contra ameaças e preferência na contratação de integrantes de comunidades tradicionais",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Tereza Cristina exalta o legado político de Esperidião Amin",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/tereza-cristina-exalta-o-legado-politico-de-esperidiao-amin",
-      "date": "2026-12-17T13:04:24.000Z",
-      "summary": "Em pronunciamento no Plenário na quarta-feira (16), a senadora Tereza Cristina (PP-MS) ressaltou a trajetória política de Esperidião Amin (PP-SC). Ao homenagear o parlamentar, que se despede do Senado, ela reconheceu sua experiência e sua contribuição à vida p",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "TSE julga candidatura de Deltan Dallagnol ao Senado após guerra de liminares no STF; acompanhe",
+      "title": "TSE forma maioria contra candidatura de Deltan Dallagnol, mas Mendonça pede vista",
       "link": "https://www.estadao.com.br/politica/ao-vivo-tse-julgamento-candidatura-deltan-dallagnol/",
       "date": "2026-12-17T12:44:44.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
-    },
-    {
-      "title": "Proposta aprovada obriga provedores a comunicar imediatamente às autoridades indícios de emergência",
-      "link": "https://www.camara.leg.br/noticias/1330885-proposta-aprovada-obriga-provedores-a-comunicar-imediatamente-as-autoridades-indicios-de-emergencia",
-      "date": "2026-12-17T12:18:00.000Z",
-      "summary": "Proposta aprovada pela Câmara estabelece mecanismos de controle do fornecimento de dados por provedores de internet e amplia medidas de combate a crimes no ambiente digital",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
     },
     {
       "title": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A.",
@@ -545,56 +572,11 @@
       "type": "imprensa"
     },
     {
-      "title": "Ato de filiação de Boulos ao PT terá Lula e Dilma em São Bernardo do Campo",
-      "link": "https://www.estadao.com.br/politica/ato-filiacao-boulos-pt-tera-lula-dilma-sao-bernardo-do-campo-nprp/",
-      "date": "2026-12-17T01:08:38.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Argentina entra em recessão técnica após PIB cair 1,6%",
-      "link": "https://www.dw.com/pt-br/argentina-entra-em-recessão-técnica-após-pib-cair-1-6/a-80245740?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-16T21:20:00.000Z",
-      "summary": "Apesar da queda da inflação e do equilíbrio das contas públicas, governo Milei enfrenta retração da indústria e do comércio, aumento do desemprego e dificuldades para reativar a economia.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Como a Argentina de Milei foi do 'crescimento sem emprego' à recessão sem emprego",
       "link": "https://www.bbc.com/portuguese/articles/cqlyjdl97d5zo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T19:10:41.000Z",
       "summary": "A Argentina entrou oficialmente em recessão técnica no segundo trimestre de 2026, conforme os dados divulgados nesta quarta (16/12) pelo órgão que produz as estatísticas oficiais do país. O que está acontecendo com a economia do país e qual a perspectiva para ",
       "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "AfD aprova plano de desmonte da mídia pública alemã na Saxônia-Anhalt",
-      "link": "https://www.dw.com/pt-br/afd-aprova-plano-de-desmonte-da-mídia-pública-alemã-na-saxônia-anhalt/a-80244188?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-16T18:35:00.000Z",
-      "summary": "Novo governo de ultradireita consegue aprovar moção que abre caminho para reforma do sistema público local de rádio e TV, mas enfrenta obstáculos constitucionais.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "'Como o acusado de me estuprar diz que consenti se eu tinha 14 anos?'",
-      "link": "https://www.bbc.com/portuguese/articles/cmy492klj29go?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T17:41:16.000Z",
-      "summary": "Sadie (nome fictício) afirma ter sido prejudicada pela Justiça quando um homem na casa dos 30 anos pôde defender que ela havia concordado com atos sexuais. Agora, o governo britânico afirma que a legislação será alterada em breve.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Novo governo em Israel rearranja diplomacia com países árabes",
-      "link": "https://www.dw.com/pt-br/novo-governo-em-israel-rearranja-diplomacia-com-países-árabes/a-80244022?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-16T17:40:00.000Z",
-      "summary": "Maioria no Oriente Médio adota postura pública cautelosa, enquanto o recém-empossado Gadi Eisenkot promete restaurar posição israelense no cenário internacional.",
-      "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
@@ -662,15 +644,6 @@
       "type": "imprensa"
     },
     {
-      "title": "STF mantém Lei da Dosimetria, que pode reduzir pena de Bolsonaro",
-      "link": "https://www.bbc.com/portuguese/articles/c9kgmj5473dxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-16T02:43:14.000Z",
-      "summary": "Novas regras podem beneficiar o ex-presidente e outros 454 condenados pelos atos de 8 de janeiro. STF concluiu julgamento da legislação nesta terça-feira (15/12).",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Fórum de Governança da Internet aborda rápido avanço da IA",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855178",
       "date": "2026-12-15T12:00:00.000Z",
@@ -718,7 +691,6 @@
   ],
   "errors": [
     "feed CNN Brasil: HTTP 404",
-    "feed CNN Brasil: HTTP 404",
-    "feed Gov.br · Economia (governo): The operation was aborted due to timeout"
+    "feed CNN Brasil: HTTP 404"
   ]
 }
