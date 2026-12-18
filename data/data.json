@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-18T08:29:07.957Z",
+  "updated": "2026-12-18T15:19:45.085Z",
   "market": {
     "ibov": {
-      "price": 165026.19,
-      "pct": 0.87,
-      "time": "2026-12-18T08:29:01.820Z",
+      "price": 163968.4,
+      "pct": -0.64,
+      "time": "2026-12-18T15:19:38.686Z",
       "history": [
         {
           "d": "2026-11-18",
@@ -89,6 +89,10 @@
         {
           "d": "2026-12-17",
           "c": 165026.19
+        },
+        {
+          "d": "2026-12-18",
+          "c": 163968.4063
         }
       ]
     },
@@ -145,228 +149,354 @@
   },
   "news": [
     {
+      "title": "Lula revê plano para o Itamaraty e Audo Faleiro ganha força na disputa",
+      "link": "https://www.poder360.com.br/poder-governo/lula-reve-plano-para-o-itamaraty-e-audo-faleiro-ganha-forca-na-disputa/",
+      "date": "2026-12-18T15:17:43.000Z",
+      "summary": "Embaixador cotado é próximo do presidente e visto como capaz de conduzir as reformas que causam queixas no ministério",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Douglas Ruas é diplomado governador eleito do RJ após STF rejeitar ação sobre 2ª turno",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-e-diplomado-governador-eleito-do-rj-apos-stf-rejeitar-acao-sobre-2a-turno.shtml",
+      "date": "2026-12-18T15:16:00.000Z",
+      "summary": "O presidente da Alerj (Assembleia Legislativa do Rio de Janeiro), Douglas Ruas, foi diplomado nesta sexta-feira (18) como governador eleito do estado. A cerimônia ocorre três dias depois do STF (Supremo Tribunal Federal) rejeitar a ação do PSD que pedia a real",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mais Médicos abre 800 vagas em 588 cidades; bolsa é de R$ 14.100",
+      "link": "https://www.poder360.com.br/poder-governo/mais-medicos-abre-800-vagas-em-588-cidades-bolsa-e-r-141-mil/",
+      "date": "2026-12-18T15:12:41.000Z",
+      "summary": "Há reserva para negros, quilombolas, indígenas e pessoas com deficiência",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Entenda por que o Congresso dos EUA aprovou proibição de carros chineses",
+      "link": "https://www.poder360.com.br/poder-china/entenda-por-que-o-congresso-dos-eua-aprovou-proibicao-de-carros-chineses/",
+      "date": "2026-12-18T15:12:24.000Z",
+      "summary": "Congressistas citam riscos à segurança nacional e à competitividade da indústria automotiva; texto estabelece restrições até pelo menos 2042 e segue para sanção de Trump",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Anthropic avalia se o Claude pode desenvolver consciência e ter direitos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-avalia-se-o-claude-pode-desenvolver-consciencia-e-ter-direitos.shtml",
+      "date": "2026-12-18T15:04:00.000Z",
+      "summary": "A Anthropic avalia quais seriam suas obrigações morais em relação ao chatbot Claude caso a IA (inteligência artificial) venha a desenvolver consciência e se o sistema poderia ter direito a proteções e considerações sobre seu bem-estar. Leia mais (12/18/2026 - ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Startup de ex-Nubank usa IA para levar a gestão de patrimônio para quem não é milionário",
+      "link": "https://www.estadao.com.br/economia/negocios/startup-de-ex-nubank-usa-ia-para-levar-a-gestao-de-patrimonio-para-quem-nao-e-milionario/",
+      "date": "2026-12-18T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "JPMorgan e Bank of America financiarão fábricas de chips nos EUA com apoio do Japão",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/jpmorgan-e-bank-of-america-financiarao-fabricas-de-chips-nos-eua-com-apoio-do-japao.shtml",
+      "date": "2026-12-18T14:52:00.000Z",
+      "summary": "Os bancos JPMorgan e Bank of America se unirão ao JBIC (Banco Japonês para Cooperação Internacional) no financiamento de um projeto para a construção de duas fábricas de chips no valor de até US$ 21 bilhões (R$ 119 bilhões) no estado de Nova York, informou o b",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Seminário debate políticas públicas para pessoas com deficiência",
+      "link": "https://www.camara.leg.br/noticias/1331371-seminario-debate-politicas-publicas-para-pessoas-com-deficiencia",
+      "date": "2026-12-18T14:49:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Raízen anuncia conclusão de processo de recuperação extrajudicial, com nova etapa de negócios",
+      "link": "https://www.estadao.com.br/economia/negocios/raizen-anuncia-conclusao-processo-recuperacao-extrajudicial/",
+      "date": "2026-12-18T14:45:05.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ex-vereador Camilo Cristófaro é condenado por perseguir delegado Nico, secretário da segurança de SP",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-vereador-camilo-cristofaro-e-condenado-por-perseguir-delegado-nico-secretario-da-seguranca-de-sp.shtml",
+      "date": "2026-12-18T14:45:00.000Z",
+      "summary": "O juiz Fabricio Reali Zia, da 29ª Vara Criminal do Fórum da Barra Funda, em São Paulo, condenou o ex-vereador paulistano Camilo Cristófaro a uma pena de oito meses de reclusão em regime aberto e ao pagamento de uma multa equivalente de cerca de R$ 4.000 por pe",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mega da Virada 2026: até que dia e horário é possível apostar?",
+      "link": "https://g1.globo.com/loterias/noticia/2026/12/18/mega-da-virada-2026-ate-que-dia-e-horario-e-possivel-apostar.ghtml",
+      "date": "2026-12-18T14:42:09.000Z",
+      "summary": "Seis apostas vão dividiram o maior prêmio da história da Mega da Virada no ano passado Jornal Nacional/ Reprodução O prazo para as apostas da Mega da Virada 2026 termina às 22h do dia 31 de dezembro. O sorteio será realizado às 11h do dia 1º de janeiro de 2027",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Supermercados reorganizam turnos e folgas em meio ao pico de vendas do ano com a escala 5x2",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/supermercados-reorganizam-turnos-e-folgas-em-meio-ao-pico-de-vendas-do-ano-com-a-escala-5x2.shtml",
+      "date": "2026-12-18T14:36:00.000Z",
+      "summary": "Redes de supermercados aumentaram jornadas diárias e adotaram diferentes esquemas de folgas para se adaptar à escala 5x2, que começou nesta quarta-feira (16), no período de maior movimento e faturamento devido às festas de fim de ano. A reorganização inclui mu",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Relator do Orçamento criou ação para permitir que Mesa Diretora destine R$ 40 milhões para reforma de anexo da Câmara",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/18/relator-do-orcamento-criou-acao-para-permitir-que-mesa-diretora-destine-r-40-milhoes-para-reforma-de-anexo-da-camara.ghtml",
+      "date": "2026-12-18T14:35:33.000Z",
+      "summary": "Congresso dribla ajuste e aprova Orçamento com recorde de emendas O relator da Lei Orçamentária Anual (LOA) de 2027, senador Eduardo Braga (MDB-AM), criou uma nova modalidade de ação dentro do orçamento da Câmara dos Deputados para permitir que a Mesa Diretora",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dívida pública pode chegar a 109,7% do PIB em 2037, diz IFI",
+      "link": "https://www.poder360.com.br/poder-economia/divida-publica-pode-chegar-a-1097-do-pib-em-2037-diz-ifi/",
+      "date": "2026-12-18T14:30:35.000Z",
+      "summary": "Instituição projeta alta do endividamento de 26,9 pontos percentuais em 11 anos, apesar da melhora no resultado primário",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ajuste gradual das contas públicas não seria suficiente para conter alta na dívida, estima órgão do Senado",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/18/ajuste-gradual-das-contas-publicas-nao-seria-suficiente-para-conter-alta-na-divida-estima-orgao-do-senado-federal.ghtml",
+      "date": "2026-12-18T14:30:00.000Z",
+      "summary": "A Instituição Fiscal Independente (IFI), ligada ao Senado Federal, estimou nesta sexta-feira (18) que o superávit primário necessário do setor público consolidado para manter o endividamento estável subiu de 2,1% para 2,7% do Produto Interno Bruto (PIB). Com i",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lei institucionaliza Força Nacional do SUS",
+      "link": "https://www.camara.leg.br/noticias/1331405-lei-institucionaliza-forca-nacional-do-sus",
+      "date": "2026-12-18T14:25:00.000Z",
+      "summary": "A norma detalha as atribuições da FN-SUS, amplia as possibilidades de composição das equipes e dá respaldo legal à estrutura",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Governadores da Alemanha abrem caminho para avaliar proibição da AfD",
+      "link": "https://www.dw.com/pt-br/governadores-da-alemanha-abrem-caminho-para-avaliar-proibição-da-afd/a-80262720?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-18T14:23:00.000Z",
+      "summary": "Câmara alta do Parlamento pede ao governo federal a criação de uma comissão para avaliar banimento da AfD ou exclusão do partido de ultradireita de mecanismos de financiamento público.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fachin diz ter recebido estudo preparatório sobre código de ética de Cármen Lúcia",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fachin-diz-ter-recebido-estudo-preparatorio-sobre-codigo-de-etica-de-carmen-lucia/",
+      "date": "2026-12-18T14:22:32.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "CI aprova regras para reaproveitar plataformas de petróleo",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/ci-aprova-regras-para-reaproveitar-plataformas-de-petroleo",
+      "date": "2026-12-18T14:21:28.000Z",
+      "summary": "A Comissão de Infraestrutura (CI) aprovou na quarta-feira (16) proposta do senador Davi Alcolumbre (União-AP), presidente do Senado, que obriga empresas de petróleo e gás natural a avaliar alternativas de reaproveitamento de plataformas e outras instalações no",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Arrecadação federal cresce 6,8% em novembro e bate recorde para o mês, diz Receita",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/arrecadacao-federal-cresce-68-em-novembro-e-bate-recorde-para-o-mes-diz-receita.shtml",
+      "date": "2026-12-18T14:16:00.000Z",
+      "summary": "A arrecadação do governo federal teve alta real de 6,8% em novembro na comparção com o mês do ano passado, somando R$ 253,92 bilhões. Leia mais (12/18/2026 - 11h16)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "PEC do fim da reeleição não será votada em 2026 por falta de acordo, diz Alcolumbre",
+      "link": "https://www.estadao.com.br/politica/pec-da-reeleicao-nao-sera-votada-em-2026-por-falta-de-acordo-diz-alcolumbre-nprp/",
+      "date": "2026-12-18T14:09:50.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Tarcísio, senadores e deputados eleitos por São Paulo são diplomados nesta sexta",
+      "link": "https://www.estadao.com.br/politica/tarcisio-senadores-e-deputados-eleitos-por-sao-paulo-sao-diplomados-nesta-sexta/",
+      "date": "2026-12-18T14:09:09.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil tem déficit de US$ 4,4 bi em conta corrente em novembro, aponta BC",
+      "link": "https://www.estadao.com.br/economia/bc-brasil-deficit-conta-corrente-novembro-2026/",
+      "date": "2026-12-18T14:06:21.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fachin diz que Cármen Lúcia entregou texto de código de ética e que 2026 foi ano com 'asperezas'",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-2026-foi-ano-com-asperezas-e-que-ninguem-esta-acima-da-lei.shtml",
+      "date": "2026-12-18T14:01:00.000Z",
+      "summary": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin, afirmou nesta sexta-feira (18) que 2026 \"foi um ano de asperezas\" e disse que \"ninguém está acima da lei\". Leia mais (12/18/2026 - 11h01)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Com INPC de novembro, salário mínimo iria a R$ 1.743, mas definição depende de decreto, diz governo",
+      "link": "https://www.estadao.com.br/economia/mpo-com-inpc-de-novembro-salario-minimo-iria-a-r-1743-mas-definicao-depende-de-decreto-npr/",
+      "date": "2026-12-18T14:00:57.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Arrecadação federal sobe para R$ 253,9 bilhões em novembro, recorde para este mês",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/18/arrecadacao-federal-sobe-para-r-2539-bilhoes-em-novembro-recorde-para-este-mes.ghtml",
+      "date": "2026-12-18T14:00:01.000Z",
+      "summary": "A fachada da Superintendência da Receita Federal. Pillar Pedreira/Agência Senado A arrecadação do governo federal com impostos, contribuições e demais receitas somou R$ 253,9 bilhões em novembro deste ano, informou nesta sexta-feira (18) a Receita Federal. O r",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Gilmar Mendes critica excesso de decisões individuais no STF: 'Comprometem seriedade da Corte'",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/18/gilmar-critica-guerra-de-decisoes-individuais-e-diz-que-embates-comprometem-seriedade-da-corte.ghtml",
+      "date": "2026-12-18T13:58:15.000Z",
+      "summary": "Valdo: STF encerra ano mergulhado em pior crise Gilmar Mendes em sessão plenária do STF - 21/10/2026 Gustavo Moreno/STF O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), criticou nesta sexta-feira (18) o volume de decisões individuais tomadas por in",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Duplicação da BR-262 no ES começa por trecho entre Marechal Floriano e Pedra Azul; projeto prevê viadutos e pontes",
+      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/18/duplicacao-da-br-262-no-es-comeca-por-trecho-entre-marechal-floriano-e-pedra-azul-projeto-preve-viadutos-e-pontes.ghtml",
+      "date": "2026-12-18T13:55:29.000Z",
+      "summary": "Trecho da BR-262 na Região Serrana do Espírito Santo Arquivo/Rede Gazeta O primeiro trecho da BR-262 no Espírito Santo que será contemplado com obras de duplicação será entre Marechal Floriano e Pedra Azul, em Domingos Martins, na Região Serrana. O edital que ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mendonça bloqueia bens de Ibaneis e Rueda em primeiro ato após reassumir relatoria do caso Master",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/mendonca-bloqueia-bens-de-ibaneis-e-rueda-em-primeiro-ato-apos-reassumir-relatoria-do-caso-master/",
+      "date": "2026-12-18T13:54:05.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lei cria Força Nacional do SUS e estabelece regras para atuação em emergências",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/lei-cria-forca-nacional-do-sus-e-estabelece-regras-para-atuacao-em-emergencias",
+      "date": "2026-12-18T13:49:12.000Z",
+      "summary": "A Força Nacional do Sistema Único de Saúde (FN-SUS), responsável pelo atendimento a situações de emergência em saúde pública, como epidemias, desastres, acidentes com múltiplas vítimas e desassistência, passa a ter respaldo legal. O programa de cooperação busc",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Brasil encomenda mais 16 caças Gripen por R$ 12,2 bilhões",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/brasil-encomenda-mais-16-cacas-gripen-por-r-122-bilhoes.shtml",
+      "date": "2026-12-18T13:14:00.000Z",
+      "summary": "O governo Lula (PT) assinou nesta sexta-feira (18) um acordo para a compra de mais 16 caças Gripen E, fabricados pela empresa sueca Saab. O valor acertado é de 22,6 bilhões de coroas suecas, equivalente hoje a R$ 12,2 bilhões, elevando a frota já encomendada p",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão debate aplicação da Convenção de Haia em casos de violência doméstica",
+      "link": "https://www.camara.leg.br/noticias/1331368-comissao-debate-aplicacao-da-convencao-de-haia-em-casos-de-violencia-domestica",
+      "date": "2026-12-18T13:00:00.000Z",
+      "summary": "Convenção foi criada para combater sequestro internacional de crianças",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão de Constituição e Justiça aprova mudanças em regras sobre testemunhas, interdição e cobrança de dívidas",
+      "link": "https://www.camara.leg.br/noticias/1331375-comissao-de-constituicao-e-justica-aprova-mudancas-em-regras-sobre-testemunhas-interdicao-e-cobranca-de-dividas",
+      "date": "2026-12-18T12:32:00.000Z",
+      "summary": "Projeto de lei ainda será analisada pelo Senado Federal",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Projeto prevê teleperícia médica permanente do INSS em todo o País",
+      "link": "https://www.camara.leg.br/noticias/1309872-projeto-preve-telepericia-medica-permanente-do-inss-em-todo-o-pais",
+      "date": "2026-12-18T12:19:00.000Z",
+      "summary": "Proposta quer utilizar o atendimento remoto para reduzir a espera e os custos de deslocamento da população",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
+      "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T12:03:05.000Z",
+      "summary": "Ex-procurador chegou a ser diplomado pelo TRE do Paraná nesta quinta-feira (17/12), mas no mesmo dia os efeitos dessa cerimônia foram suspensos e restabelecidos por decisões no TSE e STF. Fachin pediu 'prudência' e 'contenção' a ministros.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "BC divulga Estatísticas do Setor Externo à imprensa",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21367/nota",
+      "date": "2026-12-18T11:33:05.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
+      "title": "Oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+      "link": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T11:25:23.000Z",
+      "summary": "O presidente americano teve uma prévia esta semana de como será governar com um Congresso hostil a partir do próximo mês.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
+      "link": "https://www.dw.com/pt-br/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-até-2042/a-80261181?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-18T11:04:00.000Z",
+      "summary": "Medida é celebrada por sindicatos e montadoras americanas, que veem competição chinesa no setor como ameaça. China crítica \"politização\" de questões comerciais e promete defender interesses de suas empresas.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
       "title": "Tabata Amaral: 'Tem desembargador que recebe R$ 500 mil por mês, mas a culpa é de quem ganha um salário mínimo?'",
       "link": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-18T08:26:39.000Z",
       "summary": "Deputada evitar criticar petista por não indicar mulheres ao STF e espera contar com seu apoio para disputar a prefeitura de São Paulo em 2028.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Inflação no Japão tem alta anual de 2,6% em novembro",
-      "link": "https://www.poder360.com.br/poder-internacional/inflacao-no-japao-tem-alta-anual-de-26-em-novembro/",
-      "date": "2026-12-18T08:21:25.000Z",
-      "summary": "Foi a maior alta em 1 ano e reforça expectativa de novos aumentos nos juros, que subiram para 1,5% ao ano",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Além do Airbnb: imóveis sociais seguem sendo vendidos acima do teto legal em SP, apesar de CPI, multas e novas regras",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/imoveis-sociais-vendidos-acima-do-teto-legal-em-sp.ghtml",
-      "date": "2026-12-18T08:00:00.000Z",
-      "summary": "Além do Airbnb: como imóveis sociais são negociados acima do teto legal em SP Um apartamento de 26 metros quadrados na zona sul de São Paulo, reformado e mobiliado, é anunciado por R$ 755 mil em uma plataforma imobiliária. Sem vaga de garagem e a 20 minutos a ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Edilene Lôbo lidera mulheres negras candidatas a vaga no Supremo",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/frederico-vasconcelos/2026/12/edilene-lobo-lidera-mulheres-negras-candidatas-a-vaga-no-supremo.shtml",
-      "date": "2026-12-18T07:00:00.000Z",
-      "summary": "Coletivos que defendem os direitos da população negra criticam a demora na escolha de uma mulher para ocupar a cadeira vaga no Supremo Tribunal Federal há 422 dias, desde a aposentadoria do ministro Luís Roberto Barroso. Leia mais (12/18/2026 - 04h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo tentou adiar auditorias da CGU sobre falhas em Pé-de-Meia e Cozinha Solidária por risco eleitoral",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-tentou-adiar-auditorias-da-cgu-sobre-falhas-em-pe-de-meia-e-cozinha-solidaria-por-risco-eleitoral.shtml",
-      "date": "2026-12-18T07:00:00.000Z",
-      "summary": "Relatórios da CGU (Controladoria-Geral da União) que apontaram falhas na execução dos programas Pé-de-Meia e Cozinha Solidária -duas vitrines do governo Lula (PT)- foram alvo de apelos do Executivo para que tivessem sua divulgação adiada para depois das eleiçõ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Filho do presidente da Caixa negociou contrato com Vorcaro meses antes de Master tentar operação com banco público",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/filho-do-presidente-da-caixa-negociou-contrato-com-vorcaro-meses-antes-de-master-tentar-operacao-com-banco-publico.shtml",
-      "date": "2026-12-18T07:00:00.000Z",
-      "summary": "O advogado Carlos Vieira Filho, filho do presidente da Caixa Econômica Federal, Carlos Vieira, negociou um contrato com o ex-banqueiro Daniel Vorcaro três meses antes de o banco público tentar comprar R$ 500 milhões em letras financeiras do Banco Master. Vieir",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "CVM acusa Ambipar e diretor de barrar inspeção na sede da empresa, em SP",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/cvm-acusa-ambipar-e-diretor-de-barrar-inspecao-na-sede-da-empresa-em-sp.shtml",
-      "date": "2026-12-18T07:00:00.000Z",
-      "summary": "A CVM (Comissão de Valores Mobiliários) formulou acusações contra a Ambipar e o diretor de relações com investidores da companhia, Renato Ferreira dos Santos, suspeitos de embaraço à fiscalização. Segundo a autarquia, a companhia teria impedido que uma equipe ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "IA vira ferramenta para treinar robôs inteligentes em meio à corrida dos braços robóticos",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ia-vira-ferramenta-para-treinar-robos-inteligentes-em-meio-a-corrida-dos-bracos-roboticos.shtml",
-      "date": "2026-12-18T07:00:00.000Z",
-      "summary": "Nos últimos dois anos, em um enorme galpão em San Francisco, uma empresa chamada Physical Intelligence construiu centenas de cenários: lojas, cinemas, salas de estar, restaurantes e muito mais. Leia mais (12/18/2026 - 04h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ajuste deveria ter sido mais rápido, mas Brasil tem privilégios ocultos e resistência da esquerda, diz Durigan",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ajuste-deveria-ter-sido-mais-rapido-mas-brasil-tem-privilegios-ocultos-e-resistencia-da-esquerda-diz-durigan.shtml",
-      "date": "2026-12-18T07:00:00.000Z",
-      "summary": "De saída do Ministério da Fazenda, o ministro Dario Durigan diz que teria feito um ajuste fiscal mais cedo e com mais força, mas afirma que esbarrou em lobbies privados e resistências da esquerda. \"Não foi possível, não porque a gente não tentou. Temos no Bras",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Banco do Japão eleva juros a 1,5%, maior taxa em 31 anos",
-      "link": "https://www.poder360.com.br/poder-economia/banco-do-japao-eleva-juros-a-15-maior-taxa-em-31-anos/",
-      "date": "2026-12-18T06:43:31.000Z",
-      "summary": "Por 7 votos a 2, decisão foi tomada nesta 6ª feira (18.dez); alta se soma ao aperto monetário nos EUA",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "'Feito com carinho': tender de Natal tem preparo diferente dos presuntos cru e cozido; entenda",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/18/feito-com-carinho-tender-de-natal-tem-preparo-diferente-dos-presuntos-cru-e-cozido-entenda.ghtml",
-      "date": "2026-12-18T06:00:54.000Z",
-      "summary": "'Feito com carinho': tender de Natal tem preparo diferente dos presuntos cru e cozido Na ceia de Natal, o tender costuma dividir espaço com o peru e o frango assado na mesa dos brasileiros. Mas você sabe o que diferencia esse produto de outros tipos de presunt",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quase metade das cidades de SP tem a primavera mais chuvosa em 29 anos; veja situação na sua cidade",
-      "link": "https://g1.globo.com/meio-ambiente/noticia/2026/12/18/sp-primavera-recorde-chuvas-cemaden.ghtml",
-      "date": "2026-12-18T05:00:00.000Z",
-      "summary": "Carros são arrastados por enchente na Zona Sul de São Paulo na madrugada desta sexta-feira (16). Reprodução/TV Globo Metade das cidades do estado de São Paulo registrou a primavera mais chuvosa dos últimos 29 anos. Em algumas delas, choveu mais que o dobro do ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "A volta das empresas ao financiamento de campanhas eleitorais - O Assunto #1869",
-      "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/18/a-volta-das-empresas-ao-financiamento-de-campanhas-eleitorais-o-assunto-1869.ghtml",
-      "date": "2026-12-18T03:30:00.000Z",
-      "summary": "Em 2015, o Supremo Tribunal Federal proibiu doações de empresas a campanhas eleitorais. A decisão veio no auge da Operação Lava Jato, que serviu de gatilho para tentar estancar a engrenagem do toma lá dá cá na política brasileira: o uso desses repasses em troc",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alcolumbre descarta votação este ano do fim da reeleição e de mudanças nas indicações para agências reguladoras",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/18/alcolumbre-descarta-votacao-este-ano-do-fim-da-reeleicao-e-de-mudancas-nas-indicacoes-para-agencias-reguladoras.ghtml",
-      "date": "2026-12-18T03:23:06.000Z",
-      "summary": "Presidente do Senado, Davi Alcolumbre (União-AP). Waldemir Barreto/Agência Senado O presidente do Senado, Davi Alcolumbre (União-AP), descartou nesta quinta-feira (17) a votação ainda este ano de dois projetos que estavam sendo negociados pelos senadores. A pr",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Câmara cria bancada cristã e aumenta participação de lideranças religiosas com voto e fala em reunião de líderes",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/18/camara-cria-bancada-crista-e-aumenta-participacao-de-liderancas-religiosas-com-voto-e-fala-em-reuniao-de-lideres.ghtml",
-      "date": "2026-12-18T03:00:01.000Z",
-      "summary": "A Câmara dos Deputados aprovou, em reunião na noite de quarta-feira (16), a criação da bancada cristã. O grupo de parlamentares que deve integrar a bancada vai poder participar, por meio de um líder com direito a voz e voto, das reuniões de líderes convocadas ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "13º salário: prazo para pagamento da 2ª parcela termina hoje; calculadora mostra o valor a receber",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/18/13o-salario-pagamento-2a-parcela-calculadora.ghtml",
-      "date": "2026-12-18T03:00:00.000Z",
-      "summary": "Décimo terceiro: gastar, pagar dívidas ou guardar dinheiro? Termina nesta sexta-feira (18) o prazo para as empresas pagarem a segunda parcela do 13º salário aos trabalhadores com carteira assinada. Quem ainda não recebeu o dinheiro deve conferir se a empresa f",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Recebeu o 13º salário? Veja como organizar as dívidas e as despesas de início de ano",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/recebeu-o-13o-salario-veja-como-organizar-as-dividas-e-as-despesas-de-inicio-de-ano.ghtml",
-      "date": "2026-12-18T03:00:00.000Z",
-      "summary": "Empresas têm até esta sexta-feira (18) para pagar a segunda parcela do 13º salário Os trabalhadores que recebem o 13º salário em duas parcelas devem receber a segunda até esta sexta-feira (18). O dinheiro chega em meio às despesas de fim de ano e às contas de ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "LDO é aprovada com meta de superávit de R$ 73,2 bilhões",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/ldo-e-aprovada-com-meta-de-superavit-de-r-73-2-bilhoes",
-      "date": "2026-12-18T02:55:42.000Z",
-      "summary": "O Congresso Nacional aprovou na noite desta quinta-feira (17) o projeto da Lei de Diretrizes Orçamentárias para 2027 (LDO – PLN 2/2026), com previsão de despesas de R$ 7,5 trilhões para o ano de 2027. O governo federal terá como meta um superávit primário de R",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "PF prende Leonardo Valverde por suspeita de atuar como intermediário entre Ibaneis e Vorcaro",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-prende-leonardo-valverde-por-suspeita-de-atuar-como-intermediario-entre-ibaneis-e-vorcaro/",
-      "date": "2026-12-18T02:50:59.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Congresso Nacional aprova Orçamento 2027",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-nacional-aprova-orcamento-2027",
-      "date": "2026-12-18T02:39:02.000Z",
-      "summary": "O Congresso Nacional aprovou o projeto da Lei Orçamentária Anual, a LOA 2027, com despesas de R$ 7,5 trilhões e previsão de que as receitas superem as despesas em R$ 108,5 bilhões (bem acima da meta fiscal de R$ 73,2 bilhões positivos). O texto que segue para ",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Gilmar pede que STF debata regras para evitar decisões conflitantes",
-      "link": "https://www.poder360.com.br/poder-justica/gilmar-pede-que-stf-debata-regras-para-evitar-decisoes-conflitantes/",
-      "date": "2026-12-18T02:34:36.000Z",
-      "summary": "Decano do Supremo quer sessão extraordinária depois de divergências sobre a diplomação de Deltan Dallagnol",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "STM condena 3 militares e 4 civis por roubo de armas de guerra do Exército repassadas a facções",
-      "link": "https://www.estadao.com.br/politica/stm-condena-3-militares-4-civis-roubo-armas-guerra-exercito-nprp/",
-      "date": "2026-12-18T02:33:50.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Erika Hilton confirma filiação ao PT após reunião com Lula",
-      "link": "https://www.estadao.com.br/politica/erika-hilton-confirma-filiacao-pt-apos-reuniao-lula-nprp/",
-      "date": "2026-12-18T02:28:04.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Preso, Márcio Canella pede ao TRE-RJ para ser diplomado por procuração",
-      "link": "https://www.estadao.com.br/politica/preso-marcio-canella-pede-tre-rj-para-ser-diplomado-por-procuracao-nprp/",
-      "date": "2026-12-18T02:24:07.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Congresso aprova Orçamento de R$ 7,5 tri com recorde de emendas",
-      "link": "https://www.poder360.com.br/poder-congresso/congresso-aprova-orcamento-de-r-75-tri-com-recorde-de-emendas/",
-      "date": "2026-12-18T02:18:02.000Z",
-      "summary": "Relator mantém gastos acima do novo limite fiscal de 1,8%, mas estabelece bloqueio ao longo de 2027; emendas chegam a R$ 68,7 bilhões",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -379,105 +509,6 @@
       "type": "oficial"
     },
     {
-      "title": "Congresso torna permanente comissão de combate à violência contra a mulher",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-torna-permanente-comissao-de-combate-a-violencia-contra-a-mulher",
-      "date": "2026-12-18T02:08:21.000Z",
-      "summary": "O Congresso Nacional aprovou nesta quinta-feira (17) a continuidade dos trabalhos da Comissão Permanente Mista de Combate à Violência contra a Mulher (CMCVM), que encerrarias suas atividades em janeiro de 2027. O projeto de resolução do Congresso Nacional que ",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Congresso terá comissão sobre segurança cibernética e inteligência artificial",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial",
-      "date": "2026-12-18T02:05:10.000Z",
-      "summary": "O Congresso Nacional aprovou nesta quinta-feira (17) a criação da Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER). A nova comissão deve ser responsável por elaborar e analisar propostas, fiscalizar po",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Impasse sobre chapa de Deltan pode exigir nova eleição e deixar Paraná com vaga aberta no Senado",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/impasse-sobre-chapa-de-deltan-pode-exigir-nova-eleicao-e-deixar-parana-com-vaga-aberta-no-senado.shtml",
-      "date": "2026-12-18T02:00:00.000Z",
-      "summary": "O cancelamento do registro da candidatura de Deltan Dallagnol (Novo) ao Senado pelo Paraná, alvo de julgamento pelo TSE (Tribunal Superior Eleitoral) em sessão que começou nesta quinta-feira (17), deve levar a novas eleições e deixar o estado temporariamente c",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Sugestão de Janones de ações contra críticos de 'Exército do Lula ' pode levar a assédio judicial",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/sugestao-de-janones-de-acoes-contra-criticos-de-exercito-do-lula-pode-levar-a-assedio-judicial.shtml",
-      "date": "2026-12-18T02:00:00.000Z",
-      "summary": "A sugestão do deputado federal André Janones (Rede-MG) para que apoiadores acionem a Justiça contra jornalistas que chamarem o canal de WhatsApp \"Exército do Lula\" de \"milícia digital\" pode levar a um caso típico de assédio judicial, advertem advogados especia",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Congresso aprova R$ 27,9 milhões para ministérios, tribunais e empresas estatais",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-aprova-r-27-9-milhoes-para-ministerios-tribunais-e-empresas-estatais",
-      "date": "2026-12-18T01:53:47.000Z",
-      "summary": "Senadores e deputados aprovaram, nesta quinta-feira (17), seis projetos de lei do Congresso Nacional (PLNs) que abrem créditos no total de R$ 27,9 milhões para ministérios, tribunais, empresas estatais e outros órgãos da administração federal. As propostas, to",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
-      "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-18T01:40:10.000Z",
-      "summary": "Ex-procurador chegou a ser diplomado pelo TRE do Paraná nesta quinta-feira (17/12), mas no mesmo dia os efeitos dessa cerimônia foram suspensos e restabelecidos por decisões no TSE e STF.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "LDO: Congresso blinda fundo partidário, garante emendas para derrotados e flexibiliza ajuste fiscal",
-      "link": "https://www.estadao.com.br/economia/ldo-congresso-blinda-fundo-partidario-garante-emendas-para-derrotados-e-flexibiliza-ajuste-fiscal/",
-      "date": "2026-12-18T01:35:25.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "‘Deeptechs’ já levantaram mais de R$ 1,8 bi de apoio em recursos públicos",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/deeptechs-ja-levantaram-mais-de-r-18-bi-de-apoio-em-recursos-publicos/",
-      "date": "2026-12-18T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Congresso rejeita vetos a 18 projetos, que serão convertidos em norma legal",
-      "link": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal",
-      "date": "2026-12-18T00:54:00.000Z",
-      "summary": "Vai se tornar lei, por exemplo, o projeto que diminui o recolhimento do FGTS e da Previdência por quem contratar jovens em primeiro emprego",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Câmara pode votar na segunda-feira projeto que regulamenta a inteligência artificial",
-      "link": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial",
-      "date": "2026-12-18T00:15:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
-      "link": "https://www.bbc.com/portuguese/articles/c6lymm1lp9pno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T21:57:20.000Z",
-      "summary": "Dados do Departamento do Censo dos Estados Unidos abrangem período em que o presidente Donald Trump conduziu uma campanha contra a migração.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "CMN aprova aperfeiçoamentos nas regras de autorização para instituições do Sistema Financeiro Nacional",
       "link": "https://www.bcb.gov.br//detalhenoticia/21366/nota",
       "date": "2026-12-17T21:19:24.000Z",
@@ -487,73 +518,10 @@
       "type": "oficial"
     },
     {
-      "title": "Comissão aprova projeto de lei que estabelece controle na venda de ácidos no país",
-      "link": "https://www.camara.leg.br/noticias/1331034-comissao-aprova-projeto-de-lei-que-estabelece-controle-na-venda-de-acidos-no-pais",
-      "date": "2026-12-17T20:44:00.000Z",
-      "summary": "Proposta poderá seguir para o Senado, a menos que haja recurso para que seja votado também pelo Plenário da Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Fúria com veto de Trump à divulgação de novos documentos de Epstein une republicanos e democratas",
-      "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T20:43:26.000Z",
-      "summary": "Na Câmara dos Representantes, foram 415 votos a 5 para derrubar o veto de Trump ao projeto de lei que amplia acesso de vítimas e Estados aos arquivos de Epstein. No Senado, o placar foi 98 a 1.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Congresso inicia sessão para votar vetos e leis orçamentárias; acompanhe",
-      "link": "https://www.camara.leg.br/noticias/1331001-congresso-inicia-sessao-para-votar-vetos-e-leis-orcamentarias-acompanhe",
-      "date": "2026-12-17T19:47:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão externa aprova relatório com propostas de combate à pirataria e ao crime organizado",
-      "link": "https://www.camara.leg.br/noticias/1331151-comissao-externa-aprova-relatorio-com-propostas-de-combate-a-pirataria-e-ao-crime-organizado",
-      "date": "2026-12-17T19:46:00.000Z",
-      "summary": "Documento do relator Julio Lopes sugere criação de agência antimáfia e pacote com sete projetos para asfixiar financeiramente o crime organizado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Congresso dos EUA derruba veto de Trump à abertura de arquivos Epstein",
       "link": "https://www.dw.com/pt-br/congresso-dos-eua-derruba-veto-de-trump-à-abertura-de-arquivos-epstein/a-80259746?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-17T19:23:00.000Z",
       "summary": "Resultado é lido como sinal da influência reduzida do republicano em Washington.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas parlamentares",
-      "link": "https://www.estadao.com.br/economia/comissao-do-congresso-aprova-orcamento-2027-com-recorde-de-r-69-bilhoes-em-emendas-parlamentares/",
-      "date": "2026-12-17T18:13:05.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ataque russo a museu ucraniano destrói navios de guerra do século 18",
-      "link": "https://www.dw.com/pt-br/ataque-russo-a-museu-ucraniano-destrói-navios-de-guerra-do-século-18/a-80256777?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-17T18:11:00.000Z",
-      "summary": "Embarcações recuperadas do rio Dnipro após décadas de trabalho foram destruídas. Documentação digital é agora o principal registro das peças históricas. Funcionários relatam que o edifício foi um \"alvo deliberado\".",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Premier britânico propõe trocar Câmara dos Lordes por Senado eleito",
-      "link": "https://www.dw.com/pt-br/premier-britânico-propõe-trocar-câmara-dos-lordes-por-senado-eleito/a-80257985?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-17T16:53:00.000Z",
-      "summary": "Trabalhista Andy Burnham dá passo em reforma legislativa, que argumenta por maior representatividade de regiões e nações. Casa remonta à Idade Média e tinha assentos hereditários até março.",
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -572,15 +540,6 @@
       "link": "https://www.dw.com/pt-br/como-o-populismo-de-trump-e-da-afd-ameaça-a-ciência/a-80224240?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-17T15:29:00.000Z",
       "summary": "Ataques do governo dos EUA às universidades agradam a muitos no partido alemão de ultradireita AfD. A ciência e o populismo não costumam andar lado a lado, e há bons motivos para isso.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Filha de Duterte sofre impeachment na Filipinas",
-      "link": "https://www.dw.com/pt-br/filha-de-duterte-sofre-impeachment-na-filipinas/a-80254708?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-17T14:03:00.000Z",
-      "summary": "Sara Duterte perde o cargo de vice-presidente e fica inabilitada a concorrer em futuras eleições. Ela se diz alvo de perseguição. Seu pai enfrenta julgamento em Haia por acusações de crimes contra a humanidade.",
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -613,12 +572,12 @@
       "type": "oficial"
     },
     {
-      "title": "Portonave conclui ciclo de R$ 2 bilhões e chega ao 20º ano de operação",
-      "link": "https://www.estadao.com.br/economia/portonave-conclui-ciclo-de-r-2-bilhoes-e-chega-ao-20-ano-de-operacao/",
-      "date": "2026-12-17T11:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
+      "title": "Argentina entra em recessão técnica após PIB cair 1,6%",
+      "link": "https://www.dw.com/pt-br/argentina-entra-em-recessão-técnica-após-pib-cair-1-6/a-80245740?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-16T21:20:00.000Z",
+      "summary": "Apesar da queda da inflação e do equilíbrio das contas públicas, governo Milei enfrenta retração da indústria e do comércio, aumento do desemprego e dificuldades para reativar a economia.",
+      "source": "DW Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -667,6 +626,15 @@
       "type": "oficial"
     },
     {
+      "title": "O que a Rússia alega contra os brasileiros presos envolvidos em disputa diplomática por suposto espião",
+      "link": "https://www.bbc.com/portuguese/articles/cwz0kz2132yko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T11:18:01.000Z",
+      "summary": "Além da jogadora Letícia Villar, outros três brasileiros foram condenados por crimes ligados a drogas, com penas que chegam a 12 anos de prisão.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
       "title": "A química acabou? Como G20 distanciou (ainda mais) Lula e Trump",
       "link": "https://www.bbc.com/portuguese/articles/cmde18pj724jo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-16T09:25:54.000Z",
@@ -682,15 +650,6 @@
       "summary": "Encontro em Nairobi reúne mais de 11 mil participantes; na abertura, secretário-geral da ONU disse que nenhum governo ou empresa consegue governar a rede digital global sozinho.",
       "source": "ONU News",
       "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "BC divulga Ata da 283ª reunião do Copom",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21360/nota",
-      "date": "2026-12-15T11:01:15.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
       "type": "oficial"
     },
     {
@@ -714,6 +673,7 @@
   ],
   "errors": [
     "feed CNN Brasil: HTTP 404",
-    "feed CNN Brasil: HTTP 404"
+    "feed CNN Brasil: HTTP 404",
+    "feed Planalto (governo): HTTP 429"
   ]
 }
