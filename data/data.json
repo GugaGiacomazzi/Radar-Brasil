@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-17T22:56:24.294Z",
+  "updated": "2026-12-18T02:03:17.788Z",
   "market": {
     "ibov": {
       "price": 165026.19,
       "pct": 0.87,
-      "time": "2026-12-17T22:56:18.083Z",
+      "time": "2026-12-18T02:03:09.470Z",
       "history": [
-        {
-          "d": "2026-11-17",
-          "c": 169816.64
-        },
         {
           "d": "2026-11-18",
           "c": 167537.95
@@ -92,7 +88,7 @@
         },
         {
           "d": "2026-12-17",
-          "c": 165026.1875
+          "c": 165026.19
         }
       ]
     },
@@ -149,54 +145,243 @@
   },
   "news": [
     {
-      "title": "Congresso derruba vetos a reajustes de servidores da Justiça, MPU, Senado e TCU",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu",
-      "date": "2026-12-17T22:51:23.000Z",
-      "summary": "O Congresso Nacional derrubou nesta quinta-feira (17) quatro vetos presidenciais que atingem reajustes salariais e benefícios de servidores do Judiciário (VET 45/2025), do Ministério Público da União (VET 17/2026), do Senado (VET 12/2026) e do Tribunal de Cont",
+      "title": "Varejo tem 5 das 20 empresas mais diversas do país; Petrobras lidera ranking",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/varejo-tem-5-das-20-empresas-mais-diversas-do-pais-petrobras-lidera-ranking.shtml",
+      "date": "2026-12-18T02:00:00.000Z",
+      "summary": "Cinco das 20 empresas de destaque em DEI (Diversidade, Equidade e Inclusão) são do comércio varejista, segundo levantamento produzido pela Folha em parceria com a FGV (Fundação Getulio Vargas). Pague Menos, Casas Bahia, Lojas Renner, C&amp;A e Assaí são as emp",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Datafolha: Para 58% dos trabalhadores, ser homem aumenta chances de sucesso nas empresas",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/datafolha-para-58-dos-trabalhadores-ser-homem-aumenta-chances-de-sucesso-nas-empresas.shtml",
+      "date": "2026-12-18T02:00:00.000Z",
+      "summary": "Para 58% dos trabalhadores ouvidos, ser homem aumenta as chances de sucesso na empresa em que trabalham, aponta pesquisa Datafolha. O índice está estável em relação a 2025 (59%) e a 2024 (56%). Leia mais (12/17/2026 - 23h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Folha e FGV lançam pesquisa Diversidade nas Empresas 2026",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/folha-e-fgv-lancam-pesquisa-diversidade-nas-empresas-2026.shtml",
+      "date": "2026-12-18T02:00:00.000Z",
+      "summary": "A Folha lança nesta sexta-feira (18) a terceira edição do levantamento sobre diversidade nas empresas brasileiras, realizado em parceria com o Centro de Estudos em Finanças da FGV (Fundação Getulio Vargas). O especial é um retrato da diversidade nas empresas d",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Presença feminina cresce em cargos de chefia, mas metade das empresas segue sem mulheres no topo",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/diversidade-nas-empresas/2026/12/presenca-feminina-cresce-em-cargos-de-chefia-mas-metade-das-empresas-segue-sem-mulheres-no-topo.shtml",
+      "date": "2026-12-18T02:00:00.000Z",
+      "summary": "Cresceu o número de mulheres em cargos de diretoria nas empresas de capital aberto, com mais companhias ganhando a primeira diretora nos últimos dois anos. Enquanto as executivas ocupavam 290 de 2.301 cadeiras de diretoria em 2023, passaram a representar 305 d",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Congresso aprova R$ 27,9 milhões para ministérios, tribunais e empresas estatais",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-aprova-r-27-9-milhoes-para-ministerios-tribunais-e-empresas-estatais",
+      "date": "2026-12-18T01:53:47.000Z",
+      "summary": "Senadores e deputados aprovaram, nesta quinta-feira (17), seis projetos de lei do Congresso Nacional (PLNs) que abrem créditos no total de R$ 27,9 milhões para ministérios, tribunais, empresas estatais e outros órgãos da administração federal. As propostas, to",
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
     },
     {
-      "title": "Previsão climática para o verão indica boa safra de grãos no Brasil, diz consultoria Nottus",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/previsao-climatica-para-o-verao-indica-boa-safra-de-graos-no-brasil-diz-consultoria-nottus.shtml",
-      "date": "2026-12-17T22:50:00.000Z",
-      "summary": "As projeções climáticas para o verão, que começa na segunda-feira (21), são favoráveis para as safras de grãos do Brasil, notadamente a soja, embora algumas perdas pontuais possam acontecer pelo excesso de chuvas no Sul e menos precipitações ao Norte do país, ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cidades com até 65 mil habitantes não precisarão comprovar regularidade fiscal",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/cidades-com-ate-65-mil-habitantes-nao-precisarao-comprovar-regularidade-fiscal",
-      "date": "2026-12-17T22:46:52.000Z",
-      "summary": "Os municípios de até 65 mil habitantes serão dispensados de comprovar que estão em dia quanto ao pagamento de tributos, empréstimos e financiamentos devidos ao ente transferidor, bem como quanto à prestação de contas de recursos anteriormente dele recebidos. I",
+      "title": "Novo portal do Congresso unifica e facilita acesso a informações legislativas",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/novo-portal-do-congresso-unifica-e-facilita-acesso-a-informacoes-legislativas",
+      "date": "2026-12-18T01:49:58.000Z",
+      "summary": "O Congresso Nacional ganhou um novo portal, com navegação mais intuitiva e foco na transparência das informações legislativas. A nova página integra e organiza as informações do Senado e da Câmara para facilitar o acesso dos cidadãos aos conteúdos e serviços d",
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
     },
     {
-      "title": "Ampliação do Simples pode ter impacto de R$ 100 bi a partir de 2029, diz Durigan",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ampliacao-do-simples-pode-ter-impacto-de-r-100-bi-a-partir-de-2029-diz-durigan.shtml",
-      "date": "2026-12-17T22:46:00.000Z",
-      "summary": "A ampliação dos limites de faturamento do Simples Nacional em análise pela Câmara dos Deputados pode reduzir em até R$ 100 bilhões a arrecadação de União, Estados e municípios ao ano a partir de 2029, quando terminaria a implementação gradual da proposta em di",
-      "source": "Folha",
+      "title": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
+      "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-18T01:40:10.000Z",
+      "summary": "Ex-procurador chegou a ser diplomado pelo TRE do Paraná nesta quinta-feira (17/12), mas no mesmo dia os efeitos dessa cerimônia foram suspensos e restabelecidos por decisões no TSE e STF.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Congresso aprova orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-orcamento-de-2027-com-recorde-de-r-687-bilhoes-em-emendas-e-recursos-sob-influencia-de-parlamentares.ghtml",
+      "date": "2026-12-18T01:39:39.000Z",
+      "summary": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas O Congresso Nacional aprovou nesta quinta-feira (17) o orçamento da União para 2027, com valor de R$ 68,7 bilhões para emendas e recursos sob influência de parla",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Irã atingiu pelo menos 8 petroleiros em um único dia",
+      "link": "https://www.poder360.com.br/poder-internacional/ira-atingiu-pelo-menos-8-petroleiros-em-um-unico-dia/",
+      "date": "2026-12-18T01:39:16.000Z",
+      "summary": "Ataques iranianos contra embarcações se intensificaram depois que os Estados Unidos impuseram bloqueio ao petróleo do país",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Congresso aprova LDO de 2027 com proteção a agências reguladoras e sistema para acompanhar emendas",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-aprova-ldo-de-2027-com-protecao-a-agencias-reguladoras-e-sistema-para-acompanhar-emendas.ghtml",
+      "date": "2026-12-18T01:38:50.000Z",
+      "summary": "Pedro França/Agência Senado O Congresso Nacional aprovou nesta quinta-feira (17) a Lei de Diretrizes Orçamentárias (LDO) de 2027 em sessão conjunta do Senado Federal e da Câmara dos Deputados. A LDO é a lei que define as metas, prioridades e regras fiscais que",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "LDO: Congresso blinda fundo partidário, garante emendas para derrotados e flexibiliza ajuste fiscal",
+      "link": "https://www.estadao.com.br/economia/ldo-congresso-blinda-fundo-partidario-garante-emendas-para-derrotados-e-flexibiliza-ajuste-fiscal/",
+      "date": "2026-12-18T01:35:25.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Congresso derruba vetos de Lula e confirma aumento salarial a servidores do Judiciário, Senado, MP e TCU",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/congresso-derruba-vetos-de-lula-e-confirma-aumento-salarial-a-servidores-do-judiciario-senado-mp-e-tcu.shtml",
-      "date": "2026-12-17T22:43:00.000Z",
-      "summary": "O Congresso Nacional derrubou nesta quinta-feira (17) vetos do presidente Lula (PT) ao aumento do salário de servidores públicos, quase uma semana depois de aprovar um novo ajuste fiscal. Serão beneficiados pelas medidas funcionários do Senado, do Judiciário, ",
+      "title": "Congresso derruba veto e libera emendas a pequenos municípios inadimplentes",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congresso-derruba-veto-e-libera-emendas-a-pequenos-municipios-inadimplentes.shtml",
+      "date": "2026-12-18T01:11:00.000Z",
+      "summary": "O Congresso Nacional derrubou nesta quinta-feira (17) um veto do presidente Lula (PT) e permitiu que municípios com menos de 65 mil habitantes inadimplentes continuem recebendo transferências voluntárias da União e dos estados, como emendas parlamentares e rec",
       "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Michelle declara apoio a Marinho na disputa pela presidência do Senado",
+      "link": "https://www.poder360.com.br/poder-congresso/michelle-declara-apoio-a-marinho-na-disputa-pela-presidencia-do-senado/",
+      "date": "2026-12-18T01:03:42.000Z",
+      "summary": "Declaração veio dias depois de Flávio Bolsonaro criticar a madrasta por sua preferência por Tereza Cristina",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Despesas do Fust não poderão ser bloqueadas, decide Congresso",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/despesas-do-fust-nao-poderao-ser-bloqueadas-decide-congresso",
+      "date": "2026-12-18T01:02:16.000Z",
+      "summary": "O Congresso Nacional decidiu nesta quinta-feira (17) que as despesas do Fundo de Universalização dos Serviços de Telecomunicações (Fust) não poderão sofrer cortes nem limitação de empenho. Os parlamentares derrubaram o veto presidencial que impedia a \"blindage",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Congresso apresenta orçamento com recorde de emendas, que podem chegar a quase R$ 69 bilhões",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/congresso-apresenta-orcamento-com-recorde-de-emendas-que-podem-chegar-a-quase-r-69-bilhoes.shtml",
+      "date": "2026-12-18T01:02:00.000Z",
+      "summary": "O Congresso Nacional apresentou nesta quinta-feira (17) uma proposta para o Orçamento de 2027 com R$ 57,4 bilhões em emendas parlamentares, um recorde. Parlamentares ainda poderão indicar paralelamente outros R$ 11,3 bilhões em negociações com o governo Lula (",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "‘Deeptechs’ já levantaram mais de R$ 1,8 bi de apoio em recursos públicos",
+      "link": "https://www.estadao.com.br/economia/coluna-da-broad/deeptechs-ja-levantaram-mais-de-r-18-bi-de-apoio-em-recursos-publicos/",
+      "date": "2026-12-18T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Cleitinho confirma que vai convidar denunciado por esquema do INSS para ser secretário: ‘Gratidão’",
-      "link": "https://www.estadao.com.br/politica/cleitinho-confirma-que-vai-convidar-denunciado-por-esquema-do-inss-para-ser-secretario-gratidao/",
-      "date": "2026-12-17T22:40:21.000Z",
+      "title": "Lula quer manter um pé na canoa do ministro da Fazenda e outro na de Davi Alcolumbre",
+      "link": "https://www.estadao.com.br/economia/rogerio-werneck/lula-quer-manter-um-pe-na-canoa-do-ministro-da-fazenda-e-outro-na-de-davi-alcolumbre/",
+      "date": "2026-12-18T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Congresso rejeita vetos a 18 projetos, que serão convertidos em norma legal",
+      "link": "https://www.camara.leg.br/noticias/1331009-congresso-rejeita-vetos-a-18-projetos-que-serao-convertidos-em-norma-legal",
+      "date": "2026-12-18T00:54:00.000Z",
+      "summary": "Vai se tornar lei, por exemplo, o projeto que diminui o recolhimento do FGTS e da Previdência por quem contratar jovens em primeiro emprego",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Chinês usa IA da OpenAI para tentar quebrar criptografia do bitcoin",
+      "link": "https://www.poder360.com.br/poder-china/chines-usa-ia-da-openai-para-tentar-quebrar-criptografia-do-bitcoin/",
+      "date": "2026-12-18T00:49:47.000Z",
+      "summary": "Método é teórico e ainda não ameaça moedas digitais, dados e mensagens por exigir computação superior à atual, dizem especialistas",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo prepara nova política de data centers para 2º trimestre de 2027",
+      "link": "https://www.poder360.com.br/poder-governo/governo-prepara-nova-politica-de-data-centers-para-2o-trimestre-de-2027/",
+      "date": "2026-12-18T00:39:23.000Z",
+      "summary": "Ministério das Comunicações trabalha em decretos para incentivar empreendimentos no Nordeste e pequenos centros de processamento",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Retomada lei do primeiro emprego, com encargo menor na contratação de jovens",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/17/retomada-lei-do-primeiro-emprego-com-encargo-menor-na-contratacao-de-jovens",
+      "date": "2026-12-18T00:38:55.000Z",
+      "summary": "Empresas pagarão menos tributos ao contratar jovens de 18 a 29 anos que nunca tiveram carteira assinada, como forma de incentivar a entrada dessa faixa etária no mercado de trabalho. É o que decidiu o Congresso Nacional nesta na quinta-feira (17), ao derrubar ",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Câmara pode votar na segunda-feira projeto que regulamenta a inteligência artificial",
+      "link": "https://www.camara.leg.br/noticias/1331185-camara-pode-votar-na-segunda-feira-projeto-que-regulamenta-a-inteligencia-artificial",
+      "date": "2026-12-18T00:15:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Trabuco se reúne com presidente do STJ e pede apoio para temas econômicos",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/trabuco-se-reune-com-presidente-do-stj-e-pede-apoio-para-temas-economicos.shtml",
+      "date": "2026-12-18T00:13:00.000Z",
+      "summary": "O presidente do STJ (Superior Tribunal de Justiça), Luis Felipe Salomão, recebeu em seu gabinete, nesta quinta-feira (17), o futuro ministro da Fazenda, Luiz Carlos Trabuco, junto com o vice-presidente da Corte, Mauro Campbell. Leia mais (12/17/2026 - 21h13)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fux derruba decisão de ministro do TSE que suspendia diplomação de Dallagnol",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/fux-derruba-decisao-de-ministro-do-tse-que-suspendia-diplomacao-de-dallagnol/",
+      "date": "2026-12-18T00:11:21.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sidônio nega a auxiliares que sairá do governo para trabalhar em bancos",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/sidonio-nega-a-auxiliares-que-saira-do-governo-para-trabalhar-em-bancos.shtml",
+      "date": "2026-12-17T23:59:00.000Z",
+      "summary": "O ministro da Secom (Secretaria de Comunicação da Presidência), Sidônio Palmeira, negou, durante reunião com integrantes da equipe de comunicação do Palácio do Planalto, que sairá do governo para assumir cargo em bancos. Leia mais (12/17/2026 - 20h59)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Guerra de liminares: Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/17/guerra-de-liminares-fux-suspende-decisao-do-tse-e-restabelece-diplomacao-de-deltan-dallagnol.ghtml",
+      "date": "2026-12-17T23:55:06.000Z",
+      "summary": "Fux suspende decisão do TSE e restabelece diplomação de Deltan Dallagnol O ministro Luiz Fux, do Supremo Tribunal Federal (STF), decidiu na noite desta quinta-feira (17) restabelecer a validade da diplomação do senador eleito Deltan Dallagnol (Novo-PR). Fux de",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Moraes inicia aplicação da Lei da Dosimetria com redução de até 39% nas penas de 37 condenados",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/moraes-inicia-aplicacao-da-lei-da-dosimetria-com-reducao-de-ate-39-nas-penas-de-37-condenados/",
+      "date": "2026-12-17T23:28:08.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
@@ -212,56 +397,11 @@
       "type": "imprensa"
     },
     {
-      "title": "Congresso dos EUA aprova lei que barra carros chineses até 2042",
-      "link": "https://www.poder360.com.br/poder-china/congresso-dos-eua-aprova-lei-que-barra-carros-chineses-ate-2042/",
-      "date": "2026-12-17T22:37:18.000Z",
-      "summary": "Ato segue para sanção de Trump; congressistas identificam riscos de vazamento à cadeia produtiva americana e de informações",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Anthropic oferece até US$ 100 mi em bolsas para cientistas testarem hipóteses biológicas",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-oferece-ate-us-100-mi-em-bolsas-para-cientistas-testarem-hipoteses-biologicas.shtml",
-      "date": "2026-12-17T22:30:00.000Z",
-      "summary": "A Anthropic lançou nesta quinta-feira (17) o Claude Conjectures, um catálogo aberto com várias centenas de candidatos a pesquisas biológicas identificados por inteligência artificial, oferecendo até US$ 100 milhões (R$ 567 mi) em bolsas para que cientistas os ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Congresso derruba 11 vetos de Lula incluindo reajustes para o Poder Judiciário e regras de portes de armas para policiais",
+      "title": "Congresso derruba 13 vetos de Lula incluindo reajustes para o Poder Judiciário e regras de portes de armas para policiais",
       "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derrubou-12-vetos-de-lula-incluindo-reajustes-para-o-poder-judiciario-e-regras-de-portes-de-armas-para-policiais.ghtml",
       "date": "2026-12-17T22:25:28.000Z",
-      "summary": "Na última sessão do Congresso Nacional de 2026, deputados e senadores derrubaram 11 vetos do presidente Luiz Inácio Lula da Silva (PT). A sessão marcou também a última do terceiro mandato do petista, antes de sua quarta posse como presidente da República. A de",
+      "summary": "Na última sessão do Congresso Nacional de 2026, deputados e senadores derrubaram 13 vetos do presidente Luiz Inácio Lula da Silva (PT). A sessão marcou também a última do terceiro mandato do petista, antes de sua quarta posse como presidente da República. A de",
       "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Galípolo cita preocupação com regras para punir bancos que restringirem serviços a políticos",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/galipolo-cita-preocupacao-com-regras-para-punir-bancos-que-restringirem-servicos-a-politicos.shtml",
-      "date": "2026-12-17T22:25:00.000Z",
-      "summary": "O presidente do Banco Central, Gabriel Galípolo, demonstrou preocupação nesta quinta-feira (17) com a existência de regras conflitantes após a aprovação do projeto de lei que prevê punição para instituições financeiras que se recusarem a abrir contas ou conced",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Congresso derruba veto e permite a 91% dos municípios receberem emendas mesmo sem prestar contas",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/congresso-derruba-veto-que-permite-a-91percent-dos-municipios-receberem-emendas-mesmo-sem-prestar-contas.ghtml",
-      "date": "2026-12-17T22:24:10.000Z",
-      "summary": "Sessão do Congresso votou vetos presidenciais nesta quinta-feira (17) Vinicius Loures/Câmara dos Deputados O Congresso Nacional derrubou o veto do presidente Luiz Inácio Lula da Silva (PT) que impedia que municípios que não prestarem contas recebam emendas par",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Operação Destroyer: Polícia de Goiás mira R$ 777 milhões do crime organizado e cumpre 90 mandados",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/operacao-destroyer-policia-de-goias-mira-r-777-milhoes-do-crime-organizado-e-cumpre-90-mandados/",
-      "date": "2026-12-17T22:21:33.000Z",
-      "summary": "",
-      "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -275,102 +415,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Erika Hilton confirma filiação ao PT após encontro com Lula: 'O futuro é nosso'",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/17/erika-hilton-confirma-filiacao-ao-pt-apos-encontro-com-lula-o-futuro-e-nosso.ghtml",
-      "date": "2026-12-17T22:07:13.000Z",
-      "summary": "Lula e Erika Hilton Divulgação A deputada federal Erika Hilton (PSOL-SP) confirmou nesta quinta-feira (17) que vai deixar o PSOL e se filiar ao Partido dos Trabalhadores (PT), após uma reunião com o presidente Luiz Inácio Lula da Silva (PT), no Palácio do Plan",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
       "link": "https://www.bbc.com/portuguese/articles/c6lymm1lp9pno?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T21:57:20.000Z",
       "summary": "Dados do Departamento do Censo dos Estados Unidos abrangem período em que o presidente Donald Trump conduziu uma campanha contra a migração.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Moraes concede prisão domiciliar a Rodrigo Bacellar",
-      "link": "https://www.poder360.com.br/poder-justica/moraes-concede-prisao-domiciliar-a-rodrigo-bacellar/",
-      "date": "2026-12-17T21:55:22.000Z",
-      "summary": "Ministro do STF citou o quadro de saúde do ex-presidente da Alerj; PGR foi contra o pedido da defesa",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "‘Queria falar aos trabalhadores do BRB que banco ficará 100% público’, diz governadora do DF",
-      "link": "https://www.estadao.com.br/economia/queria-falar-aos-trabalhadores-do-brb-que-banco-ficara-100-publico-diz-governadora-do-df/",
-      "date": "2026-12-17T21:52:21.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dino cobra TRE sobre diplomação de Deltan e diz que decisão de Fux não vale mais que da 1ª Turma",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/dino-cobra-tre-sobre-diplomacao-de-deltan-e-diz-que-decisao-de-fux-nao-vale-mais-que-da-1a-turma.shtml",
-      "date": "2026-12-17T21:48:00.000Z",
-      "summary": "O ministro Flávio Dino, do STF (Supremo Tribunal Federal), deu 24 horas para o presidente do TRE-PR (Tribunal Regional Eleitoral do Paraná) apresentar explicações sobre o fato de a corte ter diplomado Deltan Dallagnol (Novo-PR) como senador para mandato que se",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "TSE suspende diplomação de Deltan Dallagnol como senador",
-      "link": "https://www.poder360.com.br/poder-justica/tse-suspende-diplomacao-de-deltan-dallagnol-como-senador/",
-      "date": "2026-12-17T21:42:56.000Z",
-      "summary": "Maioria dos ministros vota contra a candidatura; pedido de vista adia decisão final no Tribunal e no STF",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Orçamento 2027: Congresso usa LDO para flexibilizar gatilhos do pacote de ajuste fiscal",
-      "link": "https://www.estadao.com.br/economia/orcamento-2027-congresso-usa-ldo-para-flexibilizar-gatilhos-do-pacote-de-ajuste-fiscal/",
-      "date": "2026-12-17T21:40:03.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dono de empresa citada em investigação de desvios é amigo de Flávio Bolsonaro",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/dono-de-empresa-citada-em-investigacao-de-desvios-e-amigo-de-flavio-bolsonaro.shtml",
-      "date": "2026-12-17T21:39:00.000Z",
-      "summary": "O dono de uma empresa citada em uma investigação que apura fraudes em Canoas (RS), que resultou no afastamento do prefeito da cidade nesta quarta-feira (16), é amigo de Flávio Bolsonaro (PL) e estava ainda mais próximo dele na campanha eleitoral. A proximidade",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dino relata caso de ex-prefeito que sua defesa chamou de \"inimigo\" e partido Novo protesta",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/dino-relata-caso-de-ex-prefeito-que-sua-defesa-chamou-de-inimigo-e-partido-novo-protesta.shtml",
-      "date": "2026-12-17T21:27:00.000Z",
-      "summary": "O fato de o ministro do STF (Supremo Tribunal Federal) Flávio Dino não ter se afastado da relatoria do processo que discute a elegibilidade da chapa do senador eleito pelo Maranhão Lahesio Bonfim (Novo-MA) causou indignação entre integrantes do partido Novo. L",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ministro do TSE suspende diplomação de Deltan Dallagnol",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/ministro-do-tse-suspende-diplomacao-de-deltan-dallagnol/",
-      "date": "2026-12-17T21:26:47.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dino pede ao TRE-PR explicações sobre diplomação e 'documento' entregue a Deltan Dallagnol",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/17/dino-pede-que-tre-pr-explique-documento-entregue-a-dallagnol-apos-decisoes-sobre-diplomacao.ghtml",
-      "date": "2026-12-17T21:19:54.000Z",
-      "summary": "Flávio Dino pede ao TRE-PR explicações sobre diplomação de Deltan Dallagnol; entenda O ministro Flávio Dino, do Supremo Tribunal Federal (STF), deu 24 horas para que o Tribunal Regional Eleitoral do Paraná (TRE-PR) dê explicações sobre a diplomação do senador ",
-      "source": "g1",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -383,38 +433,11 @@
       "type": "oficial"
     },
     {
-      "title": "Defesa de Maduro pede que Justiça dos EUA rejeite acusações",
-      "link": "https://www.poder360.com.br/poder-internacional/defesa-de-maduro-pede-que-justica-dos-eua-rejeite-acusacoes/",
-      "date": "2026-12-17T21:14:57.000Z",
-      "summary": "Ex-presidente venezuelano responde por narcoterrorismo, conspiração para importação de cocaína e crimes relacionados a armas",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Inframerica dá único lance, vence leilão e mantém administração do Aeroporto de Brasília",
       "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/17/inframerica-da-unico-lance-vence-leilao-e-mantem-administracao-do-aeroporto-de-brasilia.ghtml",
       "date": "2026-12-17T21:10:21.000Z",
       "summary": "Vista aérea do Aeroporto de Brasília Bento Viana/Inframerica A Inframerica, atual administradora do Aeroporto Internacional de Brasília — Presidente Juscelino Kubitschek, venceu nesta quinta-feira (17) o leilão para a renegociação do contrato de concessão do t",
       "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quais são os Estados com os melhores indicadores de gestão do País? Veja ranking",
-      "link": "https://www.estadao.com.br/economia/quais-sao-os-estados-com-os-melhores-indicadores-de-gestao-do-pais-veja-ranking-da-macroplan/",
-      "date": "2026-12-17T21:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Decisão do ministro André Mendonça pode levar Ternium a pagar indenização bilionária à CSN",
-      "link": "https://www.estadao.com.br/economia/decisao-do-ministro-andre-mendonca-pode-levar-ternium-a-pagar-indenizacao-bilionaria-a-csn/",
-      "date": "2026-12-17T20:59:56.000Z",
-      "summary": "",
-      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -482,31 +505,13 @@
       "type": "oficial"
     },
     {
-      "title": "TSE tem maioria para impedir posse de Deltan Dallagnol como senador, mas Mendonça suspende julgamento e parlamentar é diplomado",
-      "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T19:37:15.000Z",
-      "summary": "Ex-procurador foi diplomado pelo TRE do Paraná, mas tendência é que perca mandato",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
+      "title": "Suplente de Eunício Oliveira pede para reabrir sistema e indicar emendas após morte de deputado",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/suplente-de-eunicio-oliveira-pede-para-reabrir-sistema-e-indicar-emendas-apos-morte-de-deputado/",
+      "date": "2026-12-17T19:24:05.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
       "type": "imprensa"
-    },
-    {
-      "title": "Nova maquete do Congresso substitui a que foi quebrada no 8 de janeiro na Câmara",
-      "link": "https://www.camara.leg.br/noticias/1331108-nova-maquete-do-congresso-substitui-a-que-foi-quebrada-no-8-de-janeiro-na-camara",
-      "date": "2026-12-17T19:29:00.000Z",
-      "summary": "Também foi inaugurada a exposição Monumentais, sobre a construção de Brasília",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão aprova acesso gratuito de entregadores de aplicativos a agua potável e sanitários",
-      "link": "https://www.camara.leg.br/noticias/1331051-comissao-aprova-acesso-gratuito-de-entregadores-de-aplicativos-a-agua-potavel-e-sanitarios",
-      "date": "2026-12-17T19:25:00.000Z",
-      "summary": "O projeto de lei poderá seguir para o Senado Federal",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
     },
     {
       "title": "Congresso dos EUA derruba veto de Trump à abertura de arquivos Epstein",
@@ -515,6 +520,15 @@
       "summary": "Resultado é lido como sinal da influência reduzida do republicano em Washington.",
       "source": "DW Brasil",
       "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Congresso aprova Orçamento 2027 com recorde de R$ 69 bilhões em emendas parlamentares",
+      "link": "https://www.estadao.com.br/economia/comissao-do-congresso-aprova-orcamento-2027-com-recorde-de-r-69-bilhoes-em-emendas-parlamentares/",
+      "date": "2026-12-17T18:13:05.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
