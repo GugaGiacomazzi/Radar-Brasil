@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T08:40:00.693Z",
+  "updated": "2026-12-19T14:41:37.098Z",
   "market": {
     "ibov": {
       "price": 165061.4,
       "pct": 0.02,
-      "time": "2026-12-19T08:38:55.371Z",
+      "time": "2026-12-19T14:41:30.538Z",
       "history": [
         {
           "d": "2026-11-19",
@@ -145,11 +145,173 @@
   },
   "news": [
     {
-      "title": "Instituto Nacional de IA começará a funcionar em janeiro no Recife",
-      "link": "https://www.poder360.com.br/poder-tech/instituto-nacional-de-ia-comecara-a-funcionar-em-janeiro-no-recife/",
-      "date": "2026-12-19T08:10:36.000Z",
-      "summary": "Projeto terá investimento inicial de R$ 120 milhões para desenvolver infraestrutura tecnológica nacional",
+      "title": "Eduardo diz que Nikolas quer evitar confronto com Bolsonaro",
+      "link": "https://www.poder360.com.br/poder-congresso/eduardo-diz-que-nikolas-quer-evitar-confronto-com-bolsonaro/",
+      "date": "2026-12-19T14:31:37.000Z",
+      "summary": "Ex-deputado afirma que congressista tenta se afastar dos filhos do ex-presidente, mas não tem coragem de romper com o pai",
       "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF condena Tagliaferro, ex-assessor de Moraes, a 11 anos de prisão",
+      "link": "https://www.poder360.com.br/poder-justica/stf-condena-tagliaferro-ex-assessor-de-moraes-a-11-anos-de-prisao/",
+      "date": "2026-12-19T14:24:57.000Z",
+      "summary": "Primeira Turma encerra neste sábado (19.dez) julgamento virtual e fixa pena para ex-aliado do ministro",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ataque cibernético atinge dados de passageiros da empresa pública de trens da Espanha",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/ataque-cibernetico-atinge-dados-de-passageiros-da-empresa-publica-de-trens-da-espanha.shtml",
+      "date": "2026-12-19T14:22:00.000Z",
+      "summary": "A Renfe, empresa ferroviária pública da Espanha, afirmou neste sábado (19) ter sofrido um ciberataque que comprometeu informações de alguns usuários, em meio a uma onda de ataques semelhantes contra empresas e órgãos espanhóis. A companhia não informou quantas",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "TRE-PR diz que só foi notificado sobre Deltan após início da diplomação do senador eleito",
+      "link": "https://www.estadao.com.br/politica/tre-pr-diz-que-so-foi-notificado-sobre-deltan-apos-inicio-da-diplomacao-do-senador-eleito/",
+      "date": "2026-12-19T14:03:22.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Delator do Master tem autorização para reorganizar teia de fundos e recuperar até R$ 18 bi",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/delator-do-master-tem-autorizacao-para-reorganizar-teia-de-fundos-e-recuperar-ate-r-18-bi.shtml",
+      "date": "2026-12-19T14:03:00.000Z",
+      "summary": "O fundador da Reag, João Carlos Mansur, recebeu autorização dentro de seu acordo de colaboração premiada no caso Master para reestruturar a teia de fundos que ele mesmo representa, com o compromisso de devolver um valor entre R$ 15 bilhões e R$ 18 bilhões como",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Anthropic diz que ampliou limitações do Claude em pesquisas de inteligência artificial",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-diz-que-ampliou-limitacoes-do-claude-em-pesquisas-de-inteligencia-artificial.shtml",
+      "date": "2026-12-19T14:02:00.000Z",
+      "summary": "A Anthropic afirmou nesta sexta-feira (18) que está ampliando as salvaguardas para o uso do Claude em pesquisas sobre inteligência artificial. A empresa também diz que bloqueará pesquisas de pré-treinamento em seu próximo lançamento Opus para grandes modelos d",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bolsonaro pede para receber Jair Renan e família de Michelle no Natal",
+      "link": "https://www.poder360.com.br/poder-gente/bolsonaro-pede-para-receber-jair-renan-e-familia-de-michelle-no-natal/",
+      "date": "2026-12-19T13:47:41.000Z",
+      "summary": "Pedido do ex-presidente inclui os pais e irmãos da ex-primeira-dama e senadora eleita",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Jovens temem que a IA roube empregos, e dados mostram que eles têm razão",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/jovens-temem-que-a-ia-roube-empregos-e-dados-mostram-que-eles-tem-razao.shtml",
+      "date": "2026-12-19T13:42:00.000Z",
+      "summary": "Durante três décadas, um emprego em TI representou um caminho para uma vida melhor na Índia. Milhões de graduados em engenharia ou computação conseguiram cargos de nível inicial na área de tecnologia que abriram caminho para uma nova classe média no país mais ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Militar americano condenado por fraude ao apostar na captura de Maduro",
+      "link": "https://www.dw.com/pt-br/militar-americano-condenado-por-fraude-ao-apostar-na-captura-de-maduro/a-80266353?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-19T13:40:00.000Z",
+      "summary": "Membro das Forças Especiais dos EUA teria usado informações privilegiadas sobre planos de captura do presidente venezuelano para ganhar mais de 400 mil dólares na plataforma de apostas Polymarket.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "França tem novo dia de protestos contra alto custo de vida; assista",
+      "link": "https://www.poder360.com.br/poder-internacional/franca-tem-novo-dia-de-protestos-contra-alto-custo-de-vida-assista/",
+      "date": "2026-12-19T13:38:42.000Z",
+      "summary": "Governo mobilizou 70.000 integrantes das forças de segurança após convocação do \"Natal do povo\"",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF condena ex-assessor de Moraes no TSE a 11 anos e 4 meses de prisão",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml",
+      "date": "2026-12-19T13:12:00.000Z",
+      "summary": "A Primeira Turma do STF (Supremo Tribunal Federal) condenou o ex-assessor do TSE (Tribunal Superior Eleitoral) Eduardo Tagliaferro a 11 anos e quatro meses de prisão por vazamento de mensagens de integrantes do gabinete do ministro Alexandre de Moraes e por ob",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Pena de morte para CNPJ",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pena-de-morte-para-cnpj/",
+      "date": "2026-12-19T13:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bastidores: Conselho da Nvidia conversou com governo Trump antes de trazer Jensen Huang de volta",
+      "link": "https://www.estadao.com.br/economia/conselho-nvidia-governo-trump-jensen-huang-ceo/",
+      "date": "2026-12-19T12:15:22.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Como duas amigas transformaram 'febre' por picles em negócio de US$ 8 milhões",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/como-duas-amigas-transformaram-febre-por-picles-em-negocio-de-us-8-milhoes.ghtml",
+      "date": "2026-12-19T12:03:37.000Z",
+      "summary": "Leah Marcus e Yasaman Bakhtiar afirmam que o sucesso do negócio vai muito além da venda de picles good girl snacks Leah Marcus e Yasaman Bakhtiar afirmam que o sucesso do negócio vai muito além da venda de picles good girl snacks Em 2023, Leah Marcus e Yasaman",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "A Constituição e a vírgula",
+      "link": "https://www.estadao.com.br/politica/fernando-schuler/a-constituicao-e-a-virgula/",
+      "date": "2026-12-19T12:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Integridade corporativa: o desafio de monitorar terceirizadas preocupa empresas e expõe a riscos",
+      "link": "https://www.estadao.com.br/economia/governanca/integridade-corporativa-o-desafio-de-monitorar-terceirizadas-preocupa-empresas-expostas-a-riscos/",
+      "date": "2026-12-19T12:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bruno Moretti defende superávit fiscal e rebate previsões do IFI",
+      "link": "https://www.estadao.com.br/economia/bruno-moretti-defende-superavit-fiscal-e-rebate-previsoes-do-ifi/",
+      "date": "2026-12-19T11:58:25.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Trump quer deportar mais de 4 mil refugiados somalianos",
+      "link": "https://www.dw.com/pt-br/governo-trump-quer-deportar-mais-de-4-mil-refugiados-somalianos/a-80266025?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-19T11:37:00.000Z",
+      "summary": "Departamento de Estado alega que comunidade representa \"ameaça terrorista persistente\" aos EUA. ONG afirma que, antes da decisão, autoridades já haviam paralisado análise de pedidos de residência de cidadãos somalianos.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "O teto que virou piso",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/o-teto-que-virou-piso/",
+      "date": "2026-12-19T11:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -181,46 +343,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Shoppings terão horários especiais até o Natal; veja atendimento na reta final",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/shoppings-terao-horarios-especiais-ate-o-natal-veja-atendimento-na-reta-final.shtml",
-      "date": "2026-12-19T07:00:00.000Z",
-      "summary": "Com o crescimento da demanda e a expectativa de alta nas vendas, parte dos shopping centers alteram o horário de atendimento neste fim de ano. Segundo levantamento da Abrasce (Associação Brasileira de Shopping Centers), 85% dos estabelecimentos devem funcionar",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Financial Times elege Dario e Daniela Amodei como Pessoas do Ano",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/financial-times-elege-dario-e-daniela-amodei-como-pessoas-do-ano.shtml",
-      "date": "2026-12-19T07:00:00.000Z",
-      "summary": "Nunca foi pelo dinheiro, embora tenham ganhado muito com isso. É algo em que parecem concordar as pessoas que conhecem Dario e Daniela Amodei, os irmãos que conduziram sua empresa, a Anthropic, à linha de frente da revolução da inteligência artificial. Leia ma",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "BTG, empresas e ONGs ambientais pedem a Trabuco secretaria para destravar investimentos verdes",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/btg-empresas-e-ongs-ambientais-pedem-a-trabuco-secretaria-para-destravar-investimentos-verdes.shtml",
-      "date": "2026-12-19T07:00:00.000Z",
-      "summary": "Organizações ambientalistas e empresas entregaram nesta sexta-feira (18) uma carta a Luiz Carlos Trabuco, futuro ministro da Fazenda no quarto governo Lula (PT), com propostas para acelerar investimentos verdes. O banco BTG Pactual, a Confederação Nacional da ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
       "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/seu-chefe-pode-ler-suas-conversas-com-o-chatgpt-entenda-os-limites-do-monitoramento.ghtml",
       "date": "2026-12-19T06:00:01.000Z",
       "summary": "Gravidez, mulher grávida. Reprodução/DPESP A Justiça do Trabalho de São Paulo manteve a demissão por justa causa de uma funcionária grávida que apresentou uma declaração médica adulterada para justificar uma falta. Durante a investigação, a empresa encontrou, ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Câmara aprova projeto que permite dirigir a partir dos 16 anos; veja o que falta para virar lei",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/19/camara-aprova-projeto-que-permite-dirigir-a-partir-dos-16-anos-veja-o-que-falta-para-virar-lei.ghtml",
-      "date": "2026-12-19T06:00:01.000Z",
-      "summary": "Projeto de lei que libera permissão de dirigir a jovens de 16 anos vai para o Senado. Mateus Xavier/g1 Bahia A Câmara dos Deputados aprovou na quinta-feira (17) um projeto de lei que permite que adolescentes de 16 e 17 anos dirijam carros antes de obter a Cart",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
@@ -253,119 +379,11 @@
       "type": "imprensa"
     },
     {
-      "title": "Ex-CEO da GE preso na Lava Jato e solto pelo STF diz que pensou em se matar: 'não acredito na Justiça'",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/ex-ceo-da-ge-preso-na-lava-jato-e-solto-pelo-stf-diz-que-pensou-em-se-matar-nao-acredito-na-justica.shtml",
-      "date": "2026-12-19T02:00:00.000Z",
-      "summary": "\"Gostei do seu tênis.\" Leia mais (12/18/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula critica relação “promíscua” dos partidos com o dinheiro público",
-      "link": "https://www.poder360.com.br/poder-governo/lula-condena-relacao-promiscua-dos-partidos-com-o-dinheiro-publico/",
-      "date": "2026-12-19T01:43:26.000Z",
-      "summary": "Presidente condenou financiamento público dos partidos; sua campanha à reeleição recebeu R$ 126,2 milhões dos 2 fundos",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Erika Hilton diz que PT receberá “soldados e soldadas valorosos”",
-      "link": "https://www.poder360.com.br/poder-partidos-politicos/erika-hilton-diz-que-pt-recebera-soldados-e-soldadas-valorosos/",
-      "date": "2026-12-19T01:25:27.000Z",
-      "summary": "Deputada defende ampliar a atuação da militância nas ruas e enfrentar a extrema direita durante o 4º mandato de Lula",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "TRE-PR diz a Dino que só foi comunicado de decisão da 1ª Turma após início da diplomação de Deltan",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/tre-pr-diz-a-dino-que-so-foi-comunicado-de-decisao-da-1a-turma-apos-inicio-da-diplomacao-de-deltan.shtml",
-      "date": "2026-12-19T01:15:00.000Z",
-      "summary": "O presidente do TRE-PR (Tribunal Regional Eleitoral do Paraná), desembargador Luciano Souza, apresentou nesta sexta-feira (18) as explicação ao ministro Flávio Dino, do STF (Supremo Tribunal Federal), sobre o fato de a corte ter diplomado o senador eleito Delt",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula diz que governo paulista é ‘plagiador de projetos’ sem mencionar Tarcísio",
-      "link": "https://www.estadao.com.br/politica/lula-diz-governo-paulista-plagiar-projetos-sem-mencionar-tarcisio-nprp/",
-      "date": "2026-12-19T01:12:44.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
-      "link": "https://www.estadao.com.br/economia/pib-fraco-nao-basta-para-cortar-juros-o-ritmo-da-economia-sem-pressionar-a-inflacao-esta-diminuindo/",
-      "date": "2026-12-19T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "A surpresa de 2026 não foi a ausência de crises, mas a capacidade do mundo de conviver com elas",
-      "link": "https://www.estadao.com.br/economia/fabio-gallo/a-surpresa-de-2026-nao-foi-a-ausencia-de-crises-mas-a-capacidade-do-mundo-de-conviver-com-elas/",
-      "date": "2026-12-19T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula diz que aumento de emendas é ‘quase um assalto’ e que essa será a ‘primeira briga’ do governo",
-      "link": "https://www.estadao.com.br/politica/lula-diz-que-aumento-de-emendas-e-quase-um-assalto-e-que-essa-sera-a-primeira-briga-do-governo/",
-      "date": "2026-12-19T00:56:25.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ao se filiar ao PT, Boulos diz ter revisto sua visão sobre a esquerda",
-      "link": "https://www.poder360.com.br/poder-partidos-politicos/ao-se-filiar-ao-pt-boulos-diz-ter-revisto-sua-visao-sobre-a-esquerda/",
-      "date": "2026-12-19T00:55:58.000Z",
-      "summary": "Ministro diz que a experiência nos movimentos sociais o fez rever suas posições políticas e reconhecer a importância do diálogo",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Carla Zambelli relata visita de Michelle Bolsonaro na Itália: ‘Nem tudo deve ser revelado'",
-      "link": "https://www.estadao.com.br/politica/carla-zambelli-relata-visita-michelle-bolsonaro-italia-novembro-nprp/",
-      "date": "2026-12-19T00:47:19.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Congresso aprova 21 medidas em uma semana diminuindo potência do pacote de ajuste fiscal",
-      "link": "https://www.estadao.com.br/economia/congresso-aprova-21-medidas-em-uma-semana-diminuindo-potencia-do-pacote-de-ajuste-fiscal/",
-      "date": "2026-12-19T00:42:38.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
       "link": "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
       "date": "2026-12-19T00:34:44.000Z",
       "summary": "Lula e parlamentares que eram do PSOL e se filiaram ao PT em evento no ABC Paulista João de Mari/g1 O presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (18) o montante destinado às emendas parlamentares no Orçamento da União de 2027, aprovad",
       "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Com presença de Lula, Boulos e Erika Hilton se filiam ao PT e prometem honrar militância do partido",
-      "link": "https://www.estadao.com.br/politica/com-presenca-de-lula-boulos-e-erika-hilton-se-filiam-ao-pt-e-prometem-honrar-militancia-do-partido/",
-      "date": "2026-12-19T00:30:01.000Z",
-      "summary": "",
-      "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -379,6 +397,15 @@
       "type": "imprensa"
     },
     {
+      "title": "BC limita a R$ 7 mil transferências feitas à noite, em feriados e fins de semana para evitar fraudes",
+      "link": "https://www.estadao.com.br/economia/resolucao-do-bc-limita-uso-de-recursos-recebidos-a-noite-e-aos-finais-de-semana-para-evitar-fraudes/",
+      "date": "2026-12-18T22:23:42.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
       "title": "Luigi Mangione é condenado a 35 anos de prisão por morte de CEO de empresa de plano de saúde",
       "link": "https://www.bbc.com/portuguese/articles/cmly5y30n137o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-18T21:49:26.000Z",
@@ -386,6 +413,24 @@
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova projeto que inclui diretrizes da Visão Zero no Código de Trânsito e reduz limites de velocidade",
+      "link": "https://www.camara.leg.br/noticias/1331636-comissao-aprova-projeto-que-inclui-diretrizes-da-visao-zero-no-codigo-de-transito-e-reduz-limites-de-velocidade",
+      "date": "2026-12-18T21:43:00.000Z",
+      "summary": "A proposta pode seguir para a análise do Senado, a menos que haja recurso para votação no Plenário da Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Novo Enamed testa os limites da formação de médicos",
+      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/novo-enamed-testa-os-limites-da-formacao-de-medicos",
+      "date": "2026-12-18T21:39:45.000Z",
+      "summary": "",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
     },
     {
       "title": "Muito além da AfD na Alemanha: onde a ultradireita avança na Europa",
@@ -406,6 +451,15 @@
       "type": "imprensa"
     },
     {
+      "title": "BC reforça regras de prevenção a fraudes em transações de pagamento",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21369/nota",
+      "date": "2026-12-18T21:11:33.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
       "title": "Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’",
       "link": "https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml",
       "date": "2026-12-18T20:55:59.000Z",
@@ -413,6 +467,33 @@
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
+    },
+    {
+      "title": "Defesa do fortalecimento da indústria da informação no DF marca sessão especial",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/defesa-do-fortalecimento-da-industria-da-informacao-no-df-marca-sessao-especial",
+      "date": "2026-12-18T20:27:34.000Z",
+      "summary": "Senadores defenderam nesta sexta-feira (18) a criação de instrumentos legislativos que ajudem a construir um ambiente favorável para que a tecnologia possa avançar, gerar oportunidades e transformar a vida das pessoas em todo o país. A defesa foi feita durante",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão de Constituição e Justiça aprova criação da Central do Jovem Trabalhador Inovador",
+      "link": "https://www.camara.leg.br/noticias/1331591-comissao-de-constituicao-e-justica-aprova-criacao-da-central-do-jovem-trabalhador-inovador",
+      "date": "2026-12-18T20:23:00.000Z",
+      "summary": "O texto pode seguir para a análise do Senado, salvo se houver recurso para votação no Plenário da Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Senadores criticam suspensão de insumos importados para 'canetas emagrecedoras'",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/senadores-criticam-suspensao-de-insumos-importados-para-canetas-emagrecedoras",
+      "date": "2026-12-18T19:58:33.000Z",
+      "summary": "A suspensão da importação de insumos usados na manipulação de medicamentos para emagrecimento foi criticada por senadores nesta sexta-feira (18). Eles argumentaram que a medida pode prejudicar o tratamento de pessoas com obesidade. O questionamento foi apresen",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
     },
     {
       "title": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
@@ -433,13 +514,31 @@
       "type": "imprensa"
     },
     {
-      "title": "Por que o krill antártico é uma das criaturas mais importantes do planeta — e muitos nem ouviram falar dele",
-      "link": "https://www.bbc.com/portuguese/articles/cmwy4dek540lo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-18T18:39:14.000Z",
-      "summary": "Boa parte da vida da Antártida depende do krill. Ele sustenta uma cadeia alimentar essencial e desempenha papel fundamental para o equilíbrio do planeta.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
+      "title": "Comissão aprova inclusão da prevenção de problemas reprodutivos na Lei do Planejamento Familiar",
+      "link": "https://www.camara.leg.br/noticias/1331628-comissao-aprova-inclusao-da-prevencao-de-problemas-reprodutivos-na-lei-do-planejamento-familiar",
+      "date": "2026-12-18T19:25:00.000Z",
+      "summary": "A proposta pode seguir para a análise do Senado, salvo se houver recurso para votação no Plenário da Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Relatora prevê herança digital e regime de bens 'sob medida' no Código Civil",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/relatora-preve-heranca-digital-e-regime-de-bens-sob-medida-no-codigo-civil",
+      "date": "2026-12-18T19:15:52.000Z",
+      "summary": "Casais poderão montar um regime de bens próprio, e o casamento de menores de 18 anos deixará de ser permitido. As mudanças constam do relatório da senadora Soraya Thronicke (PSB-MS) sobre direito das famílias e das sucessões na atualização do Código Civil, apr",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
+      "link": "https://www.camara.leg.br/noticias/1331588-comissao-aprova-reconhecimento-de-direitos-previdenciarios-a-mulheres-da-pesca-artesanal",
+      "date": "2026-12-18T18:30:00.000Z",
+      "summary": "Proposta segue para análise do Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
     },
     {
       "title": "Alemanha amplia poderes de agências de espionagem",
@@ -451,13 +550,13 @@
       "type": "imprensa"
     },
     {
-      "title": "Petrobras: óleo de cozinha vai virar diesel coprocessado e combustível de aviação, diz Magda",
-      "link": "https://www.estadao.com.br/economia/negocios/petrobras-oleo-de-cozinha-vai-virar-diesel-coprocessado-e-combustivel-de-aviacao-diz-magda/",
-      "date": "2026-12-18T16:53:48.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
+      "title": "Comissão aprova criação de programa de parentalidade consciente para pais em processo de divórcio",
+      "link": "https://www.camara.leg.br/noticias/1331540-comissao-aprova-criacao-de-programa-de-parentalidade-consciente-para-pais-em-processo-de-divorcio",
+      "date": "2026-12-18T17:25:00.000Z",
+      "summary": "Texto segue em análise na Câmara dos Deputado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
     },
     {
       "title": "Economia do Irã encolhe quase 11% com guerra e bloqueio dos EUA",
@@ -469,22 +568,13 @@
       "type": "imprensa"
     },
     {
-      "title": "Japão anuncia maior programa de expansão militar do pós-guerra",
-      "link": "https://www.dw.com/pt-br/japão-anuncia-maior-programa-de-expansão-militar-do-pós-guerra/a-80262690?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-18T16:28:00.000Z",
-      "summary": "Nova estratégia de segurança, com investimentos em armamentos, drones e até em submarinos de propulsão nuclear, é divulgada em meio a tensões crescentes com a China e a Coreia do Norte.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governadores da Alemanha abrem caminho para avaliar proibição da AfD",
-      "link": "https://www.dw.com/pt-br/governadores-da-alemanha-abrem-caminho-para-avaliar-proibição-da-afd/a-80262720?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-18T14:23:00.000Z",
-      "summary": "Câmara alta do Parlamento pede ao governo federal a criação de uma comissão para avaliar banimento da AfD ou exclusão do partido de ultradireita de mecanismos de financiamento público.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
+      "title": "Comissão de Constituição e Justiça aprova proibição gradual do uso de amálgama na odontologia",
+      "link": "https://www.camara.leg.br/noticias/1331453-comissao-de-constituicao-e-justica-aprova-proibicao-gradual-do-uso-de-amalgama-na-odontologia",
+      "date": "2026-12-18T16:17:00.000Z",
+      "summary": "Projeto poderá seguir para o Senado, a menos que haja recurso para ser votado pelo Plenário da Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
     },
     {
       "title": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
@@ -496,10 +586,37 @@
       "type": "imprensa"
     },
     {
-      "title": "Oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
+      "title": "BC divulga Estatísticas do Setor Externo à imprensa",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21367/nota",
+      "date": "2026-12-18T11:33:05.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
+      "title": "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
       "link": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-18T11:25:23.000Z",
       "summary": "O presidente americano teve uma prévia esta semana de como será governar com um Congresso hostil a partir do próximo mês.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "CMN aprova aperfeiçoamentos nas regras de autorização para instituições do Sistema Financeiro Nacional",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21366/nota",
+      "date": "2026-12-17T21:19:24.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
+      "title": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T16:42:16.000Z",
+      "summary": "O presidente Lula já anunciou quatro ministros para o seu quarto mandato, a partir de janeiro de 2027",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -511,6 +628,33 @@
       "summary": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
       "source": "ONU News",
       "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A.",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21364/nota",
+      "date": "2026-12-17T11:23:32.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
+      "title": "BC divulga o Relatório de Política Monetária",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21363/nota",
+      "date": "2026-12-17T11:01:11.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
+      "title": "BC divulga Fluxo cambial mensal e IBCR de outubro",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21361/nota",
+      "date": "2026-12-16T17:32:19.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
       "type": "oficial"
     },
     {
@@ -560,16 +704,7 @@
     }
   ],
   "errors": [
-    "Selic (SGS 432): Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "IPCA 12m (SGS 13522): Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "Dívida/PIB (SGS 13762): Unexpected token '<', \"<?xml vers\"... is not valid JSON",
-    "Dívida R$ (SGS 13761): Unexpected token '<', \"<?xml vers\"... is not valid JSON",
     "feed CNN Brasil: HTTP 404",
-    "feed CNN Brasil: HTTP 404",
-    "feed Planalto (governo): fetch failed",
-    "feed Banco Central: nenhum item no feed (endereço mudou?)",
-    "feed Gov.br · Economia (governo): fetch failed",
-    "feed Agência Câmara: fetch failed",
-    "feed Agência Senado: fetch failed"
+    "feed CNN Brasil: HTTP 404"
   ]
 }
