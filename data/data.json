@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-18T23:28:29.341Z",
+  "updated": "2026-12-19T08:40:00.693Z",
   "market": {
     "ibov": {
       "price": 165061.4,
       "pct": 0.02,
-      "time": "2026-12-18T23:27:45.264Z",
+      "time": "2026-12-19T08:38:55.371Z",
       "history": [
-        {
-          "d": "2026-11-18",
-          "c": 167537.95
-        },
         {
           "d": "2026-11-19",
           "c": 166376.43
@@ -92,7 +88,7 @@
         },
         {
           "d": "2026-12-18",
-          "c": 165061.4063
+          "c": 165061.41
         }
       ]
     },
@@ -149,18 +145,225 @@
   },
   "news": [
     {
-      "title": "Conselho da Nvidia diz ao Congresso que teve de trazer Jensen Huang de volta",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/conselho-da-nvidia-diz-ao-congresso-que-teve-de-trazer-jensen-huang-de-volta.shtml",
-      "date": "2026-12-18T23:07:00.000Z",
-      "summary": "A Nvidia disse ao Congresso nesta semana que sua decisão de reconduzir Jensen Huang ao cargo de CEO foi motivada pelas circunstâncias do momento: não havia um substituto óbvio, e o conselho temia pelo futuro da empresa sem ele. Leia mais (12/18/2026 - 20h07)",
+      "title": "Instituto Nacional de IA começará a funcionar em janeiro no Recife",
+      "link": "https://www.poder360.com.br/poder-tech/instituto-nacional-de-ia-comecara-a-funcionar-em-janeiro-no-recife/",
+      "date": "2026-12-19T08:10:36.000Z",
+      "summary": "Projeto terá investimento inicial de R$ 120 milhões para desenvolver infraestrutura tecnológica nacional",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
+      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/19/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pela-internet.ghtml",
+      "date": "2026-12-19T08:00:00.000Z",
+      "summary": "Como proteger contas com gerenciadores de senha e chaves de acesso De supermercados e bancos até agências governamentais, a recente onda de ciberataques trouxe questões alarmantes sobre a verdadeira segurança dos nossos dados pessoais. E, com o aumento dos rec",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/19/porsche-bmw-e-viagens-ao-exterior-a-vida-de-fazendeiros-em-recuperacao-judicial.ghtml",
+      "date": "2026-12-19T08:00:00.000Z",
+      "summary": "Raijan Mascarello é fazendeiro e pediu recuperação judicial em 2025 no valor de R$ 180 milhões. Credores e o Ministério Público questionam estilo de vida marcado por viagens e corridas de Porsche. Reprodução/Redes sociais via BBC Em 8 de novembro, após uma man",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo pede e CGU retira de relatório menções a ministro do Trabalho em parceria com ONG",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-pede-e-cgu-retira-de-relatorio-mencoes-a-ministro-do-trabalho-em-parceria-com-ong.shtml",
+      "date": "2026-12-19T07:00:00.000Z",
+      "summary": "A CGU (Controladoria-Geral da União) atendeu a um pedido do Ministério do Trabalho do governo Lula (PT) e retirou trechos que citavam o ministro Luiz Marinho de um relatório que encontrou irregularidades em um contrato para retirar lixo do território indígena ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Shoppings terão horários especiais até o Natal; veja atendimento na reta final",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/shoppings-terao-horarios-especiais-ate-o-natal-veja-atendimento-na-reta-final.shtml",
+      "date": "2026-12-19T07:00:00.000Z",
+      "summary": "Com o crescimento da demanda e a expectativa de alta nas vendas, parte dos shopping centers alteram o horário de atendimento neste fim de ano. Segundo levantamento da Abrasce (Associação Brasileira de Shopping Centers), 85% dos estabelecimentos devem funcionar",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Sarney tem quadro estável e permanece em UTI em SP para tratar pneumonia e infecção urinária",
-      "link": "https://www.estadao.com.br/politica/sarney-tem-quadro-estavel-e-permanece-em-uti-em-sp-para-tratar-pneumonia-e-infeccao-urinaria-nprp/",
-      "date": "2026-12-18T22:57:57.000Z",
+      "title": "Financial Times elege Dario e Daniela Amodei como Pessoas do Ano",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/financial-times-elege-dario-e-daniela-amodei-como-pessoas-do-ano.shtml",
+      "date": "2026-12-19T07:00:00.000Z",
+      "summary": "Nunca foi pelo dinheiro, embora tenham ganhado muito com isso. É algo em que parecem concordar as pessoas que conhecem Dario e Daniela Amodei, os irmãos que conduziram sua empresa, a Anthropic, à linha de frente da revolução da inteligência artificial. Leia ma",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "BTG, empresas e ONGs ambientais pedem a Trabuco secretaria para destravar investimentos verdes",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/btg-empresas-e-ongs-ambientais-pedem-a-trabuco-secretaria-para-destravar-investimentos-verdes.shtml",
+      "date": "2026-12-19T07:00:00.000Z",
+      "summary": "Organizações ambientalistas e empresas entregaram nesta sexta-feira (18) uma carta a Luiz Carlos Trabuco, futuro ministro da Fazenda no quarto governo Lula (PT), com propostas para acelerar investimentos verdes. O banco BTG Pactual, a Confederação Nacional da ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/seu-chefe-pode-ler-suas-conversas-com-o-chatgpt-entenda-os-limites-do-monitoramento.ghtml",
+      "date": "2026-12-19T06:00:01.000Z",
+      "summary": "Gravidez, mulher grávida. Reprodução/DPESP A Justiça do Trabalho de São Paulo manteve a demissão por justa causa de uma funcionária grávida que apresentou uma declaração médica adulterada para justificar uma falta. Durante a investigação, a empresa encontrou, ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara aprova projeto que permite dirigir a partir dos 16 anos; veja o que falta para virar lei",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/19/camara-aprova-projeto-que-permite-dirigir-a-partir-dos-16-anos-veja-o-que-falta-para-virar-lei.ghtml",
+      "date": "2026-12-19T06:00:01.000Z",
+      "summary": "Projeto de lei que libera permissão de dirigir a jovens de 16 anos vai para o Senado. Mateus Xavier/g1 Bahia A Câmara dos Deputados aprovou na quinta-feira (17) um projeto de lei que permite que adolescentes de 16 e 17 anos dirijam carros antes de obter a Cart",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "PL da Misoginia parado na Câmara: impasse no governo, resistência de evangélicos e acordos descumpridos",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/19/pl-da-misoginia-parado-na-camara-impasse-no-governo-resistencia-de-evangelicos-e-acordos-descumpridos.ghtml",
+      "date": "2026-12-19T03:00:00.000Z",
+      "summary": "A equiparação entre racismo e misoginia O projeto de lei que criminaliza a mosoginia está em um impasse na Câmara dos Deputados. Depois de meses tentando chegar a um texto de consenso, a deputada Tabata Amaral (PSB-SP), relatora da proposta, recebeu a confirma",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "J&F e Amil assinam como primeiras patrocinadoras de shows da posse e pagam R$ 15 mi",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/jf-e-amil-assinam-como-primeiras-patrocinadoras-de-shows-da-posse-e-pagam-r-15-mi.shtml",
+      "date": "2026-12-19T02:00:00.000Z",
+      "summary": "A J&amp;F e a Amil fecharam os primeiros contratos com o governo federal como patrocinadoras do festival da posse de Lula. As duas vão pagar R$ 15 milhões para divulgar as marcas durante os shows previstos para o dia 5 de janeiro. Leia mais (12/18/2026 - 23h00",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-deve-manter-messias-na-agu-e-avalia-advogados-para-controladoria-geral-da-uniao.shtml",
+      "date": "2026-12-19T02:00:00.000Z",
+      "summary": "O presidente Lula (PT) deve manter Jorge Messias à frente da Advocacia-Geral da União (AGU) no seu próximo mandato. Além de contar com o ministro de confiança na equipe, a permanência de Messias na função permitirá que ele busque rearticular uma candidatura ca",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ex-CEO da GE preso na Lava Jato e solto pelo STF diz que pensou em se matar: 'não acredito na Justiça'",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/ex-ceo-da-ge-preso-na-lava-jato-e-solto-pelo-stf-diz-que-pensou-em-se-matar-nao-acredito-na-justica.shtml",
+      "date": "2026-12-19T02:00:00.000Z",
+      "summary": "\"Gostei do seu tênis.\" Leia mais (12/18/2026 - 23h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula critica relação “promíscua” dos partidos com o dinheiro público",
+      "link": "https://www.poder360.com.br/poder-governo/lula-condena-relacao-promiscua-dos-partidos-com-o-dinheiro-publico/",
+      "date": "2026-12-19T01:43:26.000Z",
+      "summary": "Presidente condenou financiamento público dos partidos; sua campanha à reeleição recebeu R$ 126,2 milhões dos 2 fundos",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Erika Hilton diz que PT receberá “soldados e soldadas valorosos”",
+      "link": "https://www.poder360.com.br/poder-partidos-politicos/erika-hilton-diz-que-pt-recebera-soldados-e-soldadas-valorosos/",
+      "date": "2026-12-19T01:25:27.000Z",
+      "summary": "Deputada defende ampliar a atuação da militância nas ruas e enfrentar a extrema direita durante o 4º mandato de Lula",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "TRE-PR diz a Dino que só foi comunicado de decisão da 1ª Turma após início da diplomação de Deltan",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/tre-pr-diz-a-dino-que-so-foi-comunicado-de-decisao-da-1a-turma-apos-inicio-da-diplomacao-de-deltan.shtml",
+      "date": "2026-12-19T01:15:00.000Z",
+      "summary": "O presidente do TRE-PR (Tribunal Regional Eleitoral do Paraná), desembargador Luciano Souza, apresentou nesta sexta-feira (18) as explicação ao ministro Flávio Dino, do STF (Supremo Tribunal Federal), sobre o fato de a corte ter diplomado o senador eleito Delt",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula diz que governo paulista é ‘plagiador de projetos’ sem mencionar Tarcísio",
+      "link": "https://www.estadao.com.br/politica/lula-diz-governo-paulista-plagiar-projetos-sem-mencionar-tarcisio-nprp/",
+      "date": "2026-12-19T01:12:44.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PIB fraco não basta para cortar juros: o ritmo da economia sem pressionar a inflação está diminuindo",
+      "link": "https://www.estadao.com.br/economia/pib-fraco-nao-basta-para-cortar-juros-o-ritmo-da-economia-sem-pressionar-a-inflacao-esta-diminuindo/",
+      "date": "2026-12-19T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "A surpresa de 2026 não foi a ausência de crises, mas a capacidade do mundo de conviver com elas",
+      "link": "https://www.estadao.com.br/economia/fabio-gallo/a-surpresa-de-2026-nao-foi-a-ausencia-de-crises-mas-a-capacidade-do-mundo-de-conviver-com-elas/",
+      "date": "2026-12-19T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula diz que aumento de emendas é ‘quase um assalto’ e que essa será a ‘primeira briga’ do governo",
+      "link": "https://www.estadao.com.br/politica/lula-diz-que-aumento-de-emendas-e-quase-um-assalto-e-que-essa-sera-a-primeira-briga-do-governo/",
+      "date": "2026-12-19T00:56:25.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ao se filiar ao PT, Boulos diz ter revisto sua visão sobre a esquerda",
+      "link": "https://www.poder360.com.br/poder-partidos-politicos/ao-se-filiar-ao-pt-boulos-diz-ter-revisto-sua-visao-sobre-a-esquerda/",
+      "date": "2026-12-19T00:55:58.000Z",
+      "summary": "Ministro diz que a experiência nos movimentos sociais o fez rever suas posições políticas e reconhecer a importância do diálogo",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Carla Zambelli relata visita de Michelle Bolsonaro na Itália: ‘Nem tudo deve ser revelado'",
+      "link": "https://www.estadao.com.br/politica/carla-zambelli-relata-visita-michelle-bolsonaro-italia-novembro-nprp/",
+      "date": "2026-12-19T00:47:19.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Congresso aprova 21 medidas em uma semana diminuindo potência do pacote de ajuste fiscal",
+      "link": "https://www.estadao.com.br/economia/congresso-aprova-21-medidas-em-uma-semana-diminuindo-potencia-do-pacote-de-ajuste-fiscal/",
+      "date": "2026-12-19T00:42:38.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
+      "date": "2026-12-19T00:34:44.000Z",
+      "summary": "Lula e parlamentares que eram do PSOL e se filiaram ao PT em evento no ABC Paulista João de Mari/g1 O presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (18) o montante destinado às emendas parlamentares no Orçamento da União de 2027, aprovad",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Com presença de Lula, Boulos e Erika Hilton se filiam ao PT e prometem honrar militância do partido",
+      "link": "https://www.estadao.com.br/politica/com-presenca-de-lula-boulos-e-erika-hilton-se-filiam-ao-pt-e-prometem-honrar-militancia-do-partido/",
+      "date": "2026-12-19T00:30:01.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
@@ -176,156 +379,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Convidado para o MEC, Fonteles construiu grupo educacional privado no Piauí",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/educacao/2026/12/convidado-para-o-mec-fonteles-construiu-grupo-educacional-privado-no-piaui.shtml",
-      "date": "2026-12-18T22:49:00.000Z",
-      "summary": "Convidado pelo presidente Lula para ser ministro da Educação, o governador reeleito do Piauí, Rafael Fonteles (PT), construiu um grupo educacional privado em Teresina com o qual sua família ainda mantém vínculos e é administrado por seus ex-sócios. Leia mais (",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "GM faz acordo para comprar fábrica de carros no Ceará",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/gm-faz-acordo-para-comprar-fabrica-de-carros-no-ceara.shtml",
-      "date": "2026-12-18T22:45:00.000Z",
-      "summary": "A General Motors anunciou nesta sexta-feira (18) um acordo para comprar a fábrica de veículos de Horizonte (CE), conhecida como Pace (Polo Automotivo do Ceará), do grupo nacional de comércio exterior Comexport que produz modelos eletrificados da marca sob cont",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Receita Federal limita uso de outros tributos para compensar CBS",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-limita-uso-de-outros-tributos-para-compensar-cbs.shtml",
-      "date": "2026-12-18T22:31:00.000Z",
-      "summary": "A Receita Federal divulgou parecer no qual afirma que as regras atuais de compensação de tributos federais não se aplicam integralmente à CBS (Contribuição sobre Bens e Serviços), que começa a ser cobrada em 1º de janeiro com a implementação da reforma tributá",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Rumo à Fazenda, Trabuco deixa presidência do conselho do Bradesco",
-      "link": "https://www.poder360.com.br/poder-economia/rumo-a-fazenda-trabuco-deixa-presidencia-do-conselho-do-bradesco/",
-      "date": "2026-12-18T22:27:50.000Z",
-      "summary": "Executivo deixa o banco para comandar a economia do governo federal em 2027; Alexandre Glüher assume a presidência do conselho",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "ANP tem maioria para reduzir poder da Petrobras no gás, mas pedido de vista adia decisão",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/anp-tem-maioria-para-reduzir-poder-da-petrobras-no-gas-mas-pedido-de-vista-adia-decisao.shtml",
-      "date": "2026-12-18T22:25:00.000Z",
-      "summary": "A diretoria da ANP (Agência Nacional do Petróleo, Gás Natural e Biocombustíveis) já tem maioria para aprovar programa que reduz o poder da Petrobras no mercado de gás natural. A decisão, porém, foi adiada nesta sexta-feira (18) por pedido de vista do diretor-g",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Resolução do BC limita uso de recursos recebidos à noite e aos finais de semana para evitar fraudes",
-      "link": "https://www.estadao.com.br/economia/resolucao-do-bc-limita-uso-de-recursos-recebidos-a-noite-e-aos-finais-de-semana-para-evitar-fraudes/",
-      "date": "2026-12-18T22:23:42.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Contribuinte do DF vai pagar a conta do rombo do Master",
-      "link": "https://www.estadao.com.br/politica/raquel-landim/contribuinte-do-df-vai-pagar-a-conta-do-rombo-do-master/",
-      "date": "2026-12-18T22:19:50.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bradesco confirma Alexandre Glüher como substituto de Trabuco na presidência do conselho",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/bradesco-confirma-alexandre-gluher-como-substituto-de-trabuco-na-presidencia-do-conselho.ghtml",
-      "date": "2026-12-18T22:17:47.000Z",
-      "summary": "Aplicativo do Bradesco Divulgação O Bradesco e a Bradespar, holding ligada ao banco, confirmaram nesta sexta-feira (18) que Alexandre da Silva Glüher substituirá Luiz Carlos Trabuco na presidência de seus conselhos de administração. Glüher já atuava como vice-",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Caixa vai abrir linha de liquidez de R$ 3 bilhões para salvar BRB",
-      "link": "https://www.poder360.com.br/poder-economia/caixa-vai-abrir-linha-de-liquidez-de-r-3-bilhoes-para-salvar-brb/",
-      "date": "2026-12-18T22:05:54.000Z",
-      "summary": "Acordo homologado por Luiz Fux estabelece a transferência de ativos ligados ao Master para estatal do DF",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Com vaias e faixas, diplomação de deputados em SP vira prévia de embates na Alesp",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/com-vaias-e-faixas-diplomacao-de-deputados-em-sp-vira-previa-de-embates-na-alesp.shtml",
-      "date": "2026-12-18T22:04:00.000Z",
-      "summary": "A diplomação dos deputados estaduais eleitos em São Paulo para o próximo mandato, ocorrida na Sala São Paulo, no centro da capital, nesta sexta-feira (18), foi uma prévia dos embates mais duros que parlamentares esperam no Legislativo paulista no ano que vem, ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bradesco: Trabuco oficializa saída do conselho de administração e Glüher assume cargo",
-      "link": "https://www.estadao.com.br/economia/negocios/bradesco-trabuco-oficializa-saida-do-conselho-de-administracao-e-gluher-assume-cargo/",
-      "date": "2026-12-18T21:55:18.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Luigi Mangione é condenado a 35 anos de prisão por morte de CEO de empresa de plano de saúde",
       "link": "https://www.bbc.com/portuguese/articles/cmly5y30n137o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-18T21:49:26.000Z",
       "summary": "Mangione se declarou culpado em agosto pelo assassinato de Brian Thompson, em dezembro de 2024. Thompson era CEO da UnitedHealthcare, uma das maiores empresas de plano de saúde dos EUA.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula promete prótese, e mulher diz: “Em 2005, o senhor falou a mesma coisa”",
-      "link": "https://www.poder360.com.br/poder-governo/lula-promete-protese-e-mulher-diz-em-2005-o-senhor-falou-a-mesma-coisa/",
-      "date": "2026-12-18T21:46:14.000Z",
-      "summary": "Em evento com catadores em São Paulo, presidente disse que mulher “vai ficar bonita” e “beijar” com o tratamento dental",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova projeto que inclui diretrizes da Visão Zero no Código de Trânsito e reduz limites de velocidade",
-      "link": "https://www.camara.leg.br/noticias/1331636-comissao-aprova-projeto-que-inclui-diretrizes-da-visao-zero-no-codigo-de-transito-e-reduz-limites-de-velocidade",
-      "date": "2026-12-18T21:43:00.000Z",
-      "summary": "A proposta pode seguir para a análise do Senado, a menos que haja recurso para votação no Plenário da Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml",
-      "date": "2026-12-18T21:40:12.000Z",
-      "summary": "Projeto do data center em Campinas (SP) Terranova O Brasil perdeu cerca de US$ 5 bilhões (R$ 28,4 bilhões) em investimentos previstos para a construção de novos data centers nos últimos seis meses. Outros US$ 10 bilhões (R$ 56,8 bilhões) também podem ser direc",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Novo Enamed testa os limites da formação de médicos",
-      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/novo-enamed-testa-os-limites-da-formacao-de-medicos",
-      "date": "2026-12-18T21:39:45.000Z",
-      "summary": "",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Mapfre renova patrocínio à Libertadores até 2030",
-      "link": "https://www.poder360.com.br/poder-sportsmkt/mapfre-renova-patrocinio-a-libertadores-ate-2030/",
-      "date": "2026-12-18T21:29:00.000Z",
-      "summary": "Acordo com a Conmebol inclui 5 novos torneios, entre eles a Libertadores Feminina e a Sub-20",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -347,33 +406,6 @@
       "type": "imprensa"
     },
     {
-      "title": "BC reforça regras de prevenção a fraudes em transações de pagamento",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21369/nota",
-      "date": "2026-12-18T21:11:33.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "Governo de SP dá início a PPP do novo centro administrativo e Afif recebe consórcio",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-de-sp-da-inicio-a-ppp-do-novo-centro-administrativo-e-afif-recebe-consorcio.shtml",
-      "date": "2026-12-18T21:00:00.000Z",
-      "summary": "A Arsesp (Agência Reguladora de Serviços Públicos do Estado de São Paulo) emitiu a ordem de serviço que deu início da concessão do Novo Centro Administrativo Campos Elíseos, complexo que a gestão Tarcísio de Freitas (Republicanos) construirá no centro da capit",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Oxxo cresce na praia: rede quer superar 100 lojas no litoral paulista em 2027",
-      "link": "https://www.estadao.com.br/economia/negocios/oxxo-praia-rede-superar-100-lojas-litoral-paulista-2027/",
-      "date": "2026-12-18T21:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’",
       "link": "https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml",
       "date": "2026-12-18T20:55:59.000Z",
@@ -381,78 +413,6 @@
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
-    },
-    {
-      "title": "Fux homologa acordo entre DF e União para salvar BRB com empréstimo de R$ 3 bi da Caixa; entenda",
-      "link": "https://www.estadao.com.br/economia/fux-homologa-acordo-entre-df-e-uniao-para-salvar-brb-com-emprestimo-de-r-3-bi-da-caixa-entenda/",
-      "date": "2026-12-18T20:30:18.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Defesa do fortalecimento da indústria da informação no DF marca sessão especial",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/defesa-do-fortalecimento-da-industria-da-informacao-no-df-marca-sessao-especial",
-      "date": "2026-12-18T20:27:34.000Z",
-      "summary": "Senadores defenderam nesta sexta-feira (18) a criação de instrumentos legislativos que ajudem a construir um ambiente favorável para que a tecnologia possa avançar, gerar oportunidades e transformar a vida das pessoas em todo o país. A defesa foi feita durante",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/18/como-divida-recorde-do-mexico-se-compara-a-do-brasil-e-outros-paises-da-america-latina.ghtml",
-      "date": "2026-12-18T20:25:52.000Z",
-      "summary": "Presidente do México, Claudia Sheinbaum, durante cúpula do G20 em dezembro de 2026. REUTERS/Jonathan Ernst A dívida pública mexicana atingiu em outubro seu nível mais alto dos últimos 35 anos: 57,4% do PIB do país, cerca de US$ 1 trilhão (R$ 5,8 trilhões), seg",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula promete prótese dentária, e mulher diz que já ouviu a mesma oferta do presidente em 2005",
-      "link": "https://www.estadao.com.br/politica/lula-promete-implante-dentario-e-mulher-responde-em-2005-o-senhor-falou-a-mesma-coisa-para-mim-nprp/",
-      "date": "2026-12-18T20:24:38.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão de Constituição e Justiça aprova criação da Central do Jovem Trabalhador Inovador",
-      "link": "https://www.camara.leg.br/noticias/1331591-comissao-de-constituicao-e-justica-aprova-criacao-da-central-do-jovem-trabalhador-inovador",
-      "date": "2026-12-18T20:23:00.000Z",
-      "summary": "O texto pode seguir para a análise do Senado, salvo se houver recurso para votação no Plenário da Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Moraes reduz pena de ‘Débora do Batom’ de 14 para 9 anos e 6 meses",
-      "link": "https://www.estadao.com.br/politica/moraes-reduz-pena-debora-do-batom-14-para-9-anos-6-meses-nprp/",
-      "date": "2026-12-18T20:21:59.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Milícias virtuais",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/demetriomagnoli/2026/12/milicias-virtuais.shtml",
-      "date": "2026-12-18T20:11:00.000Z",
-      "summary": "Classifiquei o \"Exército do Lula\" como milícia virtual presidencial destinada a produzir correntes de elogios ao governo e lançar fluidos tóxicos sobre vozes críticas no ambiente das redes sociais. Logo depois, num simulacro de entrevista conduzida pelo \"gener",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Senadores criticam suspensão de insumos importados para 'canetas emagrecedoras'",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/senadores-criticam-suspensao-de-insumos-importados-para-canetas-emagrecedoras",
-      "date": "2026-12-18T19:58:33.000Z",
-      "summary": "A suspensão da importação de insumos usados na manipulação de medicamentos para emagrecimento foi criticada por senadores nesta sexta-feira (18). Eles argumentaram que a medida pode prejudicar o tratamento de pessoas com obesidade. O questionamento foi apresen",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
     },
     {
       "title": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
@@ -473,42 +433,6 @@
       "type": "imprensa"
     },
     {
-      "title": "EUA colocam unidade da Megaspeed, pivô de escândalo da Nvidia, em lista de restrições",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/18/eua-colocam-unidade-da-megaspeed-pivo-de-escandalo-da-nvidia-em-lista-de-restricoes.ghtml",
-      "date": "2026-12-18T19:26:46.000Z",
-      "summary": "Megaspeed Reprodução/TV Globo Os Estados Unidos incluíram nesta sexta-feira (18) 47 empresas em sua lista de restrições comerciais. Entre elas, está uma unidade indonésia da Megaspeed, empresa de nuvem sediada em Singapura no centro do escândalo envolvendo a N",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova inclusão da prevenção de problemas reprodutivos na Lei do Planejamento Familiar",
-      "link": "https://www.camara.leg.br/noticias/1331628-comissao-aprova-inclusao-da-prevencao-de-problemas-reprodutivos-na-lei-do-planejamento-familiar",
-      "date": "2026-12-18T19:25:00.000Z",
-      "summary": "A proposta pode seguir para a análise do Senado, salvo se houver recurso para votação no Plenário da Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Relatora prevê herança digital e regime de bens 'sob medida' no Código Civil",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/relatora-preve-heranca-digital-e-regime-de-bens-sob-medida-no-codigo-civil",
-      "date": "2026-12-18T19:15:52.000Z",
-      "summary": "Casais poderão montar um regime de bens próprio, e o casamento de menores de 18 anos deixará de ser permitido. As mudanças constam do relatório da senadora Soraya Thronicke (PSB-MS) sobre direito das famílias e das sucessões na atualização do Código Civil, apr",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Lula decide que Audo Faleiro assumirá o comando do Itamaraty no lugar de Mauro Vieira",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/18/audo-faleiro-deve-assumir-comando-do-itamaraty-no-lugar-de-mauro-vieira-no-novo-mandato-de-lula.ghtml",
-      "date": "2026-12-18T18:58:58.000Z",
-      "summary": "Palácio do Itamaraty Reprodução/ Agência Brasília O assessor-chefe-adjunto da Assessoria Especial da Presidência, Audo Faleiro, deve assumir o Ministério das Relações Exteriores no próximo governo no lugar de Mauro Vieira. Ele foi o escolhido pelo presidente L",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Por que o krill antártico é uma das criaturas mais importantes do planeta — e muitos nem ouviram falar dele",
       "link": "https://www.bbc.com/portuguese/articles/cmwy4dek540lo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-18T18:39:14.000Z",
@@ -516,15 +440,6 @@
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
-      "link": "https://www.camara.leg.br/noticias/1331588-comissao-aprova-reconhecimento-de-direitos-previdenciarios-a-mulheres-da-pesca-artesanal",
-      "date": "2026-12-18T18:30:00.000Z",
-      "summary": "Proposta segue para análise do Senado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
     },
     {
       "title": "Alemanha amplia poderes de agências de espionagem",
@@ -536,21 +451,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Comissão aprova criação de programa de parentalidade consciente para pais em processo de divórcio",
-      "link": "https://www.camara.leg.br/noticias/1331540-comissao-aprova-criacao-de-programa-de-parentalidade-consciente-para-pais-em-processo-de-divorcio",
-      "date": "2026-12-18T17:25:00.000Z",
-      "summary": "Texto segue em análise na Câmara dos Deputado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Dosimetria: Moraes reduz pena de prisão de 'Débora do Batom' para 9 anos e seis meses",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/18/moraes-reduz-para-9-anos-e-seis-meses-pena-de-prisao-para-debora-do-batom.ghtml",
-      "date": "2026-12-18T17:14:18.000Z",
-      "summary": "Débora Rodrigues dos Santos é ré no STF por crimes como associação criminosa armada e golpe de Estado Reprodução O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), reduziu nesta sexta-feira (18) para 9 anos e seis meses de prisão a pena a cabel",
-      "source": "g1",
-      "cat": "politica",
+      "title": "Petrobras: óleo de cozinha vai virar diesel coprocessado e combustível de aviação, diz Magda",
+      "link": "https://www.estadao.com.br/economia/negocios/petrobras-oleo-de-cozinha-vai-virar-diesel-coprocessado-e-combustivel-de-aviacao-diz-magda/",
+      "date": "2026-12-18T16:53:48.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -572,15 +478,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Comissão de Constituição e Justiça aprova proibição gradual do uso de amálgama na odontologia",
-      "link": "https://www.camara.leg.br/noticias/1331453-comissao-de-constituicao-e-justica-aprova-proibicao-gradual-do-uso-de-amalgama-na-odontologia",
-      "date": "2026-12-18T16:17:00.000Z",
-      "summary": "Projeto poderá seguir para o Senado, a menos que haja recurso para ser votado pelo Plenário da Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Governadores da Alemanha abrem caminho para avaliar proibição da AfD",
       "link": "https://www.dw.com/pt-br/governadores-da-alemanha-abrem-caminho-para-avaliar-proibição-da-afd/a-80262720?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-18T14:23:00.000Z",
@@ -599,15 +496,6 @@
       "type": "imprensa"
     },
     {
-      "title": "BC divulga Estatísticas do Setor Externo à imprensa",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21367/nota",
-      "date": "2026-12-18T11:33:05.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
       "title": "Oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
       "link": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-18T11:25:23.000Z",
@@ -617,48 +505,12 @@
       "type": "imprensa"
     },
     {
-      "title": "CMN aprova aperfeiçoamentos nas regras de autorização para instituições do Sistema Financeiro Nacional",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21366/nota",
-      "date": "2026-12-17T21:19:24.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
       "title": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
       "date": "2026-12-17T12:00:00.000Z",
       "summary": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
       "source": "ONU News",
       "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Banco Central decreta Liquidação Extrajudicial da BK Instituição de Pagamento S.A.",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21364/nota",
-      "date": "2026-12-17T11:23:32.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "BC divulga o Relatório de Política Monetária",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21363/nota",
-      "date": "2026-12-17T11:01:11.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "BC divulga Fluxo cambial mensal e IBCR de outubro",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21361/nota",
-      "date": "2026-12-16T17:32:19.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
       "type": "oficial"
     },
     {
@@ -708,8 +560,16 @@
     }
   ],
   "errors": [
+    "Selic (SGS 432): Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "IPCA 12m (SGS 13522): Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "Dívida/PIB (SGS 13762): Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+    "Dívida R$ (SGS 13761): Unexpected token '<', \"<?xml vers\"... is not valid JSON",
     "feed CNN Brasil: HTTP 404",
     "feed CNN Brasil: HTTP 404",
-    "feed Gov.br · Economia (governo): HTTP 503"
+    "feed Planalto (governo): fetch failed",
+    "feed Banco Central: nenhum item no feed (endereço mudou?)",
+    "feed Gov.br · Economia (governo): fetch failed",
+    "feed Agência Câmara: fetch failed",
+    "feed Agência Senado: fetch failed"
   ]
 }
