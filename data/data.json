@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-19T14:41:37.098Z",
+  "updated": "2026-12-19T19:01:56.240Z",
   "market": {
     "ibov": {
       "price": 165061.4,
       "pct": 0.02,
-      "time": "2026-12-19T14:41:30.538Z",
+      "time": "2026-12-19T19:01:50.369Z",
       "history": [
         {
           "d": "2026-11-19",
@@ -145,74 +145,236 @@
   },
   "news": [
     {
-      "title": "Eduardo diz que Nikolas quer evitar confronto com Bolsonaro",
-      "link": "https://www.poder360.com.br/poder-congresso/eduardo-diz-que-nikolas-quer-evitar-confronto-com-bolsonaro/",
-      "date": "2026-12-19T14:31:37.000Z",
-      "summary": "Ex-deputado afirma que congressista tenta se afastar dos filhos do ex-presidente, mas não tem coragem de romper com o pai",
+      "title": "Janones apela a assédio judicial para manter viva a tropa",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/janones-apela-a-assedio-judicial-para-manter-viva-a-tropa.shtml",
+      "date": "2026-12-19T18:55:00.000Z",
+      "summary": "No dicionário há dois tipos de definição para a palavra milícia: tanto pode ser sinônimo de exército, tropa, batalhão, como traduzir o significado paramilitar de guerrilha, falange, legião arregimentada para determinada missão. Leia mais (12/19/2026 - 15h55)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Moraes reduz penas de Fátima de Tubarão e mais de 40 condenados pelo 8 de Janeiro no STF",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-reduz-penas-de-fatima-de-tubarao-e-mais-de-40-condenados-pelo-8-de-janeiro-no-stf.shtml",
+      "date": "2026-12-19T18:53:00.000Z",
+      "summary": "O ministro Alexandre de Moraes, do STF (Supremo Tribunal Federal), revisou mais 40 penas, referentes às mudanças da Lei da Dosimetria, impostas aos condenados do 8 de Janeiro por crimes contra o Estado democrático de Direito. Com isso, até o momento foram 107 ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo propõe adiar cobrança da reforma tributária para março",
+      "link": "https://www.poder360.com.br/poder-economia/governo-propoe-adiar-cobranca-da-reforma-tributaria-para-marco/",
+      "date": "2026-12-19T18:50:02.000Z",
+      "summary": "Acordo depende de homologação do STF e visa a estender testes por 2 meses, mantendo os impostos atuais até fevereiro",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "STF condena Tagliaferro, ex-assessor de Moraes, a 11 anos de prisão",
-      "link": "https://www.poder360.com.br/poder-justica/stf-condena-tagliaferro-ex-assessor-de-moraes-a-11-anos-de-prisao/",
-      "date": "2026-12-19T14:24:57.000Z",
-      "summary": "Primeira Turma encerra neste sábado (19.dez) julgamento virtual e fixa pena para ex-aliado do ministro",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ataque cibernético atinge dados de passageiros da empresa pública de trens da Espanha",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/infraestrutura/2026/12/ataque-cibernetico-atinge-dados-de-passageiros-da-empresa-publica-de-trens-da-espanha.shtml",
-      "date": "2026-12-19T14:22:00.000Z",
-      "summary": "A Renfe, empresa ferroviária pública da Espanha, afirmou neste sábado (19) ter sofrido um ciberataque que comprometeu informações de alguns usuários, em meio a uma onda de ataques semelhantes contra empresas e órgãos espanhóis. A companhia não informou quantas",
+      "title": "Inadimplência sobe e atinge 9,5 milhões de empresas em outubro, diz Serasa Experian",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inadimplencia-sobe-e-atinge-95-milhoes-de-empresas-em-outubro-diz-serasa-experian.shtml",
+      "date": "2026-12-19T18:46:00.000Z",
+      "summary": "A inadimplência atingiu 9,5 milhões de empresas brasileiras em outubro, segundo análises da Serasa Experian. O aumento é de 1% em relação a setembro, quando 9,4 milhões de CNPJs estavam inadimplentes. Leia mais (12/19/2026 - 15h46)",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "TRE-PR diz que só foi notificado sobre Deltan após início da diplomação do senador eleito",
-      "link": "https://www.estadao.com.br/politica/tre-pr-diz-que-so-foi-notificado-sobre-deltan-apos-inicio-da-diplomacao-do-senador-eleito/",
-      "date": "2026-12-19T14:03:22.000Z",
+      "title": "Governo vai pedir ao STF adiamento por 2 meses de nova etapa da reforma tributária",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
+      "date": "2026-12-19T18:38:00.000Z",
+      "summary": "O Ministério da Fazenda prepara uma proposta para adiar o início da reforma tributária por dois meses, apurou a Folha com um integrante do governo que trabalha na construção do texto. O acordo deve ser levado ao STF (Supremo Tribunal Federal) na segunda-feira ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Reforma tributária: governo e estados propõem adiar novo imposto federal sobre consumo e imposto do pecado para março",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
+      "date": "2026-12-19T18:35:06.000Z",
+      "summary": "O Ministério da Fazenda informou neste sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, representante dos estados, acolheu pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para p",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Neymar chama Nikolas Ferreira de “futuro presidente”",
+      "link": "https://www.poder360.com.br/poder-gente/neymar-chama-nikolas-ferreira-de-futuro-presidente/",
+      "date": "2026-12-19T18:20:39.000Z",
+      "summary": "Fala do jogador foi durante festa na 6ª feira (18.dez) em que estava ao lado do deputado",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Morre aos 98 anos ex-deputado José dos Santos Freire",
+      "link": "https://www.estadao.com.br/politica/morre-aos-98-anos-ex-deputado-jose-dos-santos-freire/",
+      "date": "2026-12-19T18:18:14.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Delator do Master tem autorização para reorganizar teia de fundos e recuperar até R$ 18 bi",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/delator-do-master-tem-autorizacao-para-reorganizar-teia-de-fundos-e-recuperar-ate-r-18-bi.shtml",
-      "date": "2026-12-19T14:03:00.000Z",
-      "summary": "O fundador da Reag, João Carlos Mansur, recebeu autorização dentro de seu acordo de colaboração premiada no caso Master para reestruturar a teia de fundos que ele mesmo representa, com o compromisso de devolver um valor entre R$ 15 bilhões e R$ 18 bilhões como",
-      "source": "Folha",
-      "cat": "economia",
+      "title": "Trump ameaça Coreia do Sul com retirada de tropas americanas",
+      "link": "https://www.dw.com/pt-br/trump-ameaça-coreia-do-sul-com-retirada-de-tropas-americanas/a-80266970?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-19T18:14:00.000Z",
+      "summary": "Presidente dos EUA quer que Seul pague mais pela presença militar americana e elimine superávit comercial. Ele anunciou encontro com líder norte-coreano Kim Jong-un para 2027.",
+      "source": "DW Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
-      "title": "Anthropic diz que ampliou limitações do Claude em pesquisas de inteligência artificial",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/anthropic-diz-que-ampliou-limitacoes-do-claude-em-pesquisas-de-inteligencia-artificial.shtml",
-      "date": "2026-12-19T14:02:00.000Z",
-      "summary": "A Anthropic afirmou nesta sexta-feira (18) que está ampliando as salvaguardas para o uso do Claude em pesquisas sobre inteligência artificial. A empresa também diz que bloqueará pesquisas de pré-treinamento em seu próximo lançamento Opus para grandes modelos d",
+      "title": "Sleeping Giants aciona governo Lula contra anúncios do ChatGPT",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/sleeping-giants-aciona-governo-lula-contra-anuncios-do-chatgpt.shtml",
+      "date": "2026-12-19T18:00:00.000Z",
+      "summary": "O Sleeping Giants Brasil acionou na quinta (17) a Senacon (Secretaria Nacional do Consumidor) contra a OpenAI, dona do ChatGPT. Leia mais (12/19/2026 - 15h00)",
       "source": "Folha",
-      "cat": "economia",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Bolsonaro pede para receber Jair Renan e família de Michelle no Natal",
-      "link": "https://www.poder360.com.br/poder-gente/bolsonaro-pede-para-receber-jair-renan-e-familia-de-michelle-no-natal/",
-      "date": "2026-12-19T13:47:41.000Z",
-      "summary": "Pedido do ex-presidente inclui os pais e irmãos da ex-primeira-dama e senadora eleita",
+      "title": "Dosimetria: Moraes já reduziu penas de 107 condenados pelo 8 de Janeiro",
+      "link": "https://www.poder360.com.br/poder-justica/dosimetria-moraes-ja-reduziu-penas-de-107-condenados-pelo-8-de-janeiro/",
+      "date": "2026-12-19T17:44:25.000Z",
+      "summary": "Ministro reduziu penas de mais 40 condenados neste sábado (19.dez), entre eles Débora do Batom, beneficiada pela Lei da Dosimetria",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Jovens temem que a IA roube empregos, e dados mostram que eles têm razão",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/jovens-temem-que-a-ia-roube-empregos-e-dados-mostram-que-eles-tem-razao.shtml",
-      "date": "2026-12-19T13:42:00.000Z",
-      "summary": "Durante três décadas, um emprego em TI representou um caminho para uma vida melhor na Índia. Milhões de graduados em engenharia ou computação conseguiram cargos de nível inicial na área de tecnologia que abriram caminho para uma nova classe média no país mais ",
+      "title": "TRE diz que ordem contra diplomação de Deltan veio no meio de cerimônia",
+      "link": "https://www.poder360.com.br/poder-eleicoes-2026/tre-diz-que-ordem-contra-diplomacao-de-deltan-veio-no-meio-de-cerimonia/",
+      "date": "2026-12-19T17:33:02.000Z",
+      "summary": "Tribunal Regional Eleitoral do Paraná nega ter descumprido decisões e afirma que evento seguiu liberação de Fux",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "EUA encaminham venda de bilhões de dólares em armas para Israel",
+      "link": "https://www.dw.com/pt-br/eua-encaminham-venda-de-bilhões-de-dólares-em-armas-para-israel/a-80266890?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-19T17:22:00.000Z",
+      "summary": "Washington apressa processo de venda de quase US$ 7 bilhões em armas a Israel antes do fim da atual legislatura. Democratas consideram medida prematura e criticam falta de transparência.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "The Economist: Se a IA tomar todos os empregos, o que as pessoas farão o dia todo?",
+      "link": "https://www.estadao.com.br/economia/the-economist-ia-empregos-o-que-pessoas-farao-dia-todo/",
+      "date": "2026-12-19T17:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nike patina na recuperação, perde espaço na China e vê crise se aprofundar",
+      "link": "https://www.estadao.com.br/economia/negocios/nike-patina-na-recuperacao-perde-espaco-na-china-e-ve-crise-se-aprofundar/",
+      "date": "2026-12-19T16:39:18.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Moraes aplica a Lei da Dosimetria para mais 40 condenados por atos golpistas",
+      "link": "https://www.estadao.com.br/politica/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas/",
+      "date": "2026-12-19T16:24:35.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lei da Dosimetria: Moraes assina redução de pena de mais 40 condenados por atos golpistas",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/19/lei-da-dosimetria-moraes-assina-reducao-de-pena-de-mais-40-condenados-por-atos-golpistas.ghtml",
+      "date": "2026-12-19T16:16:47.000Z",
+      "summary": "STF valida Lei da Dosimetria por 8 votos a 2 O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), assinou neste sábado (19) mais 40 decisões que reduzem as penas de condenados por crimes contra o Estado Democrático de Direito, com base na Lei da ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE a 11 anos e 4 meses",
+      "link": "https://www.estadao.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
+      "date": "2026-12-19T15:49:06.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Romênia acusa Rússia de ataques a navios mercantes no Mar Negro",
+      "link": "https://www.dw.com/pt-br/romênia-acusa-rússia-de-ataques-a-navios-mercantes-no-mar-negro/a-80266704?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-19T15:45:00.000Z",
+      "summary": "Presidente romeno afirma que três navios foram atingidos, em meio à escalada do conflito marítimo entre Rússia e Ucrânia. Segundo ele, ataques fazem parte da guerra híbrida de Moscou no flanco oriental da Otan.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "CNJ regulamenta mecanismo que permite suspender pagamento de precatórios",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/cnj-regulamenta-mecanismo-que-permite-suspender-pagamento-de-precatorios.shtml",
+      "date": "2026-12-19T15:12:00.000Z",
+      "summary": "O CNJ (Conselho Nacional de Justiça) regulamentou um mecanismo que permite à União, aos estados e ao Distrito Federal questionar a regularidade de precatórios e suspender temporariamente o pagamento dos créditos. Leia mais (12/19/2026 - 12h12)",
       "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Debate deve comparar os riscos que Brasil correrá com e sem o ajuste fiscal",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/celso-rocha-de-barros/2026/12/debate-deve-comparar-os-riscos-que-brasil-correra-com-e-sem-o-ajuste-fiscal.shtml",
+      "date": "2026-12-19T15:11:00.000Z",
+      "summary": "Na última terça-feira (15), participei de um debate com o deputado Lindbergh Farias (PT-RJ) sobre ajuste fiscal. A conversa foi organizada pelo podcast Três Irmãos. Agradeço ao deputado e ao pessoal do podcast pela disposição para o diálogo. Leia mais (12/19/2",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "J&F e Amil assinam contratos de R$ 15 milhões para patrocinar festival da posse de Lula",
+      "link": "https://www.estadao.com.br/economia/jf-e-amil-assinam-contratos-de-r-15-milhoes-para-patrocinar-festival-da-posse-de-lula/",
+      "date": "2026-12-19T15:05:35.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Taiwan rebate falas de Trump sobre chips 'fabricados na China'",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/taiwan-rebate-falas-de-trump-sobre-chips-fabricados-na-china.shtml",
+      "date": "2026-12-19T15:00:00.000Z",
+      "summary": "Taiwan rebateu neste sábado (19) declarações do presidente dos Estados Unidos, Donald Trump, a respeito de chips avançados produzidos na ilha. Trump disse que os chips eram \"fabricados na China\", informação que Taiwan afirma ser falsa. Leia mais (12/19/2026 - ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "A que serve a escola pública?",
+      "link": "https://www.estadao.com.br/politica/a-que-serve-a-escola-publica/",
+      "date": "2026-12-19T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Por trás da IA que investiga crimes estão 70 engenheiros e uma aposta de US$ 40 milhões",
+      "link": "https://www.estadao.com.br/economia/negocios/ia-investiga-crimes-engenheiros-investimentos/",
+      "date": "2026-12-19T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml",
+      "date": "2026-12-19T14:55:32.000Z",
+      "summary": "Os turistas estrangeiros movimentaram US$ 10,1 bilhões na economia brasileira entre janeiro e novembro de 2026, segundo dados do Banco Central compilados pelo Ministério do Turismo. Segundo o ministério, o valor é o maior já registrado para o período e represe",
+      "source": "g1",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -226,74 +388,11 @@
       "type": "imprensa"
     },
     {
-      "title": "França tem novo dia de protestos contra alto custo de vida; assista",
-      "link": "https://www.poder360.com.br/poder-internacional/franca-tem-novo-dia-de-protestos-contra-alto-custo-de-vida-assista/",
-      "date": "2026-12-19T13:38:42.000Z",
-      "summary": "Governo mobilizou 70.000 integrantes das forças de segurança após convocação do \"Natal do povo\"",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "STF condena ex-assessor de Moraes no TSE a 11 anos e 4 meses de prisão",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/stf-condena-ex-assessor-de-moraes-no-tse-a-11-anos-e-4-meses-de-prisao.shtml",
-      "date": "2026-12-19T13:12:00.000Z",
-      "summary": "A Primeira Turma do STF (Supremo Tribunal Federal) condenou o ex-assessor do TSE (Tribunal Superior Eleitoral) Eduardo Tagliaferro a 11 anos e quatro meses de prisão por vazamento de mensagens de integrantes do gabinete do ministro Alexandre de Moraes e por ob",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Pena de morte para CNPJ",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pena-de-morte-para-cnpj/",
-      "date": "2026-12-19T13:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bastidores: Conselho da Nvidia conversou com governo Trump antes de trazer Jensen Huang de volta",
-      "link": "https://www.estadao.com.br/economia/conselho-nvidia-governo-trump-jensen-huang-ceo/",
-      "date": "2026-12-19T12:15:22.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Como duas amigas transformaram 'febre' por picles em negócio de US$ 8 milhões",
       "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/como-duas-amigas-transformaram-febre-por-picles-em-negocio-de-us-8-milhoes.ghtml",
       "date": "2026-12-19T12:03:37.000Z",
-      "summary": "Leah Marcus e Yasaman Bakhtiar afirmam que o sucesso do negócio vai muito além da venda de picles good girl snacks Leah Marcus e Yasaman Bakhtiar afirmam que o sucesso do negócio vai muito além da venda de picles good girl snacks Em 2023, Leah Marcus e Yasaman",
+      "summary": "Leah Marcus e Yasaman Bakhtiar afirmam que o sucesso do negócio vai muito além da venda de picles good girl snacks Em 2023, Leah Marcus e Yasaman Bakhtiar estavam no trabalho, mexendo nas redes sociais pelo celular, quando perceberam algo extraordinário: \"Picl",
       "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "A Constituição e a vírgula",
-      "link": "https://www.estadao.com.br/politica/fernando-schuler/a-constituicao-e-a-virgula/",
-      "date": "2026-12-19T12:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Integridade corporativa: o desafio de monitorar terceirizadas preocupa empresas e expõe a riscos",
-      "link": "https://www.estadao.com.br/economia/governanca/integridade-corporativa-o-desafio-de-monitorar-terceirizadas-preocupa-empresas-expostas-a-riscos/",
-      "date": "2026-12-19T12:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bruno Moretti defende superávit fiscal e rebate previsões do IFI",
-      "link": "https://www.estadao.com.br/economia/bruno-moretti-defende-superavit-fiscal-e-rebate-previsoes-do-ifi/",
-      "date": "2026-12-19T11:58:25.000Z",
-      "summary": "",
-      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -307,46 +406,10 @@
       "type": "imprensa"
     },
     {
-      "title": "O teto que virou piso",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/o-teto-que-virou-piso/",
-      "date": "2026-12-19T11:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
       "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/19/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pela-internet.ghtml",
       "date": "2026-12-19T08:00:00.000Z",
       "summary": "Como proteger contas com gerenciadores de senha e chaves de acesso De supermercados e bancos até agências governamentais, a recente onda de ciberataques trouxe questões alarmantes sobre a verdadeira segurança dos nossos dados pessoais. E, com o aumento dos rec",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Porsche, BMW e viagens ao exterior: a vida de fazendeiros em recuperação judicial",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/19/porsche-bmw-e-viagens-ao-exterior-a-vida-de-fazendeiros-em-recuperacao-judicial.ghtml",
-      "date": "2026-12-19T08:00:00.000Z",
-      "summary": "Raijan Mascarello é fazendeiro e pediu recuperação judicial em 2025 no valor de R$ 180 milhões. Credores e o Ministério Público questionam estilo de vida marcado por viagens e corridas de Porsche. Reprodução/Redes sociais via BBC Em 8 de novembro, após uma man",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo pede e CGU retira de relatório menções a ministro do Trabalho em parceria com ONG",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-pede-e-cgu-retira-de-relatorio-mencoes-a-ministro-do-trabalho-em-parceria-com-ong.shtml",
-      "date": "2026-12-19T07:00:00.000Z",
-      "summary": "A CGU (Controladoria-Geral da União) atendeu a um pedido do Ministério do Trabalho do governo Lula (PT) e retirou trechos que citavam o ministro Luiz Marinho de um relatório que encontrou irregularidades em um contrato para retirar lixo do território indígena ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Seu chefe pode ler suas conversas com o ChatGPT? Entenda os limites do monitoramento",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/19/seu-chefe-pode-ler-suas-conversas-com-o-chatgpt-entenda-os-limites-do-monitoramento.ghtml",
-      "date": "2026-12-19T06:00:01.000Z",
-      "summary": "Gravidez, mulher grávida. Reprodução/DPESP A Justiça do Trabalho de São Paulo manteve a demissão por justa causa de uma funcionária grávida que apresentou uma declaração médica adulterada para justificar uma falta. Durante a investigação, a empresa encontrou, ",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
@@ -361,48 +424,12 @@
       "type": "imprensa"
     },
     {
-      "title": "J&F e Amil assinam como primeiras patrocinadoras de shows da posse e pagam R$ 15 mi",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/jf-e-amil-assinam-como-primeiras-patrocinadoras-de-shows-da-posse-e-pagam-r-15-mi.shtml",
-      "date": "2026-12-19T02:00:00.000Z",
-      "summary": "A J&amp;F e a Amil fecharam os primeiros contratos com o governo federal como patrocinadoras do festival da posse de Lula. As duas vão pagar R$ 15 milhões para divulgar as marcas durante os shows previstos para o dia 5 de janeiro. Leia mais (12/18/2026 - 23h00",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula deve manter Messias na AGU e avalia advogados para Controladoria-Geral da União",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-deve-manter-messias-na-agu-e-avalia-advogados-para-controladoria-geral-da-uniao.shtml",
-      "date": "2026-12-19T02:00:00.000Z",
-      "summary": "O presidente Lula (PT) deve manter Jorge Messias à frente da Advocacia-Geral da União (AGU) no seu próximo mandato. Além de contar com o ministro de confiança na equipe, a permanência de Messias na função permitirá que ele busque rearticular uma candidatura ca",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "'É quase um assalto', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027",
       "link": "https://g1.globo.com/politica/noticia/2026/12/18/essa-pode-ser-a-primeira-briga-nossa-no-primeiro-mandato-diz-lula-sobre-o-valor-de-emendas-parlamentares-do-orcamento-de-2027.ghtml",
       "date": "2026-12-19T00:34:44.000Z",
       "summary": "Lula e parlamentares que eram do PSOL e se filiaram ao PT em evento no ABC Paulista João de Mari/g1 O presidente Luiz Inácio Lula da Silva (PT) criticou nesta sexta-feira (18) o montante destinado às emendas parlamentares no Orçamento da União de 2027, aprovad",
       "source": "g1",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ao lado de Lula, Guilherme Boulos e Erika Hilton oficializam filiação ao PT em evento em São Bernardo do Campo",
-      "link": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/18/ao-lado-de-lula-guilherme-boulos-e-erika-hilton-oficializam-filiacao-ao-pt-em-evento-em-sao-bernardo-do-campo.ghtml",
-      "date": "2026-12-18T22:57:44.000Z",
-      "summary": "Guilherme Boulos, Lula e Edinho Silva durante evento de filiação de parlamentares do PSOL ao PT João de Mari/g1 Ao lado do presidente Luiz Inácio Lula da Silva (PT), o ministro da Secretaria-Geral da Presidência, Guilherme Boulos, e a deputada federal Erika Hi",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "BC limita a R$ 7 mil transferências feitas à noite, em feriados e fins de semana para evitar fraudes",
-      "link": "https://www.estadao.com.br/economia/resolucao-do-bc-limita-uso-de-recursos-recebidos-a-noite-e-aos-finais-de-semana-para-evitar-fraudes/",
-      "date": "2026-12-18T22:23:42.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -442,15 +469,6 @@
       "type": "imprensa"
     },
     {
-      "title": "França explicita em lei que sexo não é obrigação conjugal",
-      "link": "https://www.dw.com/pt-br/frança-explicita-em-lei-que-sexo-não-é-obrigação-conjugal/a-80265283?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-18T21:21:00.000Z",
-      "summary": "Parlamento francês aprovou lei para alterar artigo do código civil que alguns tribunais interpretam como sendo exigência para que casais casados tenham relações sexuais regularmente.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "BC reforça regras de prevenção a fraudes em transações de pagamento",
       "link": "https://www.bcb.gov.br//detalhenoticia/21369/nota",
       "date": "2026-12-18T21:11:33.000Z",
@@ -458,15 +476,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Em entrega de casas em São Paulo e sem citar Tarcísio, Lula chama governador de ‘plagiador de projetos’",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/18/em-entrega-de-casas-em-sao-paulo-e-sem-citar-tarcisio-lula-chama-governador-de-plagiador-de-projetos.ghtml",
-      "date": "2026-12-18T20:55:59.000Z",
-      "summary": "Sem citar Tarcísio, Lula diz que governador é 'plagiador de projetos' O presidente Luiz Inácio Lula da Silva (PT) criticou governadores que inauguram moradias financiadas pelo governo federal sem mencionar a participação da União nos projetos. A fala foi feita",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
     },
     {
       "title": "Defesa do fortalecimento da indústria da informação no DF marca sessão especial",
@@ -494,15 +503,6 @@
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Como dívida recorde do México se compara à do Brasil e outros países da América Latina",
-      "link": "https://www.bbc.com/portuguese/articles/cqjd7m24kvx4o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-18T19:56:16.000Z",
-      "summary": "A dívida pública mexicana atingiu seu nível máximo em 35 anos, despertando alertas sobre o que poderá acontecer no futuro se o endividamento continuar crescendo no país.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Tabata Amaral defende mais mulheres no governo e no STF: 'Você não corrompe uma mulher com charuto e prostituta'",
@@ -541,15 +541,6 @@
       "type": "oficial"
     },
     {
-      "title": "Alemanha amplia poderes de agências de espionagem",
-      "link": "https://www.dw.com/pt-br/alemanha-amplia-poderes-de-agências-de-espionagem/a-80264450?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-18T17:41:00.000Z",
-      "summary": "Medidas representam ruptura em relação aos limites rigorosos que a Alemanha Ocidental impôs aos poderes dos serviços secretos após a Segunda Guerra, mantidos após a reunificação da Alemanha Oriental e Ocidental, em 1990.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Comissão aprova criação de programa de parentalidade consciente para pais em processo de divórcio",
       "link": "https://www.camara.leg.br/noticias/1331540-comissao-aprova-criacao-de-programa-de-parentalidade-consciente-para-pais-em-processo-de-divorcio",
       "date": "2026-12-18T17:25:00.000Z",
@@ -557,15 +548,6 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Economia do Irã encolhe quase 11% com guerra e bloqueio dos EUA",
-      "link": "https://www.dw.com/pt-br/economia-do-irã-encolhe-quase-11-com-guerra-e-bloqueio-dos-eua/a-80263673?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-18T16:41:00.000Z",
-      "summary": "Segundo dados oficiais, queda semestralfoi puxada pelo recuo de 31,2% na extração de petróleo e gás natural. Inflação anual se aproxima de 86%, e país enfrenta crise energética.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Comissão de Constituição e Justiça aprova proibição gradual do uso de amálgama na odontologia",
@@ -586,6 +568,15 @@
       "type": "imprensa"
     },
     {
+      "title": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
+      "date": "2026-12-18T12:00:00.000Z",
+      "summary": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
       "title": "BC divulga Estatísticas do Setor Externo à imprensa",
       "link": "https://www.bcb.gov.br//detalhenoticia/21367/nota",
       "date": "2026-12-18T11:33:05.000Z",
@@ -595,10 +586,10 @@
       "type": "oficial"
     },
     {
-      "title": "Análise: oposição a Trump após veto a documentos do caso Epstein é prévia do que ele enfrentará no Congresso",
-      "link": "https://www.bbc.com/portuguese/articles/cv0l33dzx4p9o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-18T11:25:23.000Z",
-      "summary": "O presidente americano teve uma prévia esta semana de como será governar com um Congresso hostil a partir do próximo mês.",
+      "title": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
+      "link": "https://www.bbc.com/portuguese/articles/c6lymm1lp9pno?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-17T21:57:20.000Z",
+      "summary": "Dados do Departamento do Censo dos Estados Unidos abrangem período em que o presidente Donald Trump conduziu uma campanha contra a migração.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -685,19 +676,19 @@
       "type": "oficial"
     },
     {
+      "title": "O que a Rússia alega contra os brasileiros presos envolvidos em disputa diplomática por suposto espião",
+      "link": "https://www.bbc.com/portuguese/articles/cwz0kz2132yko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-16T11:18:01.000Z",
+      "summary": "Além da jogadora Letícia Villar, outros três brasileiros foram condenados por crimes ligados a drogas, com penas que chegam a 12 anos de prisão.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
       "title": "Fórum de Governança da Internet aborda rápido avanço da IA",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855178",
       "date": "2026-12-15T12:00:00.000Z",
       "summary": "Encontro em Nairobi reúne mais de 11 mil participantes; na abertura, secretário-geral da ONU disse que nenhum governo ou empresa consegue governar a rede digital global sozinho.",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Brasil mostra como prevenir a violência contra mulheres e meninas",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855160",
-      "date": "2026-12-14T12:00:00.000Z",
-      "summary": "Banco Mundial destaca o exemplo de São Paulo, onde o metrô passou a ter um canal padronizado para denunciar assédio sexual; violência de género pode custar até 3,7% do PIB por ano; prevenir exige leis, escolas, serviços de saúde, transportes e empresas a traba",
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
