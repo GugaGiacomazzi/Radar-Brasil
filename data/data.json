@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-19T22:19:51.974Z",
+  "updated": "2026-12-20T01:14:26.899Z",
   "market": {
     "ibov": {
       "price": 165061.4,
       "pct": 0.02,
-      "time": "2026-12-19T22:19:45.756Z",
+      "time": "2026-12-20T01:14:22.518Z",
       "history": [
-        {
-          "d": "2026-11-19",
-          "c": 166376.43
-        },
         {
           "d": "2026-11-23",
           "c": 164796.05
@@ -145,39 +141,111 @@
   },
   "news": [
     {
-      "title": "Apoiadores de Netanyahu protestam contra novo governo de Israel",
-      "link": "https://www.poder360.com.br/poder-internacional/apoiadores-de-netanyahu-protestam-contra-novo-governo-de-israel/",
-      "date": "2026-12-19T22:09:04.000Z",
-      "summary": "Manifestantes bloqueiam vias em Tel Aviv e Jerusalém e cercam residência do presidente do Parlamento israelense",
+      "title": "Adnet questiona Tarcísio sobre corte de verba contra enchentes em SP",
+      "link": "https://www.poder360.com.br/poder-brasil/adnet-questiona-tarcisio-sobre-corte-de-verba-contra-enchentes-em-sp/",
+      "date": "2026-12-20T00:24:07.000Z",
+      "summary": "Humorista questionou queda no orçamento para combate a alagamentos; governador classificou informação como falsa",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Netanyahu diz que Israel está em perigo durante ato contra governo",
-      "link": "https://www.poder360.com.br/poder-internacional/netanyahu-diz-que-israel-esta-em-perigo-durante-ato-contra-governo/",
-      "date": "2026-12-19T22:01:46.000Z",
-      "summary": "Ex-premiê discursou por vídeo a manifestantes em Tel Aviv e defendeu a continuidade dos protestos contra Gadi Eisenkot",
+      "title": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
+      "link": "https://www.bbc.com/portuguese/articles/c60mdm31mjemo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T00:03:10.000Z",
+      "summary": "Preocupação com as ações da Rússia contra países que apoiam a Ucrânia tem aumentado em toda a Europa",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ex-governador do DF queria como suplente empresário preso por fraude no BRB",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-governador-do-df-queria-como-suplente-empresario-preso-por-fraude-no-brb.shtml",
+      "date": "2026-12-20T00:00:00.000Z",
+      "summary": "Antes de desistir de concorrer ao Senado, o ex-governador do Distrito Federal Ibaneis Rocha (MDB) afirmou a aliados que queria como suplente o empresário Leonardo Valverde, preso na quinta-feira (17) no âmbito da investigação sobre o Banco Master e o BRB (Banc",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB",
+      "link": "https://www.estadao.com.br/economia/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/",
+      "date": "2026-12-19T23:48:23.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ex-ministro de Israel é derrubado por jato de água da polícia em protesto",
+      "link": "https://www.poder360.com.br/poder-internacional/ex-ministro-de-israel-e-derrubado-por-jato-de-agua-da-policia-em-protesto/",
+      "date": "2026-12-19T23:39:45.000Z",
+      "summary": "Itamar Ben-Gvir foi atingido por um canhão de água durante manifestação contra o governo de Gadi Eisenkot na rodovia Ayalon, em Tel Aviv",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Justiça manda governo detalhar show de Roger Waters na posse de Lula",
-      "link": "https://www.poder360.com.br/poder-justica/justica-manda-governo-detalhar-show-de-roger-waters-na-posse-de-lula/",
-      "date": "2026-12-19T21:54:42.000Z",
-      "summary": "Decisão dá até 28 de dezembro para União prestar esclarecimentos sobre a apresentação; ação questiona possíveis manifestações antissemitas",
+      "title": "Raízen decide contratar Moelis e Citi para vender unidade de distribuição de combustíveis",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/raizen-decide-contratar-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis.shtml",
+      "date": "2026-12-19T23:30:00.000Z",
+      "summary": "A Raízen acertou a contratação dos bancos Moelis &amp; Company e Citigroup para conduzir a venda de seu negócio de distribuição de combustíveis e lubrificantes, segundo duas pessoas familiarizadas com a operação. Procurados pela Reuters, Raízen, Moelis e Citig",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Protesto em Buenos Aires pede greve geral contra Milei",
+      "link": "https://www.poder360.com.br/poder-internacional/protesto-em-buenos-aires-pede-greve-geral-contra-javier-milei/",
+      "date": "2026-12-19T23:18:45.000Z",
+      "summary": "Ato rememorou a revolta de 2001, criticou o ajuste fiscal e cobrou uma paralisação nacional da central sindical",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Sarney segue na UTI e está clinicamente estável, diz Sírio-Libanês",
-      "link": "https://www.poder360.com.br/poder-gente/sarney-segue-na-uti-e-esta-clinicamente-estavel-diz-sirio-libanes/",
-      "date": "2026-12-19T21:22:51.000Z",
-      "summary": "Ex-presidente de 96 anos trata broncopneumonia e infecção do trato urinário; novo boletim foi divulgado às 16h deste sábado (19.dez)",
+      "title": "O que se dizia no Natal de 2014, antes da explosão de crises que nos assombram até hoje",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/o-que-se-dizia-no-natal-de-2014-antes-da-explosao-de-crises-que-nos-assombram-ate-hoje.shtml",
+      "date": "2026-12-19T23:10:00.000Z",
+      "summary": "O fantasma de Dilma 2 assombra Lula 4 e também quem se ocupe de modo ponderado de política e economia ou se preocupe com a vida comum, com um mínimo de paz e com a dureza que é ganhar o sustento. O primeiro ano do segundo mandato de Dilma Rousseff, 2015, foi o",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Morre Eliseu Alves, criador da Embrapa, aos 95 anos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/morre-eliseu-alves-criador-da-embrapa-aos-95-anos.shtml",
+      "date": "2026-12-19T22:54:00.000Z",
+      "summary": "Morreu neste sábado (19), aos 95 anos, o engenheiro agrônomo Eliseu Alves, um dos fundadores da Embrapa (Empresa Brasileira de Pesquisa Agropecuária) e um dos responsáveis por idealizar o modelo de pesquisa que ajudou a transformar o Brasil em uma potência agr",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
+      "link": "https://g1.globo.com/df/noticia/2026/12/19/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos.ghtml",
+      "date": "2026-12-19T22:46:10.000Z",
+      "summary": "O economista agrícola Eliseu Alves, um dos fundadores da Embrapa Reprodução/Embrapa O economista agrícola Eliseu Alves, um dos fundadores da Empresa Brasileira de Pesquisa Agropecuária (Embrapa), morreu neste sábado (19), em Brasília, aos 95 anos. Ao longo de ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Moraes reduz de 17 para 11 anos e 6 meses a pena de Fátima de Tubarão",
+      "link": "https://www.poder360.com.br/poder-justica/moraes-reduz-de-17-para-11-anos-e-6-meses-a-pena-de-fatima-de-tubarao/",
+      "date": "2026-12-19T22:36:05.000Z",
+      "summary": "Condenada pelo 8 de Janeiro, idosa de 71 anos cumpre prisão domiciliar; ministro aplicou a redução mínima prevista na Lei da Dosimetria",
       "source": "Poder360",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sudão: refém de interesses internacionais em meio à guerra",
+      "link": "https://www.dw.com/pt-br/sudão-refém-de-interesses-internacionais-em-meio-à-guerra/a-80267154?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-19T22:23:00.000Z",
+      "summary": "A paz no país africano, que enfrenta a pior crise humanitária do mundo pelo quarto ano consecutivo, ainda parece distante. Envolvimento de países estrangeiros no conflito dificulta prestação de ajuda.",
+      "source": "DW Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -217,24 +285,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Quanto custa manter seu padrão de vida?",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/quanto-custa-manter-seu-padrao-de-vida.shtml",
-      "date": "2026-12-19T21:00:00.000Z",
-      "summary": "Frequentemente, quando converso com investidores sobre seu planejamento financeiro, pergunto quanto gastam mensalmente. A maioria responde com relativa segurança. Entretanto, quando verificamos quanto recebem de renda ao longo do ano e quanto conseguem poupar,",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "A elevação das expectativas de inflação desafia a política monetária",
-      "link": "https://www.estadao.com.br/economia/alexandre-schwartsman/a-elevacao-das-expectativas-de-inflacao-desafia-a-politica-monetaria/",
-      "date": "2026-12-19T20:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Reforma tributária: entenda o que são CBS e IBS e o que muda em 2027",
       "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-entenda-o-que-sao-cbs-e-ibs.ghtml",
       "date": "2026-12-19T19:44:15.000Z",
@@ -262,33 +312,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Ministério da Fazenda aceita acordo e pede ao STF para adiar início da reforma tributária para março",
-      "link": "https://www.estadao.com.br/economia/fazenda-aceita-acordo-e-pede-ao-stf-para-adiar-inicio-da-reforma-tributaria-para-marco-de-2027/",
-      "date": "2026-12-19T18:50:03.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Inadimplência sobe e atinge 9,5 milhões de empresas em outubro, diz Serasa Experian",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/inadimplencia-sobe-e-atinge-95-milhoes-de-empresas-em-outubro-diz-serasa-experian.shtml",
-      "date": "2026-12-19T18:46:00.000Z",
-      "summary": "A inadimplência atingiu 9,5 milhões de empresas brasileiras em outubro, segundo análises da Serasa Experian. O aumento é de 1% em relação a setembro, quando 9,4 milhões de CNPJs estavam inadimplentes. Leia mais (12/19/2026 - 15h46)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo fecha acordo para adiar por 2 meses começo da reforma tributária",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-vai-pedir-ao-stf-adiamento-por-2-meses-de-nova-etapa-da-reforma-tributaria.shtml",
-      "date": "2026-12-19T18:38:00.000Z",
-      "summary": "O Ministério da Fazenda fechou uma proposta para adiar o início da reforma tributária por dois meses. O acordo deve ser levado ao STF (Supremo Tribunal Federal) na segunda-feira (21). Leia mais (12/19/2026 - 15h38)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
       "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
       "date": "2026-12-19T18:35:06.000Z",
@@ -313,15 +336,6 @@
       "summary": "Presidente dos EUA quer que Seul pague mais pela presença militar americana e elimine superávit comercial. Ele anunciou encontro com líder norte-coreano Kim Jong-un para 2027.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Sleeping Giants aciona governo Lula contra anúncios do ChatGPT",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/sleeping-giants-aciona-governo-lula-contra-anuncios-do-chatgpt.shtml",
-      "date": "2026-12-19T18:00:00.000Z",
-      "summary": "O Sleeping Giants Brasil acionou na quinta (17) a Senacon (Secretaria Nacional do Consumidor) contra a OpenAI, dona do ChatGPT. Leia mais (12/19/2026 - 15h00)",
-      "source": "Folha",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -367,15 +381,6 @@
       "summary": "Presidente romeno afirma que três navios foram atingidos, em meio à escalada do conflito marítimo entre Rússia e Ucrânia. Segundo ele, ataques fazem parte da guerra híbrida de Moscou no flanco oriental da Otan.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Gastos de turistas estrangeiros no Brasil chegam a US$ 10,1 bilhões entre janeiro e novembro e bate recorde do período",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/19/gastos-de-turistas-estrangeiros-no-brasil-chegam-a-us-101-bilhoes-entre-janeiro-e-novembro-e-bate-recorde-do-periodo.ghtml",
-      "date": "2026-12-19T14:55:32.000Z",
-      "summary": "Os turistas estrangeiros movimentaram US$ 10,1 bilhões na economia brasileira entre janeiro e novembro de 2026, segundo dados do Banco Central compilados pelo Ministério do Turismo. Segundo o ministério, o valor é o maior já registrado para o período e represe",
-      "source": "g1",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -440,15 +445,6 @@
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Muito além da AfD na Alemanha: onde a ultradireita avança na Europa",
-      "link": "https://www.dw.com/pt-br/muito-além-da-afd-na-alemanha-onde-a-ultradireita-avança-na-europa/a-80261357?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-18T21:22:00.000Z",
-      "summary": "O partido AfD na Alemanha não está sozinho: em vários países europeus, partidos de ultradireita estão em ascensão ou até mesmo no poder. O que explica o seu sucesso e em que aspectos eles se diferenciam?",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "BC reforça regras de prevenção a fraudes em transações de pagamento",
@@ -577,6 +573,15 @@
       "type": "oficial"
     },
     {
+      "title": "Alta na produtividade das MPMEs pode gerar R$ 400 bi adicionais para a economia brasileira",
+      "link": "https://www.estadao.com.br/economia/negocios/alta-na-produtividade-das-mpmes-pode-gerar-r-400-bi-adicionais-para-a-economia-brasileira/",
+      "date": "2026-12-18T11:01:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
       "title": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
       "link": "https://www.bbc.com/portuguese/articles/c6lymm1lp9pno?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-17T21:57:20.000Z",
@@ -593,15 +598,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Fúria com veto de Trump à divulgação de novos documentos de Epstein une republicanos e democratas",
-      "link": "https://www.bbc.com/portuguese/articles/cm0qjjn9l1nwo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T20:43:26.000Z",
-      "summary": "Na Câmara dos Representantes, foram 415 votos a 5 para derrubar o veto de Trump ao projeto de lei que amplia acesso de vítimas e Estados aos arquivos de Epstein. No Senado, o placar foi 98 a 1.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
