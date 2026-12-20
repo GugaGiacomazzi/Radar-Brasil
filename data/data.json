@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T06:37:13.853Z",
+  "updated": "2026-12-20T12:53:07.788Z",
   "market": {
     "ibov": {
       "price": 165061.4,
       "pct": 0.02,
-      "time": "2026-12-20T06:37:08.654Z",
+      "time": "2026-12-20T12:53:02.125Z",
       "history": [
         {
           "d": "2026-11-23",
@@ -85,6 +85,10 @@
         {
           "d": "2026-12-18",
           "c": 165061.41
+        },
+        {
+          "d": "2026-12-20",
+          "c": 165061.4063
         }
       ]
     },
@@ -141,12 +145,183 @@
   },
   "news": [
     {
-      "title": "500 currículos enviados e nada: a luta de uma universitária para encontrar emprego na China",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/20/500-curriculos-enviados-e-nada-a-luta-de-uma-universitaria-para-encontrar-emprego-na-china.ghtml",
-      "date": "2026-12-20T06:00:00.000Z",
-      "summary": "Xiao Zhang se candidatou a 500 vagas de empregos durante um ano, mas não teve sucesso BBC Com um nó no estômago, uma ajuda financeira vinda das economias da família e um pacote de comida pronta que a mãe enfiou no meio da bagagem, Xiao Zhang estava pronta para",
+      "title": "Papa celebra libertação de presos em Cuba e trégua da Rússia",
+      "link": "https://www.poder360.com.br/poder-internacional/papa-celebra-libertacao-de-presos-em-cuba-e-tregua-da-russia/",
+      "date": "2026-12-20T12:52:02.000Z",
+      "summary": "Governo cubano anunciou indulto a 709 presos, enquanto russos e ucranianos acertaram 3 tréguas temporárias para o fim de ano",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Campo de Búzios supera 1 milhão e 300 mil barris de petróleo por dia",
+      "link": "https://www.poder360.com.br/poder-energia/campo-de-buzios-supera-1-milhao-e-300-mil-barris-de-petroleo-por-dia/",
+      "date": "2026-12-20T12:30:03.000Z",
+      "summary": "Novo recorde foi alcançado depois que a P-78 atingiu 212 mil barris de óleo em 1 dia",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo abre consulta pública sobre mobilidade aérea avançada e drones",
+      "link": "https://www.poder360.com.br/poder-governo/governo-abre-consulta-publica-sobre-mobilidade-aerea-avancada-e-drones/",
+      "date": "2026-12-20T12:00:40.000Z",
+      "summary": "Política Nacional recebe contribuições até 12 de fevereiro de 2027 e apresenta diretrizes para o transporte de passageiros e cargas",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Após saída de Boulos e Erika Hilton, Sâmia diz que Psol não vai morrer",
+      "link": "https://www.poder360.com.br/poder-congresso/apos-saida-de-boulos-e-erika-hilton-samia-diz-que-psol-nao-vai-morrer/",
+      "date": "2026-12-20T12:00:01.000Z",
+      "summary": "Sem citar nomes, deputada afirma que mudança já era esperada e que novos líderes vão surgir dentro do partido",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Premiê de Israel promete não ceder após protestos violentos",
+      "link": "https://www.dw.com/pt-br/premiê-de-israel-promete-não-ceder-após-protestos-violentos/a-80267755?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-20T11:35:00.000Z",
+      "summary": "Governo de Gadi Eisenkot responsabiliza oposição por violência em manifestações convocadas por Netanyahu, que contesta participação de partidos árabes-israelenses na coalizão governista.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Projetos com cavalos ajudam crianças e jovens na região de Presidente Prudente",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/projetos-com-cavalos-ajudam-criancas-e-jovens-na-regiao-de-presidente-prudente.ghtml",
+      "date": "2026-12-20T10:30:00.000Z",
+      "summary": "Projetos com cavalos ajudam crianças e jovens na região de Presidente Prudente Reprodução / TV TEM Na região de Presidente Prudente (SP), projetos usam o contato com cavalos para criar conexões e transformar a vida de crianças, jovens e pessoas com deficiência",
       "source": "g1",
       "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Produtores rurais da região de Rio Preto apostam em inovações para aumentar os lucros",
+      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/produtores-rurais-da-regiao-de-rio-preto-apostam-em-inovacoes-para-aumentar-os-lucros.ghtml",
+      "date": "2026-12-20T10:30:00.000Z",
+      "summary": "Parte da produção de ovos de Urupês (SP) é destinada a oito academias da região Reprodução / TV TEM No noroeste paulista, produtores rurais fogem do tradicional no campo e aumentam o faturamento. Os empreendedores apostam na conexão direta com os compradores e",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "PT defende escritórios da Presidência nos estados para negociar comando de autarquias",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-defende-escritorios-da-presidencia-nos-estados-para-negociar-comando-de-autarquias.shtml",
+      "date": "2026-12-20T09:00:00.000Z",
+      "summary": "O PT tem defendido a ideia de a Presidência da República criar escritórios nos estados para facilitar o processo de negociação e articulação no comando de autarquias. Leia mais (12/20/2026 - 06h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Como cem anos de aviação transformaram o mundo",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-cem-anos-de-aviacao-transformaram-o-mundo.shtml",
+      "date": "2026-12-20T09:00:00.000Z",
+      "summary": "Virginia Lowry Ives fazia uma pausa para o café na cozinha de um avião da Pan Am que cruzava o Atlântico quando um \"cavalheiro alto e de modos gentis\" entrou e também pediu uma xícara. A comissária de bordo, loira e de baixa estatura, pegou uma xícara de porce",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Cybertruck, da Tesla, vira alvo de colecionadores após anúncio do fim da produção",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/cybertruck-da-tesla-vira-alvo-de-colecionadores-apos-anuncio-do-fim-da-producao.shtml",
+      "date": "2026-12-20T09:00:00.000Z",
+      "summary": "Joey Sorrells considera o Cybertruck, da Tesla, que comprou em junho a melhor ferramenta que já teve. O sistema de direção automatizada facilita seus deslocamentos por Tampa, na Flórida, onde passa horas ao volante para administrar duas pequenas empresas, a So",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Canetas nacionais já representam 31% do mercado de GLP-1 e aceleram popularização",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/canetas-nacionais-ja-representam-31-do-mercado-de-glp-1-e-aceleram-popularizacao.shtml",
+      "date": "2026-12-20T09:00:00.000Z",
+      "summary": "O mercado dos medicamentos agonistas do receptor de GLP-1, popularmente conhecidos como canetas emagrecedoras, tem se popularizado com rapidez no Brasil desde a queda da patente do Ozempic, nome comercial da semaglutida fabricada pela dinamarquesa Novo Nordisk",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula inicia quarto mandato com mais problemas na economia e menos filtro político",
+      "link": "https://www.estadao.com.br/politica/lula-inicia-quarto-mandato-com-mais-problemas-na-economia-e-menos-filtro-politico/",
+      "date": "2026-12-20T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Os meios e os fins: democracia e República no Brasil da polarização",
+      "link": "https://www.estadao.com.br/politica/os-meios-e-os-fins-democracia-e-republica-no-brasil-da-polarizacao/",
+      "date": "2026-12-20T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PT vai ter lojas na Esplanada com produtos ‘inflacionados’ para pagar parte da estrutura da posse",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/pt-vai-ter-lojas-na-esplanada-com-produtos-inflacionados-para-pagar-parte-da-estrutura-da-posse/",
+      "date": "2026-12-20T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "CLT já não basta mais: geração Z busca outras fontes de renda e autonomia",
+      "link": "https://www.estadao.com.br/economia/clt-geracao-z-fontes-renda-autonomia/",
+      "date": "2026-12-20T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alto Escalão: Veja quem assume novos cargos na OLX, Aclara, Meliá Hotels e outras empresas",
+      "link": "https://www.estadao.com.br/economia/alto-escalao/alto-escalao-veja-quem-assume-novos-cargos-na-olx-aclara-melia-hotels-e-outras-empresas/",
+      "date": "2026-12-20T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
+      "date": "2026-12-20T08:00:00.000Z",
+      "summary": "LCI, LCA e outros investimentos terão imposto de 5% em 2027; veja o que muda Bruno Domingos/ Reuters A partir de 1º de janeiro de 2027, quem investir em novos títulos de renda fixa, como as Letras de Crédito Imobiliário (LCI) e as Letras de Crédito do Agronegó",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná?",
+      "link": "https://g1.globo.com/pr/parana/noticia/2026/12/20/diplomado-mas-com-maioria-no-tse-para-ser-cassado-como-fica-o-mandato-de-deltan-dallagnol-no-parana.ghtml",
+      "date": "2026-12-20T08:00:00.000Z",
+      "summary": "Fachin pede fim de guerra de liminares no caso Dallagnol. E faz um apelo pela contenção dos ministros do STF O julgamento do Tribunal Superior Eleitoral (TSE) sobre a inelegibilidade de Deltan Dallagnol (Novo), iniciado na última quinta-feira (17), foi suspens",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "'Você aluga por R$ 5 mil por mês': g1 visita imóveis sociais em SP anunciados acima do teto legal",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/20/teto-legal-imoveis-sociais-em-sp.ghtml",
+      "date": "2026-12-20T08:00:00.000Z",
+      "summary": "Além do Airbnb: como imóveis sociais são negociados acima do teto legal em SP “Naquele apartamento, você pega R$ 5 mil por mês. [...] Quanto mais bonito, maior o valor do aluguel.” A promessa de rendimento foi feita por um corretor durante uma visita do g1 a u",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-deve-repetir-regras-de-indulto-de-natal-com-restricao-a-bolsonaro-81-e-integrantes-de-faccoes.shtml",
+      "date": "2026-12-20T07:06:00.000Z",
+      "summary": "O governo Lula (PT) deve publicar um indulto natalino nos próximos dias nos mesmos termos do decreto assinado em 2025, excluindo os condenados pelos atos de 8 de janeiro de 2023 e pela trama golpista de 2022. A diferença estará em novas restrições definidas pe",
+      "source": "Folha",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -159,20 +334,11 @@
       "type": "imprensa"
     },
     {
-      "title": "Simples Nacional: prazo para cancelar opções de IBS e CBS termina domingo",
-      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/20/simples-nacional-prazo-para-cancelar-opcoes-de-ibs-e-cbs.ghtml",
-      "date": "2026-12-20T03:00:01.000Z",
-      "summary": "O MEI deve fazer a declaração Anual do Simples Nacional (DASN-SIMEI) Divulgação/Sebrae Termina neste domingo (20) o prazo para micro e pequenas empresas optantes pelo Simples Nacional cancelarem suas escolhas sobre como pagar os dois novos tributos criados pel",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "O que fazer se seus dados vazaram em ataque hacker a empresas online",
-      "link": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/20/o-que-fazer-se-seus-dados-vazaram-em-ataque-hacker-a-empresas-online.ghtml",
-      "date": "2026-12-20T03:00:01.000Z",
-      "summary": "ANPD recebeu mais de mil comunicações de incidentes de segurança em 2026 Getty Images via BBC Nos últimos meses, empresas de diferentes setores em vários países comunicaram ataques hackers que podem ter exposto dados pessoais de milhares de pessoas. No Brasil,",
-      "source": "g1",
+      "title": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
+      "link": "https://www.estadao.com.br/brasil/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos-npr/",
+      "date": "2026-12-20T03:45:37.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -186,55 +352,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Tereza Cristina diz que pode atrair senadores que não votariam em Marinho na disputa pelo comando do Senado; leia entrevista",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/20/tereza-cristina-diz-que-pode-atrair-senadores-que-nao-votariam-em-marinho-na-disputa-pelo-comando-do-senado-leia-entrevista.ghtml",
-      "date": "2026-12-20T03:00:00.000Z",
-      "summary": "Uma das principais lideranças do Senado Federal, a senadora Tereza Cristina (PP-MS) entra na disputa pela presidência da Casa, em 2027, em um movimento que desafia o seu próprio partido e divide o campo da direita. A federação formada por União Brasil e o Prog",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Padilha rebate Zanatta por fala sobre vacinação contra covid-19",
-      "link": "https://www.poder360.com.br/poder-saude/padilha-rebate-zanatta-por-fala-sobre-vacinacao-contra-covid-19/",
-      "date": "2026-12-20T02:48:58.000Z",
-      "summary": "Ministro da Saúde diz que mais de 95% das crianças de até 2 anos internadas pela doença nas últimas 8 semanas não estavam vacinadas",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Reforma tributária, 5x2 e cenário econômico desafiam planejamento das empresas em 2027",
       "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/reforma-tributaria-5x2-e-cenario-economico-desafiam-planejamento-das-empresas-em-2027.shtml",
       "date": "2026-12-20T02:27:00.000Z",
       "summary": "Uma conjunção de fatores que combina cenário econômico adverso e mudanças profundas nas legislações tributária e trabalhista contaminou o humor do empresariado brasileiro neste fim de ano e aumentou o pessimismo em relação a 2027. Leia mais (12/19/2026 - 23h27",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Piscinão de R$ 145 milhões alaga antes da inauguração em SP",
-      "link": "https://www.poder360.com.br/poder-brasil/piscinao-de-r-145-milhoes-alaga-antes-da-inauguracao-em-sp/",
-      "date": "2026-12-20T02:23:02.000Z",
-      "summary": "Obra da gestão Tarcísio no Morumbi atrasa e fica para o início de 2027; governo diz que estrutura já opera",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo Trump prepara deportação de 4.400 refugiados da Somália",
-      "link": "https://www.poder360.com.br/poder-internacional/governo-trump-prepara-deportacao-de-4-400-refugiados-da-somalia/",
-      "date": "2026-12-20T02:11:46.000Z",
-      "summary": "Marco Rubio diz que grupo representa “risco à política externa”; decisão atinge cidadãos sem residência permanente, o \"green card\"",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "A dívida indexada",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/samuelpessoa/2026/12/a-divida-indexada.shtml",
-      "date": "2026-12-20T02:10:00.000Z",
-      "summary": "De tempos em tempos as pessoas procuram um culpado pelos juros elevados no Brasil, na esperança de que o problema possa ser solucionado sem maiores sacrifícios do governo ou da sociedade. A bola da vez é a indexação da dívida. Infelizmente, não há mágica. Leia",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
@@ -258,66 +379,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Consultoria de marketing acusa senador de calote e cobra R$ 600 mil",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/consultoria-de-marketing-acusa-senador-de-calote-e-cobra-r-600-mil.shtml",
-      "date": "2026-12-20T02:00:00.000Z",
-      "summary": "O senador Marcos do Val (Avante-ES) recebeu uma notificação extrajudicial da Máquina de Votos, empresa de marketing político do ex-secretário de São Paulo Filipe Sabará (PL), por uma dívida no valor de R$ 600 mil. Do Val não foi reeleito. Leia mais (12/19/2026",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula, na onda azul, mudou de estilo para tratar com Trump",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/lula-na-onda-azul-mudou-de-estilo-para-tratar-com-trump.shtml",
-      "date": "2026-12-20T02:00:00.000Z",
-      "summary": "Com a derrota republicana nas eleições americanas, Lula mostrou na reunião do G20 em Miami que mudou de estilo para tratar com Donald Trump. Rebarbou as presepadas do anfitrião e instruiu a delegação brasileira a não assinar o comunicado final do encontro. Lei",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "O que me indigna",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/candido-bracher/2026/12/o-que-me-indigna.shtml",
-      "date": "2026-12-20T02:00:00.000Z",
-      "summary": "O mês de novembro trouxe razões de sobra para aumentar a preocupação com a evolução do aquecimento global, ao expor, ao mesmo tempo, tanto os sintomas do problema quanto nossa impotência diante dele. Leia mais (12/19/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Janones rebate Roberto Freire por críticas ao “Exército do Lula”",
-      "link": "https://www.poder360.com.br/poder-congresso/janones-rebate-roberto-freire-por-criticas-ao-exercito-do-lula/",
-      "date": "2026-12-20T01:42:33.000Z",
-      "summary": "Ex-ministro questionou estratégia de comunicação dos aliados do petista; na resposta, deputado ironiza atuação da oposição e da imprensa",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
       "link": "https://www.bbc.com/portuguese/articles/c60mdm31mjemo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-20T00:03:10.000Z",
       "summary": "Preocupação com as ações da Rússia contra países que apoiam a Ucrânia tem aumentado em toda a Europa",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo Lula publica MP para viabilizar socorro de R$ 3 bilhões da Caixa ao BRB",
-      "link": "https://www.estadao.com.br/economia/governo-lula-publica-mp-para-viabilizar-socorro-de-r-3-bilhoes-da-caixa-ao-brb/",
-      "date": "2026-12-19T23:48:23.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Raízen decide contratar Moelis e Citi para vender unidade de distribuição de combustíveis",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/raizen-decide-contratar-moelis-e-citi-para-vender-unidade-de-distribuicao-de-combustiveis.shtml",
-      "date": "2026-12-19T23:30:00.000Z",
-      "summary": "A Raízen acertou a contratação dos bancos Moelis &amp; Company e Citigroup para conduzir a venda de seu negócio de distribuição de combustíveis e lubrificantes, segundo duas pessoas familiarizadas com a operação. Procurados pela Reuters, Raízen, Moelis e Citig",
-      "source": "Folha",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -339,24 +406,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Reforma tributária: governo e estados propõem adiar novo tributo federal sobre consumo e imposto do pecado para março",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/19/reforma-tributaria-governo-acolhe-pedido-de-confederacoes-e-vai-propor-que-novo-imposto-federal-sobre-consumo-comece-em-1o-de-marco.ghtml",
-      "date": "2026-12-19T18:35:06.000Z",
-      "summary": "O Ministério da Fazenda informou neste sábado (19) que, em conjunto com a Advocacia Geral da União e o Comitê Gestor do IBS, representante dos estados, acolheu pedido das Confederações Nacionais representativas de todos os setores econômicos brasileiros para p",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Morre aos 98 anos ex-deputado José dos Santos Freire",
-      "link": "https://www.estadao.com.br/politica/morre-aos-98-anos-ex-deputado-jose-dos-santos-freire/",
-      "date": "2026-12-19T18:18:14.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Trump ameaça Coreia do Sul com retirada de tropas americanas",
       "link": "https://www.dw.com/pt-br/trump-ameaça-coreia-do-sul-com-retirada-de-tropas-americanas/a-80266970?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-19T18:14:00.000Z",
@@ -375,24 +424,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Moraes aplica a Lei da Dosimetria para mais 40 condenados por atos golpistas",
-      "link": "https://www.estadao.com.br/politica/moraes-aplica-a-lei-da-dosimetria-para-mais-40-condenados-por-atos-golpistas/",
-      "date": "2026-12-19T16:24:35.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "STF condena ex-assessor de Moraes que vazou informações de gabinete do TSE a 11 anos e 4 meses",
-      "link": "https://www.estadao.com.br/politica/stf-condena-ex-assessor-de-moraes-que-vazou-informacoes-de-gabinete-do-tse/",
-      "date": "2026-12-19T15:49:06.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Romênia acusa Rússia de ataques a navios mercantes no Mar Negro",
       "link": "https://www.dw.com/pt-br/romênia-acusa-rússia-de-ataques-a-navios-mercantes-no-mar-negro/a-80266704?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-19T15:45:00.000Z",
@@ -406,15 +437,6 @@
       "link": "https://www.dw.com/pt-br/militar-americano-condenado-por-fraude-ao-apostar-na-captura-de-maduro/a-80266353?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-19T13:40:00.000Z",
       "summary": "Membro das Forças Especiais dos EUA teria usado informações privilegiadas sobre planos de captura do presidente venezuelano para ganhar mais de 400 mil dólares na plataforma de apostas Polymarket.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo Trump quer deportar mais de 4 mil refugiados somalianos",
-      "link": "https://www.dw.com/pt-br/governo-trump-quer-deportar-mais-de-4-mil-refugiados-somalianos/a-80266025?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-19T11:37:00.000Z",
-      "summary": "Departamento de Estado alega que comunidade representa \"ameaça terrorista persistente\" aos EUA. ONG afirma que, antes da decisão, autoridades já haviam paralisado análise de pedidos de residência de cidadãos somalianos.",
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -537,15 +559,6 @@
       "type": "oficial"
     },
     {
-      "title": "Como escolher a tecnologia certa para fazer seu negócio crescer?",
-      "link": "https://www.estadao.com.br/economia/negocios/como-escolher-a-tecnologia-certa-para-fazer-seu-negocio-crescer/",
-      "date": "2026-12-18T15:54:16.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
       "link": "https://www.bbc.com/portuguese/articles/ckeq447389weo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-18T12:03:05.000Z",
@@ -571,15 +584,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Alta na produtividade das MPMEs pode gerar R$ 400 bi adicionais para a economia brasileira",
-      "link": "https://www.estadao.com.br/economia/negocios/alta-na-produtividade-das-mpmes-pode-gerar-r-400-bi-adicionais-para-a-economia-brasileira/",
-      "date": "2026-12-18T11:01:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
