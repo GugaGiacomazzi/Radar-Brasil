@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-20T12:53:07.788Z",
+  "updated": "2026-12-20T17:39:20.051Z",
   "market": {
     "ibov": {
       "price": 165061.4,
       "pct": 0.02,
-      "time": "2026-12-20T12:53:02.125Z",
+      "time": "2026-12-20T17:39:12.354Z",
       "history": [
         {
           "d": "2026-11-23",
@@ -85,10 +85,6 @@
         {
           "d": "2026-12-18",
           "c": 165061.41
-        },
-        {
-          "d": "2026-12-20",
-          "c": 165061.4063
         }
       ]
     },
@@ -145,44 +141,242 @@
   },
   "news": [
     {
-      "title": "Papa celebra libertação de presos em Cuba e trégua da Rússia",
-      "link": "https://www.poder360.com.br/poder-internacional/papa-celebra-libertacao-de-presos-em-cuba-e-tregua-da-russia/",
-      "date": "2026-12-20T12:52:02.000Z",
-      "summary": "Governo cubano anunciou indulto a 709 presos, enquanto russos e ucranianos acertaram 3 tréguas temporárias para o fim de ano",
+      "title": "Eliseu Alves, o grande cérebro da produtividade agrícola",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/eliseu-alves-o-grande-cerebro-da-produtividade-agricola.shtml",
+      "date": "2026-12-20T17:36:00.000Z",
+      "summary": "Tudo começou em 1971, quando o Aloisio Campelo, diretor-executivo da Abcar (Associação Brasileira de Crédito e Assistência Rural), nos contratou para tornar mais eficiente o sistema de extensão rural do Brasil. Leia mais (12/20/2026 - 14h36)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Hezbollah reúne 200 mil em desafio ao governo do Líbano",
+      "link": "https://www.dw.com/pt-br/hezbollah-reúne-200-mil-em-desafio-ao-governo-do-líbano/a-80268323?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-20T17:19:00.000Z",
+      "summary": "Grupo islamista libanês reúne multidões em protesto contra iniciativas do governo para desarmá-lo. Tiroteio após a manifestação deixa dois mortos.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-roteador-wi-fi.shtml",
+      "date": "2026-12-20T17:14:00.000Z",
+      "summary": "Após a devastadora avalanche ocorrida no Nepal em 2026, acreditava-se que houvesse centenas de sobreviventes presos no subsolo. Leia mais (12/20/2026 - 14h14)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "TSE abre ação para apurar frota de ônibus em Salvador no 2º turno; Flávio Bolsonaro e prefeito são alvos",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tse-abre-acao-para-apurar-frota-de-onibus-em-salvador-no-2o-turno-flavio-bolsonaro-e-prefeito-sao-alvos.shtml",
+      "date": "2026-12-20T17:02:00.000Z",
+      "summary": "O TSE (Tribunal Superior Eleitoral) admitiu a abertura de uma ação de investigação judicial eleitoral contra o senador Flávio Bolsonaro (PL-RJ) e o prefeito de Salvador, Bruno Reis (União Brasil) por suspeita de abuso de poder político relacionado à frota de ô",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "The Economist: Apesar do sucesso na alta tecnologia, a economia da China terá dificuldades em 2027",
+      "link": "https://www.estadao.com.br/economia/the-economist-sucesso-alta-tecnologia-economia-china-dificuldades/",
+      "date": "2026-12-20T17:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Saiba quem é Audo Faleiro, escolhido por Lula para comandar o Itamaraty",
+      "link": "https://www.poder360.com.br/poder-governo/saiba-quem-e-audo-faleiro-escolhido-por-lula-para-comandar-o-itamaraty/",
+      "date": "2026-12-20T16:32:42.000Z",
+      "summary": "Diplomata de carreira é próximo de Celso Amorim, assessorou Lula e participou de negociações internacionais do governo",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Campo de Búzios supera 1 milhão e 300 mil barris de petróleo por dia",
-      "link": "https://www.poder360.com.br/poder-energia/campo-de-buzios-supera-1-milhao-e-300-mil-barris-de-petroleo-por-dia/",
-      "date": "2026-12-20T12:30:03.000Z",
-      "summary": "Novo recorde foi alcançado depois que a P-78 atingiu 212 mil barris de óleo em 1 dia",
+      "title": "Além de Deltan, outros cinco políticos foram diplomados e ainda podem perder os mandatos na Justiça",
+      "link": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/20/deltan-dallagnol-eleitos-diplomados-candidaturas-recurso-justica-eleitoral.ghtml",
+      "date": "2026-12-20T16:17:35.000Z",
+      "summary": "Da esquerda para a direita, de cima para baixo: Deltan Dallagnol (Novo-PR), Dr. Furlan (PSD-AP), Fábio Henrique (MDB-SE), Antônio Rueda (União-RJ), Ney Santos (Republicanos-SP) e Márcio Canella (União-RJ). Os seis foram diplomados, mas ainda têm registros de c",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Posse de Lula terá shows de 70 artistas: Ney Matogrosso e Pabllo Vittar estão na lista; veja",
+      "link": "https://www.estadao.com.br/politica/posse-de-lula-tera-shows-de-70-artistas-ney-matogrosso-e-pabllo-vittar-estao-na-lista-veja-npr/",
+      "date": "2026-12-20T16:16:30.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula tem 8 ministros confirmados; saiba como está a Esplanada",
+      "link": "https://www.poder360.com.br/poder-governo/lula-tem-8-ministros-confirmados-saiba-como-esta-a-esplanada/",
+      "date": "2026-12-20T16:10:57.000Z",
+      "summary": "Petista anuncia Audo Faleiro para o Itamaraty e confirma a permanência de Margareth Menezes, Esther Dweck e Luiz Marinho",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Governo abre consulta pública sobre mobilidade aérea avançada e drones",
-      "link": "https://www.poder360.com.br/poder-governo/governo-abre-consulta-publica-sobre-mobilidade-aerea-avancada-e-drones/",
-      "date": "2026-12-20T12:00:40.000Z",
-      "summary": "Política Nacional recebe contribuições até 12 de fevereiro de 2027 e apresenta diretrizes para o transporte de passageiros e cargas",
+      "title": "Polícia prende suspeito de planejar ataque a feira de Natal em Berlim",
+      "link": "https://www.dw.com/pt-br/polícia-prende-suspeito-de-planejar-ataque-a-feira-de-natal-em-berlim/a-80268180?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-20T15:56:00.000Z",
+      "summary": "Homem de origem síria teria violado proibição de visitar mercados, enquanto estava sob observação desde atentado a celebrações do Orgulho LGBT.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Festival na posse de Lula terá Ney Matogrosso, Pabllo Vittar, Alceu Valença e Baiana System",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/festival-na-posse-de-lula-tera-ney-matogrosso-pabllo-vittar-alceu-valenca-e-baiana-system.shtml",
+      "date": "2026-12-20T15:56:00.000Z",
+      "summary": "A primeira-dama Rosângela da Silva, a Janja, anunciou neste domingo (20) que a posse de Lula (PT), no dia 5 de janeiro, terá shows de Ney Matogrosso, Marina Lima, Pabllo Vittar e Alceu Valença, entre outros artistas. Leia mais (12/20/2026 - 12h56)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Vou anunciar todo mundo de uma vez, diz Lula sobre novos ministros",
+      "link": "https://www.poder360.com.br/poder-governo/vou-anunciar-todo-mundo-de-uma-vez-diz-lula-sobre-novos-ministros/",
+      "date": "2026-12-20T15:55:11.000Z",
+      "summary": "Em live, petista anuncia Audo Faleiro para o Itamaraty e confirma a permanência de Margareth Menezes, Esther Dweck e Luiz Marinho",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Após saída de Boulos e Erika Hilton, Sâmia diz que Psol não vai morrer",
-      "link": "https://www.poder360.com.br/poder-congresso/apos-saida-de-boulos-e-erika-hilton-samia-diz-que-psol-nao-vai-morrer/",
-      "date": "2026-12-20T12:00:01.000Z",
-      "summary": "Sem citar nomes, deputada afirma que mudança já era esperada e que novos líderes vão surgir dentro do partido",
+      "title": "Lula confirma a permanência de Esther, Luiz Marinho e Margareth",
+      "link": "https://www.poder360.com.br/poder-governo/lula-confirma-a-permanencia-de-esther-luiz-marinho-e-margareth/",
+      "date": "2026-12-20T15:51:56.000Z",
+      "summary": "Ministros da Gestão, do Trabalho e da Cultura permanecerão nos cargos durante o 4º mandato do presidente",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Premiê de Israel promete não ceder após protestos violentos",
-      "link": "https://www.dw.com/pt-br/premiê-de-israel-promete-não-ceder-após-protestos-violentos/a-80267755?maca=bra-rss-br-all-1030-xml-mrss",
+      "title": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-20T15:50:46.000Z",
+      "summary": "O presidente Lula já anunciou quatro ministros para o seu quarto mandato, a partir de janeiro de 2027",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ney Matogrosso, Pabllo Vittar e Alceu Valença: governo divulga lista completa de artistas da posse de Lula",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/20/janja-anuncia-novas-atracoes-para-posse-de-lula-veja-o-que-se-sabe.ghtml",
+      "date": "2026-12-20T15:40:54.000Z",
+      "summary": "A primeira-dama Janja Lula da Silva anunciou neste domingo (20) novos nomes que participarão do Festival do Brasil, evento previsto para a posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro, na Esplanada dos Ministérios, em Brasília. Entre os ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Marcas chinesas de luxo desafiam a velha guarda europeia",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/marcas-chinesas-de-luxo-desafiam-a-velha-guarda-europeia.shtml",
+      "date": "2026-12-20T15:36:00.000Z",
+      "summary": "Bernard Arnault encontrou tempo para fazer compras durante sua visita a Xangai no fim do ano passado, parando para admirar peças chinesas contemporâneas na joalheria Laopu Gold e bolsas da Songmont, marca local de estética minimalista. Leia mais (12/20/2026 - ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula decide manter Margareth Menezes, Esther Dweck e Luiz Marinho na equipe ministerial",
+      "link": "https://www.estadao.com.br/politica/lula-decide-manter-margareth-menezes-esther-dweck-e-luiz-marinho-na-equipe-ministerial/",
+      "date": "2026-12-20T15:31:06.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula confirma troca no Itamaraty e permanência de mais 3 ministros",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-confirma-troca-no-itamaraty-e-permanencia-de-mais-3-ministros.shtml",
+      "date": "2026-12-20T15:30:00.000Z",
+      "summary": "O presidente Lula (PT) confirmou neste domingo (20) a substituição do chanceler Mauro Vieira no Ministério das Relações Exteriores pelo diplomata Audo Faleiro, um dos principais formuladores de política externa do Palácio do Planalto. Leia mais (12/20/2026 - 1",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Em queda, indústria de transformação deve ter 2027 mais difícil com juros altos e importados",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/em-queda-industria-de-transformacao-deve-ter-2027-mais-dificil-com-juros-altos-e-importados.shtml",
+      "date": "2026-12-20T15:29:00.000Z",
+      "summary": "Única atividade em queda no PIB (Produto Interno Bruto) de 2026, a indústria de transformação, aquela que converte matéria-prima em produto, não terá alívio em 2027, quando enfrentará uma tempestade perfeita: juros elevados, economia fraca, dólar caro, avanço ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula confirma Esther Dweck na Gestão, Luiz Marinho no Trabalho, Margareth Menezes na Cultura e Audo Faleiro no Itamaraty",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-confirma-esther-dweck-na-gestao-e-luiz-marinho-no-trabalho.ghtml",
+      "date": "2026-12-20T15:19:24.000Z",
+      "summary": "Lula anuncia Audo Faleiro para o Itamaraty; outros ministros seguem no cargo O presidente Luiz Inácio Lula da Silva (PT) confirmou neste domingo (20) que Esther Dweck continuará no Ministério da Gestão e da Inovação, Luiz Marinho permanecerá no Ministério do T",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "‘Se o povo brasileiro confia num banqueiro, por que não posso confiar?’, diz Lula sobre Trabuco",
+      "link": "https://www.estadao.com.br/economia/se-o-povo-brasileiro-confia-num-banqueiro-por-que-nao-posso-confiar-diz-lula-sobre-trabuco/",
+      "date": "2026-12-20T15:14:06.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Venezuela faz cooperação com Brasil para modernizar serviços digitais",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/venezuela-faz-cooperacao-com-brasil-para-modernizar-servicos-digitais.shtml",
+      "date": "2026-12-20T15:00:00.000Z",
+      "summary": "O governo da Venezuela recebeu, na última semana, uma delegação do Serpro (Serviço Federal de Processamento de Dados), empresa pública de tecnologia do governo federal, para destravar o processo de modernização do Estado. Leia mais (12/20/2026 - 12h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "A relação estremecida entre Lula e Marília Campos",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/a-relacao-estremecida-entre-lula-e-marilia-campos/",
+      "date": "2026-12-20T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "O preço da politização judicial",
+      "link": "https://www.estadao.com.br/politica/carlos-pereira/o-preco-da-politizacao-judicial/",
+      "date": "2026-12-20T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Do luto à IA: como a Telepatia quer criar um ‘segundo cérebro’ para médicos na América Latina",
+      "link": "https://www.estadao.com.br/economia/negocios/ia-telepatia-segundo-cerebro-medicos-america-latina/",
+      "date": "2026-12-20T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "'Não gosto de lambeção', diz Lula ao explicar por que não se levantou para Trump",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/20/lula-diz-que-nao-tem-nada-contra-trump-mas-critica-lambecao-entre-presidentes.ghtml",
+      "date": "2026-12-20T14:48:38.000Z",
+      "summary": "O presidente Luiz Inácio Lula da Silva (PT) afirmou neste domingo (20) que não tem nada contra o presidente dos Estados Unidos, Donald Trump, mas criticou o que chamou de \"lambeção\" entre chefes de Estado. Durante uma transmissão ao vivo com o deputado federal",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Premiê de Israel diz que não vai ceder após protestos violentos",
+      "link": "https://www.dw.com/pt-br/premiê-de-israel-diz-que-não-vai-ceder-após-protestos-violentos/a-80267755?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-20T11:35:00.000Z",
       "summary": "Governo de Gadi Eisenkot responsabiliza oposição por violência em manifestações convocadas por Netanyahu, que contesta participação de partidos árabes-israelenses na coalizão governista.",
       "source": "DW Brasil",
@@ -208,102 +402,12 @@
       "type": "imprensa"
     },
     {
-      "title": "PT defende escritórios da Presidência nos estados para negociar comando de autarquias",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/pt-defende-escritorios-da-presidencia-nos-estados-para-negociar-comando-de-autarquias.shtml",
-      "date": "2026-12-20T09:00:00.000Z",
-      "summary": "O PT tem defendido a ideia de a Presidência da República criar escritórios nos estados para facilitar o processo de negociação e articulação no comando de autarquias. Leia mais (12/20/2026 - 06h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Como cem anos de aviação transformaram o mundo",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/como-cem-anos-de-aviacao-transformaram-o-mundo.shtml",
-      "date": "2026-12-20T09:00:00.000Z",
-      "summary": "Virginia Lowry Ives fazia uma pausa para o café na cozinha de um avião da Pan Am que cruzava o Atlântico quando um \"cavalheiro alto e de modos gentis\" entrou e também pediu uma xícara. A comissária de bordo, loira e de baixa estatura, pegou uma xícara de porce",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cybertruck, da Tesla, vira alvo de colecionadores após anúncio do fim da produção",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/cybertruck-da-tesla-vira-alvo-de-colecionadores-apos-anuncio-do-fim-da-producao.shtml",
-      "date": "2026-12-20T09:00:00.000Z",
-      "summary": "Joey Sorrells considera o Cybertruck, da Tesla, que comprou em junho a melhor ferramenta que já teve. O sistema de direção automatizada facilita seus deslocamentos por Tampa, na Flórida, onde passa horas ao volante para administrar duas pequenas empresas, a So",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Canetas nacionais já representam 31% do mercado de GLP-1 e aceleram popularização",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/canetas-nacionais-ja-representam-31-do-mercado-de-glp-1-e-aceleram-popularizacao.shtml",
-      "date": "2026-12-20T09:00:00.000Z",
-      "summary": "O mercado dos medicamentos agonistas do receptor de GLP-1, popularmente conhecidos como canetas emagrecedoras, tem se popularizado com rapidez no Brasil desde a queda da patente do Ozempic, nome comercial da semaglutida fabricada pela dinamarquesa Novo Nordisk",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula inicia quarto mandato com mais problemas na economia e menos filtro político",
-      "link": "https://www.estadao.com.br/politica/lula-inicia-quarto-mandato-com-mais-problemas-na-economia-e-menos-filtro-politico/",
-      "date": "2026-12-20T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Os meios e os fins: democracia e República no Brasil da polarização",
-      "link": "https://www.estadao.com.br/politica/os-meios-e-os-fins-democracia-e-republica-no-brasil-da-polarizacao/",
-      "date": "2026-12-20T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "PT vai ter lojas na Esplanada com produtos ‘inflacionados’ para pagar parte da estrutura da posse",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/pt-vai-ter-lojas-na-esplanada-com-produtos-inflacionados-para-pagar-parte-da-estrutura-da-posse/",
-      "date": "2026-12-20T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "CLT já não basta mais: geração Z busca outras fontes de renda e autonomia",
-      "link": "https://www.estadao.com.br/economia/clt-geracao-z-fontes-renda-autonomia/",
-      "date": "2026-12-20T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alto Escalão: Veja quem assume novos cargos na OLX, Aclara, Meliá Hotels e outras empresas",
-      "link": "https://www.estadao.com.br/economia/alto-escalao/alto-escalao-veja-quem-assume-novos-cargos-na-olx-aclara-melia-hotels-e-outras-empresas/",
-      "date": "2026-12-20T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "LCI, LCA e outros perdem isenção de Imposto de Renda em 2027; veja o que muda nos investimentos",
       "link": "https://g1.globo.com/economia/noticia/2026/12/20/lci-lca-e-outros-perdem-isencao-de-imposto-de-renda-em-2027-veja-o-que-muda-nos-investimentos.ghtml",
       "date": "2026-12-20T08:00:00.000Z",
       "summary": "LCI, LCA e outros investimentos terão imposto de 5% em 2027; veja o que muda Bruno Domingos/ Reuters A partir de 1º de janeiro de 2027, quem investir em novos títulos de renda fixa, como as Letras de Crédito Imobiliário (LCI) e as Letras de Crédito do Agronegó",
       "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Diplomado, mas com maioria no TSE para ser cassado: como fica o mandato de Deltan Dallagnol no Paraná?",
-      "link": "https://g1.globo.com/pr/parana/noticia/2026/12/20/diplomado-mas-com-maioria-no-tse-para-ser-cassado-como-fica-o-mandato-de-deltan-dallagnol-no-parana.ghtml",
-      "date": "2026-12-20T08:00:00.000Z",
-      "summary": "Fachin pede fim de guerra de liminares no caso Dallagnol. E faz um apelo pela contenção dos ministros do STF O julgamento do Tribunal Superior Eleitoral (TSE) sobre a inelegibilidade de Deltan Dallagnol (Novo), iniciado na última quinta-feira (17), foi suspens",
-      "source": "g1",
-      "cat": "politica",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -313,69 +417,6 @@
       "summary": "Além do Airbnb: como imóveis sociais são negociados acima do teto legal em SP “Naquele apartamento, você pega R$ 5 mil por mês. [...] Quanto mais bonito, maior o valor do aluguel.” A promessa de rendimento foi feita por um corretor durante uma visita do g1 a u",
       "source": "g1",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula deve repetir regras de indulto de Natal com restrição a Bolsonaro, 8/1 e integrantes de facções",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-deve-repetir-regras-de-indulto-de-natal-com-restricao-a-bolsonaro-81-e-integrantes-de-faccoes.shtml",
-      "date": "2026-12-20T07:06:00.000Z",
-      "summary": "O governo Lula (PT) deve publicar um indulto natalino nos próximos dias nos mesmos termos do decreto assinado em 2025, excluindo os condenados pelos atos de 8 de janeiro de 2023 e pela trama golpista de 2022. A diferença estará em novas restrições definidas pe",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "BRB, da expansão ao colapso: entenda como o banco do DF cresceu, entrou em crise e agora tenta se salvar",
-      "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/20/brb-da-expansao-ao-colapso-entenda-como-o-banco-do-df-cresceu-entrou-em-crise-e-agora-tenta-se-salvar.ghtml",
-      "date": "2026-12-20T05:00:00.000Z",
-      "summary": "Foto de 19 de novembro de 2025 mostra a fachada do prédio do Banco de Brasília (BRB) Joédson Alves/Agência Brasil Em poucos anos, enquanto o mundo entrava e saía de uma pandemia, o Banco de Brasília (BRB) passou de uma instituição financeira de pequeno porte, ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Morre Eliseu Alves, um dos fundadores da Embrapa, aos 95 anos",
-      "link": "https://www.estadao.com.br/brasil/morre-eliseu-alves-um-dos-fundadores-da-embrapa-aos-95-anos-npr/",
-      "date": "2026-12-20T03:45:37.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Adiamento da reforma tributária ajuda pequenas e médias empresas a se adaptar, apontam principais entidades empresariais do país",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/20/adiamento-da-reforma-tributaria-ajuda-pequenas-e-medias-empresas-a-se-adaptar-apontam-principais-entidades-empresariais-do-pais.ghtml",
-      "date": "2026-12-20T03:00:00.000Z",
-      "summary": "As principais entidades empresariais do país apoiaram a decisão do governo federal de aceitar adiar o início da reforma tributária. A avaliação é que a medida ajuda pequenas e médias empresas a se adaptar às novas regras. A reforma tributária está prevista par",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Reforma tributária, 5x2 e cenário econômico desafiam planejamento das empresas em 2027",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/reforma-tributaria-5x2-e-cenario-economico-desafiam-planejamento-das-empresas-em-2027.shtml",
-      "date": "2026-12-20T02:27:00.000Z",
-      "summary": "Uma conjunção de fatores que combina cenário econômico adverso e mudanças profundas nas legislações tributária e trabalhista contaminou o humor do empresariado brasileiro neste fim de ano e aumentou o pessimismo em relação a 2027. Leia mais (12/19/2026 - 23h27",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Receita de campanha é maior que de última eleição com doação empresarial, e custo pode subir",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/receita-de-campanha-e-maior-que-de-ultima-eleicao-com-doacao-empresarial-e-custo-pode-subir.shtml",
-      "date": "2026-12-20T02:00:00.000Z",
-      "summary": "A arrecadação das campanhas eleitorais no Brasil supera, desde 2022, o patamar registrado em 2014, última eleição com financiamento empresarial. A volta das doações irrestritas de pessoas jurídicas, aprovada ao fim deste ano, pode encarecer ainda mais as dispu",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Nascidos na República Velha, centenários dizem continuar votando por dever cívico",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/nascidos-na-republica-velha-centenarios-dizem-continuar-votando-por-dever-civico.shtml",
-      "date": "2026-12-20T02:00:00.000Z",
-      "summary": "Apesar de o voto não ser obrigatório para quem já completou 70 anos, 3.313 centenários compareceram às urnas no segundo turno das eleições de 2026. A quantidade de eleitores com 100 anos ou mais foi a maior em qualquer turno desde 2014. Para eles, o senso de d",
-      "source": "Folha",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -397,15 +438,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Adiamento da reforma tributária alivia empresas, mas gera dúvidas constitucionais, diz tributarista",
-      "link": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-alivia-empresas-mas-gera-duvidas-constitucionais-diz-tributarista/",
-      "date": "2026-12-19T21:12:22.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Trump ameaça Coreia do Sul com retirada de tropas americanas",
       "link": "https://www.dw.com/pt-br/trump-ameaça-coreia-do-sul-com-retirada-de-tropas-americanas/a-80266970?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-19T18:14:00.000Z",
@@ -424,30 +456,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Romênia acusa Rússia de ataques a navios mercantes no Mar Negro",
-      "link": "https://www.dw.com/pt-br/romênia-acusa-rússia-de-ataques-a-navios-mercantes-no-mar-negro/a-80266704?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-19T15:45:00.000Z",
-      "summary": "Presidente romeno afirma que três navios foram atingidos, em meio à escalada do conflito marítimo entre Rússia e Ucrânia. Segundo ele, ataques fazem parte da guerra híbrida de Moscou no flanco oriental da Otan.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Militar americano condenado por fraude ao apostar na captura de Maduro",
-      "link": "https://www.dw.com/pt-br/militar-americano-condenado-por-fraude-ao-apostar-na-captura-de-maduro/a-80266353?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-19T13:40:00.000Z",
-      "summary": "Membro das Forças Especiais dos EUA teria usado informações privilegiadas sobre planos de captura do presidente venezuelano para ganhar mais de 400 mil dólares na plataforma de apostas Polymarket.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Moraes ‘não quer ser vítima’ de sátira após caso Master, diz escritor que teve obra censurada",
-      "link": "https://www.estadao.com.br/politica/moraes-nao-quer-ser-vitima-de-satira-apos-caso-master-diz-escritor-que-teve-obra-censurada/",
-      "date": "2026-12-19T08:30:00.000Z",
+      "title": "Integridade corporativa: o desafio de monitorar terceirizadas preocupa empresas e expõe a riscos",
+      "link": "https://www.estadao.com.br/economia/governanca/integridade-corporativa-o-desafio-de-monitorar-terceirizadas-preocupa-empresas-expostas-a-riscos/",
+      "date": "2026-12-19T12:00:00.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "politica",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -586,15 +600,6 @@
       "type": "oficial"
     },
     {
-      "title": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
-      "link": "https://www.bbc.com/portuguese/articles/c6lymm1lp9pno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T21:57:20.000Z",
-      "summary": "Dados do Departamento do Censo dos Estados Unidos abrangem período em que o presidente Donald Trump conduziu uma campanha contra a migração.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "CMN aprova aperfeiçoamentos nas regras de autorização para instituições do Sistema Financeiro Nacional",
       "link": "https://www.bcb.gov.br//detalhenoticia/21366/nota",
       "date": "2026-12-17T21:19:24.000Z",
@@ -602,15 +607,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T16:42:16.000Z",
-      "summary": "O presidente Lula já anunciou quatro ministros para o seu quarto mandato, a partir de janeiro de 2027",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
