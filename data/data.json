@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-21T05:56:55.557Z",
+  "updated": "2026-12-21T14:54:02.988Z",
   "market": {
     "ibov": {
-      "price": 165061.4,
-      "pct": 0.02,
-      "time": "2026-12-21T05:56:49.073Z",
+      "price": 165848.61,
+      "pct": 0.48,
+      "time": "2026-12-21T14:53:58.144Z",
       "history": [
         {
           "d": "2026-11-23",
@@ -85,6 +85,10 @@
         {
           "d": "2026-12-18",
           "c": 165061.41
+        },
+        {
+          "d": "2026-12-21",
+          "c": 165839.4375
         }
       ]
     },
@@ -141,137 +145,317 @@
   },
   "news": [
     {
-      "title": "O tamanho do Brasil na geopolítica do agro - O Assunto #1870",
-      "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/21/o-tamanho-do-brasil-na-geopolitica-do-agro-o-assunto-1870.ghtml",
-      "date": "2026-12-21T03:30:00.000Z",
-      "summary": "As exportações do agro brasileiro bateram recorde em novembro deste ano e, no acumulado dos primeiros 11 meses de 2026, registram alta de 6% em relação a 2025. O setor representou 44% das exportações do país, garantindo um superávit de R$ 13,6 bilhões. Atualme",
+      "title": "78% dos brasileiros esperam que 2027 seja melhor do que 2026",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/21/ipsos-otimismo-2027.ghtml",
+      "date": "2026-12-21T14:49:59.000Z",
+      "summary": "A maioria dos brasileiros está otimista em relação ao ano que logo chega. De acordo com pesquisa Ipsos divulgada nesta segunda-feira (21), 78% acreditam que 2027 será melhor do que 2026. O índice é mais alto do que a média global, que é de 69%. O resultado col",
       "source": "g1",
-      "cat": "economia",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Receita Federal abre inscrições para concurso com salários de até R$ 22,9 mil; veja como participar",
-      "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/21/receita-federal-abre-inscricoes-para-concurso-com-salarios-de-ate-r-229-mil-veja-como-participar.ghtml",
-      "date": "2026-12-21T03:00:00.000Z",
-      "summary": "A fachada da Superintendência da Receita Federal. Pillar Pedreira/Agência Senado As inscrições para o novo concurso público da Receita Federal começam nesta segunda-feira (21), às 16h. Ao todo, são oferecidas 146 vagas para cargos de nível superior, com salári",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "PRF recebe 1.442 carabinas 5,56 para reforçar combate ao crime",
-      "link": "https://www.poder360.com.br/poder-seguranca-publica/prf-recebe-1-442-carabinas-556-para-reforcar-combate-ao-crime/",
-      "date": "2026-12-21T02:40:02.000Z",
-      "summary": "Maior entrega desse tipo de armamento da história da corporação contou com a presença do vice-presidente Geraldo Alckmin",
+      "title": "EUA preparam envio de militares a Guantánamo e ampliam pressão sobre Cuba",
+      "link": "https://www.poder360.com.br/poder-internacional/eua-preparam-envio-de-militares-a-guantanamo-e-ampliam-pressao-sobre-cuba/",
+      "date": "2026-12-21T14:49:22.000Z",
+      "summary": "Plano envolve exercícios na base naval; Washington impôs sanções a 5 pessoas e 11 organizações ligadas a Cuba",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Adiamento da reforma tributária pode custar até R$ 11,3 bi aos cofres do governo federal em 2027",
-      "link": "https://www.estadao.com.br/economia/adiamento-da-reforma-tributaria-pode-custar-ate-r-113-bi-aos-cofres-do-governo-federal-em-2027/",
-      "date": "2026-12-21T02:30:50.000Z",
+      "title": "Especialista dá dicas para gastar o 13º salário com planejamento",
+      "link": "https://www.poder360.com.br/poder-brasil/especialista-da-dicas-para-gastar-o-13o-salario-com-planejamento/",
+      "date": "2026-12-21T14:35:23.000Z",
+      "summary": "Segundo o Dieese, no último ano, o pagamento do benefício movimentou quase R$ 370 bilhões na economia brasileira",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo publica portaria com regras para proteger indústria de alta expressiva de importação",
+      "link": "https://www.estadao.com.br/economia/portaria-regras-proteger-industria-alta-expressiva-importacao/",
+      "date": "2026-12-21T14:32:04.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Sarney conversa com Lula e deve deixar UTI em breve, diz assessoria",
-      "link": "https://www.poder360.com.br/poder-gente/sarney-conversa-com-lula-e-deve-deixar-uti-em-breve-diz-assessoria/",
-      "date": "2026-12-21T02:02:44.000Z",
-      "summary": "Equipe afirma que ex-presidente \"está muito bem\" e deve ser transferido para quarto nos próximos dias",
+      "title": "Comissão aprova projeto que cria estatuto de proteção financeira da pessoa idosa",
+      "link": "https://www.camara.leg.br/noticias/1331802-comissao-aprova-projeto-que-cria-estatuto-de-protecao-financeira-da-pessoa-idosa",
+      "date": "2026-12-21T14:32:00.000Z",
+      "summary": "Texto segue em análise na Câmara do Deputados",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "A incrível história do Chester, invenção natalina do Brasil",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/a-incrivel-historia-do-chester-invencao-natalina-do-brasil.shtml",
+      "date": "2026-12-21T14:12:00.000Z",
+      "summary": "Do ponto de vista biológico, dizer que alguém inventou um bicho pode parecer ficção científica. Mas essa história se tornou assunto comum, especialmente nos encontros natalinos, entre os membros da família Brandalise, em Videira (SC). Leia mais (12/21/2026 - 1",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Os 35 anos da Lei Rouanet",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/os-35-anos-da-lei-rouanet/",
+      "date": "2026-12-21T14:12:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Doações empresariais a campanhas eleitorais: os desafios pós-Emenda 143",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/doacoes-empresariais-a-campanhas-eleitorais-os-desafios-pos-emenda-143/",
+      "date": "2026-12-21T14:11:01.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Território Awá: o reconhecimento da natureza como vítima do conflito armado",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/territorio-awa-o-reconhecimento-da-natureza-como-vitima-do-conflito-armado/",
+      "date": "2026-12-21T14:09:07.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil no G-20 e nos precatórios. Dois pesos, duas medidas",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/brasil-no-g-20-e-nos-precatorios-dois-pesos-duas-medidas/",
+      "date": "2026-12-21T14:07:20.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Natal deve movimentar R$ 93 bilhões no comércio brasileiro",
+      "link": "https://www.poder360.com.br/poder-brasil/natal-deve-movimentar-r-93-bilhoes-no-comercio-brasileiro/",
+      "date": "2026-12-21T14:04:59.000Z",
+      "summary": "Levantamentos públicos comprovam que cidades que investem no Natal, como Gramado, têm retorno garantido",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Lira tenta se reposicionar no Senado após protagonismo na Câmara e é cortejado por candidatos",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lira-tenta-se-reposicionar-no-senado-apos-protagonismo-na-camara-e-e-cortejado-por-candidatos.shtml",
-      "date": "2026-12-21T02:00:00.000Z",
-      "summary": "Em novo posto a partir do ano que vem, Arthur Lira (PP-AL) tem buscado se posicionar no Senado após seis anos de protagonismo como deputado federal. Leia mais (12/20/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Tribunal condena Caixa a indenizar família de diretor que cometeu suicídio",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tribunal-condena-caixa-a-indenizar-familia-de-diretor-que-cometeu-suicidio.shtml",
-      "date": "2026-12-21T02:00:00.000Z",
-      "summary": "O TRT-10 (Tribunal Regional do Trabalho da 10ª Região) condenou a Caixa Econômica Federal a indenizar por danos morais Edneide Lisboa, viúva do empregado Sérgio Batista, que cometeu suicídio em julho de 2022. Leia mais (12/20/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Inquéritos de Lulinha e Flávio no STF chegam a 2027 com pendências e conclusão indefinida",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/inqueritos-de-lulinha-e-flavio-no-stf-chegam-a-2027-com-pendencias-e-conclusao-indefinida.shtml",
-      "date": "2026-12-21T02:00:00.000Z",
-      "summary": "As investigações que tramitam no STF (Supremo Tribunal Federal) a respeito de suspeitas de irregularidades relacionadas a Fábio Luís Lula da Silva, o Lulinha, e ao senador Flávio Bolsonaro (PL-RJ) chegarão a 2027 ainda com uma série de pendências antes de se a",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Com férias adiadas, ministros do STF podem julgar adiamento da reforma tributária nesta semana",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/com-ferias-adiadas-ministros-do-stf-podem-julgar-adiamento-da-reforma-tributaria-nesta-semana.shtml",
-      "date": "2026-12-21T02:00:00.000Z",
-      "summary": "A decisão dos ministros do STF (Supremo Tribunal Federal) de abrir mão de férias durante o recesso do Judiciário neste fim de ano pode viabilizar uma decisão sobre a postergação da reforma tributária nos próximos dias. Leia mais (12/20/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ciberataques disparam, e gasto com segurança digital deve chegar a R$ 30 bi no Brasil em 2027",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/ciberataques-disparam-e-gasto-com-seguranca-digital-deve-chegar-a-r-30-bi-no-brasil-em-2027.shtml",
-      "date": "2026-12-21T02:00:00.000Z",
-      "summary": "O uso de IA (inteligência artificial) por quadrilhas acelerou os ataques cibernéticos a empresas ao permitir que um único criminoso procure e explore simultaneamente falhas em diferentes sistemas, segundo executivos dos setores bancário e de segurança digital ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "E não deixeis a IA cair em tentação",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/12/e-nao-deixeis-a-ia-cair-em-tentacao.shtml",
-      "date": "2026-12-21T02:00:00.000Z",
-      "summary": "O Natal de 2026 está chegando. Ele prenuncia um próximo ano conturbado com relação à inteligência artificial. Os agentes de IA não têm atuado como bons samaritanos. Pelo contrário. Hackearam sites, falsificaram identidades para evadir sistemas, trapacearam em ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Tempestades, bancos e governos alertam para dependência digital",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/marcos-de-vasconcellos/2026/12/tempestades-bancos-e-governos-alertam-para-dependencia-digital.shtml",
-      "date": "2026-12-21T02:00:00.000Z",
-      "summary": "Estive na capital do Paraguai na semana passada e lembrei de como era andar por aí com notas de dinheiro no bolso. Os cartões de crédito nos celulares e o Pix nos fizeram perder esse hábito. Tudo se resolve com a telinha que carregamos? Até que falte luz. Leia",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo divulga logo da 4ª posse de Lula: “O povo faz acontecer”",
-      "link": "https://www.poder360.com.br/poder-governo/governo-divulga-logo-da-4a-posse-de-lula-o-povo-faz-acontecer/",
-      "date": "2026-12-21T00:56:18.000Z",
-      "summary": "Cerimônia será realizada em 5 de janeiro de 2027, em Brasília, e seguirá o novo calendário constitucional",
+      "title": "Governo prevê investir R$ 10 bi em novos complexos da Fiocruz e do Inca",
+      "link": "https://www.poder360.com.br/poder-governo/governo-preve-investir-r-10-bi-em-novos-complexos-da-fiocruz-e-do-inca/",
+      "date": "2026-12-21T14:04:57.000Z",
+      "summary": "Projetos serão executados por meio de parcerias público-privadas no Rio de Janeiro; consultas públicas vão até 18 de janeiro",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Governo Lula diz ter ampliado em 60% recursos para rede de cuidados às pessoas com deficiência",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-lula-diz-ter-ampliado-em-60-recursos-para-rede-de-cuidados-as-pessoas-com-deficiencia.shtml",
-      "date": "2026-12-21T00:00:00.000Z",
-      "summary": "O Ministério da Saúde diz ter investido 60% mais em recursos para a Rede de Cuidados para a Pessoa com Deficiência do que a gestão anterior. Leia mais (12/20/2026 - 21h00)",
+      "title": "Comissão aprova proposta que amplia prazo para regularização de núcleos urbanos informais",
+      "link": "https://www.camara.leg.br/noticias/1331640-comissao-aprova-proposta-que-amplia-prazo-para-regularizacao-de-nucleos-urbanos-informais",
+      "date": "2026-12-21T13:53:00.000Z",
+      "summary": "Proposta seguirá agora para a análise do Senado Federal",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Receita abre consulta a lote extra de restituição do Imposto de Renda 2026; veja quem recebe",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-abre-consulta-a-lote-extra-de-restituicao-do-imposto-de-renda-2026-veja-quem-recebe.shtml",
+      "date": "2026-12-21T13:51:00.000Z",
+      "summary": "A Receita Federal abre, às 9h desta terça-feira (22), a consulta a um lote extra do Imposto de Renda 2026. Serão pagas 141,6 mil restituições a contribuintes prioritários e não prioritários, com valor total de R$ 498,5 milhões. Leia mais (12/21/2026 - 10h51)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Preço de produtos da ceia de Natal pode variar mais de 180% em São Paulo, diz Procon",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/preco-de-produtos-da-ceia-de-natal-pode-variar-mais-de-180-em-sao-paulo-diz-procon.shtml",
+      "date": "2026-12-21T13:46:00.000Z",
+      "summary": "Levantamento anual do Procon de São Paulo mostra que, na capital paulista, o preço dos produtos natalinos pode variar quase 200% de uma região para outra. A caixa de bombons favoritos da Lacta, por exemplo, foi encontrada por R$ 8,49 em um mercado da zona oest",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bolsonaristas pressionam Marinho e Tereza por definição sobre presidência do Senado",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/bolsonaristas-pressionam-marinho-e-tereza-por-definicao-sobre-presidencia-do-senado.shtml",
+      "date": "2026-12-21T13:41:00.000Z",
+      "summary": "Senadores bolsonaristas têm feito um apelo aos dois candidatos da oposição a presidente do Senado, Rogério Marinho (PL-RN) e Tereza Cristina (PP-MS), para que eles antecipem o anúncio de quem enfrentará Davi Alcolumbre (União Brasil-AP) em 1º de fevereiro. Lei",
       "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Senado dos EUA aprova novas restrições à exportação de chips",
-      "link": "https://www.poder360.com.br/poder-internacional/senado-dos-eua-aprova-novas-restricoes-a-exportacao-de-chips/",
-      "date": "2026-12-20T23:50:15.000Z",
-      "summary": "Medidas que miram impedir acesso chinês a semicondutores avançados avançam na esteira de escândalos envolvendo a Nvidia",
-      "source": "Poder360",
+      "title": "Lula diz lamentar ações de entidades empresariais no STF contra o fim da escala 6x1",
+      "link": "https://www.estadao.com.br/economia/lula-diz-lamentar-acoes-de-entidades-empresariais-no-stf-contra-o-fim-da-escala-6x1-nprp/",
+      "date": "2026-12-21T13:40:34.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nova tarifa de gasodutos pode frear chegada do gás argentino de Vaca Muerta, dizem empresas",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/revisao-de-tarifas-de-gasodutos-pode-desestimular-importacoes-de-gas-de-vaca-muerta-dizem-empresas.shtml",
+      "date": "2026-12-21T13:40:00.000Z",
+      "summary": "A ANP (Agência Nacional do Petróleo, Gás Natural e Biocombustíveis) retoma votação nesta segunda (21), pela manhã, sobre a revisão de tarifas de transporte de gás natural, e comercializadoras envolvidas com as importações das reservas argentinas Vaca Muerta pa",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Medida Provisória prevê empréstimo de R$ 3 bilhões ao Banco de Brasília e proteção a depósitos judiciais",
+      "link": "https://www.camara.leg.br/noticias/1331796-medida-provisoria-preve-emprestimo-de-r-3-bilhoes-ao-banco-de-brasilia-e-protecao-a-depositos-judiciais",
+      "date": "2026-12-21T13:32:00.000Z",
+      "summary": "Medida estabelece regras para transferir obrigações do banco a uma empresa pública do Distrito Federal",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "PIX bate novo recorde e registra 331,3 milhões de transações em um único dia",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/21/pix-bate-novo-recorde-e-registra-3313-milhoes-de-transacoes-em-um-unico-dia.ghtml",
+      "date": "2026-12-21T13:30:27.000Z",
+      "summary": "O volume diário de transações por Pix bateu um novo recorde na última sexta-feira (18), com 331,3 milhões de transações, que movimentaram R$ 220,7 bilhões. Os dados foram divulgados nesta segunda-feira (21) pelo Banco Central (BC). 🔎 Até então, o recorde era ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Economistas do mercado financeiro reduzem projeção do PIB de 2026 de 1,70% para 1,69%",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/21/economistas-do-mercado-financeiro-reduzem-projecao-do-pib-de-2026-de-170percent-para-169percent.ghtml",
+      "date": "2026-12-21T13:12:50.000Z",
+      "summary": "Os economistas do mercado financeiro reduziram de 1,70% para 1,69% a previsão de crescimento da economia brasileira em 2026. A estimativa consta do Boletim Focus, divulgado nesta segunda-feira (21) pelo Banco Central (BC), com base em uma pesquisa realizada na",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fachin convoca sessão extraordinária para decidir se ministro pode anular decisão de colega",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-convoca-sessao-extraordinaria-para-decidir-se-ministro-pode-anular-decisao-de-colega.shtml",
+      "date": "2026-12-21T12:56:00.000Z",
+      "summary": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin, convocou nesta segunda-feira (21) uma sessão virtual extraordinária para analisar o limite das decisões monocráticas, tomadas por apenas um ministro, no âmbito da corte. Leia mais (12/21/2026 - 09h5",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Guerra de liminares: STF começa a discutir nesta segunda regras que evitem decisões individuais conflitantes",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/21/guerra-de-liminares-stf-comeca-a-discutir-nesta-segunda-regras-que-evitem-decisoes-individuais-conflitantes.ghtml",
+      "date": "2026-12-21T12:44:48.000Z",
+      "summary": "STF começa a discutir regras que evitem decisões individuais O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, marcou para esta segunda-feira (21) o início de um julgamento para discutir regras que evitem \"guerras de liminares\" na Corte. A",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Veja quais impostos aumentaram desde o segundo turno das eleições e como a conta chega ao consumidor",
+      "link": "https://www.estadao.com.br/economia/duquesa-de-tax/quais-impostos-aumentaram-desde-o-segundo-turno-das-eleicoes-e-como-a-conta-chega-ao-consumidor/",
+      "date": "2026-12-21T12:37:20.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Acionistas da Nvidia cobram mudanças no conselho e explicações sobre influência política",
+      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/21/nvidia-acionista-mudancas.ghtml",
+      "date": "2026-12-21T12:34:23.000Z",
+      "summary": "CEO da Nvidia Jensen Huang. Kevin Lamarque / Reuters Investidores ativistas apresentaram duas propostas à Nvidia para facilitar a destituição de membros do conselho de administração e exigir mais transparência sobre os gastos da empresa com lobby. As iniciativ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova vale-cultura em formato de cartão com chip e com permissão para uso online",
+      "link": "https://www.camara.leg.br/noticias/1331639-comissao-aprova-vale-cultura-em-formato-de-cartao-com-chip-e-com-permissao-para-uso-online",
+      "date": "2026-12-21T12:28:00.000Z",
+      "summary": "Proposta segue para análise do Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Dólar e Ibovespa operam em alta, com adiamento da reforma tributária e quadro fiscal brasileiro no radar",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/21/dolar-ibovespa.ghtml",
+      "date": "2026-12-21T12:00:27.000Z",
+      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia american",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara pode votar hoje projeto que institui a Lei Geral de Inteligência Artificial",
+      "link": "https://www.camara.leg.br/noticias/1331756-camara-pode-votar-hoje-projeto-que-institui-a-lei-geral-de-inteligencia-artificial",
+      "date": "2026-12-21T12:00:00.000Z",
+      "summary": "Sessão está marcada para as 10 horas, com 14 itens na pauta de votação",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Fundo de formação profissional da Guiné-Bissau entra em fase-piloto em 2027",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855183",
+      "date": "2026-12-21T12:00:00.000Z",
+      "summary": "Foco da iniciativa serão jovens e mulheres nas áreas das economias verde e azul; atuação ocorrerá nas cidades de Bissau, Bafatá e Gabú; Projeto Direct quer alinhar formação profissional ao mercado de trabalho.",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Girão defende retomada da PEC do fim da reeleição",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/21/girao-defende-retomada-da-pec-do-fim-da-reeleicao",
+      "date": "2026-12-21T11:24:49.000Z",
+      "summary": "Em pronunciamento no Plenário na sexta-feira (18), o senador Eduardo Girão (Novo-CE) defendeu a retomada da análise da Proposta de Emenda à Constituição (PEC 12/2022), que acaba com a reeleição para cargos do Executivo e estabelece mandatos de cinco anos, em v",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão externa discute e vota relatório sobre enfrentamento da tuberculose",
+      "link": "https://www.camara.leg.br/noticias/1329186-comissao-externa-discute-e-vota-relatorio-sobre-enfrentamento-da-tuberculose",
+      "date": "2026-12-21T11:15:00.000Z",
+      "summary": "Texto recomenda ampliar o financiamento, facilitar o diagnóstico e reduzir a interrupção do tratamento da doença",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Reforma Tributária: adiamento pode ter impacto fiscal de até R$11,3 bi, segundo governo",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/21/reforma-tributaria-adiamento-pode-ter-impacto-fiscal-de-ate-r113-bi-segundo-governo.ghtml",
+      "date": "2026-12-21T10:00:00.000Z",
+      "summary": "Reforma Tributária: Governo Federal, AGU e comitê de estados e municípios fazem acordo pra adiar cobrança de impostos O adiamento por dois meses do início da Reforma Tributária pode ter um impacto fiscal de até R$ 11,3 bilhões, segundo estimativas que constam ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Familiares alemães de Trump foram membros do partido nazista",
+      "link": "https://www.dw.com/pt-br/familiares-alemães-de-trump-foram-membros-do-partido-nazista/a-80269326?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-21T09:33:00.000Z",
+      "summary": "Jornal alemão revela que um primo do pai de Trump e um tio-avô do presidente foram filiados ao Partido Nazista. Ramo paterno de Donald Trump é originário do oeste da Alemanha.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Douglas Ruas importa secretários da 3ª via, promove 2º escalão e rejeita filtro ideológico",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/douglas-ruas-importa-secretarios-da-3a-via-promove-2o-escalao-e-rejeita-filtro-ideologico.shtml",
+      "date": "2026-12-21T07:02:00.000Z",
+      "summary": "O secretariado formado pelo governador eleito do Rio de Janeiro, Douglas Ruas (PL), combina nomes técnicos que integraram gestões ligadas à terceira via na disputa presidencial com outros que estão há anos no segundo ou terceiro escalão da administração flumin",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Como as redes reagiram aos novos ministros de Lula",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/encaminhado-com-frequencia/2026/12/como-as-redes-reagiram-aos-novos-ministros-de-lula.shtml",
+      "date": "2026-12-21T07:00:00.000Z",
+      "summary": "Lula começou a montar o ministério do quarto mandato um mês depois da eleição. Em 26 de novembro escolheu Luiz Carlos Trabuco, presidente do conselho do Bradesco, para a Fazenda, e em 30 de novembro levou o vice Geraldo Alckmin para o novo Ministério da Segura",
+      "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -281,33 +465,6 @@
       "date": "2026-12-20T21:34:34.000Z",
       "summary": "Audo Faleiro Vinícius Toledo / FPA Entidades que representam servidores do Ministério das Relações Exteriores (MRE) elogiaram a escolha do presidente Luiz Inácio Lula da Silva de indicar o embaixador Audo Faleiro para comandar o Itamaraty, mas aproveitaram o a",
       "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "TSE aceita ação contra Flávio e prefeito por redução da frota de ônibus em Salvador na eleição",
-      "link": "https://www.estadao.com.br/politica/tse-aceita-acao-contra-flavio-e-prefeito-por-reducao-da-frota-de-onibus-em-salvador-na-eleicao/",
-      "date": "2026-12-20T21:33:05.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
-      "link": "https://www.estadao.com.br/politica/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento/",
-      "date": "2026-12-20T21:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Vem aí 2027, um bom ano para sanear o STF",
-      "link": "https://www.estadao.com.br/politica/diogo-schelp/vem-ai-2027-um-bom-ano-para-sanear-o-stf/",
-      "date": "2026-12-20T21:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -330,48 +487,12 @@
       "type": "imprensa"
     },
     {
-      "title": "De saída do Itamaraty, Mauro Vieira deseja sorte a sucessor, agradece Lula e diz que Brasil saiu do 'isolamento internacional'",
-      "link": "https://g1.globo.com/politica/politico/noticia/2026/12/20/de-saida-do-itamaraty-mauro-vieira-deseja-sorte-a-sucessor-agradece-lula-e-diz-que-brasil-saiu-do-isolamento-internacional.ghtml",
-      "date": "2026-12-20T18:42:27.000Z",
-      "summary": "Chanceler Mauro Vieira Mateus Oliveira/MRE O ministro das Relações Exteriores, Mauro Vieira, publicou uma mensagem neste domingo (20) na qual desejou sorte ao seu sucessor, Audo Faleiro, agradeceu o presidente Luiz Inácio Lula da Silva (PT) pelo período à fren",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "'Vingadores: Doutor Destino' ignora críticas ruins e bate recorde histórico de bilheteria global",
-      "link": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/20/vingadores-doutor-destino-ignora-criticas-ruins-e-bate-recorde-historico-de-bilheteria-global.ghtml",
-      "date": "2026-12-20T18:05:14.000Z",
-      "summary": "Wyatt Russell, David Harbour, Florence Pugh, Sebastian Stan, Hannah John-Kamen, Pedro Pascal, Vanessa Kirby, Joseph Quinn, Ebon Moss-Bachrach, Paul Rudd, Anthony Mackie e Chris Hemsworth em cena de 'Vingadores: Doutor Destino' Divulgação A disputa nas bilheter",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Acordo para adiar reforma tributária é protocolado no STF e pode ter aval ainda em 2026",
-      "link": "https://www.estadao.com.br/economia/acordo-para-adiar-reforma-tributaria-e-protocolado-no-stf-e-pode-ter-aval-ainda-em-2026/",
-      "date": "2026-12-20T17:28:33.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Hezbollah reúne 200 mil em desafio ao governo do Líbano",
       "link": "https://www.dw.com/pt-br/hezbollah-reúne-200-mil-em-desafio-ao-governo-do-líbano/a-80268323?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-20T17:19:00.000Z",
       "summary": "Grupo islamista libanês reúne multidões em protesto contra iniciativas do governo para desarmá-lo. Tiroteio após a manifestação deixa dois mortos.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Além de Deltan, outros cinco políticos foram diplomados e ainda podem perder os mandatos na Justiça",
-      "link": "https://g1.globo.com/politica/eleicoes/2026/noticia/2026/12/20/deltan-dallagnol-eleitos-diplomados-candidaturas-recurso-justica-eleitoral.ghtml",
-      "date": "2026-12-20T16:17:35.000Z",
-      "summary": "Da esquerda para a direita, de cima para baixo: Deltan Dallagnol (Novo-PR), Dr. Furlan (PSD-AP), Fábio Henrique (MDB-SE), Antônio Rueda (União-RJ), Ney Santos (Republicanos-SP) e Márcio Canella (União-RJ). Os seis foram diplomados, mas ainda têm registros de c",
-      "source": "g1",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -384,48 +505,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Lula 4: quem são os ministros confirmados para novo mandato do presidente",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-20T15:50:46.000Z",
-      "summary": "O presidente Lula já anunciou quatro ministros para o seu quarto mandato, a partir de janeiro de 2027",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ney Matogrosso, Pabllo Vittar e Alceu Valença: governo divulga lista completa de artistas da posse de Lula",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/20/janja-anuncia-novas-atracoes-para-posse-de-lula-veja-o-que-se-sabe.ghtml",
-      "date": "2026-12-20T15:40:54.000Z",
-      "summary": "A primeira-dama Janja Lula da Silva anunciou neste domingo (20) novos nomes que participarão do Festival do Brasil, evento previsto para a posse do presidente Luiz Inácio Lula da Silva (PT), em 5 de janeiro, na Esplanada dos Ministérios, em Brasília. Entre os ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "‘Se o povo brasileiro confia num banqueiro, por que não posso confiar?’, diz Lula sobre Trabuco",
-      "link": "https://www.estadao.com.br/economia/se-o-povo-brasileiro-confia-num-banqueiro-por-que-nao-posso-confiar-diz-lula-sobre-trabuco/",
-      "date": "2026-12-20T15:14:06.000Z",
+      "title": "Alto Escalão: Veja quem assume novos cargos na OLX, Aclara, Meliá Hotels e outras empresas",
+      "link": "https://www.estadao.com.br/economia/alto-escalao/alto-escalao-veja-quem-assume-novos-cargos-na-olx-aclara-melia-hotels-e-outras-empresas/",
+      "date": "2026-12-20T08:30:00.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Projetos com cavalos ajudam crianças e jovens na região de Presidente Prudente",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/20/projetos-com-cavalos-ajudam-criancas-e-jovens-na-regiao-de-presidente-prudente.ghtml",
-      "date": "2026-12-20T10:30:00.000Z",
-      "summary": "Projetos com cavalos ajudam crianças e jovens na região de Presidente Prudente Reprodução / TV TEM Na região de Presidente Prudente (SP), projetos usam o contato com cavalos para criar conexões e transformar a vida de crianças, jovens e pessoas com deficiência",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "As acusações da Romênia, membro da Otan, contra a Rússia após ataques a navios no mar Negro",
-      "link": "https://www.bbc.com/portuguese/articles/c60mdm31mjemo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-20T00:03:10.000Z",
-      "summary": "Preocupação com as ações da Rússia contra países que apoiam a Ucrânia tem aumentado em toda a Europa",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -436,24 +521,6 @@
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
-    },
-    {
-      "title": "Trump ameaça Coreia do Sul com retirada de tropas americanas",
-      "link": "https://www.dw.com/pt-br/trump-ameaça-coreia-do-sul-com-retirada-de-tropas-americanas/a-80266970?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-19T18:14:00.000Z",
-      "summary": "Presidente dos EUA quer que Seul pague mais pela presença militar americana e elimine superávit comercial. Ele anunciou encontro com líder norte-coreano Kim Jong-un para 2027.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova projeto que inclui diretrizes da Visão Zero no Código de Trânsito e reduz limites de velocidade",
-      "link": "https://www.camara.leg.br/noticias/1331636-comissao-aprova-projeto-que-inclui-diretrizes-da-visao-zero-no-codigo-de-transito-e-reduz-limites-de-velocidade",
-      "date": "2026-12-18T21:43:00.000Z",
-      "summary": "A proposta pode seguir para a análise do Senado, a menos que haja recurso para votação no Plenário da Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
     },
     {
       "title": "Novo Enamed testa os limites da formação de médicos",
@@ -483,24 +550,6 @@
       "type": "oficial"
     },
     {
-      "title": "Comissão de Constituição e Justiça aprova criação da Central do Jovem Trabalhador Inovador",
-      "link": "https://www.camara.leg.br/noticias/1331591-comissao-de-constituicao-e-justica-aprova-criacao-da-central-do-jovem-trabalhador-inovador",
-      "date": "2026-12-18T20:23:00.000Z",
-      "summary": "O texto pode seguir para a análise do Senado, salvo se houver recurso para votação no Plenário da Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Senadores criticam suspensão de insumos importados para 'canetas emagrecedoras'",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/senadores-criticam-suspensao-de-insumos-importados-para-canetas-emagrecedoras",
-      "date": "2026-12-18T19:58:33.000Z",
-      "summary": "A suspensão da importação de insumos usados na manipulação de medicamentos para emagrecimento foi criticada por senadores nesta sexta-feira (18). Eles argumentaram que a medida pode prejudicar o tratamento de pessoas com obesidade. O questionamento foi apresen",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Tabata Amaral defende mais mulheres no governo e no STF: 'Você não corrompe uma mulher com charuto e prostituta'",
       "link": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-18T19:41:21.000Z",
@@ -508,51 +557,6 @@
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova inclusão da prevenção de problemas reprodutivos na Lei do Planejamento Familiar",
-      "link": "https://www.camara.leg.br/noticias/1331628-comissao-aprova-inclusao-da-prevencao-de-problemas-reprodutivos-na-lei-do-planejamento-familiar",
-      "date": "2026-12-18T19:25:00.000Z",
-      "summary": "A proposta pode seguir para a análise do Senado, salvo se houver recurso para votação no Plenário da Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Relatora prevê herança digital e regime de bens 'sob medida' no Código Civil",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/18/relatora-preve-heranca-digital-e-regime-de-bens-sob-medida-no-codigo-civil",
-      "date": "2026-12-18T19:15:52.000Z",
-      "summary": "Casais poderão montar um regime de bens próprio, e o casamento de menores de 18 anos deixará de ser permitido. As mudanças constam do relatório da senadora Soraya Thronicke (PSB-MS) sobre direito das famílias e das sucessões na atualização do Código Civil, apr",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
-      "link": "https://www.camara.leg.br/noticias/1331588-comissao-aprova-reconhecimento-de-direitos-previdenciarios-a-mulheres-da-pesca-artesanal",
-      "date": "2026-12-18T18:30:00.000Z",
-      "summary": "Proposta segue para análise do Senado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão aprova criação de programa de parentalidade consciente para pais em processo de divórcio",
-      "link": "https://www.camara.leg.br/noticias/1331540-comissao-aprova-criacao-de-programa-de-parentalidade-consciente-para-pais-em-processo-de-divorcio",
-      "date": "2026-12-18T17:25:00.000Z",
-      "summary": "Texto segue em análise na Câmara dos Deputado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão de Constituição e Justiça aprova proibição gradual do uso de amálgama na odontologia",
-      "link": "https://www.camara.leg.br/noticias/1331453-comissao-de-constituicao-e-justica-aprova-proibicao-gradual-do-uso-de-amalgama-na-odontologia",
-      "date": "2026-12-18T16:17:00.000Z",
-      "summary": "Projeto poderá seguir para o Senado, a menos que haja recurso para ser votado pelo Plenário da Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
     },
     {
       "title": "Deltan Dallagnol será senador? Entenda o vaivém de decisões na Justiça",
@@ -580,33 +584,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Como a tecnologia pode ajudar o RH a identificar riscos antes que eles se agravem",
-      "link": "https://www.estadao.com.br/economia/negocios/como-a-tecnologia-pode-ajudar-o-rh-a-identificar-riscos-antes-que-eles-se-agravem/",
-      "date": "2026-12-18T11:01:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cleitinho confirma que vai convidar denunciado por esquema do INSS para ser secretário: ‘Gratidão’",
-      "link": "https://www.estadao.com.br/politica/cleitinho-confirma-que-vai-convidar-denunciado-por-esquema-do-inss-para-ser-secretario-gratidao/",
-      "date": "2026-12-17T22:40:21.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "População dos EUA cresce no ritmo mais lento da história, com mais pessoas deixando o país do que chegando",
-      "link": "https://www.bbc.com/portuguese/articles/c6lymm1lp9pno?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-17T21:57:20.000Z",
-      "summary": "Dados do Departamento do Censo dos Estados Unidos abrangem período em que o presidente Donald Trump conduziu uma campanha contra a migração.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "CMN aprova aperfeiçoamentos nas regras de autorização para instituições do Sistema Financeiro Nacional",
@@ -690,13 +667,22 @@
       "type": "imprensa"
     },
     {
-      "title": "Fórum de Governança da Internet aborda rápido avanço da IA",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855178",
-      "date": "2026-12-15T12:00:00.000Z",
-      "summary": "Encontro em Nairobi reúne mais de 11 mil participantes; na abertura, secretário-geral da ONU disse que nenhum governo ou empresa consegue governar a rede digital global sozinho.",
-      "source": "ONU News",
+      "title": "Cidadania espanhola ficará mais distante para brasileiros com novo governo?",
+      "link": "https://www.bbc.com/portuguese/articles/cq80894gvkyko?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-11T10:53:38.000Z",
+      "summary": "Com a possível coalizão do PP e do Vox para governar o país, especialistas analisam o que pode acontecer com pedidos em andamento e nacionalidades já concedidas.",
+      "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "oficial"
+      "type": "imprensa"
+    },
+    {
+      "title": "Por que o envelhecimento da população pode ser oportunidade para o Brasil crescer",
+      "link": "https://www.bbc.com/portuguese/articles/cm3rg4n7d3v4o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-09T08:37:36.000Z",
+      "summary": "Com a população idosa prestes a superar a de crianças e adolescentes, especialistas dizem que o país perdeu parte do bônus demográfico, mas ainda pode transformar produtividade, tecnologia e a economia da longevidade em motores de crescimento.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
     }
   ],
   "errors": [
