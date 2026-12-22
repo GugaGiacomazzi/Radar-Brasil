@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-22T10:48:11.979Z",
+  "updated": "2026-12-22T17:55:22.489Z",
   "market": {
     "ibov": {
-      "price": 167388.4,
-      "pct": 1.41,
-      "time": "2026-12-22T10:47:05.397Z",
+      "price": 164833.34,
+      "pct": -1.53,
+      "time": "2026-12-22T17:54:11.120Z",
       "history": [
         {
           "d": "2026-11-23",
@@ -89,6 +89,10 @@
         {
           "d": "2026-12-21",
           "c": 167388.4
+        },
+        {
+          "d": "2026-12-22",
+          "c": 164833.3438
         }
       ]
     },
@@ -145,12 +149,327 @@
   },
   "news": [
     {
-      "title": "PF faz operação contra esquema de lavagem de dinheiro que envolve empresas e plataformas de apostas",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/22/pf-faz-operacao-contra-esquema-de-lavagem-de-dinheiro-que-envolve-empresas-e-plataformas-de-apostas.ghtml",
-      "date": "2026-12-22T10:45:06.000Z",
-      "summary": "A Polícia Federal deflagrou, nesta terça-feira (22), uma operação para investigar a atuação de uma estrutura suspeita de ocultar e dissimular recursos de origem possivelmente ilícita por meio de empresas, instituições de pagamento, contas de terceiros e plataf",
+      "title": "Governo lança medidas para ampliar exportação de energia renovável",
+      "link": "https://www.poder360.com.br/poder-economia/governo-lanca-medidas-para-ampliar-exportacao-de-energia-renovavel/",
+      "date": "2026-12-22T17:51:16.000Z",
+      "summary": "MME amplia regras para venda de produção hidrelétrica e abre consulta sobre comercialização de energia eólica e solar",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Entidade judaica agradece a D. Odilo e deseja sorte a sucessor na Arquidiocese de SP",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/entidade-judaica-agradece-a-d-odilo-e-deseja-sorte-a-sucessor-na-arquidiocese-de-sp.shtml",
+      "date": "2026-12-22T17:46:00.000Z",
+      "summary": "A Federação Israelita do Estado de São Paulo (Fisesp) divulgou nota nesta terça-feira (22) saudando o cardeal Dom Odilo Scherer, que deixará o comando da Arquidiocese da capital paulista, e desejando sorte a seu sucessor, Dom Sérgio da Rocha. A troca foi anunc",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Supremo da Espanha mantém condenação de Rubiales por beijo em Hermoso",
+      "link": "https://www.poder360.com.br/poder-sportsmkt/supremo-da-espanha-mantem-condenacao-de-rubiales-por-beijo-em-hermoso/",
+      "date": "2026-12-22T17:45:03.000Z",
+      "summary": "Ex-presidente da federação espanhola terá de pagar multa de 10.800 euros e indenização de 3.000 euros à jogadora",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova projeto que atualiza custas judiciais no Distrito Federal",
+      "link": "https://www.camara.leg.br/noticias/1332310-comissao-aprova-projeto-que-atualiza-custas-judiciais-no-distrito-federal",
+      "date": "2026-12-22T17:36:00.000Z",
+      "summary": "Texto fixa custas iniciais de 2% do valor da causa para a maioria das ações cíveis e aumenta os valores cobrados pela apresentação de recursos",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Presidente do Republicanos diz recusar convite de Lula em respeito a eleitor de centro-direita",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/presidente-do-republicanos-diz-recusar-convite-de-lula-em-respeito-a-eleitor-de-centro-direita.shtml",
+      "date": "2026-12-22T17:36:00.000Z",
+      "summary": "O presidente do Republicanos, o deputado federal Marcos Pereira (SP), disse que recusou o convite para ser ministro no quarto governo do presidente Lula (PT) em respeito ao eleitor de seu partido, \"que é majoritariamente de centro-direita\". Leia mais (12/22/20",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "O que liga Flávio Bolsonaro a Willer Tomaz? Entenda por que os dois estão na mira da PF",
+      "link": "https://www.estadao.com.br/politica/o-que-liga-flavio-bolsonaro-a-willer-tomaz-entenda-por-que-os-dois-estao-na-mira-da-pf-npr/",
+      "date": "2026-12-22T17:32:36.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Câmara sorteia 93 gabinetes para novos deputados federais",
+      "link": "https://www.poder360.com.br/poder-congresso/camara-sorteia-93-gabinetes-para-novos-deputados-federais/",
+      "date": "2026-12-22T17:29:46.000Z",
+      "summary": "Sorteio contemplou salas que sobraram da escolha prévia; entrega das chaves está marcada para 30 e 31 de janeiro de 2027",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Operação contra o tráfico e lavagem de dinheiro do PCC prende dono de loja de blindados em SP",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/operacao-contra-o-trafico-e-lavagem-de-dinheiro-do-pcc-prende-dono-de-loja-de-blindados-em-sp/",
+      "date": "2026-12-22T17:26:40.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mpox não é uma infecção sexualmente transmissível, diz Padilha",
+      "link": "https://www.poder360.com.br/poder-saude/mpox-nao-e-uma-infeccao-sexualmente-transmissivel-diz-padilha/",
+      "date": "2026-12-22T17:25:11.000Z",
+      "summary": "Ministro reforça orientações sobre a doença depois de Lula ser criticado por dizer que ela atinge um “público específico”",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Jaques Wagner vê 'momento de ciúme' em fala de Haddad sobre PT do Nordeste",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/jaques-wagner-ve-momento-de-ciume-em-fala-de-haddad-sobre-pt-do-nordeste.shtml",
+      "date": "2026-12-22T17:22:00.000Z",
+      "summary": "O senador Jaques Wagner (PT-BA) comentou nesta terça-feira (22) as declarações do ex-ministro da Fazenda, Fernando Haddad (PT-SP), que em entrevista à Folha lembrou que o PT do Nordeste não apresentou um nome para ser candidato a presidente em 2018, eleição em",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Procuradoria defende 'filtrar' mensagens de advogada para evitar obstrução de inquérito contra Guedes",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/procuradoria-defende-filtrar-mensagens-de-advogada-para-evitar-obstrucao-de-inquerito-contra-guedes.shtml",
+      "date": "2026-12-22T17:20:00.000Z",
+      "summary": "O Ministério Público Federal defendeu que a Justiça separe e mantenha em segredo eventuais conversas de uma advogada com seus clientes que apareçam nos dados da nuvem do ex-ministro Paulo Guedes, que teve seu sigilo quebrado em operação que trata de suspeitas ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "BCE recomenda manter dinheiro vivo em casa diante do aumento de ciberataques a bancos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/bce-recomenda-manter-dinheiro-vivo-em-casa-diante-do-aumento-de-ciberataques-a-bancos.shtml",
+      "date": "2026-12-22T17:17:00.000Z",
+      "summary": "O aumento dos ciberataques contra instituições financeiras levou o Banco Central Europeu (BCE) a reforçar a recomendação para que os consumidores mantenham uma pequena reserva de dinheiro vivo em casa. Leia mais (12/22/2026 - 14h17)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Baumer levanta R$ 50 milhões junto ao BNDES para robotizar produção de implantes ortopédicos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/baumer-levanta-r-50-milhoes-junto-ao-bndes-para-robotizar-producao-de-implantes-ortopedicos.shtml",
+      "date": "2026-12-22T17:10:00.000Z",
+      "summary": "A Baumer, fabricante nacional de equipamentos médicos e hospitalares com capital aberto na Bolsa, conseguiu aprovar um financiamento de R$ 50 milhões junto ao BNDES (Banco Nacional de Desenvolvimento Econômico e Social) para a digitalização e modernização das ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Marcos Pereira, presidente do Republicanos, recusa convite para ser ministro de Lula",
+      "link": "https://www.estadao.com.br/politica/marcos-pereira-presidente-do-republicanos-recusa-convite-para-ser-ministro-de-lula/",
+      "date": "2026-12-22T17:06:35.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "A inteligência artificial está afetando o mercado de trabalho? Mais evidências apontam que sim",
+      "link": "https://www.estadao.com.br/economia/inteligencia-artificial-mercado-de-trabalho-evidencias/",
+      "date": "2026-12-22T17:03:38.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão aprova assistência multidisciplinar a idosos em situação de vulnerabilidade em processos judiciais",
+      "link": "https://www.camara.leg.br/noticias/1332305-comissao-aprova-assistencia-multidisciplinar-a-idosos-em-situacao-de-vulnerabilidade-em-processos-judiciais",
+      "date": "2026-12-22T16:55:00.000Z",
+      "summary": "Texto segue em análise na Câmara dos Deputados",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Marcos Pereira diz que recusou convite para ser ministro de Lula 'por respeito a eleitor de centro-direita'",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/22/marcos-pereira-diz-que-recusou-convite-para-ministro-de-lula-fui-convidado-mas-nao-pude-aceitar.ghtml",
+      "date": "2026-12-22T16:22:56.000Z",
+      "summary": "O deputado federal Marcos Pereira, em entrevista ao Estúdio i. Reprodução/GloboNews O presidente do Nacional do Republicanos, deputado federal Marcos Pereira (SP), publicou um vídeo nesta terça-feira (22) em que afirma que foi convidado para ser ministro do pr",
       "source": "g1",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Huang diz a funcionários que decepcionou eles e promete ser 'líder melhor'",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/huang-diz-a-funcionarios-que-decepcionou-eles-e-promete-ser-lider-melhor.shtml",
+      "date": "2026-12-22T16:21:00.000Z",
+      "summary": "O CEO da Nvidia, Jensen Huang, afirmou aos funcionários da empresa que decepcionou eles e prometeu ser um líder melhor, aceitando mudanças na estrutura da fabricante de chips. Leia mais (12/22/2026 - 13h21)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Veneziano defende mais investigações sobre Daniel Vorcaro e a influência das bets",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/veneziano-defende-mais-investigacoes-sobre-daniel-vorcaro-e-a-influencia-das-bets",
+      "date": "2026-12-22T16:18:32.000Z",
+      "summary": "Ao discursar em Plenário nesta terça-feira (22), o senador Veneziano Vital do Rêgo (MDB-PB) cobrou a continuidade das investigações sobre Daniel Vorcaro e as bets — forma de apostas on-line que neste momento estão proibidas no país. Nesse contexto, ele critico",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Casas Bahia negocia empréstimo de até R$ 1 bilhão para viabilizar recuperação judicial",
+      "link": "https://www.estadao.com.br/economia/negocios/casas-bahia-negocia-emprestimo-de-ate-r-1-bilhao-para-viabilizar-recuperacao-judicial/",
+      "date": "2026-12-22T16:10:28.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Advogado do Paraná é alvo de operação contra lavagem de dinheiro que também investiga escritório de Flávio Bolsonaro",
+      "link": "https://g1.globo.com/pr/parana/noticia/2026/12/22/operacao-lavagem-dinheiro-parana.ghtml",
+      "date": "2026-12-22T15:53:25.000Z",
+      "summary": "Operação da PF mira Flávio Bolsonaro e Willer Tomaz O advogado Edson Antônio Lenzi Filho, de Curitiba, é alvo de uma operação da Polícia Federal (PF), nesta terça-feira (22), contra um esquema suspeito de esconder dinheiro de origem ilegal por meio de empresas",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula lança consulta a setores sobre mudanças nas regras contra comércio desleal",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-lanca-consulta-a-setores-sobre-mudancas-nas-regras-contra-comercio-desleal.shtml",
+      "date": "2026-12-22T15:53:00.000Z",
+      "summary": "O Mdic (Ministério do Desenvolvimento, Indústria, Comércio e Serviços) lançou nesta terça-feira (21) uma consulta pública pedindo sugestões para modernizar o decreto antidumping, prática predatória do comércio internacional usando preços artificialmente baixos",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Em pronunciamento, Zequinha Marinho se despede do Senado",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/em-pronunciamento-zequinha-marinho-se-despede-do-senado",
+      "date": "2026-12-22T15:38:53.000Z",
+      "summary": "O senador Zequinha Marinho (Pode-PA) fez um pronunciamento de despedida do Senado nesta terça-feira (22). Ele apresentou um balanço de sua atuação legislativa e destacou iniciativas voltadas ao desenvolvimento da Amazônia, à regularização fundiária, à infraest",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Quem é Willer Tomaz, alvo da PF em operação sobre bets que cita Flávio Bolsonaro",
+      "link": "https://www.estadao.com.br/politica/quem-e-willer-tomaz-alvo-da-pf-em-operacao-sobre-bets-que-cita-flavio-bolsonaro-npr/",
+      "date": "2026-12-22T15:30:36.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Projeto cria direitos para cuidador de pessoa com deficiência",
+      "link": "https://www.camara.leg.br/noticias/1309622-projeto-cria-direitos-para-cuidador-de-pessoa-com-deficiencia",
+      "date": "2026-12-22T15:30:00.000Z",
+      "summary": "Texto está em análise na Câmara dos Deputados",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Ipsos-Ipec: preocupação com a inflação cresce, e otimismo pós-eleição perde força",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/22/ipsos-ipec-preocupacao-com-a-inflacao-cresce.ghtml",
+      "date": "2026-12-22T15:29:05.000Z",
+      "summary": "A preocupação dos brasileiros com a inflação aumentou, segundo uma pesquisa Ipsos-Ipec divulgada nesta terça-feira (22). O tema foi citado por 32% dos entrevistados entre os três problemas que mais os preocupam no país — três pontos percentuais a mais que em n",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro",
+      "link": "https://www.bbc.com/portuguese/articles/c6800rk1d9e2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-22T15:12:21.000Z",
+      "summary": "Senador diz que tem amizade 'legítima' com advogado e afirma que não sabia que aeronave de Tomaz usada por sua família pertencia também ao banqueiro Daniel Vorcaro.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "A escalada da guerra de sabotagem da Rússia na Europa",
+      "link": "https://www.dw.com/pt-br/a-escalada-da-guerra-de-sabotagem-da-rússia-na-europa/a-80277854?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-22T15:12:00.000Z",
+      "summary": "Ao que tudo indica, os serviços de inteligência da Rússia estão recorrendo cada vez mais à sabotagem na Europa. Kremlin nega, mas especialistas veem objetivo estratégico.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Energia solar bate 80 GW, com 28% de participação no País, mas ritmo de crescimento deve diminuir",
+      "link": "https://www.estadao.com.br/economia/energia-solar-bate-80-gw-com-28-de-participacao-no-pais-mas-ritmo-de-crescimento-deve-diminuir/",
+      "date": "2026-12-22T15:08:03.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Merz rejeita criar comissão para estudar potencial proibição da AfD",
+      "link": "https://www.dw.com/pt-br/merz-rejeita-criar-comissão-para-estudar-potencial-proibição-da-afd/a-80278998?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-22T14:42:00.000Z",
+      "summary": "Proposta apoiada pela maioria dos estados alemães reage à ascensão da ultradireita a governo estadual. Para chanceler federal, partido deve ser derrotado nas urnas, e não na Justiça.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Projeto restringe propaganda e proíbe crédito para apostas online",
+      "link": "https://www.camara.leg.br/noticias/1312665-projeto-restringe-propaganda-e-proibe-credito-para-apostas-online",
+      "date": "2026-12-22T13:45:00.000Z",
+      "summary": "Objetivo é proteger a saúde mental, o consumidor e a economia familiar; texto está em análise na Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "O que liga Flávio Bolsonaro a Willer Tomaz, segundo as investigações até o momento",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/22/flavio-bolsonaro-willer-tomaz-investigacoes.ghtml",
+      "date": "2026-12-22T13:25:18.000Z",
+      "summary": "Willer Tomaz e Flávio Bolsonaro Edilson Rodrigues/Geraldo Magela/Agência Senado O escritório de advocacia de Flávio Bolsonaro (PL), candidato derrotado à Presidência da República, é um dos alvos de operação deflagrada pela Polícia Federal (PL) nesta terça-feir",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Casas Bahia apresenta plano de recuperação judicial para renegociar R$ 17,3 bilhões em dívidas",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/22/casas-bahia-apresenta-plano-de-recuperacao-judicial-para-renegociar-r-173-bilhoes-em-dividas.ghtml",
+      "date": "2026-12-22T13:06:57.000Z",
+      "summary": "a Recuperação judicial: entenda o instrumento usado pelo Grupo Casas Bahia O Grupo Casas Bahia informou, em comunicado ao mercado nesta segunda-feira (21), que apresentou à Justiça seu plano de recuperação judicial. A proposta prevê descontos sobre dívidas, am",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sessenta deputados se despedem da Câmara em discursos no Plenário",
+      "link": "https://www.camara.leg.br/noticias/1331737-sessenta-deputados-se-despedem-da-camara-em-discursos-no-plenario",
+      "date": "2026-12-22T13:02:00.000Z",
+      "summary": "Ao todo, 202 deputados da atual legislatura não retornam na próxima",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova inclusão da imagem da infração nas notificações de infração e de multa de trânsito",
+      "link": "https://www.camara.leg.br/noticias/1332172-comissao-aprova-inclusao-da-imagem-da-infracao-nas-notificacoes-de-infracao-e-de-multa-de-transito",
+      "date": "2026-12-22T12:35:00.000Z",
+      "summary": "Proposta pode seguir para o Senado, a menos que haja recurso para votação pelo Plenário da Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Dólar sobe a R$ 5,67 com adiamento da reforma tributária e inflação no radar; Ibovespa cai mais de 1%",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/22/dolar-ibovespa.ghtml",
+      "date": "2026-12-22T12:00:00.000Z",
+      "summary": "Dólar sobe com adiamento da reforma tributária O dólar opera em alta de 0,32% nesta terça-feira (22), cotado a R$ 5,6742 por volta das 14h45. NA máxima do dia, chegou a R$ 5,6796. No mesmo horário, o Ibovespa, principal índice da bolsa brasileira, caía 1,55%, ",
+      "source": "g1",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -163,75 +482,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Mendonça pede vista e suspende julgamento para restringir decisões individuais; placar está 1x1",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/22/mendonca-pede-vista-em-processos-para-restringir-decisoes-individuais-placar-esta-1x1.ghtml",
-      "date": "2026-12-22T10:19:08.000Z",
-      "summary": "Fux diverge de Gilmar sobre decisões monocráticas O ministro André Mendonça, do Supremo Tribunal Federal (STF), pediu vista (mais tempo para analisar o caso) e, com isso, suspendeu o julgamento que discute a proibição de decisões individuais de integrantes da ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Como a Alemanha quer transformar suas Forças Armadas em 2027",
       "link": "https://www.dw.com/pt-br/como-a-alemanha-quer-transformar-suas-forças-armadas-em-2027/a-80270694?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-22T10:15:00.000Z",
       "summary": "A Bundeswehr terá um orçamento recorde no próximo ano. No entanto, lida com incertezas sobre questões estratégicas, como em que tipo de armas investir e a capacidade de recrutar milhares de novos soldados.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "63,4% aprovam administração do prefeito de Maringá",
-      "link": "https://www.poder360.com.br/poder-brasil/634-aprovam-administracao-do-prefeito-de-maringa/",
-      "date": "2026-12-22T10:00:44.000Z",
-      "summary": "Outros 33,4% não aprovam e 3,2% não souberam responder ou não opinaram sobre a gestão de Silvio Barros (PP)",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei define agosto como mês de combate à desigualdade e à pobreza",
-      "link": "https://www.poder360.com.br/poder-congresso/lei-define-agosto-como-mes-de-combate-a-desigualdade-e-a-pobreza/",
-      "date": "2026-12-22T10:00:31.000Z",
-      "summary": "Texto determina que o Congresso fiscalize as políticas públicas sociais do governo federal",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Teste amplia perspectiva no diagnóstico da leishmaniose",
-      "link": "https://www.poder360.com.br/poder-saude/teste-amplia-perspectiva-no-diagnostico-da-leishmaniose/",
-      "date": "2026-12-22T09:45:19.000Z",
-      "summary": "Resultado representa avanço importante para acompanhamento da doença e futuras pesquisas sobre vacinas",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Invasão dos EUA em Cuba seria 'convite ao desastre', diz líder democrata à BBC",
-      "link": "https://www.bbc.com/portuguese/articles/cwvgglegvx02o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-22T09:38:29.000Z",
-      "summary": "A ação militar, que alguns acreditam que pode ocorrer em breve, poderá levar a uma ocupação dispendiosa, disse à BBC o futuro presidente da Comissão de Serviços Armados do Senado.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quaest: veja os índices de aprovação e desaprovação dos governadores dos 26 estados e do DF",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/22/quaest-veja-os-indices-de-aprovacao-e-desaprovacao-dos-governadores-dos-26-estados-e-do-df.ghtml",
-      "date": "2026-12-22T09:30:01.000Z",
-      "summary": "Quaest mostra ranking com nível de aprovação de governadores Pesquisa Quaest divulgada nesta terça-feira (22) mostra os índices de aprovação e desaprovação dos governadores dos 26 estados brasileiros e do Distrito Federal. O levantamento ouviu 25.786 eleitores",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Impasses na posse de 4 senadores podem favorecer reeleição de Alcolumbre",
-      "link": "https://www.poder360.com.br/poder-congresso/impasses-na-posse-de-4-senadores-podem-favorecer-reeleicao-de-alcolumbre/",
-      "date": "2026-12-22T09:00:30.000Z",
-      "summary": "Questionamentos judiciais envolvem 3 eleitos do Novo, partido que apoia Rogério Marinho na disputa pela Presidência do Senado em 2027",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -244,162 +500,9 @@
       "type": "imprensa"
     },
     {
-      "title": "Governabilidade e ajuste fiscal vão pautar primeiros 100 dias de Lula 4",
-      "link": "https://www.estadao.com.br/politica/governabilidade-e-ajuste-fiscal-vao-pautar-primeiros-100-dias-de-lula-4/",
-      "date": "2026-12-22T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Prefeituras de 8 Estados relatam falta de canetas de insulina no SUS",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/prefeituras-de-8-estados-relatam-falta-de-canetas-de-insulina-no-sus/",
-      "date": "2026-12-22T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Gargalo de transmissão de energia pode ameaçar corrida brasileira por datacenters",
-      "link": "https://www.estadao.com.br/economia/gargalo-de-transmissao-de-energia-pode-ameacar-corrida-brasileira-por-datacenters/",
-      "date": "2026-12-22T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
-      "link": "https://www.bbc.com/portuguese/articles/crpdw6p74zlyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-22T08:02:58.000Z",
-      "summary": "O Brasil e outros quatro países asiáticos agora precisam de licença do governo americano para comprar semicondutores avançados.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bancos terão horários reduzidos no Natal e no Ano Novo; veja como ficam boletos e transferências",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/22/bancos-terao-horarios-reduzidos-no-natal-e-no-ano-novo-veja-como-ficam-boletos-e-transferencias.ghtml",
-      "date": "2026-12-22T08:00:01.000Z",
-      "summary": "Milhões de brasileiros ainda não resgataram dinheiro esquecido em bancos Jornal Nacional/ Reprodução Os bancos terão horários de funcionamento diferentes durante as festas de fim de ano. As agências funcionarão por apenas duas horas na véspera de Natal (24) e ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "IPVA, IPTU e material escolar: veja como preparar o bolso para as despesas de janeiro",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/22/veja-como-preparar-o-bolso-para-as-despesas-de-janeiro.ghtml",
-      "date": "2026-12-22T08:00:00.000Z",
-      "summary": "13º salário: prazo para pagamento da 2ª parcela termina hoje Mal termina o Natal, e as famílias já precisam abrir espaço no orçamento para uma nova rodada de despesas. Enquanto chegam as faturas das compras das festas de fim de ano, janeiro traz gastos que se ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alerta internacional sobre lavagem de dinheiro na advocacia completa 3 anos sem medidas da OAB",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alerta-internacional-sobre-lavagem-de-dinheiro-na-advocacia-completa-3-anos-sem-medidas-da-oab.shtml",
-      "date": "2026-12-22T07:00:00.000Z",
-      "summary": "Em dezembro, um alerta internacional para evitar lavagem de dinheiro por meio de advogados e escritórios brasileiros completa três anos sem que a OAB (Ordem dos Advogados do Brasil) tenha adotado as medidas indicadas para a prevenção do crime no meio jurídico.",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo fiscaliza fim da escala 6x1 e orienta empresas nos primeiros 90 dias; entenda",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-fiscaliza-fim-da-escala-6x1-e-orienta-empresas-nos-primeiros-90-dias-entenda.shtml",
-      "date": "2026-12-22T07:00:00.000Z",
-      "summary": "O MTE (Ministério do Trabalho e Emprego) vai fiscalizar o fim da escala 6x1 nas empresas. Nos primeiros 90 dias, os auditores-fiscais deverão adotar o critério da dupla visita. A primeira delas é de orientação, com prazo para que a companhia se ajuste. Leia ma",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Empresa dos Emirados ligada à família Trump queria mina na Venezuela; ajuda da Casa Branca acirrou disputa",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/empresa-dos-emirados-ligada-a-familia-trump-queria-mina-na-venezuela-ajuda-da-casa-branca-acirrou-disputa.shtml",
-      "date": "2026-12-22T07:00:00.000Z",
-      "summary": "Uma conturbada divergência se desenrola dentro do governo Donald Trump sobre o destino de uma jazida de ouro venezuelana que está no centro de um processo de US$ 1,2 bilhão (R$ 6,8 bilhões) aberto neste mês. Leia mais (12/22/2026 - 04h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Consumidores reclamam de preços altos nas compras de última hora para o Natal",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/consumidores-reclamam-de-precos-altos-nas-compras-de-ultima-hora-para-o-natal.shtml",
-      "date": "2026-12-22T03:38:00.000Z",
-      "summary": "A quatro dias do Natal, consumidores correm para completar a lista de presentes e garantir os ingredientes da ceia sem estourar o orçamento, mas o movimento está abaixo do esperado em dois dos principais centros de comércio popular de São Paulo: o Mercado Muni",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Rock In Rio troca Heineken por Ambev e terá patrocínio da Corona em 2028",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/rock-in-rio-troca-heineken-por-ambev-e-tera-patrocinio-da-corona-em-2028.shtml",
-      "date": "2026-12-22T03:01:00.000Z",
-      "summary": "Após romper um contrato de 15 anos de parceria com a Heineken em setembro deste ano, o Rock in Rio terá a Ambev como patrocinadora. E a companhia escolheu a marca Corona para estampar a próxima edição do festival, em setembro de 2028. Leia mais (12/22/2026 - 0",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Celso Amorim diz que troca no MRE é 'renovação normal', muda estilo e ênfase, mas não deve alterar política externa",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/22/celso-amorim-diz-que-troca-no-mre-e-renovacao-normal-muda-estilo-e-enfase-mas-nao-deve-alterar-politica-externa.ghtml",
-      "date": "2026-12-22T03:00:01.000Z",
-      "summary": "Lula anuncia Audo Faleiro no Itamaraty e mantém 3 ministros em nova gestão O assessor especial para assuntos internacionais da Presidência da República, Celso Amorim, afirmou em entrevista ao g1 que a troca no comando do Ministério das Relações Exteriores (MRE",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quarto mandato de Lula não é exemplo de democracia, afirma Eduardo Leite",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/quarto-mandato-de-lula-nao-e-exemplo-de-democracia-afirma-eduardo-leite.shtml",
-      "date": "2026-12-22T02:00:00.000Z",
-      "summary": "Eduardo Leite foi uma das jovens promessas do PSDB. Assumiu aos 33 anos o Governo do Rio Grande do Sul, posição que deixará no início de 2027, com o fim do seu segundo mandato. Será substituído pelo deputado federal bolsonarista Luciano Zucco (PL), que venceu ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Após acordo, MDB prevê até 34 votos para Lula entre 36 deputados eleitos",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/apos-acordo-mdb-preve-ate-34-votos-para-lula-entre-36-deputados-eleitos.shtml",
-      "date": "2026-12-22T02:00:00.000Z",
-      "summary": "A aliança selada nesta segunda-feira (21) pelo MDB com Lula deve garantir ao governo apoio amplamente majoritário na bancada, que em alguns temas pode chegar a até 34 dos 36 deputados federais eleitos. A conta é feita no próprio partido. As exceções apontadas ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "CNJ cria calendário permanente e regulamenta mutirões penais a cada seis meses",
-      "link": "https://www.estadao.com.br/politica/tribunais-terao-revisar-processos-penais-cada-seis-meses-mutirao-cnj-nprp/",
-      "date": "2026-12-22T01:38:52.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Renan pede cassação de Lira por uso de cota para negros, e ex-presidente da Câmara diz que tentativa é ridícula",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/renan-pede-cassacao-de-lira-por-uso-de-cota-para-negros-e-ex-presidente-da-camara-diz-que-tentativa-e-ridicula.shtml",
-      "date": "2026-12-22T01:11:00.000Z",
-      "summary": "O MDB de Alagoas, presidido pelo senador Renan Calheiros, pediu à Justiça Eleitoral a cassação do diploma de senador eleito do deputado federal Arthur Lira (PP-AL) por suspeita de fraude na autodeclaração racial. Leia mais (12/21/2026 - 22h11)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Depois de triplicar volume de crédito para restaurantes, iFood mira outros setores",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/depois-de-triplicar-volume-de-credito-para-restaurantes-ifood-mira-outros-setores/",
-      "date": "2026-12-22T00:50:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Raízen Distribuidora começa a receber propostas em fevereiro",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/raizen-distribuidora-comeca-a-receber-propostas-em-fevereiro/",
-      "date": "2026-12-22T00:46:00.000Z",
+      "title": "Dino suspende julgamento que adia reforma tributária; acordo continua válido",
+      "link": "https://www.estadao.com.br/economia/fux-acompanha-toffoli-e-endossa-acordo-que-adia-reforma-tributaria-para-1-de-marco-de-2027/",
+      "date": "2026-12-21T22:05:51.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
@@ -433,33 +536,6 @@
       "type": "imprensa"
     },
     {
-      "title": "BCE recomenda manter dinheiro vivo em casa por risco de ciberataques",
-      "link": "https://www.dw.com/pt-br/bce-recomenda-manter-dinheiro-vivo-em-casa-por-risco-de-ciberataques/a-80272876?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-21T18:55:00.000Z",
-      "summary": "Ataques cibernéticos contra instituições financeiras europeias dobraram em 2026 e estão cada vez mais sofisticados. Banco Central Europeu prevê interrupções mais frequentes nos serviços bancários.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Acordo entre Japão e Taiwan acirra tensão com China",
-      "link": "https://www.dw.com/pt-br/acordo-entre-japão-e-taiwan-acirra-tensão-com-china/a-80271635?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-21T16:19:00.000Z",
-      "summary": "Cooperação econômica provoca reação de Pequim e ameaça agravar crise diplomática. Analistas preveem mais pressão chinesa sobre o governo de Sanae Takaichi.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Do maquiador que treinou os agentes secretos do Exército à Chacina da Lapa: as revelações do coronel",
-      "link": "https://www.estadao.com.br/politica/marcelo-godoy/do-maquiador-que-treinou-os-agentes-secretos-do-exercito-a-chacina-da-lapa-as-revelacoes-do-coronel/",
-      "date": "2026-12-21T12:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Fundo de formação profissional da Guiné-Bissau entra em fase-piloto em 2027",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855183",
       "date": "2026-12-21T12:00:00.000Z",
@@ -467,15 +543,6 @@
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
-    },
-    {
-      "title": "Planejamento integrado e novos modelos de concessão redefinem a mobilidade urbana em MG",
-      "link": "https://www.estadao.com.br/economia/planejamento-integrado-e-novos-modelos-de-concessao-redefinem-a-mobilidade-urbana-em-mg/",
-      "date": "2026-12-21T11:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "BC reforça regras de prevenção a fraudes em transações de pagamento",
@@ -616,9 +683,6 @@
   "errors": [
     "feed CNN Brasil: HTTP 404",
     "feed CNN Brasil: HTTP 404",
-    "feed Planalto (governo): fetch failed",
-    "feed Gov.br · Economia (governo): fetch failed",
-    "feed Agência Câmara: fetch failed",
-    "feed Agência Senado: fetch failed"
+    "feed Gov.br · Economia (governo): The operation was aborted due to timeout"
   ]
 }
