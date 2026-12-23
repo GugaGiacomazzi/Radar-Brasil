@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-23T10:28:10.951Z",
+  "updated": "2026-12-23T17:34:18.732Z",
   "market": {
     "ibov": {
-      "price": 165944.88,
-      "pct": -0.86,
-      "time": "2026-12-23T10:28:06.505Z",
+      "price": 166942.31,
+      "pct": 0.6,
+      "time": "2026-12-23T17:34:11.957Z",
       "history": [
-        {
-          "d": "2026-11-23",
-          "c": 164796.05
-        },
         {
           "d": "2026-11-24",
           "c": 164089.81
@@ -93,6 +89,10 @@
         {
           "d": "2026-12-22",
           "c": 165944.87
+        },
+        {
+          "d": "2026-12-23",
+          "c": 166985.3906
         }
       ]
     },
@@ -149,120 +149,363 @@
   },
   "news": [
     {
-      "title": "Governo Lula é aprovado por 47% e desaprovado por 45%, diz Quaest",
-      "link": "https://www.poder360.com.br/poder-pesquisas/governo-lula-e-aprovado-por-47-e-desaprovado-por-45-diz-quaest/",
-      "date": "2026-12-23T10:18:07.000Z",
-      "summary": "Estudo feito de 16 a 20 de dezembro mostra que taxas oscilaram dentro da margem de erro (2 p.p.) desfavoravelmente à administração petista",
+      "title": "PF indicia Paulo Guedes por atuar como ‘garoto-propaganda’ de pirâmide financeira com criptomoedas",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-indicia-paulo-guedes-por-atuar-como-garoto-propaganda-de-piramide-financeira-com-criptomoedas/",
+      "date": "2026-12-23T17:17:48.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Presidente licenciado do Corinthians pede a Lula Marco Aurélio na Justiça",
+      "link": "https://www.poder360.com.br/poder-governo/presidente-licenciado-do-corinthians-pede-a-lula-marco-aurelio-na-justica/",
+      "date": "2026-12-23T17:10:34.000Z",
+      "summary": "Em carta, Osmar Stabile defende a nomeação do advogado e coordenador do grupo Prerrogativas para o próximo governo",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "O que se sabe sobre o novo míssil balístico 100% ucraniano",
-      "link": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-o-novo-míssil-balístico-100-ucraniano/a-80284805?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-23T10:12:00.000Z",
-      "summary": "Presidente Zelenski anunciou que seu país atacou com sucesso tropas russas com o FP-7, um novo míssil balístico inteiramente desenvolvido e fabricado na Ucrânia.",
+      "title": "Governo oficializa Rui Costa como ministro de Minas e Energia no Lula 4",
+      "link": "https://www.estadao.com.br/politica/governo-oficializa-rui-costa-como-ministro-de-minas-e-energia-no-lula-4/",
+      "date": "2026-12-23T17:10:03.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula confirma Rui Costa como ministro de Minas e Energia",
+      "link": "https://www.poder360.com.br/poder-governo/lula-anuncia-rui-costa-como-ministro-de-minas-e-energia/",
+      "date": "2026-12-23T17:08:51.000Z",
+      "summary": "Presidente recebeu Costa e o atual titular do ministério, Alexandre Silveira, no Palácio da Alvorada, para iniciar processo de transição",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula anuncia Rui Costa como novo ministro de Minas e Energia",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/lula-anuncia-rui-costa-como-novo-ministro-de-minas-e-energia.shtml",
+      "date": "2026-12-23T17:08:00.000Z",
+      "summary": "O presidente Lula (PT) anunciou Rui Costa (PT) como novo ministro de Minas e Energia nesta quarta-feira (23). O ex-ministro da Casa Civil era o nome sugerido pelo PT da Bahia, um dos diretórios mais poderosos do partido. Leia mais (12/23/2026 - 14h08)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Projeto confirma período de auxílio-doença como tempo de contribuição para a Previdência",
+      "link": "https://www.camara.leg.br/noticias/1308172-projeto-confirma-periodo-de-auxilio-doenca-como-tempo-de-contribuicao-para-a-previdencia",
+      "date": "2026-12-23T17:03:00.000Z",
+      "summary": "Texto está em análise na Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Planalto anuncia Rui Costa como ministro de Minas e Energia no próximo mandato",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/23/planalto-anuncia-rui-costa-como-futuro-ministro-de-minas-e-energia.ghtml",
+      "date": "2026-12-23T17:02:42.000Z",
+      "summary": "O próximo ministro de Minas e Energia será o senador Rui Costa (PT-BA). O nome foi anunciado em nota divulgada nesta quarta-feira pelo Palácio do Planalto. Rui, que comandou a Casa Civil até deixar o governo para disputar a eleição deste ano, assumirá a pasta ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Wellington Dias vai assumir liderança do governo no Senado a convite de Lula",
+      "link": "https://g1.globo.com/pi/piaui/noticia/2026/12/23/wellington-dias-lideranca-governo-senado-convite-lula.ghtml",
+      "date": "2026-12-23T16:53:44.000Z",
+      "summary": "Wellington Dias vai assumir liderança do governo no Senado a convite de Lula O ministro do Desenvolvimento e Assistência Social, Família e Combate à Fome, Wellington Dias (PT), aceitou o convite do presidente Luiz Inácio Lula da Silva (PT) para assumir a lider",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trégua de Natal pode abrir caminho para o fim da guerra na Ucrânia?",
+      "link": "https://www.dw.com/pt-br/trégua-de-natal-pode-abrir-caminho-para-o-fim-da-guerra-na-ucrânia/a-80287652?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-23T16:53:00.000Z",
+      "summary": "Rússia e Ucrânia se preparam para três breves pausas nos combates durante as festas de fim de ano. Especialistas apontam motivações políticas e veem poucas chances de paz duradoura.",
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
     {
-      "title": "Licença-paternidade aumenta pela 1ª vez em 40 anos, mas Brasil está longe de países com igualdade entre homens e mulheres",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/licenca-paternidade-aumenta-pela-1a-vez-em-40-anos-mas-brasil-esta-longe-de-paises-com-igualdade-entre-homens-e-mulheres.ghtml",
-      "date": "2026-12-23T10:11:09.000Z",
-      "summary": "Célio, engenheiro de software, e Karina, empresária, combinaram os períodos de licença no trabalho para cuidar do filho. Arquivo pessoal (via BBC) Quando Liam nasceu, Karina e Célio Latorraca passaram os primeiros 40 dias juntos em casa cuidando do bebê. Rio d",
+      "title": "Dosimetria: Moraes já recalculou pena de 280 condenados por atos golpistas",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/23/dosimetria-moraes-ja-recalculou-pena-de-280-condenados-por-atos-golpistas.ghtml",
+      "date": "2026-12-23T16:50:42.000Z",
+      "summary": "O ministro do Supremo Tribunal Federal (STF) Alexandre de Moraes assinou nesta quarta-feira (23) a redução das penas de mais 60 condenados pelos atos golpistas de 8 de janeiro. Até o momento, o ministro, relator das execuções penais, já recalculou a pena de 28",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Quaest: 47% aprovam governo Lula e 45% desaprovam; veja resultados por estado",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/23/quaest-47percent-aprovam-governo-lula-e-45percent-desaprovam-veja-resultados-por-estado.ghtml",
-      "date": "2026-12-23T10:03:24.000Z",
-      "summary": "Quaest: 47% aprovam Lula; 45% desaprovam Pesquisa Quaest divulgada nesta quarta-feira (23) mostra que o governo Lula (PT) é aprovado por 47% dos eleitores e desaprovado por 45%. Outros 8% não souberam ou não responderam. No levantamento anterior, de 5 de novem",
+      "title": "Quantos empresários a sua empresa já formou?",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/natalia-beauty/2026/12/quantos-empresarios-a-sua-empresa-ja-formou.shtml",
+      "date": "2026-12-23T16:40:00.000Z",
+      "summary": "Todo empresário gosta de dizer quantos empregos gera e essa é uma informação que aparece em apresentações institucionais, entrevistas e balanços de fim de ano. Raramente, porém, ouço alguém falar sobre quantos empreendedores ajudou a formar. Leia mais (12/23/2",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quem é Laura Carvalho, economista anunciada para a equipe de Trabuco na Fazenda",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-laura-carvalho-economista-anunciada-para-a-equipe-de-trabuco-na-fazenda.ghtml",
+      "date": "2026-12-23T16:24:39.000Z",
+      "summary": "Economista Laura Carvalho durante Comissão de Assuntos Econômicos no Senado Edilson Rodrigues/Agência Senado A economista Laura Carvalho foi anunciada nesta quarta-feira (23) para integrar a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco. Ela assumi",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Todas as obras ao mesmo tempo",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/mauricio-portugal-ribeiro/2026/12/todas-as-obras-ao-mesmo-tempo.shtml",
-      "date": "2026-12-23T10:00:00.000Z",
-      "summary": "Em 2025, os congestionamentos por obras programadas nas rodovias holandesas foram mais que o triplo da média de 2017 a 2023. O relatório oficial registra a queixa principal dos motoristas: obras demais ao mesmo tempo. A aprovação da contenção do transtorno cai",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Aprendizagem Profissional: todos entram pela mesma porta?",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aprendizagem-profissional-todos-entram-pela-mesma-porta.shtml",
-      "date": "2026-12-23T10:00:00.000Z",
-      "summary": "O Programa de Aprendizagem Profissional é uma importante política pública brasileira para promover a inclusão produtiva digna de jovens. Regulamentado e fiscalizado pelo Ministério do Trabalho e Emprego e articulado com o Ministério da Educação, o programa int",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ágora cria nova experiência em aplicativo para investidores",
-      "link": "https://www.poder360.com.br/conteudo-de-marca/agora-cria-nova-experiencia-em-aplicativo-para-investidores/",
-      "date": "2026-12-23T09:00:55.000Z",
-      "summary": "Plataforma integra da análise à execução de ordem, com raio-x de ativos, mapa de mercado e operações por gráfico",
+      "title": "Trabuco anuncia equipe com Santoro como nº 2 na Fazenda",
+      "link": "https://www.poder360.com.br/poder-economia/trabuco-anuncia-equipe-com-santoro-como-no-2-na-fazenda/",
+      "date": "2026-12-23T16:19:35.000Z",
+      "summary": "Futuro ministro se reuniu na manhã desta 4ª feira (23.dez) no Alvorada com Lula para oficializar os nomes",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Governo usa brecha na lei para postergar perda de R$ 11,3 bi",
-      "link": "https://www.poder360.com.br/poder-economia/governo-usa-brecha-na-lei-para-postergar-perda-de-r-113-bi/",
-      "date": "2026-12-23T09:00:08.000Z",
-      "summary": "Impacto do adiamento da reforma tributária será assimilado depois da sanção do Orçamento de 2027 pelo presidente Lula",
+      "title": "Quem é Samuel Pessôa, economista do BTG escolhido para a equipe de Trabuco",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-economista-do-btg-e-pesquisador-da-fgv-anunciado-para-a-equipe-de-trabuco.ghtml",
+      "date": "2026-12-23T16:18:36.000Z",
+      "summary": "Samuel Pessôa - Pesquisador do FGV Ibre Divulgação O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) que o economista Samuel Pessôa assumirá o comando da Secretaria de Política Econômica (SPE), com Bráulio Borges como subsecre",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quem é Felipe Salto, especialista em contas públicas anunciado para a equipe de Trabuco",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-felipe-salto-especialista-em-contas-publicas-anunciado-para-a-equipe-de-trabuco.ghtml",
+      "date": "2026-12-23T16:17:33.000Z",
+      "summary": "Economista Felipe Salto acompanha a coletiva de imprensa de anúncio do novo pacote fiscal do governo, em Brasília. Reuters O economista Felipe Salto, especialista em contas públicas, foi anunciado nesta quarta-feira (23) como próximo secretário do Tesouro Naci",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trabuco anuncia Felipe Salto no Tesouro Nacional; veja as propostas para meta de inflação e ajuste das contas públicas",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/23/trabuco-anuncia-felipe-salto-no-tesouro-nacional-veja-suas-propostas-para-meta-de-inflacao-e-ajuste-das-contas-publicas.ghtml",
+      "date": "2026-12-23T16:14:35.000Z",
+      "summary": "Economista Felipe Salto acompanha a coletiva de imprensa de anúncio do novo pacote fiscal do governo, em Brasília. Reuters O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) que o economista Felipe Salto será o novo secretário ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trabuco confirma Samuel Pessôa, George Santoro, Felipe Salto e Laura Carvalho na Fazenda",
+      "link": "https://www.estadao.com.br/economia/equipe-de-trabuco-tera-george-santoro-samuel-pessoa-e-laura-carvalho/",
+      "date": "2026-12-23T16:13:43.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Cuba chama bloqueio dos EUA de “castigo coletivo implacável”",
+      "link": "https://www.poder360.com.br/poder-internacional/cuba-chama-bloqueio-dos-eua-de-castigo-coletivo-implacavel/",
+      "date": "2026-12-23T16:00:22.000Z",
+      "summary": "Presidente do país, Miguel Díaz-Canel fala em “endurecimento sem precedentes do bloqueio econômico”",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Ataques a escolas têm autores cada vez mais jovens, aponta pesquisa do Ministério da Justiça",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ataques-a-escolas-tem-autores-cada-vez-mais-jovens-aponta-pesquisa-do-ministerio-da-justica.shtml",
-      "date": "2026-12-23T09:00:00.000Z",
-      "summary": "O Brasil registrou 52 ataques de violência extrema a escolas entre janeiro de 2001 e maio de 2026, com 71 mortos. É o que mostra estudo do Ministério da Justiça e Segurança Pública, da Universidade Federal de Pernambuco e da Flacso. Leia mais (12/23/2026 - 06h",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Pequenos países aceleram eletrificação da frota de carros na América Latina",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/pequenos-paises-aceleram-eletrificacao-da-frota-de-carros-na-america-latina.shtml",
-      "date": "2026-12-23T09:00:00.000Z",
-      "summary": "Vendedor em uma concessionária da BYD na avenida Córdoba, em Buenos Aires, Ismael Pereyra relata um movimento que o surpreendeu ao longo deste ano. Leia mais (12/23/2026 - 06h00)",
+      "title": "Centenária Leão rejeita disputa com café e quer ampliar ocasiões de consumo de chá no Brasil",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/centenaria-leao-rejeita-disputa-com-cafe-e-quer-ampliar-ocasioes-de-consumo-de-cha-no-brasil.shtml",
+      "date": "2026-12-23T15:53:00.000Z",
+      "summary": "O café já foi a base da economia do país e está enraizado na cultura diária do brasileiro, enquanto o chá esteve historicamente ligado a momentos mais específicos, como dias frios, a cura de dores e gripes ou a busca de relaxamento antes de dormir. Leia mais (",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Tributação sobre dividendos não deve alcançar nem 30% da estimativa inicial, mostra levantamento",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/tributacao-sobre-dividendos-nao-deve-alcancar-nem-30-da-estimativa-inicial-mostra-levantamento.shtml",
-      "date": "2026-12-23T09:00:00.000Z",
-      "summary": "A arrecadação com a tributação de lucros e dividendos não deve alcançar nem 30% da estimativa original do governo para 2026, segundo estudo elaborado pelo economista José Roberto Afonso e outros pesquisadores da Finance Consultoria com base em dados da Receita",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Vantagem salarial de quem tem diploma cai ao menor nível desde 2020",
-      "link": "https://www.poder360.com.br/poder-economia/vantagem-salarial-de-quem-tem-diploma-cai-ao-menor-nivel-desde-2020/",
-      "date": "2026-12-23T08:58:25.000Z",
-      "summary": "Graduados receberam 53% a mais que trabalhadores com ensino médio nas novas contratações em 2026, ante 77% em 2021; diferença diminuiu em 25 das 27 unidades da Federação",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Reembolso de saúde para deputados de SP custou R$ 2,9 milhões em quatro anos",
-      "link": "https://www.estadao.com.br/politica/reembolso-de-saude-para-deputados-de-sp-custou-r-29-milhoes-em-quatro-anos/",
-      "date": "2026-12-23T08:30:00.000Z",
+      "title": "Tarcísio contesta TSE e defende Deltan Dallagnol: ‘Não existe razão para tirar dele esse mandato’",
+      "link": "https://www.estadao.com.br/politica/tarcisio-contesta-tse-e-defende-dallagnol-nao-existe-razao-para-tirar-dele-esse-mandato-nprp/",
+      "date": "2026-12-23T15:52:28.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Paulo Guedes é indiciado pela PF em investigação sobre fraudes em criptomoedas",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/paulo-guedes-e-indiciado-pela-pf-em-investigacao-sobre-fraudes-em-criptomoedas.shtml",
+      "date": "2026-12-23T15:51:00.000Z",
+      "summary": "O ex-ministro Paulo Guedes, que chefiou o Ministério da Economia do governo Jair Bolsonaro (PL), e outras 14 pessoas foram indiciadas pela Polícia Federal sob suspeita de crimes contra o sistema financeiro. Leia mais (12/23/2026 - 12h51)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Empresário que apresentou Ibaneis a Vorcaro lucrou 2.000% em venda de área pública do DF",
+      "link": "https://www.estadao.com.br/politica/empresario-que-apresentou-ibaneis-a-vorcaro-lucrou-2000-em-venda-de-area-publica-do-df/",
+      "date": "2026-12-23T15:00:18.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Consultoria da Câmara divulga Raio X do Orçamento de 2027",
+      "link": "https://www.camara.leg.br/noticias/1332457-consultoria-da-camara-divulga-raio-x-do-orcamento-de-2027",
+      "date": "2026-12-23T14:46:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Marina propõe 'SUS do Clima' para lidar com emergência na área",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/marina-propoe-sus-do-clima-para-lidar-com-emergencia-na-area.shtml",
+      "date": "2026-12-23T14:38:00.000Z",
+      "summary": "O projeto de criação de um marco legal da emergência climática, apresentado pela ex-ministra Marina Silva (Meio Ambiente) na semana passada na Câmara dos Deputados, estabelece uma espécie de \"SUS do Clima\", mas não propõe explicitamente um novo órgão govername",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital",
+      "link": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital",
+      "date": "2026-12-23T14:00:00.000Z",
+      "summary": "Na área de direito digital, também foi aprovado limites ao uso de tecnologias de reconhecimento facial para proteger os direitos individuais",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Retrospectiva 2026: Câmara aprova PEC da Segurança, Lei Antifacção e aumenta penas",
+      "link": "https://www.camara.leg.br/noticias/1332196-retrospectiva-2026-camara-aprova-pec-da-seguranca-lei-antifaccao-e-aumenta-penas",
+      "date": "2026-12-23T13:55:00.000Z",
+      "summary": "Na área de legislação penal, Câmara também votou projetos sobre crimes sexuais, desaparecimento forçado, golpe do falso advogado, fraude em curatela e drones em presídios",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Decreto suspende resolução sobre aborto de criança vítima de violência sexual",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/decreto-suspende-resolucao-sobre-aborto-de-crianca-vitima-de-violencia-sexual",
+      "date": "2026-12-23T13:39:55.000Z",
+      "summary": "O atendimento de crianças e adolescentes vítimas de violência sexual deixa de seguir as regras estabelecidas em resolução do Conselho Nacional dos Direitos da Criança e do Adolescente (Conanda). A suspensão integral da norma foi determinada pelo Decreto Legisl",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Coreia do Norte transforma roubo de criptomoedas em indústria estatal",
+      "link": "https://www.dw.com/pt-br/coreia-do-norte-transforma-roubo-de-criptomoedas-em-indústria-estatal/a-80280882?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-23T13:23:00.000Z",
+      "summary": "Norte-coreanos foram responsáveis por 83% de todas as criptomoedas roubadas no mundo em 2026, segundo empresa. Regime de Kim Jong-un transformou crime cibernético internacional em indústria estatal.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Datafolha: Lula 3 tem a pior avaliação de fim de seus mandatos",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-lula-3-tem-a-pior-avaliacao-de-fim-de-seus-mandatos.shtml",
+      "date": "2026-12-23T13:21:00.000Z",
+      "summary": "O presidente Lula (PT) registra a pior avaliação de fim de mandato das três oportunidades que teve de comandar o Brasil. Consideram o governo do petista ruim ou péssimo 38% dos eleitores, ante 36% que o veem como ótimo ou bom e 25% como regular. Leia mais (12/",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/2026-um-ano-de-avancos-trabalhistas-e-novas-oportunidades-para-os-brasileiros",
+      "date": "2026-12-23T13:20:21.000Z",
+      "summary": "Mudanças importantes no cenário trabalhista brasileiro marcaram 2026. Medidas que durante décadas estiveram no centro das reivindicações de diferentes categorias profissionais foram aprovadas pelo Congresso Nacional e começaram a se transformar em direitos. En",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Datafolha: Brasil está pior após Lula 3 para 39% e melhor para 36%",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/10/datafolha-brasil-esta-pior-apos-lula-3-para-39-e-melhor-para-36.shtml",
+      "date": "2026-12-23T13:20:00.000Z",
+      "summary": "Para 39% dos eleitores brasileiros, o presidente Lula (PT) deixa um país pior do que recebeu de Jair Bolsonaro em 2023 neste fim de terceiro mandato. Já 36% pensam o contrário e 24% avaliam que o Brasil está do mesmo jeito. Leia mais (12/23/2026 - 10h20)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Retrospectiva 2026: Câmara aprovou cancelamento simplificado de assinaturas e medidas contra a obsolescência programada",
+      "link": "https://www.camara.leg.br/noticias/1332210-retrospectiva-2026-camara-aprovou-cancelamento-simplificado-de-assinaturas-e-medidas-contra-a-obsolescencia-programada",
+      "date": "2026-12-23T13:18:00.000Z",
+      "summary": "Deputados também aprovaram regras para a venda, a transferência e a conversão de milhas em dinheiro",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "IPCA-15 sobe 0,67% em dezembro e fecha 2026 acima do teto da meta",
+      "link": "https://www.estadao.com.br/economia/ipca-15-sobe-067-em-dezembro-e-fecha-2026-acima-do-teto-da-meta/",
+      "date": "2026-12-23T13:15:46.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Retrospectiva 2026: Câmara aprova novas regras para frete, transporte público, aviação e Código de Trânsito",
+      "link": "https://www.camara.leg.br/noticias/1332191-retrospectiva-2026-camara-aprova-novas-regras-para-frete-transporte-publico-aviacao-e-codigo-de-transito",
+      "date": "2026-12-23T13:15:00.000Z",
+      "summary": "Medidas nas áreas de trânsito e transportes vão do piso mínimo do frete e financiamento da mobilidade a voos na Amazônia, assistência em acidentes aéreos e direção aos 16 anos",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Grupo suspeito de planejar atentados em Brasília rejeitava políticos de todos os partidos",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/policia-faz-operacao-contra-grupo-suspeito-de-planejar-ataques-na-posse-de-lula.shtml",
+      "date": "2026-12-23T12:01:00.000Z",
+      "summary": "Uma operação em conjunto de polícias civis, com apoio da Polícia Federal, cumpre mandados de busca e apreensão contra suspeitos de planejarem ataques ao Congresso Nacional e ao Palácio do Planalto em período próximo à posse do presidente Lula (PT), em 5 de jan",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Agência propõe seguro climático contra efeitos do El Niño na América Latina e Caribe",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855232",
+      "date": "2026-12-23T12:00:00.000Z",
+      "summary": "Fenômeno climático ameaça colheitas e segurança alimentar; proposta que ajudar mais 116 mil pessoas na Guatemala, no Haiti e em Honduras; meta é apoiar governos a se prepararem com serviços financeiros e sistemas de alerta precoce; até 16 milhões a mais podem ",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Data da festa do Natal tem origens pagãs",
+      "link": "https://www.dw.com/pt-br/data-da-festa-do-natal-tem-origens-pagãs/a-14734876?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-23T11:20:00.000Z",
+      "summary": "Tradição de se festejar o Natal em dezembro foi estabelecida só no século 4º. E a data já tinha significado importante na era pré-cristã, especialmente entre os povos germânicos.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mudança em Cuba \"é inevitável\", diz chefe da diplomacia dos EUA",
+      "link": "https://www.dw.com/pt-br/mudança-em-cuba-é-inevitável-diz-chefe-da-diplomacia-dos-eua/a-80285624?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-23T11:12:00.000Z",
+      "summary": "Em meio ao aumento da pressão dos EUA sobre o regime da ilha e o início de exercícios militares na região, Marco Rubio diz que governo Trump \"se comprometeu 100% com a chegada da mudança em Cuba\",",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil e EUA encerram crise envolvendo embaixadores",
+      "link": "https://www.dw.com/pt-br/brasil-e-eua-encerram-crise-envolvendo-embaixadores/a-80285187?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-23T10:48:00.000Z",
+      "summary": "Brasil aceita nomeação de Daniel Perez como embaixador dos EUA em Brasília e Casa Branca reestabelece visto diplomático da brasileira Maria Luiza Viotti em Washington, encerrando crise que se arrastava desde agosto.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Em crise, montadoras alemãs ampliam incentivo para demissão voluntária",
+      "link": "https://www.dw.com/pt-br/em-crise-montadoras-alemãs-ampliam-incentivo-para-demissão-voluntária/a-80270963?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-23T10:29:00.000Z",
+      "summary": "Com indenizações em euro de até seis dígitos, valores chamam a atenção e evidenciam dificuldades do setor, pressionado pela transição para a mobilidade elétrica e a concorrência da China.",
+      "source": "DW Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -284,106 +527,7 @@
       "type": "imprensa"
     },
     {
-      "title": "Podcast discute perfil da Esplanada de Lula 4 e demora para anunciar novos ministros",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/podcasts/2026/12/podcast-discute-perfil-da-esplanada-de-lula-4-e-demora-para-anunciar-novos-ministros.shtml",
-      "date": "2026-12-23T08:00:00.000Z",
-      "summary": "O presidente Lula (PT) estabeleceu esta semana como limite para terminar os anúncios dos ministros que vão compor a Esplanada dos Ministérios a partir de 2027. O petista tem oficializado nomes aos poucos, e ainda segura respostas sobre pastas consideradas estr",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Por que Canadá está pedindo à população que guarde dinheiro em espécie?",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/por-que-canada-esta-pedindo-a-populacao-que-guarde-dinheiro-em-especie.ghtml",
-      "date": "2026-12-23T07:00:01.000Z",
-      "summary": "O primeiro-ministro Mark Carney afirma que os canadenses devem manter \"uma quantia modesta\" de dinheiro em espécie para o caso de interrupções digitais temporárias. Getty Images O Canadá corre para tranquilizar seus cidadãos de que seus depósitos bancários est",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Moro une pastas de agricultura e ambiente, atrai centrão e terá base ampla na Assembleia",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moro-une-pastas-de-agricultura-e-ambiente-atrai-centrao-e-tera-base-ampla-na-assembleia.shtml",
-      "date": "2026-12-23T07:00:00.000Z",
-      "summary": "A poucos dias de tomar posse na cadeira de governador do Paraná, Sergio Moro (PL) conseguiu aprovar na Assembleia Legislativa uma reforma administrativa polêmica, com fusão de secretarias, e já calcula uma base aliada confortável na Casa, com a participação de",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Luna Zarattini diz que Lula definirá candidato em SP e acusa vice-prefeito de omissão",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/luna-zarattini-diz-que-lula-definira-candidato-em-sp-e-acusa-vice-prefeito-de-omissao.shtml",
-      "date": "2026-12-23T07:00:00.000Z",
-      "summary": "Eleita deputada federal mais votada pelo PT em São Paulo, a paulistana Luna Zarattini, 33, mantém no radar a possibilidade de disputar a prefeitura da capital em 2028. A escolha do candidato, segundo ela, deverá passar pelo presidente Lula (PT). Leia mais (12/",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Chester menor, panetone zero e menos álcool: como a indústria se adapta ao Natal na era das canetas emagrecedoras",
-      "link": "https://g1.globo.com/empreendedorismo/noticia/2026/12/23/chester-menor-panetone-zero-e-menos-alcool-como-a-industria-se-adapta-ao-natal-na-era-das-canetas-emagrecedoras.ghtml",
-      "date": "2026-12-23T06:00:00.000Z",
-      "summary": "Empresas como Cacau Show, Perdigão e Diageo estão diversificando seus portfólios com chocolates funcionais, porções menores de Chester e drinques com menor teor alcoólico. Arte/g1 A ceia de Natal dos brasileiros está mudando. As vendas de panetones e chocolate",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento'",
-      "link": "https://g1.globo.com/tecnologia/noticia/2026/12/23/openai-desativa-modelo-de-ia-apos-ele-criar-um-mundo-virtual-para-um-casamento.ghtml",
-      "date": "2026-12-23T06:00:00.000Z",
-      "summary": "OpenAI desativa modelo de IA após ele criar um mundo virtual para um 'casamento' Reuters (via BBC) A OpenAI, criadora de serviços como o ChatGPT, interrompeu um experimento após agentes criados pela empresa apresentarem comportamentos inesperados, incluindo a ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei do Primeiro Emprego muda regras para contratações de jovens em primeiro emprego; FGTS será menor",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/23/lei-do-primeiro-emprego-muda-regras-para-contratacoes-de-jovens-em-primeiro-emprego-fgts-sera-menor.ghtml",
-      "date": "2026-12-23T03:00:00.000Z",
-      "summary": "O Congresso Nacional derrubou na última quinta-feira (17) o veto do presidente Luiz Inácio Lula da Silva (PT) ao projeto de lei conhecido como “Lei do Primeiro Emprego”. As regras valerão para jovens de 18 a 29 anos. Com derrubada do veto, aprovado na Câmara d",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Entre avanços nos números e desafios ambientais, Lula é pressionado a reconduzir Marina Silva ao ministério",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/23/entre-avancos-nos-numeros-e-desafios-ambientais-lula-e-pressionado-a-reconduzir-marina-silva-ao-ministerio.ghtml",
-      "date": "2026-12-23T03:00:00.000Z",
-      "summary": "A 13 dias de iniciar seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) ainda não definiu quem comandará o Ministério do Meio Ambiente e Mudança do Clima. Atualmente, a pasta é chefiada por João Paulo Capobianco, que também foi secretário-executiv",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Itaú Private busca US$ 10 bi no Uruguai e mira mais quatro países",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/itau-private-busca-us-10-bi-no-uruguai-e-mira-mais-quatro-paises/",
-      "date": "2026-12-23T02:44:25.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Chapa Lula-Alckmin pede ao TSE fim de ação de Flávio sobre uso de estrutura pública na campanha",
-      "link": "https://www.estadao.com.br/politica/lula-alckmin-pedem-fim-acao-de-flavio-uso-predios-publicos-campanha-presidencial-nprp/",
-      "date": "2026-12-23T01:20:06.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Flávio Bolsonaro diz que operação contra ele é ‘fake’ e ‘perseguição’ de Moraes",
-      "link": "https://www.estadao.com.br/politica/flavio-bolsonaro-operacao-pf-fake-perseguicao-moraes-nprp/",
-      "date": "2026-12-23T00:18:28.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Os elos do senador com Willer Tomaz, alvos de operação sobre lavagem de dinheiro",
+      "title": "Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro",
       "link": "https://www.bbc.com/portuguese/articles/c6800rk1d9e2o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-23T00:12:54.000Z",
       "summary": "Senador diz que tem amizade 'legítima' com advogado e afirma que não sabia que aeronave de Tomaz usada por sua família pertencia também ao banqueiro Daniel Vorcaro.",
@@ -401,24 +545,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Lula deixa briga por sua sucessão correr solta, mas só vai arbitrar disputa no fim do mandato",
-      "link": "https://www.estadao.com.br/politica/vera-rosa/lula-briga-sucessao-arbitrar-disputa-fim-mandato/",
-      "date": "2026-12-22T22:51:35.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Projeto transforma em lei a Política Nacional das Artes",
-      "link": "https://www.camara.leg.br/noticias/1314165-projeto-transforma-em-lei-a-politica-nacional-das-artes",
-      "date": "2026-12-22T22:03:00.000Z",
-      "summary": "Normas hoje estão em um decreto; projeto de lei será analisado por três comissões na Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "BC comunica ocorrência em instituição",
       "link": "https://www.bcb.gov.br//detalhenoticia/21372/nota",
       "date": "2026-12-22T21:29:39.000Z",
@@ -428,15 +554,6 @@
       "type": "oficial"
     },
     {
-      "title": "UE promete reagir a restrições dos EUA às exportações de chips",
-      "link": "https://www.dw.com/pt-br/ue-promete-reagir-a-restrições-dos-eua-às-exportações-de-chips/a-80282407?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-22T21:24:00.000Z",
-      "summary": "Bruxelas diz que vai defender seus interesses após Congresso dos EUA aprovar restrições à exportação de equipamentos para fabricar chips a países considerados adversários. China promete adotar contramedidas.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "BC e CVM atuarão em conjunto na supervisão de ativos tokenizados",
       "link": "https://www.bcb.gov.br//detalhenoticia/21371/nota",
       "date": "2026-12-22T20:47:41.000Z",
@@ -444,87 +561,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Projeto reforça proteção de dados de aposentados e pensionistas",
-      "link": "https://www.camara.leg.br/noticias/1313775-projeto-reforca-protecao-de-dados-de-aposentados-e-pensionistas",
-      "date": "2026-12-22T20:44:00.000Z",
-      "summary": "Proposta proíbe o compartilhamento comercial de informações de beneficiários e veda ofertas automáticas de crédito consignado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "\"Sibéria\" da Grécia sofre com frio e alta dos preços da energia",
-      "link": "https://www.dw.com/pt-br/sibéria-da-grécia-sofre-com-frio-e-alta-dos-preços-da-energia/a-80273274?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-22T20:21:00.000Z",
-      "summary": "Moradores de região montanhosa enfrentam dificuldades para se aquecer durante o inverno rigoroso, em meio à disparada dos preços da energia provocada pelos conflitos no Irã e na Ucrânia.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Projeto amplia incentivos fiscais para pesquisa e inovação em empresas",
-      "link": "https://www.camara.leg.br/noticias/1311412-projeto-amplia-incentivos-fiscais-para-pesquisa-e-inovacao-em-empresas",
-      "date": "2026-12-22T19:10:00.000Z",
-      "summary": "Texto está em análise na Câmara dos Deputados",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão aprova projeto que atualiza custas judiciais no Distrito Federal",
-      "link": "https://www.camara.leg.br/noticias/1332310-comissao-aprova-projeto-que-atualiza-custas-judiciais-no-distrito-federal",
-      "date": "2026-12-22T17:36:00.000Z",
-      "summary": "Texto fixa custas iniciais de 2% do valor da causa para a maioria das ações cíveis e aumenta os valores cobrados pela apresentação de recursos",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Comissão aprova assistência multidisciplinar a idosos em situação de vulnerabilidade em processos judiciais",
-      "link": "https://www.camara.leg.br/noticias/1332305-comissao-aprova-assistencia-multidisciplinar-a-idosos-em-situacao-de-vulnerabilidade-em-processos-judiciais",
-      "date": "2026-12-22T16:55:00.000Z",
-      "summary": "Texto segue em análise na Câmara dos Deputados",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Veneziano defende mais investigações sobre Daniel Vorcaro e a influência das bets",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/22/veneziano-defende-mais-investigacoes-sobre-daniel-vorcaro-e-a-influencia-das-bets",
-      "date": "2026-12-22T16:18:32.000Z",
-      "summary": "Ao discursar em Plenário nesta terça-feira (22), o senador Veneziano Vital do Rêgo (MDB-PB) cobrou a continuidade das investigações sobre Daniel Vorcaro e as bets — forma de apostas on-line que neste momento estão proibidas no país. Nesse contexto, ele critico",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Projeto cria direitos para cuidador de pessoa com deficiência",
-      "link": "https://www.camara.leg.br/noticias/1309622-projeto-cria-direitos-para-cuidador-de-pessoa-com-deficiencia",
-      "date": "2026-12-22T15:30:00.000Z",
-      "summary": "Texto está em análise na Câmara dos Deputados",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "A escalada da guerra de sabotagem da Rússia na Europa",
-      "link": "https://www.dw.com/pt-br/a-escalada-da-guerra-de-sabotagem-da-rússia-na-europa/a-80277854?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-22T15:12:00.000Z",
-      "summary": "Ao que tudo indica, os serviços de inteligência da Rússia estão recorrendo cada vez mais à sabotagem na Europa. Kremlin nega, mas especialistas veem objetivo estratégico.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Merz rejeita criar comissão para estudar potencial proibição da AfD",
-      "link": "https://www.dw.com/pt-br/merz-rejeita-criar-comissão-para-estudar-potencial-proibição-da-afd/a-80278998?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-22T14:42:00.000Z",
-      "summary": "Proposta apoiada pela maioria dos estados alemães reage à ascensão da ultradireita a governo estadual. Para chanceler federal, partido deve ser derrotado nas urnas, e não na Justiça.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Crianças ucranianas passam seu quinto Natal fugindo da guerra",
@@ -543,15 +579,6 @@
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
-    },
-    {
-      "title": "Como a Alemanha quer transformar suas Forças Armadas em 2027",
-      "link": "https://www.dw.com/pt-br/como-a-alemanha-quer-transformar-suas-forças-armadas-em-2027/a-80270694?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-22T10:15:00.000Z",
-      "summary": "A Bundeswehr terá um orçamento recorde no próximo ano. No entanto, lida com incertezas sobre questões estratégicas, como em que tipo de armas investir e a capacidade de recrutar milhares de novos soldados.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Por que Brasil entrou na mira dos EUA por importação de chips de IA da Nvidia",
@@ -599,15 +626,6 @@
       "type": "imprensa"
     },
     {
-      "title": "LG celebra 30 anos levando eletrodomésticos de ponta para os lares brasileiros",
-      "link": "https://www.estadao.com.br/economia/lg-celebra-30-anos-levando-eletrodomesticos-de-ponta-para-os-lares-brasileiros/",
-      "date": "2026-12-18T16:00:52.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
       "date": "2026-12-18T12:00:00.000Z",
@@ -632,15 +650,6 @@
       "summary": "",
       "source": "Banco Central",
       "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "Com 1 milhão de civis sob cerco no Iêmen, ONU fala em catástrofe humanitária",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855203",
-      "date": "2026-12-17T12:00:00.000Z",
-      "summary": "População da cidade de Taiz está retida em zona de guerra e isolada de suprimentos essenciais; tráfego de caminhões caiu 80% e custo da cesta básica subiu 75%; chefe de Direitos Humanos pediu reabertura de rotas e entrada de ajuda humanitária.",
-      "source": "ONU News",
-      "cat": "internacional",
       "type": "oficial"
     },
     {
