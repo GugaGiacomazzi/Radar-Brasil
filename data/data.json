@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-23T22:11:45.499Z",
+  "updated": "2026-12-24T02:46:07.846Z",
   "market": {
     "ibov": {
       "price": 166987.44,
       "pct": 0.63,
-      "time": "2026-12-23T22:11:38.468Z",
+      "time": "2026-12-24T02:46:01.863Z",
       "history": [
         {
           "d": "2026-11-24",
@@ -92,7 +92,7 @@
         },
         {
           "d": "2026-12-23",
-          "c": 166987.4375
+          "c": 166987.43
         }
       ]
     },
@@ -149,83 +149,200 @@
   },
   "news": [
     {
-      "title": "Consumidores se revoltam contra 'lixo de IA' que invade lojas no Natal",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/consumidores-se-revoltam-contra-lixo-de-ia-que-invade-lojas-no-natal.shtml",
-      "date": "2026-12-23T22:02:00.000Z",
-      "summary": "O mercado de Natal mais antigo da França, o Christkindelsmärik, em Estrasburgo, remonta a 1570 e é famoso por seus toldos pitorescos sobre barracas aconchegantes repletas de pão de mel e artesanato tradicional da época. Mas, ultimamente, uma novidade mais cont",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "De forma interina, Catherine Pollard será 1ª mulher a liderar a ONU",
-      "link": "https://www.poder360.com.br/poder-internacional/de-forma-interina-catherine-pollard-sera-1a-mulher-a-liderar-a-onu/",
-      "date": "2026-12-23T21:57:13.000Z",
-      "summary": "Nomeação da diplimata da Guiana seguiu indicação do Conselho de Segurança da ONU, depois da falta de consenso do órgão sobre quem sucederá António Guterres em 2027",
+      "title": "Morre Luis Paulo Rosenberg, economista e ex-vice do Corinthians",
+      "link": "https://www.poder360.com.br/poder-sportsmkt/morre-luis-paulo-rosenberg-economista-e-ex-vice-do-corinthians/",
+      "date": "2026-12-24T02:43:37.000Z",
+      "summary": "Aos 82 anos, ex-assessor de Sarney e Delfim Netto estava internado em São Paulo para tratar de pneumonia; no alvinegro, foi idealizador do Fiel Torcedor",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Gilmar exalta operação contra suspeitos de planejar ataques em Brasília",
-      "link": "https://www.poder360.com.br/poder-justica/gilmar-exalta-operacao-contra-suspeitos-de-planejar-ataques-em-brasilia/",
-      "date": "2026-12-23T21:49:06.000Z",
-      "summary": "Ministro relaciona o caso ao 8 de Janeiro, às depredações no dia da diplomação de Lula, em 2022, e ao homem-bomba de 2024; operação desta 4ª feira teve como alvo 15 suspeitos de articular ações violentas",
-      "source": "Poder360",
+      "title": "Indultos mudaram de perfil ao longo dos anos e beneficiaram policiais e ex-senador sob Bolsonaro",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/indultos-mudaram-de-perfil-ao-longo-dos-anos-e-beneficiaram-policiais-e-ex-senador-sob-bolsonaro.shtml",
+      "date": "2026-12-24T02:00:00.000Z",
+      "summary": "O perfil dos decretos de indulto presidencial mudou ao longo das décadas. Com Jair Bolsonaro (PL), houve alteração nos padrões, quando foram concedidos benefícios a policiais e militares. Leia mais (12/23/2026 - 23h00)",
+      "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Saiba quem é Jack Rocha, nova ministra da Igualdade Racial",
-      "link": "https://www.poder360.com.br/poder-governo/saiba-quem-e-jack-rocha-nova-ministra-da-igualdade-racial/",
-      "date": "2026-12-23T21:44:10.000Z",
-      "summary": "Reeleita deputada federal com 142 mil votos pelo Espírito Santo, petista será a 3ª titular da pasta criada por Lula em 2023",
-      "source": "Poder360",
+      "title": "Datafolha: maioria crê que Lula cumprirá parte das promessas de campanha",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-maioria-cre-que-lula-cumprira-parte-das-promessas-de-campanha.shtml",
+      "date": "2026-12-24T02:00:00.000Z",
+      "summary": "Nova pesquisa do Datafolha mostra que 25% do eleitorado não acredita que o presidente Lula irá cumprir suas promessas de campanha, o maior índice desde a redemocratização. Para 52%, o petista honrará parte dos compromissos, enquanto 21% creem que ele fará a ma",
+      "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Câmara do DF aprova em 1º turno projeto que viabiliza acordo para socorrer BRB",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/camara-do-df-aprova-projeto-que-viabiliza-acordo-para-socorrer-brb-em-primeiro-turno.shtml",
-      "date": "2026-12-23T21:41:00.000Z",
-      "summary": "A Câmara Legislativa do Distrito Federal aprovou nesta quarta-feira (23), em primeiro turno, o projeto de lei que abre caminho para a implementação do acordo de socorro ao BRB (Banco de Brasília), cerca de um ano após vir à tona o rombo bilionário na instituiç",
+      "title": "Datafolha: Expectativa negativa para o governo Lula 4 é recorde",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-expectativa-negativa-para-o-governo-lula-4-e-recorde.shtml",
+      "date": "2026-12-24T02:00:00.000Z",
+      "summary": "Desde que foi reeleito para um inédito quarto mandato, o presidente Lula (PT) tem repetido que deseja fazer o melhor de seus governos a partir de janeiro. A população não está muito convencida: 35% esperam uma nova gestão ruim ou péssima. Leia mais (12/23/2026",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Datafolha: 89% querem prioridade máxima ou alta no social, e 75% na economia",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-89-querem-prioridade-maxima-ou-alta-no-social-e-75-na-economia.shtml",
+      "date": "2026-12-24T02:00:00.000Z",
+      "summary": "O brasileiro não vê com antagonismo priorizar áreas sociais ou a economia, segundo nova pesquisa do Datafolha. O instituto mostra que 89% dos eleitores querem que Lula dê atenção máxima ou alta a itens como educação e saúde, mas que 75% querem o mesmo no contr",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml",
+      "date": "2026-12-24T02:00:00.000Z",
+      "summary": "A Receita Federal e o CGIBS (Comitê Gestor do IBS) confirmaram nesta quarta-feira (23) que a cobrança dos novos tributos da reforma tributária do consumo começará em 1º de março de 2027, e não mais em 1º de janeiro. Leia mais (12/23/2026 - 23h00)",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Escreventes cobram nova escala, e SP pode ficar sem casamentos aos sábados",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/escreventes-cobram-nova-escala-e-sp-pode-ficar-sem-casamentos-aos-sabados.shtml",
-      "date": "2026-12-23T21:35:00.000Z",
-      "summary": "A nova escala de trabalho fixada pela emenda constitucional 141, que dá ao trabalhador formal o direito a duas folgas semanais, poderá ter impacto sobre a realização de casamentos civis em grandes cidades, onde parte da demanda se concentra aos sábados. Leia m",
+      "title": "PEC do ajuste fiscal uniformiza regras para reduzir judicialização indevida do BPC",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-uniformiza-regras-para-reduzir-judicializacao-indevida-do-bpc.shtml",
+      "date": "2026-12-24T02:00:00.000Z",
+      "summary": "A PEC (proposta de emenda à Constituição) de ajuste das contas públicas do governo de Luiz Inácio Lula da Silva (PT) uniformiza procedimentos para a concessão do BPC (Benefício de Prestação Continuada) e de benefícios do INSS (Instituto Nacional de Seguro Soci",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Nissan recorre às rivais Toyota e Honda na luta pela sobrevivência",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/nissan-recorre-as-rivais-toyota-e-honda-na-luta-pela-sobrevivencia.shtml",
-      "date": "2026-12-23T21:22:00.000Z",
-      "summary": "Uma restrição no fluxo de caixa obrigou a Nissan a recorrer a várias rivais para garantir sua sobrevivência, entre elas a Toyota, com a qual avalia uma parceria tecnológica, e a Honda, com quem retomou as negociações de fusão. Leia mais (12/23/2026 - 18h22)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "A visão econômica de Samuel Pessôa",
-      "link": "https://www.estadao.com.br/economia/fernando-dantas/a-visao-economica-de-samuel-pessoa/",
-      "date": "2026-12-23T21:10:57.000Z",
+      "title": "Janeiro terá bandeira tarifária verde, sem custo extra na conta de luz",
+      "link": "https://www.estadao.com.br/economia/aneel-janeiro-bandeira-tarifaria-verde-sem-custo-extra-conta-luz/",
+      "date": "2026-12-24T01:20:01.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Nunes escolhe reitor da Universidade Zumbi dos Palmares para Cultura após crise do Natal",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/nunes-escolhe-reitor-da-universidade-zumbi-dos-palmares-para-cultura-apos-crise-do-natal.shtml",
-      "date": "2026-12-23T21:08:00.000Z",
-      "summary": "O prefeito Ricardo Nunes (MDB) definiu o advogado e sociólogo José Vicente para a Secretaria Municipal de Cultura e Economia Criativa. A decisão foi tomada após reunião nesta quarta-feira (23). Leia mais (12/23/2026 - 18h08)",
+      "title": "CSN vende siderúrgica na Alemanha para grupo espanhol por cerca de R$ 3,3 bilhões",
+      "link": "https://www.estadao.com.br/economia/negocios/csn-vende-siderurgica-alemanha-grupo-espanhol/",
+      "date": "2026-12-24T01:00:08.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "O risco que justificou adiar a reforma tributária",
+      "link": "https://www.estadao.com.br/economia/o-risco-que-justificou-adiar-a-reforma-tributaria/",
+      "date": "2026-12-24T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo da Austrália tira sites do ar até o Ano Novo por temor de ataques cibernéticos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/governo-da-australia-tira-sites-do-ar-ate-o-ano-novo-por-temor-de-ataques-ciberneticos.shtml",
+      "date": "2026-12-24T00:59:00.000Z",
+      "summary": "Diversos serviços do governo da Austrália vão permanecer fora do ar até o Ano Novo, após alertas de que a redução de funcionários durante o período de festas de fim de ano poderia deixá-los mais vulneráveis, em meio a uma onda de ataques cibernéticos que afeto",
       "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Aneel mantém bandeira verde para contas de luz em janeiro",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aneel-mantem-bandeira-verde-para-contas-de-luz-em-janeiro.shtml",
+      "date": "2026-12-24T00:00:00.000Z",
+      "summary": "A Agência Nacional de Energia Elétrica (Aneel) anunciou nesta quarta-feira (23) que manterá a bandeira verde para as contas de luz em janeiro de 2027. Isso significa que o novo ano começará sem acréscimo na cobrança aos consumidores. Leia mais (12/23/2026 - 21",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Wellington Dias vai deixar ministério e assumir liderança do governo no Senado em 2027",
+      "link": "https://www.estadao.com.br/politica/wellington-dias-deixa-ministerio-assumir-lideranca-governo-senado-gleisi-hoffmann-nprp/",
+      "date": "2026-12-23T23:56:11.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Congresso promulga norma que dificulta aborto a vítimas de estupro",
+      "link": "https://www.poder360.com.br/poder-congresso/congresso-promulga-norma-que-dificulta-aborto-a-vitimas-de-estupro/",
+      "date": "2026-12-23T23:54:35.000Z",
+      "summary": "Decreto foi originado do PDL (Projeto de Decreto Legislativo) 3 de 2025, de autoria da deputada Chris Tonietto (PL-RJ)",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Conta de luz terá bandeira verde pelo 4º mês seguido em janeiro",
+      "link": "https://www.poder360.com.br/poder-energia/conta-de-luz-tera-bandeira-verde-pelo-4o-mes-seguido-em-janeiro/",
+      "date": "2026-12-23T23:48:07.000Z",
+      "summary": "Aneel mantém tarifa sem cobrança adicional em janeiro; decisão indica condições hidrológicas favoráveis à geração de energia",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bolsonaro pede autorização ao STF para receber visita de Malafaia e padre",
+      "link": "https://www.estadao.com.br/politica/bolsonaro-pede-autorizacao-stf-receber-visita-malafaia-padre-nprp/",
+      "date": "2026-12-23T23:32:23.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "EUA e China prorrogam trégua comercial por mais seis meses, até julho de 2027",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/23/china-eua-tregua.ghtml",
+      "date": "2026-12-23T23:22:32.000Z",
+      "summary": "Donald Trump, presidente dos EUA, é recebido em Shenzen, China, pelo presidente chinês Xi Jinping. REUTERS / Carlos Barria Os Estados Unidos e a China concordaram em prorrogar por mais seis meses a trégua comercial entre os dois países, até 10 de julho de 2027",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/23/conta-de-luz-aneel-mantem-bandeira-tarifaria-verde-em-janeiro.ghtml",
+      "date": "2026-12-23T23:21:20.000Z",
+      "summary": "A Agência Nacional de Energia Elétrica (Aneel) anunciou nesta quarta-feira (23) que a bandeira tarifaria para janeiro de 2027 será verde. Isso quer dizer que a conta de luz não terá valor adicional. \"O volume atual de chuvas e os níveis dos reservatórios das u",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/23/brasil-diz-que-exercicios-militares-dos-eua-perto-de-cuba-e-ameaca-a-paz-e-que-acao-militar-agravaria-tragedia-humanitaria.ghtml",
+      "date": "2026-12-23T23:08:47.000Z",
+      "summary": "EUA fazem exercícios militares perto de Cuba O governo brasileiro afirmou nesta quarta-feira (23) que os exercícios militares realizados pelos Estados Unidos perto de Cuba é \"ameaça à paz e à segurança na América Latina e no Caribe\" e que qualquer ação militar",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trabuco montou equipe sólida e diversa, mas grau de autonomia que receberá de Lula é dúvida",
+      "link": "https://www.estadao.com.br/economia/alvaro-gribel/trabuco-seguir-trinca-pessoa-salto-borges-sucesso-questao-fiscal/",
+      "date": "2026-12-23T23:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Advogado de Lulinha será ministro da Justiça no governo Lula 4",
+      "link": "https://www.estadao.com.br/politica/marco-aurelio-de-carvalho-sera-ministro-da-justica-no-governo-lula-4/",
+      "date": "2026-12-23T22:32:49.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Adiamento da reforma vale mesmo com destaque de Dino, diz governo",
+      "link": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-vale-mesmo-com-destaque-de-dino-diz-governo/",
+      "date": "2026-12-23T22:18:11.000Z",
+      "summary": "Fazenda e Fisco detalham regras para transição da reforma tributária; regime atual seguirá até 28 de fevereiro e fase de testes não terá multas",
+      "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -248,66 +365,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Reginaldo Lopes vai comandar a comunicação do Lula 4",
-      "link": "https://www.poder360.com.br/poder-governo/reginaldo-lopes-vai-comandar-a-comunicacao-do-lula-4/",
-      "date": "2026-12-23T21:01:33.000Z",
-      "summary": "Deputado mineiro foi escolhido para assumir a Secom; sob críticas, o atual ministro, Sidônio Palmeira, comunicou ao presidente que não pretende continuar no governo",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quando a máquina decide, quem responde?",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/quando-a-maquina-decide-quem-responde/",
-      "date": "2026-12-23T21:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Brasil está pronto para avançar sem os sócios do Mercosul, diz secretária de Comércio Exterior",
-      "link": "https://www.estadao.com.br/economia/entrevista-tatiana-prazeres-brasil-pronto-avancar-sem-socios-mercosul/",
-      "date": "2026-12-23T21:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "AfD nomeia condenado por atropelar manifestante a chefia de gabinete",
       "link": "https://www.dw.com/pt-br/afd-nomeia-condenado-por-atropelar-manifestante-a-chefia-de-gabinete/a-80289930?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-23T20:50:00.000Z",
       "summary": "Segundo a imprensa alemã, Felix Cassel, condenado por atropelar um manifestante anti-AfD em 2019, assumiu a chefia de gabinete da Secretaria de Justiça do governo da Saxônia-Anhalt.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Camilo Santana conquistou Lula com vitórias eleitorais e desagradou PT com pragmatismo",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/camilo-santana-conquistou-lula-com-vitorias-eleitorais-e-desagradou-pt-com-pragmatismo.shtml",
-      "date": "2026-12-23T20:43:00.000Z",
-      "summary": "Escolhido pelo presidente Lula (PT) para comandar a Casa Civil, o senador Camilo Santana (PT-CE), 58, é considerado um político habilidoso por aliados do governo e assumiu algumas das principais tarefas distribuídas pelo chefe do Executivo desde a campanha de ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Advogado Willer Tomaz processa Lula e PT por ter sido chamado de ‘ladrão’ em live",
-      "link": "https://www.estadao.com.br/politica/advogado-willer-tomaz-processa-lula-pt-chamado-grileiro-live-nprp/",
-      "date": "2026-12-23T20:37:34.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Popularidade definirá prazo de validade da coalizão de Lula",
-      "link": "https://www.estadao.com.br/politica/silvio-cascione/popularidade-definira-prazo-de-validade-da-coalizao-de-lula/",
-      "date": "2026-12-23T20:35:18.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -335,15 +398,6 @@
       "summary": "Plataforma de empresa chinesa recusa joint venture para operar na UE e, segundo ministro, poderá sofrer consequências políticas e econômicas.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Aécio diz que ida de economistas 'tucanos' para Fazenda mostra que Lula acordou para questão fiscal",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/aecio-diz-que-ida-de-economistas-tucanos-para-fazenda-mostra-que-lula-acordou-para-questao-fiscal.shtml",
-      "date": "2026-12-23T20:11:00.000Z",
-      "summary": "Presidente nacional do PSDB, o deputado federal Aécio Neves (MG) reagiu com ironia após economistas com trajetória ligada ao partido terem sido nomeados para a equipe do ministro Luiz Trabuco, na Fazenda. Leia mais (12/23/2026 - 17h11)",
-      "source": "Folha",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -383,15 +437,6 @@
       "type": "oficial"
     },
     {
-      "title": "A nova cara da Fazenda: Trabuco tenta tornar agenda econômica palatável ao PT ao montar equipe",
-      "link": "https://www.estadao.com.br/economia/nova-cara-fazenda-equipe-trabuco-agenda-economica-palatavel-pt/",
-      "date": "2026-12-23T19:54:56.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Conselho Nacional do Ministério Público receberá R$ 223 mil para despesas com servidores",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/conselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores",
       "date": "2026-12-23T19:54:46.000Z",
@@ -406,15 +451,6 @@
       "date": "2026-12-23T19:40:29.000Z",
       "summary": "Gleisi Hoffmann, futura ministra do Desenvolvimento e Assistência Social, Família e Combate à Fome Ricardo Stuckert/PR O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quarta-feira (23) a deputada Gleisi Hoffmann (PT-PR) como ministra do Desenvolvime",
       "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Suspeito de planejar ataques guardava explosivos de antigo emprego, mas é inocente, diz a mãe",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/suspeito-de-planejar-ataques-guardava-explosivos-de-antigo-emprego-mas-e-inocente-diz-a-mae.shtml",
-      "date": "2026-12-23T19:40:00.000Z",
-      "summary": "Yago Amancio dos Reis, 30, um dos presos na operação policial desta quarta-feira (23) contra um plano de ataques em Brasília, é um vendedor desempregado que já tentou empreender com o pai e tem um filho com deficiência, segundo conta sua mãe, Alcenir José Amân",
-      "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -437,28 +473,10 @@
       "type": "oficial"
     },
     {
-      "title": "Lula assina indulto de Natal e deixa de fora condenados pelo 8 de Janeiro e integrantes de facções",
-      "link": "https://www.estadao.com.br/politica/lula-assina-indulto-de-natal-e-deixa-de-fora-condenados-pelo-8-de-janeiro-e-integrantes-de-faccoes-nprp/",
-      "date": "2026-12-23T19:29:45.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Saiba quem é Camilo Santana, senador e ex-governador do Ceará que será ministro da Casa Civil de Lula",
       "link": "https://g1.globo.com/politica/noticia/2026/12/23/saiba-quem-e-camilo-santana-senador-e-ex-governador-do-ceara-que-sera-ministro-da-casa-civil-de-lula.ghtml",
       "date": "2026-12-23T19:23:44.000Z",
       "summary": "O presidente Luiz Inácio Lula da Silva (PT) anunciou o senador Camilo Santana (PT-CE) como ministro da Casa Civil no seu próximo mandato, o quarto, que inicia em 2027. A indicação estava sendo ventilada desde o segundo turno. Durante as eleições, Camilo assumi",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula anuncia que Guilherme Boulos continua como ministro da Secretaria-Geral da Presidência; saiba quem é",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/23/lula-anuncia-que-guilherme-boulos-continua-como-ministro-da-secretaria-geral-da-presidencia.ghtml",
-      "date": "2026-12-23T19:23:21.000Z",
-      "summary": "O deputado Guilherme Boulos, candidato do PSOL em São Paulo, divulgou uma carta aberta nesta segunda (21) Raul Luciano/Ato Press/Estadão Conteúdo O presidente Luiz Inácio Lula da Silva (PT) anunciou que Guilherme Boulos permanecerá como ministro da Secretaria-",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
@@ -545,33 +563,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Quem é Laura Carvalho, economista anunciada para a equipe de Trabuco na Fazenda",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-laura-carvalho-economista-anunciada-para-a-equipe-de-trabuco-na-fazenda.ghtml",
-      "date": "2026-12-23T16:24:39.000Z",
-      "summary": "Economista Laura Carvalho durante Comissão de Assuntos Econômicos no Senado Edilson Rodrigues/Agência Senado A economista Laura Carvalho foi anunciada nesta quarta-feira (23) para integrar a equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco. Ela assumi",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quem é Samuel Pessôa, economista do BTG escolhido para a equipe de Trabuco",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/quem-e-samuel-pessoa-economista-do-btg-e-pesquisador-da-fgv-anunciado-para-a-equipe-de-trabuco.ghtml",
-      "date": "2026-12-23T16:18:36.000Z",
-      "summary": "Samuel Pessôa - Pesquisador do FGV Ibre Divulgação O futuro ministro da Fazenda, Luiz Carlos Trabuco, anunciou nesta quarta-feira (23) que o economista Samuel Pessôa assumirá o comando da Secretaria de Política Econômica (SPE), com Bráulio Borges como subsecre",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trabuco confirma Samuel Pessôa, George Santoro, Felipe Salto e Laura Carvalho na Fazenda",
-      "link": "https://www.estadao.com.br/economia/equipe-de-trabuco-tera-george-santoro-samuel-pessoa-e-laura-carvalho/",
-      "date": "2026-12-23T16:13:43.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Consultoria da Câmara divulga Raio X do Orçamento de 2027",
       "link": "https://www.camara.leg.br/noticias/1332457-consultoria-da-camara-divulga-raio-x-do-orcamento-de-2027",
       "date": "2026-12-23T14:46:00.000Z",
@@ -614,6 +605,15 @@
       "summary": "Senador diz que tem amizade 'legítima' com advogado e afirma que não sabia que aeronave de Tomaz usada por sua família pertencia também ao banqueiro Daniel Vorcaro.",
       "source": "BBC News Brasil",
       "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula deixa briga por sua sucessão correr solta, mas só vai arbitrar disputa no fim do mandato",
+      "link": "https://www.estadao.com.br/politica/vera-rosa/lula-briga-sucessao-arbitrar-disputa-fim-mandato/",
+      "date": "2026-12-22T22:51:35.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
       "type": "imprensa"
     },
     {
