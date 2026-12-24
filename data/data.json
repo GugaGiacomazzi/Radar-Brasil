@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-24T02:46:07.846Z",
+  "updated": "2026-12-24T09:59:28.273Z",
   "market": {
     "ibov": {
       "price": 166987.44,
       "pct": 0.63,
-      "time": "2026-12-24T02:46:01.863Z",
+      "time": "2026-12-24T09:59:22.619Z",
       "history": [
         {
           "d": "2026-11-24",
@@ -149,11 +149,173 @@
   },
   "news": [
     {
-      "title": "Morre Luis Paulo Rosenberg, economista e ex-vice do Corinthians",
-      "link": "https://www.poder360.com.br/poder-sportsmkt/morre-luis-paulo-rosenberg-economista-e-ex-vice-do-corinthians/",
-      "date": "2026-12-24T02:43:37.000Z",
-      "summary": "Aos 82 anos, ex-assessor de Sarney e Delfim Netto estava internado em São Paulo para tratar de pneumonia; no alvinegro, foi idealizador do Fiel Torcedor",
-      "source": "Poder360",
+      "title": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
+      "date": "2026-12-24T12:00:00.000Z",
+      "summary": "Nação africana atuou para conter disseminação da doença, monitorando infectados e pessoas com quem entraram em contato direto; ao todo, foram nove notificações, com duas mortes e sete recuperações; OMS elogia ação conjunta entre governo, profissionais de saúde",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Missão de Apuração sobre Irã alerta para aumento da repressão",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855237",
+      "date": "2026-12-24T12:00:00.000Z",
+      "summary": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis punitivas e pena de morte, diz texto.",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
+      "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-24T09:49:03.000Z",
+      "summary": "Formação tem, de um lado, a economista Laura Carvalho, da FEA-USP e que trabalhou em campanha de Guilherme Boulos à prefeitura de São Paulo e, de outro, Samuel Pessôa, mais alinhado às demandas do mercado financeiro.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "STJ julga mais de 2.000 casos de feminicídio e violência contra a mulher em 2026",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/stj-julga-mais-de-2000-casos-de-feminicidio-e-violencia-contra-a-mulher-em-2026.shtml",
+      "date": "2026-12-24T09:00:00.000Z",
+      "summary": "O Superior Tribunal de Justiça (STJ) julgou, em 2026, 2.056 casos relacionados a feminicídio e violência doméstica e familiar contra a mulher, ano em que a Lei Maria da Penha completou duas décadas. Leia mais (12/24/2026 - 06h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "De cerveja com proteína a corante de jenipapo, indústria disputa mercado bilionário de ingredientes",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/de-cerveja-com-proteina-a-corante-de-jenipapo-industria-disputa-mercado-bilionario-de-ingredientes.shtml",
+      "date": "2026-12-24T09:00:00.000Z",
+      "summary": "Ninguém entrou em um supermercado pedindo uma cerveja com proteína. Mesmo assim, a Ambev passou cinco anos tentando colocar dez gramas do nutriente em uma lata de 350 mL, sem álcool e com sabor de cerveja. Foram mais de 100 protótipos até chegar à Spaten Pro, ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sorteio de gabinetes Câmara coloca Lindbergh e Pavanato como vizinhos de porta; veja outros casos",
+      "link": "https://www.estadao.com.br/politica/sorteio-de-gabinetes-camara-coloca-lindbergh-e-pavanato-como-vizinhos-de-porta-veja-outros-casos/",
+      "date": "2026-12-24T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quem ganha e quem perde poder no segundo mandato de Tarcísio de Freitas",
+      "link": "https://www.estadao.com.br/politica/quem-ganha-e-quem-perde-poder-no-segundo-mandato-de-tarcisio-de-freitas/",
+      "date": "2026-12-24T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Presidente do STJ defende maioria de mulheres em listas para 3 vagas na Corte",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/presidente-do-stj-defende-maioria-de-mulheres-em-listas-para-3-vagas-na-corte/",
+      "date": "2026-12-24T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Conflitos geopolíticos elevam custos e pressionam ganhos do agro brasileiro em 2027",
+      "link": "https://www.estadao.com.br/economia/agronegocios/conflitos-geopoliticos-elevam-custos-pressionam-ganhos-agro-2027/",
+      "date": "2026-12-24T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "IA está tirando empregos dos jovens? Estudos reforçam preocupação",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/ia-esta-tirando-empregos-dos-jovens-estudos-reforcam-preocupacao.ghtml",
+      "date": "2026-12-24T08:00:00.000Z",
+      "summary": "Candidatos a emprego observam um cartaz com vagas disponíveis durante uma feira de empregos em Bengaluru, Índia. REUTERS/Priyanshu Singh Durante três décadas, conseguir um emprego na área de tecnologia da informação (TI) foi um caminho para uma vida melhor na ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "As empresas chinesas que estão contratando jovens africanos para jogar videogames",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/as-empresas-chinesas-que-estao-contratando-jovens-africanos-para-jogar-videogames.ghtml",
+      "date": "2026-12-24T07:00:01.000Z",
+      "summary": "As empresas chinesas que estão contratando jovens africanos para jogar videogames BBC Importante: esta reportagem contém detalhes que poderão ser considerados ofensivos para alguns leitores. A popularidade dos jogos online disparou na África nos últimos anos. ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Com campo pressionado pela guerra no Irã e por disputa com a China, Trump sanciona pacote de US$ 1,4 trilhão",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/com-campo-pressionado-pela-guerra-no-ira-e-por-disputa-com-a-china-trump-sanciona-pacote-de-us-14-trilhao.ghtml",
+      "date": "2026-12-24T07:00:00.000Z",
+      "summary": "US President Trump attends the FBI National Academy graduation ceremony in Quantico Kylie Cooper / Reuters O presidente dos Estados Unidos, Donald Trump, sancionou nesta quarta-feira (23) um pacote agrícola de quase US$ 1,4 trilhão que amplia subsídios aos pro",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quem é Jack Rocha, anunciada por Lula como futura ministra da Igualdade Racial",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/quem-e-jack-rocha-anunciada-por-lula-como-futura-ministra-da-igualdade-racial.shtml",
+      "date": "2026-12-24T07:00:00.000Z",
+      "summary": "O presidente Lula (PT) anunciou, nesta quarta-feira (23), que a deputada federal Jackeline Rocha (PT-ES) será a nova ministra da Igualdade Racial em seu quarto mandato. Mulher mais votada no Espírito Santo para a Câmara dos Deputados nas últimas eleições, Roch",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trabalhadores podem sacar R$ 263 mi do abono do PIS/Pasep até dia 30; veja quem tem direito",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trabalhadores-podem-sacar-r-263-mi-do-abono-do-pispasep-ate-dia-30-veja-quem-tem-direito.shtml",
+      "date": "2026-12-24T07:00:00.000Z",
+      "summary": "Quase 240 mil abonos salariais do PIS/Pasep ainda não foram sacados, segundo o MTE (Ministério do Trabalho e Emprego). O valor disponível soma cerca de R$ 263,3 milhões, e o prazo para retirar o dinheiro termina na quarta-feira (30). Leia mais (12/24/2026 - 04",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Por dentro da relação de Elon Musk com Jensen Huang",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/por-dentro-da-relacao-de-elon-musk-com-jensen-huang.shtml",
+      "date": "2026-12-24T07:00:00.000Z",
+      "summary": "Quando o cargo de Jensen Huang como CEO da Nvidia esteve ameaçado no mês passado, Elon Musk se tornou um de seus defensores mais enfáticos. Leia mais (12/24/2026 - 04h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Abono PIS/Pasep 2026: R$ 263 milhões ainda estão disponíveis para saque; veja como retirar",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/24/abono-pispasep-2026-veja-como-retirar.ghtml",
+      "date": "2026-12-24T06:00:01.000Z",
+      "summary": "Mais de 276 mil trabalhadores ainda não sacaram o abono salarial; veja como receber Mais de 239 mil trabalhadores ainda não tinham sacado o abono salarial PIS/Pasep de 2026 até 22 de dezembro, segundo os dados mais recentes disponíveis. Ao todo, R$ 263,3 milhõ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Futuro ministro quer reformular comunicação do Itamaraty e dar declarações periódicas sobre temas relevantes",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/24/futuro-ministro-quer-reformular-comunicacao-do-itamaraty-e-dar-declaracoes-periodicas-sobre-temas-relevantes.ghtml",
+      "date": "2026-12-24T03:00:00.000Z",
+      "summary": "Lula anuncia Audo Faleiro para o Itamaraty; outros ministros seguem no cargo O futuro ministro das Relações Exteriores, Audo Faleiro, tem afirmado reservadamente a interlocutores que pretende reformular a comunicação do ministério e fazer declarações periódica",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula já anunciou 18 ministros do próximo governo; veja nomes confirmados pelo presidente",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/24/lula-ja-anunciou-18-ministros-do-proximo-governo-veja-nomes-confirmados-pelo-presidente.ghtml",
+      "date": "2026-12-24T03:00:00.000Z",
+      "summary": "Agora no g1 A 12 dias de iniciar seu quarto mandato, o presidente Luiz Inácio Lula da Silva (PT) já anunciou 18 nomes que vão compor o primeiro escalão do governo federal no próximo mandato, a partir de 5 de janeiro. Até esta quinta-feira (24), a lista de mini",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governadores",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/24/reajuste-salarios-governadores.ghtml",
+      "date": "2026-12-24T03:00:00.000Z",
+      "summary": "Após reajuste de 64,6% no RJ, veja quais estados também aumentaram os salários dos governa A Assembleia Legislativa do Rio de Janeiro (Alerj) aprovou, nesta quarta-feira (16), um projeto de lei que prevê reajuste de 64,6% no salário do governador, elevando a r",
+      "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -176,37 +338,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Datafolha: Expectativa negativa para o governo Lula 4 é recorde",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-expectativa-negativa-para-o-governo-lula-4-e-recorde.shtml",
-      "date": "2026-12-24T02:00:00.000Z",
-      "summary": "Desde que foi reeleito para um inédito quarto mandato, o presidente Lula (PT) tem repetido que deseja fazer o melhor de seus governos a partir de janeiro. A população não está muito convencida: 35% esperam uma nova gestão ruim ou péssima. Leia mais (12/23/2026",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Datafolha: 89% querem prioridade máxima ou alta no social, e 75% na economia",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/datafolha-89-querem-prioridade-maxima-ou-alta-no-social-e-75-na-economia.shtml",
-      "date": "2026-12-24T02:00:00.000Z",
-      "summary": "O brasileiro não vê com antagonismo priorizar áreas sociais ou a economia, segundo nova pesquisa do Datafolha. O instituto mostra que 89% dos eleitores querem que Lula dê atenção máxima ou alta a itens como educação e saúde, mas que 75% querem o mesmo no contr",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Receita Federal e comitê gestor confirmam adiamento da reforma tributária para março de 2027",
       "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/receita-federal-e-comite-gestor-confirmam-adiamento-da-reforma-tributaria-para-marco-de-2027.shtml",
       "date": "2026-12-24T02:00:00.000Z",
       "summary": "A Receita Federal e o CGIBS (Comitê Gestor do IBS) confirmaram nesta quarta-feira (23) que a cobrança dos novos tributos da reforma tributária do consumo começará em 1º de março de 2027, e não mais em 1º de janeiro. Leia mais (12/23/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "PEC do ajuste fiscal uniformiza regras para reduzir judicialização indevida do BPC",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/pec-do-ajuste-fiscal-uniformiza-regras-para-reduzir-judicializacao-indevida-do-bpc.shtml",
-      "date": "2026-12-24T02:00:00.000Z",
-      "summary": "A PEC (proposta de emenda à Constituição) de ajuste das contas públicas do governo de Luiz Inácio Lula da Silva (PT) uniformiza procedimentos para a concessão do BPC (Benefício de Prestação Continuada) e de benefícios do INSS (Instituto Nacional de Seguro Soci",
       "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
@@ -239,33 +374,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Governo da Austrália tira sites do ar até o Ano Novo por temor de ataques cibernéticos",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/tec/2026/12/governo-da-australia-tira-sites-do-ar-ate-o-ano-novo-por-temor-de-ataques-ciberneticos.shtml",
-      "date": "2026-12-24T00:59:00.000Z",
-      "summary": "Diversos serviços do governo da Austrália vão permanecer fora do ar até o Ano Novo, após alertas de que a redução de funcionários durante o período de festas de fim de ano poderia deixá-los mais vulneráveis, em meio a uma onda de ataques cibernéticos que afeto",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Aneel mantém bandeira verde para contas de luz em janeiro",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/aneel-mantem-bandeira-verde-para-contas-de-luz-em-janeiro.shtml",
-      "date": "2026-12-24T00:00:00.000Z",
-      "summary": "A Agência Nacional de Energia Elétrica (Aneel) anunciou nesta quarta-feira (23) que manterá a bandeira verde para as contas de luz em janeiro de 2027. Isso significa que o novo ano começará sem acréscimo na cobrança aos consumidores. Leia mais (12/23/2026 - 21",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Wellington Dias vai deixar ministério e assumir liderança do governo no Senado em 2027",
-      "link": "https://www.estadao.com.br/politica/wellington-dias-deixa-ministerio-assumir-lideranca-governo-senado-gleisi-hoffmann-nprp/",
-      "date": "2026-12-23T23:56:11.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Congresso promulga norma que dificulta aborto a vítimas de estupro",
       "link": "https://www.poder360.com.br/poder-congresso/congresso-promulga-norma-que-dificulta-aborto-a-vitimas-de-estupro/",
       "date": "2026-12-23T23:54:35.000Z",
@@ -293,24 +401,6 @@
       "type": "imprensa"
     },
     {
-      "title": "EUA e China prorrogam trégua comercial por mais seis meses, até julho de 2027",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/china-eua-tregua.ghtml",
-      "date": "2026-12-23T23:22:32.000Z",
-      "summary": "Donald Trump, presidente dos EUA, é recebido em Shenzen, China, pelo presidente chinês Xi Jinping. REUTERS / Carlos Barria Os Estados Unidos e a China concordaram em prorrogar por mais seis meses a trégua comercial entre os dois países, até 10 de julho de 2027",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Conta de luz: Aneel mantém bandeira tarifária verde em janeiro",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/23/conta-de-luz-aneel-mantem-bandeira-tarifaria-verde-em-janeiro.ghtml",
-      "date": "2026-12-23T23:21:20.000Z",
-      "summary": "A Agência Nacional de Energia Elétrica (Aneel) anunciou nesta quarta-feira (23) que a bandeira tarifaria para janeiro de 2027 será verde. Isso quer dizer que a conta de luz não terá valor adicional. \"O volume atual de chuvas e os níveis dos reservatórios das u",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Brasil diz que exercícios militares dos EUA perto de Cuba são 'ameaça à paz' e que ação militar agravaria 'tragédia humanitária'",
       "link": "https://g1.globo.com/politica/noticia/2026/12/23/brasil-diz-que-exercicios-militares-dos-eua-perto-de-cuba-e-ameaca-a-paz-e-que-acao-militar-agravaria-tragedia-humanitaria.ghtml",
       "date": "2026-12-23T23:08:47.000Z",
@@ -320,28 +410,19 @@
       "type": "imprensa"
     },
     {
-      "title": "Trabuco montou equipe sólida e diversa, mas grau de autonomia que receberá de Lula é dúvida",
-      "link": "https://www.estadao.com.br/economia/alvaro-gribel/trabuco-seguir-trinca-pessoa-salto-borges-sucesso-questao-fiscal/",
-      "date": "2026-12-23T23:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Advogado de Lulinha será ministro da Justiça no governo Lula 4",
-      "link": "https://www.estadao.com.br/politica/marco-aurelio-de-carvalho-sera-ministro-da-justica-no-governo-lula-4/",
-      "date": "2026-12-23T22:32:49.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Adiamento da reforma vale mesmo com destaque de Dino, diz governo",
       "link": "https://www.poder360.com.br/poder-economia/adiamento-da-reforma-vale-mesmo-com-destaque-de-dino-diz-governo/",
       "date": "2026-12-23T22:18:11.000Z",
       "summary": "Fazenda e Fisco detalham regras para transição da reforma tributária; regime atual seguirá até 28 de fevereiro e fase de testes não terá multas",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "De forma interina, Catherine Pollard será 1ª mulher a liderar a ONU",
+      "link": "https://www.poder360.com.br/poder-internacional/de-forma-interina-catherine-pollard-sera-1a-mulher-a-liderar-a-onu/",
+      "date": "2026-12-23T21:57:13.000Z",
+      "summary": "Nomeação da diplimata da Guiana seguiu indicação do Conselho de Segurança da ONU, depois da falta de consenso do órgão sobre quem sucederá António Guterres em 2027",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
@@ -383,15 +464,6 @@
       "type": "oficial"
     },
     {
-      "title": "'Senti que era uma convocação', diz Jack Rocha sobre convite para assumir o Ministério da Igualdade Racial",
-      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/23/quem-e-jack-rocha-deputada-federal-do-es-que-assumira-o-ministerio-da-igualdade-racial-no-governo-lula.ghtml",
-      "date": "2026-12-23T20:21:21.000Z",
-      "summary": "Jack Rocha será ministra do governo Lula, mas deputada nega definição A deputada federal Jack Rocha (PT-ES), primeira mulher negra eleita pelo Espírito Santo para a Câmara dos Deputados, vai assumir o Ministério da Igualdade Racial no próximo governo do presid",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Alemanha pressiona TikTok a entregar controle na Europa",
       "link": "https://www.dw.com/pt-br/alemanha-pressiona-tiktok-a-entregar-controle-na-europa/a-80289913?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-23T20:20:00.000Z",
@@ -419,15 +491,6 @@
       "type": "oficial"
     },
     {
-      "title": "Novas bombas de combustível do Brasil prometem dificultar fraudes",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/23/novas-bombas-de-combustivel.ghtml",
-      "date": "2026-12-23T20:00:04.000Z",
-      "summary": "Posto de combustível no bairro Vila Caiçara, em Praia Grande (SP) foi alvo da operação. Leandro Guedes As bombas de combustível dos postos brasileiros terão de ser trocadas ou modernizadas até 31 de dezembro de 2031. As novas regras foram aprovadas pelo Consel",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "O Senado em 2026",
       "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/o-senado-em-2026",
       "date": "2026-12-23T19:59:26.000Z",
@@ -446,15 +509,6 @@
       "type": "oficial"
     },
     {
-      "title": "Lula nomeia Gleisi para ministério do Desenvolvimento e Assistência Social; veja perfil da ministra",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/23/lula-nomeia-gleisi-para-ministerio-do-desenvolvimento-e-assistencia-social.ghtml",
-      "date": "2026-12-23T19:40:29.000Z",
-      "summary": "Gleisi Hoffmann, futura ministra do Desenvolvimento e Assistência Social, Família e Combate à Fome Ricardo Stuckert/PR O presidente Luiz Inácio Lula da Silva (PT) anunciou nesta quarta-feira (23) a deputada Gleisi Hoffmann (PT-PR) como ministra do Desenvolvime",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Por que PF indiciou Paulo Guedes por elo com fraude de criptoativos",
       "link": "https://www.bbc.com/portuguese/articles/cqrmmzwl4pv0o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-23T19:35:46.000Z",
@@ -471,15 +525,6 @@
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Saiba quem é Camilo Santana, senador e ex-governador do Ceará que será ministro da Casa Civil de Lula",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/23/saiba-quem-e-camilo-santana-senador-e-ex-governador-do-ceara-que-sera-ministro-da-casa-civil-de-lula.ghtml",
-      "date": "2026-12-23T19:23:44.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) anunciou o senador Camilo Santana (PT-CE) como ministro da Casa Civil no seu próximo mandato, o quarto, que inicia em 2027. A indicação estava sendo ventilada desde o segundo turno. Durante as eleições, Camilo assumi",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
     },
     {
       "title": "Lei libera R$ 2,7 milhões para quatro ministérios",
@@ -525,15 +570,6 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Projeto de lei quer proibir carros chineses na Argentina",
-      "link": "https://g1.globo.com/carros/noticia/2026/12/23/carros-chineses-argentina.ghtml",
-      "date": "2026-12-23T18:17:19.000Z",
-      "summary": "Desembarque no porto de Santos (SP) de modelos da Leapmotor. Divulgação / Leapmotor Um projeto de lei apresentado no Congresso argentino quer proibir, por 10 anos, a importação de carros elétricos e híbridos fabricados na China. A proposta é do deputado Miguel",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "O estudante que matou menina, foi absolvido por insanidade e agora é processado pela mãe dela",
@@ -590,6 +626,15 @@
       "type": "oficial"
     },
     {
+      "title": "Guterres lembra que milhares de pessoas passarão Natal em países em guerra",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855239",
+      "date": "2026-12-23T12:00:00.000Z",
+      "summary": "Líder da ONU descreve situações deploráveis de frio, fome e medo que assola populações acuadas por conflitos ao redor do globo; ele pediu ações concretas pela paz nesta época do ano e após; ao ser perguntado, disse ter \"ótima impressão\" de Catherine Pollard, i",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
       "title": "Agência propõe seguro climático contra efeitos do El Niño na América Latina e Caribe",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855232",
       "date": "2026-12-23T12:00:00.000Z",
@@ -605,15 +650,6 @@
       "summary": "Senador diz que tem amizade 'legítima' com advogado e afirma que não sabia que aeronave de Tomaz usada por sua família pertencia também ao banqueiro Daniel Vorcaro.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula deixa briga por sua sucessão correr solta, mas só vai arbitrar disputa no fim do mandato",
-      "link": "https://www.estadao.com.br/politica/vera-rosa/lula-briga-sucessao-arbitrar-disputa-fim-mandato/",
-      "date": "2026-12-22T22:51:35.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -653,48 +689,12 @@
       "type": "oficial"
     },
     {
-      "title": "Conselho de Segurança recomenda primeira secretária-geral interina da ONU",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855227",
-      "date": "2026-12-21T12:00:00.000Z",
-      "summary": "Órgão adotou resolução recomendando que a Assembleia Geral o nome de Catherine Pollard como secretária-geral interina, enquanto prossegue o processo de sucessão de António Guterres; Pollard, da Guiana, é subsecretária-geral para Estratégia de Gestão, Políticas",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Fundo de formação profissional da Guiné-Bissau entra em fase-piloto em 2027",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855183",
-      "date": "2026-12-21T12:00:00.000Z",
-      "summary": "Foco da iniciativa serão jovens e mulheres nas áreas das economias verde e azul; atuação ocorrerá nas cidades de Bissau, Bafatá e Gabú; Projeto Direct quer alinhar formação profissional ao mercado de trabalho.",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
       "title": "BC reforça regras de prevenção a fraudes em transações de pagamento",
       "link": "https://www.bcb.gov.br//detalhenoticia/21369/nota",
       "date": "2026-12-18T21:11:33.000Z",
       "summary": "",
       "source": "Banco Central",
       "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "Tabata Amaral defende mais mulheres no governo e no STF: 'Você não corrompe uma mulher com charuto e prostituta'",
-      "link": "https://www.bbc.com/portuguese/articles/cm4gnxe5zl62o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-18T19:41:21.000Z",
-      "summary": "Deputada evitar criticar petista por não indicar mulheres ao Supremo e espera contar com seu apoio para disputar a Prefeitura de São Paulo em 2028.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Conselho de Segurança quer mais rigor para punir assassinatos de boinas-azuis",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855214",
-      "date": "2026-12-18T12:00:00.000Z",
-      "summary": "Órgão da ONU debateu desafios para responsabilizar autores de ataques contra forças de paz; relatório do secretário-geral aponta que desde 2013, apenas 127 pessoas foram condenadas pelas mortes de 35 soldados das Nações Unidas.&nbsp;",
-      "source": "ONU News",
-      "cat": "internacional",
       "type": "oficial"
     },
     {
