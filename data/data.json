@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-25T09:32:27.775Z",
+  "updated": "2026-12-25T16:50:54.220Z",
   "market": {
     "ibov": {
       "price": 166987.44,
       "pct": 0.63,
-      "time": "2026-12-25T09:32:14.667Z",
+      "time": "2026-12-25T16:50:49.195Z",
       "history": [
         {
           "d": "2026-11-25",
@@ -145,75 +145,210 @@
   },
   "news": [
     {
-      "title": "Saiba quem chefia os postos diplomáticos do Brasil no exterior",
-      "link": "https://www.poder360.com.br/poder-internacional/saiba-quem-chefia-os-postos-diplomaticos-do-brasil-no-exterior/",
-      "date": "2026-12-25T09:00:57.000Z",
-      "summary": "Itamaraty mantém 136 embaixadas, comandadas por embaixadores ou encarregados de negócios",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Saiba como ficou o Congresso dos EUA depois das midterms",
-      "link": "https://www.poder360.com.br/poder-internacional/veja-como-ficou-o-congresso-dos-eua-apos-as-midterms/",
-      "date": "2026-12-25T09:00:49.000Z",
-      "summary": "Democratas conquistaram maioria na Câmara e no Senado; nova legislatura começa em 3 de janeiro de 2027",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Novo presidente da Câmara Municipal quer ampliar atuação no planejamento de SP",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/novo-presidente-da-camara-municipal-quer-ampliar-atuacao-no-planejamento-de-sp.shtml",
-      "date": "2026-12-25T09:00:00.000Z",
-      "summary": "Eleito presidente da Câmara Municipal de São Paulo em 15 de dezembro, o vereador João Jorge (MDB) tem como prioridade lançar um fórum de discussão dividido em câmaras temáticas, com a participação de especialistas de universidades, representantes do empresaria",
+      "title": "PGR sugere que Fachin exclua Mendonça, Moraes, Kassio e Toffoli de novo sorteio do caso Master",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/pgr-sugere-que-fachin-exclua-mendonca-moraes-kassio-e-toffoli-de-novo-sorteio-do-caso-master.shtml",
+      "date": "2026-12-25T16:27:00.000Z",
+      "summary": "A PGR (Procuradoria-Geral da República) sugeriu ao presidente do STF (Supremo Tribunal Federal), Edson Fachin, que exclua quatro ministros da corte em um eventual novo sorteio para a relatoria do caso do Banco Master: André Mendonça, Kassio Nunes Marques, Dias",
       "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Congresso deve priorizar Simples Nacional, marco da IA e bets em 2027",
-      "link": "https://www.poder360.com.br/poder-congresso/congresso-deve-priorizar-simples-nacional-marco-da-ia-e-bets-em-2027/",
-      "date": "2026-12-25T08:58:19.000Z",
-      "summary": "Governo prioriza MP das bets, ampliação do Pé-de-Meia e limite aos supersalários; trabalhos legislativos serão retomados em 1º de fevereiro",
+      "title": "Fachin diz que analisará pedido da PGR para reassumir caso Master",
+      "link": "https://www.poder360.com.br/poder-justica/fachin-diz-que-analisara-pedido-da-pgr-para-reassumir-caso-master/",
+      "date": "2026-12-25T16:20:34.000Z",
+      "summary": "Gonet pede a retirada imediata de André Mendonça da relatoria para evitar eventuais nulidades nas investigações e defende que o presidente do STF assuma o caso em definitivo",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Oposição cresce, mira anistia, mas diverge sobre estratégias em 2027",
-      "link": "https://www.poder360.com.br/poder-congresso/oposicao-cresce-mira-anistia-mas-diverge-sobre-estrategias-em-2027/",
-      "date": "2026-12-25T08:58:16.000Z",
-      "summary": "PL terá as maiores bancadas, mas enfrenta resistência de partidos do centro e da base governista para ocupar postos de comando",
+      "title": "Ex-ministra de Dilma será chefe da comunicação de Trabuco na Fazenda",
+      "link": "https://www.estadao.com.br/economia/ex-ministra-de-dilma-sera-chefe-da-comunicacao-de-trabuco-na-fazenda/",
+      "date": "2026-12-25T16:04:22.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Avanço da IA eleva preços e pesa nos juros do Japão, diz Ueda",
+      "link": "https://www.poder360.com.br/poder-internacional/avanco-da-ia-eleva-precos-e-pesa-nos-juros-do-japao-diz-ueda/",
+      "date": "2026-12-25T16:02:32.000Z",
+      "summary": "Presidente da autoridade monetária cita alta de chips e cobre depois de juro atingir 1,5%, maior nível em 31 anos",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Arquiteto do ‘fura-fila’ do ICMS implica seis ex-chefes do setor antifraudes em esquema de corrupção",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/arquiteto-do-fura-fila-do-icms-implica-seis-ex-chefes-do-setor-antifraudes-em-esquema-de-corrupcao/",
-      "date": "2026-12-25T08:30:00.000Z",
+      "title": "Fachin diz que analisa pedido da PGR para tirar Mendonça do caso Master com ‘rigor jurídico’",
+      "link": "https://www.estadao.com.br/politica/fachin-diz-que-analisa-pedido-da-pgr-para-tirar-mendonca-do-caso-master-com-rigor-juridico/",
+      "date": "2026-12-25T15:56:08.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Brasil recomenda que empresa francesa de eólicas repare danos ao meio ambiente",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/brasil-recomenda-que-empresa-francesa-de-eolicas-repare-danos-ao-meio-ambiente/",
-      "date": "2026-12-25T08:30:00.000Z",
+      "title": "CVC lidera entre as marcas mais lembradas pelos brasileiros quando pensam em férias",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/cvc-lidera-entre-as-marcas-mais-lembradas-pelos-brasileiros-quando-pensam-em-ferias.shtml",
+      "date": "2026-12-25T15:48:00.000Z",
+      "summary": "A CVC é a primeira marca que vem à cabeça dos brasileiros quando pensam em férias, segundo pesquisa do Instituto Locomotiva, realizada em parceria com a QuestionPro. Leia mais (12/25/2026 - 12h48)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Condenada à morte, ex-premiê planeja voltar a Bangladesh",
+      "link": "https://www.poder360.com.br/poder-internacional/condenada-a-morte-ex-premie-planeja-voltar-a-bangladesh/",
+      "date": "2026-12-25T15:42:47.000Z",
+      "summary": "Partido de Sheikh Hasina anuncia retorno para 28 de dezembro; ex-primeira-ministra vive na Índia desde 2024 e poderá ser presa ao entrar no país",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Finlândia: objeto voador abatido era \"provavelmente\" míssil russo",
+      "link": "https://www.dw.com/pt-br/finlândia-objeto-voador-abatido-era-provavelmente-míssil-russo/a-80296205?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-25T15:32:00.000Z",
+      "summary": "Governo finlandês diz que objeto que invadiu seu espaço aéreo vindo da Rússia era \"muito provavelmente\" um míssil de cruzeiro Kh-101 com ogiva explosiva. Derrubada ocorreu a quilômetros de depósito de munições.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Justiça condena OpenAI por bloquear advogado após perguntas sobre fraude às urnas eletrônicas",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/justica-condena-openai-por-bloquear-advogado-apos-perguntas-sobre-fraude-as-urnas-eletronicas.shtml",
+      "date": "2026-12-25T15:32:00.000Z",
+      "summary": "A Justiça de Goiás condenou a OpenAI, dona do ChatGPT, a reativar a conta de um advogado banido da plataforma após perguntas, às vésperas das eleições de 2026, sobre como a inteligência artificial faria para fraudar as urnas eletrônicas e induzir pesquisas. A ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fachin diz que analisará pedido de Gonet para reassumir caso Master no STF com 'serenidade, responsabilidade e rigor jurídico'",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/25/fachin-diz-que-analisara-pedido-de-gonet-para-reassumir-caso-master-no-stf-com-serenidade-responsabilidade-e-o-rigor-juridico.ghtml",
+      "date": "2026-12-25T15:29:44.000Z",
+      "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou nesta sexta-feira (25) que analisará o pedido do procurador-geral da República, Paulo Gonet, para que reassuma relatoria e a supervisão de todos os processos relacionados ao Banco M",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sóstenes critica possível ida de advogado de Lulinha para a Justiça",
+      "link": "https://www.poder360.com.br/poder-governo/sostenes-critica-possivel-ida-de-advogado-de-lulinha-para-a-justica/",
+      "date": "2026-12-25T15:14:55.000Z",
+      "summary": "Líder do PL na Câmara afirma que possível escolha de Marco Aurélio de Carvalho como ministro da Justiça cria \"conflito de interesses\"",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "O manifesto de Eastwood",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/demetriomagnoli/2026/12/o-manifesto-de-eastwood.shtml",
+      "date": "2026-12-25T15:02:00.000Z",
+      "summary": "\"Nota para registro: atores precisam de um roteiro\". O tuíte do consultor eleitoral Mike Murphy era tudo que precisava ser dito sobre o discurso improvisado de Clint Eastwood na Convenção Republicana de 2012. Eastwood endossara a candidatura de Mitt Romney e f",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fundação Casa chega a 149 acordos com prefeituras para apoio a jovens",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/fundacao-casa-chega-a-149-acordos-com-prefeituras-para-apoio-a-jovens.shtml",
+      "date": "2026-12-25T15:00:00.000Z",
+      "summary": "A Fundação Casa, do governo de São Paulo, encerrou o ano de 2026 com acordos com 149 municípios do estado para apoiar adolescentes após sua saída da instituição. Leia mais (12/25/2026 - 12h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Polícia descobre dinheiro de Deolane para loja de blindados operadora de esquema de ‘Fuminho’ do PCC",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/policia-descobre-dinheiro-de-deolane-para-loja-de-blindados-operadora-de-esquema-de-fuminho-do-pcc/",
+      "date": "2026-12-25T15:00:00.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Camilo quer mudar perfil da Casa Civil para turbinar comunicação do governo e evitar novas crises",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/camilo-quer-mudar-perfil-da-casa-civil-para-turbinar-comunicacao-do-governo-e-evitar-novas-crises/",
-      "date": "2026-12-25T08:30:00.000Z",
+      "title": "Bets no Brasil em 9 gráficos: o que os brasileiros pensam sobre a proibição e o impacto das apostas",
+      "link": "https://www.estadao.com.br/economia/bets-9-graficos-proibicao-impacto-apostas/",
+      "date": "2026-12-25T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Papa alerta para a \"escuridão\" do mundo em bênção de Natal",
+      "link": "https://www.dw.com/pt-br/papa-alerta-para-a-escuridão-do-mundo-em-bênção-de-natal/a-80295981?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-25T14:06:00.000Z",
+      "summary": "Da sacada da Basílica de São Pedro, Leão 14 denuncia sofrimento causado pelas guerras na Ucrânia, em Gaza e no Sudão durante tradicional bênção \"Urbi et Orbi\".",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "OpenAI revela o que levou seus agentes de IA a realizar um casamento virtual",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/openai-revela-o-que-levou-seus-agentes-de-ia-a-realizar-um-casamento-virtual.shtml",
+      "date": "2026-12-25T14:00:00.000Z",
+      "summary": "Um funcionário da OpenAI concedeu acesso não autorizado à internet a 17 agentes de inteligência artificial e desativou os alertas que seriam enviados a outros funcionários durante um experimento de pesquisa que terminou em um bizarro casamento virtual entre IA",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ex-ministra será chefe da comunicação da Fazenda sob Trabuco",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ex-ministra-sera-chefe-da-comunicacao-da-fazenda-sob-trabuco.shtml",
+      "date": "2026-12-25T13:59:00.000Z",
+      "summary": "O Ministério da Fazenda anunciou nesta quinta-feira (24) a jornalista Helena Chagas como chefe da assessoria de comunicação da pasta durante a gestão de Luiz Carlos Trabuco. Leia mais (12/25/2026 - 10h59)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Caso Master: por que Gonet não aplica a si próprio o critério que aplica a Mendonça?",
+      "link": "https://www.estadao.com.br/politica/fernando-schuler/caso-master-por-que-gonet-nao-aplica-a-si-proprio-o-criterio-que-aplica-a-mendonca/",
+      "date": "2026-12-25T13:48:25.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Habitação social integrada. Periferia não é lugar de moradia popular",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/claudiobernardes/2026/12/habitacao-social-integrada-periferia-nao-e-lugar-de-moradia-popular.shtml",
+      "date": "2026-12-25T13:00:00.000Z",
+      "summary": "Nas últimas décadas, de forma geral no país, habitações de interesse social têm sido produzidas com base no conceito de que onde o terreno é mais barato o custo da unidade será menor. Como resultado, conjuntos residenciais construídos em locais com pouca infra",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "2026: o ano que não acabou",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/2026-o-ano-que-nao-acabou/",
+      "date": "2026-12-25T13:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mutilados, dopados e vendidos por até R$ 50 mil: o que acontece com os galos de rinha depois do resgate",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/25/galos-rinha.ghtml",
+      "date": "2026-12-25T10:35:57.000Z",
+      "summary": "Galos de rinha resgatados reaprendem a conviver em Formiga (MG) Foto: Divulgação/Dênio Garcia O galo Espeto nasceu para ser poeta, mas logo nos primeiros meses de vida foi confinado numa gaiola, tratado com hormônios e ensinado a brigar para vencer rinhas. Os ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "O que fazer em caso de insolação e golpe de calor",
+      "link": "https://www.dw.com/pt-br/o-que-fazer-em-caso-de-insolação-e-golpe-de-calor/a-66868084?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-25T09:42:00.000Z",
+      "summary": "Altas temperaturas atingem grande parte do Brasil e acendem alerta para riscos à saúde. Saiba reconhecer os sintomas, como agir e quais cuidados ajudam a prevenir problemas.",
+      "source": "DW Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -226,46 +361,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Os acertos e erros de nossas previsões para 2026",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/os-acertos-e-erros-de-nossas-previsoes-para-2026.shtml",
-      "date": "2026-12-25T07:00:00.000Z",
-      "summary": "Encerramos o ano como começamos: com previsões. Um ano que começou com uma guerra pelo petróleo parece caminhar para terminar com a intensificação de uma guerra pelos chips. Leia mais (12/25/2026 - 04h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "O que saber sobre a onda global de ataques cibernéticos impulsionados pela IA",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/o-que-saber-sobre-a-onda-global-de-ataques-ciberneticos-impulsionados-pela-ia.shtml",
-      "date": "2026-12-25T07:00:00.000Z",
-      "summary": "Uma recente onda de ataques cibernéticos contra órgãos governamentais, empresas e infraestruturas críticas tem sido impulsionada por ferramentas de IA (inteligência artificial) que permitem a hackers invadir redes vulneráveis em poucas horas ou até mesmo minut",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Careca do INSS e ex-chefe do órgão passam de 400 dias presos, e defesas alegam tratamento desigual",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/careca-do-inss-e-ex-chefe-do-orgao-passam-de-400-dias-presos-e-defesas-alegam-tratamento-desigual.shtml",
-      "date": "2026-12-25T07:00:00.000Z",
-      "summary": "Apesar de ter determinado a soltura de duas pessoas presas há mais de um ano no caso dos desvios em benefícios do INSS (Instituto Nacional do Seguro Social), o ministro André Mendonça, do STF (Supremo Tribunal Federal), mantém outros alvos detidos preventivame",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quem foi o melhor CEO de 2026?",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/quem-foi-o-melhor-ceo-de-2026.shtml",
-      "date": "2026-12-25T07:00:00.000Z",
-      "summary": "Houve pouco espaço para descanso no comando das grandes empresas neste ano. A guerra do presidente americano Donald Trump no Irã provocou um choque nos preços do petróleo. A concorrência chinesa e a imposição de novas tarifas tornaram ainda mais difícil fazer ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Criação de bancada cristã na Câmara pode mudar propósito de instrumento criado para ampliar representação de minorias",
       "link": "https://g1.globo.com/politica/noticia/2026/12/25/criacao-de-bancada-crista-na-camara-pode-mudar-proposito-de-instrumento-criado-para-ampliar-representacao-de-minorias.ghtml",
       "date": "2026-12-25T05:00:01.000Z",
-      "summary": "A criação de uma bancada cristã na Câmara dos Deputados, que terá direito a voz e voto no Colégio de Líderes, espaço em que são discutidas as propostas que serão votadas, é questionada por especialistas ouvidos pelo g1, que apontam diferenças com as demais ban",
+      "summary": "Criação de bancada cristã na Câmara pode mudar propósito do instrumento A criação de uma bancada cristã na Câmara dos Deputados, que terá direito a voz e voto no Colégio de Líderes, espaço em que são discutidas as propostas que serão votadas, é questionada por",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
@@ -277,60 +376,6 @@
       "summary": "O Bolsa Família é o principal programa federal de transferência de renda do Brasil, destinado a combater a pobreza e a extrema pobreza. Atualmente, famílias com renda mensal de até R$ 218 por pessoa podem solicitar o benefício. Lyon Santos/MDS O Bolsa Família ",
       "source": "g1",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Tarcísio reserva R$ 1 bi a mais para PPPs do que a obras do governo em 2027",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-reserva-r-1-bi-a-mais-para-ppps-do-que-a-obras-do-governo-em-2027.shtml",
-      "date": "2026-12-25T02:00:00.000Z",
-      "summary": "Reeleito em outubro deste ano, Tarcísio de Freitas (Republicanos) propôs aos deputados estaduais um aumento de 20% em 2027 na verba para investimentos em obras públicas, priorizando as despesas feitas via PPPs (parcerias público-privadas), que devem crescer em",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula ganhou Alcorão, amostras da Lua, obra de Augusto Cury e mais de 70 camisas de futebol",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-ganhou-alcorao-amostras-da-lua-obra-de-augusto-cury-e-mais-de-70-camisas-de-futebol.shtml",
-      "date": "2026-12-25T02:00:00.000Z",
-      "summary": "Ao longo dos quatro anos do atual mandato, o presidente Lula (PT) ganhou cerca de 6.000 presentes vindos de autoridades e pessoas comuns, segundo os registros do Palácio do Planalto. Os itens vão desde um livro do escritor Augusto Cury, seu ex-adversário na di",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Entre a mina e o ímã: País cria política para o setor, mas decisões estratégicas já estão em curso",
-      "link": "https://www.estadao.com.br/economia/entre-a-mina-e-o-ima-pais-cria-politica-para-o-setor-mas-decisoes-estrategicas-ja-estao-em-curso/",
-      "date": "2026-12-25T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "‘Gracias’, Brasil: Viva a amizade entre os povos",
-      "link": "https://www.estadao.com.br/economia/fabio-giambiagi/gracias-brasil-viva-a-amizade-entre-los-pueblos/",
-      "date": "2026-12-25T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Captações externas devem somar até US$ 30 bi em 2027 e Panda Bond pode atrair empresas",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/captacoes-externas-devem-somar-ate-us-30-bi-em-2027-e-panda-bond-pode-atrair-empresas/",
-      "date": "2026-12-25T00:50:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ex-presidente José Sarney apresenta melhora, está consciente, mas segue na UTI",
-      "link": "https://www.estadao.com.br/politica/ex-presidente-jose-sarney-apresenta-melhora-esta-consciente-mas-segue-na-uti/",
-      "date": "2026-12-25T00:28:13.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -349,24 +394,6 @@
       "summary": "\"Que esta paz do Natal cresça e se espalhe por todo o mundo hoje\", disse o papa na Missa do Galo, enquanto vigora cessar-fogo na Ucrânia e cristãos nos territórios palestinos conseguem celebrar Natal após anos de guerra,",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump diz que tomará decisão sobre ação em Cuba nas próximas semanas",
-      "link": "https://www.dw.com/pt-br/trump-diz-que-tomará-decisão-sobre-ação-em-cuba-nas-próximas-semanas/a-80293441?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-24T21:20:00.000Z",
-      "summary": "Presidente americano tem redobrado pressão e levantado possibilidade sobre uma eventual incursão militar na ilha. Trump também lamentou que, ao contrário da Venezuela, \"Cuba não tem petróleo\".",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "A inoportuna presença de Waters",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/a-inoportuna-presenca-de-waters.shtml",
-      "date": "2026-12-24T20:00:00.000Z",
-      "summary": "Uma festa de arromba. É o que pretendem os organizadores da posse de Luiz Inácio da Silva (PT) em 5 de janeiro, a julgar pelos preparativos: show de artistas o dia todo na Esplanada dos Ministérios, as tradicionais cerimônias no Congresso e no Palácio do Plana",
-      "source": "Folha",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -415,16 +442,7 @@
       "type": "imprensa"
     },
     {
-      "title": "Pacientes com câncer contestam acordo bilionário da Bayer para encerrar processos contra agrotóxico glifosato",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/24/pacientes-com-cancer-nos-eua-contestam-acordo-bilionario-da-bayer-para-encerrar-processos-contra-agrotoxico-glifosato.ghtml",
-      "date": "2026-12-24T16:45:19.000Z",
-      "summary": "Herbicida Roundup a venda em Encinitas, Califórnia, EUA Reuters / Mike Blake Dezenas de pacientes com câncer recorreram à Justiça dos Estados Unidos contra um acordo de US$ 7,25 bilhões da Bayer para encerrar milhares de processos relacionados ao uso do Roundu",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Gonet pede que Fachin reassuma caso Master no STF ou faça novo sorteio para tirar Mendonça da relatoria",
+      "title": "Gonet pede para Fachin reassumir caso Master no STF ou fazer novo sorteio de relator excluindo André Mendonça",
       "link": "https://g1.globo.com/politica/noticia/2026/12/24/gonet-pede-que-caso-master-volte-para-comando-de-fachin.ghtml",
       "date": "2026-12-24T16:16:50.000Z",
       "summary": "O Procurador-Geral da República Paulo Gonet Victor Piemonte/STF O procurador-geral da República, Paulo Gonet, pediu que o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, reassuma a relatoria e a supervisão de todos os processos relacionado",
@@ -433,12 +451,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Zelenski quer prolongar trégua de Natal, mas Rússia resiste",
-      "link": "https://www.dw.com/pt-br/zelenski-quer-prolongar-trégua-de-natal-mas-rússia-resiste/a-80292540?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-24T13:33:00.000Z",
-      "summary": "Após início da pausa, presidente ucraniano propõe duas semanas sem combates e recebe apoio de líderes europeus. Moscou nega acordo para prorrogação. Rússia e Ucrânia trocam acusações de violações do cessar-fogo.",
-      "source": "DW Brasil",
-      "cat": "internacional",
+      "title": "Perfis falsos, Telegram e apps suspeitos: como bets ilegais driblam bloqueios e atraem brasileiros",
+      "link": "https://www.estadao.com.br/economia/perfis-falsos-telegram-e-apps-suspeitos-como-bets-ilegais-driblam-bloqueios-e-atraem-brasileiros/",
+      "date": "2026-12-24T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -460,38 +478,11 @@
       "type": "oficial"
     },
     {
-      "title": "Quem são os cristãos que não comemoram o Natal?",
-      "link": "https://www.bbc.com/portuguese/articles/cqj99jkgr8ego?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T10:15:19.000Z",
-      "summary": "Pode ser consenso que Jesus existiu enquanto figura histórica, mas a data de seu nascimento é totalmente incerta, o que gera conflito entre religiões distintas.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
       "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-24T09:49:03.000Z",
       "summary": "Formação tem, de um lado, a economista Laura Carvalho, da FEA-USP e que trabalhou em campanha de Guilherme Boulos à prefeitura de São Paulo e, de outro, Samuel Pessôa, mais alinhado às demandas do mercado financeiro.",
       "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Futuro ministro quer reformular comunicação do Itamaraty e dar declarações periódicas sobre temas relevantes",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/24/futuro-ministro-quer-reformular-comunicacao-do-itamaraty-e-dar-declaracoes-periodicas-sobre-temas-relevantes.ghtml",
-      "date": "2026-12-24T03:00:00.000Z",
-      "summary": "Lula anuncia Audo Faleiro para o Itamaraty; outros ministros seguem no cargo O futuro ministro das Relações Exteriores, Audo Faleiro, tem afirmado reservadamente a interlocutores que pretende reformular a comunicação do ministério e fazer declarações periódica",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Como a inteligência artificial impulsionou as fake news em 2026",
-      "link": "https://www.dw.com/pt-br/como-a-inteligência-artificial-impulsionou-as-fake-news-em-2026/a-80284699?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-23T21:06:00.000Z",
-      "summary": "De eleições a conflitos armados, conteúdos falsos se espalharam pelas redes. Neste ano, a IA facilitou e barateou a produção de notícias enganosas, enquanto a checagem se tornou mais difícil.",
-      "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
@@ -647,6 +638,15 @@
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
+    },
+    {
+      "title": "Os elos entre Flávio Bolsonaro e Willer Tomaz, alvos de operação da PF sobre lavagem de dinheiro",
+      "link": "https://www.bbc.com/portuguese/articles/c6800rk1d9e2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-23T00:12:54.000Z",
+      "summary": "Senador diz que tem amizade 'legítima' com advogado e afirma que não sabia que aeronave de Tomaz usada por sua família pertencia também ao banqueiro Daniel Vorcaro.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
     },
     {
       "title": "BC comunica ocorrência em instituição",
