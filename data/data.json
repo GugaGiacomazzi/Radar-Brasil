@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-26T23:29:03.366Z",
+  "updated": "2026-12-27T02:51:19.489Z",
   "market": {
     "ibov": {
       "price": 166987.44,
       "pct": 0.63,
-      "time": "2026-12-26T23:28:56.073Z",
+      "time": "2026-12-27T02:51:12.226Z",
       "history": [
-        {
-          "d": "2026-11-26",
-          "c": 176799.84
-        },
         {
           "d": "2026-11-27",
           "c": 176573.35
@@ -141,6 +137,114 @@
   },
   "news": [
     {
+      "title": "Apoiei Flávio porque novo Brasil se identifica mais com ele do que com Lula, diz Mangabeira Unger",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/ilustrissima/2026/12/apoiei-flavio-porque-novo-brasil-se-identifica-mais-com-ele-do-que-com-lula-diz-mangabeira-unger.shtml",
+      "date": "2026-12-27T02:00:00.000Z",
+      "summary": "[RESUMO] Em entrevista, Mangabeira Unger explica que declarou voto no filho de Bolsonaro na última eleição não por admirá-lo especialmente, mas porque percebeu em Flávio o \"veículo político\" de um novo Brasil: uma \"grande minoria\" em ascensão, formada por \"bra",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Instituições que aprendem e ensinam",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/ana-paula-vescovi/2026/12/instituicoes-que-aprendem-e-ensinam.shtml",
+      "date": "2026-12-27T02:00:00.000Z",
+      "summary": "Neste ano li \"O Filho de Ninguém\", pesquisa de Alessandro Vitali sobre quase três séculos de sua família na região de Fabriano, na Itália. O interesse era pessoal: muitos daqueles moleiros, padres, soldados e emigrantes eram também meus antepassados. A curiosi",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Escolhido por Lula para Justiça começa a montar ministério, e cotado para Portos enfrenta escrutínio",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/escolhido-por-lula-para-justica-comeca-a-montar-ministerio-e-cotado-para-portos-enfrenta-escrutinio.shtml",
+      "date": "2026-12-27T02:00:00.000Z",
+      "summary": "Escolhido para o Ministério da Justiça, o advogado Marco Aurélio Carvalho está consultando especialistas para a montagem da equipe para o Lula 4. O coordenador do grupo Prerrogativas tem ouvido, inclusive, ex-ministros da pasta sobre possíveis nomes para a fut",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Aviso",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/aviso.shtml",
+      "date": "2026-12-27T02:00:00.000Z",
+      "summary": "Excepcionalmente a coluna não será publicada neste domingo (27). Leia mais (12/26/2026 - 23h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Instituições que aprendem e ensinam",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/ana-paula-vescovi/2026/12/instituicoes-que-aprendem-e-ensinam.shtml",
+      "date": "2026-12-27T02:00:00.000Z",
+      "summary": "Neste ano li \"O Filho de Ninguém\", pesquisa de Alessandro Vitali sobre quase três séculos de sua família na região de Fabriano, na Itália. O interesse era pessoal: muitos daqueles moleiros, padres, soldados e emigrantes eram também meus antepassados. A curiosi",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Incorporadoras querem Minha Casa, Minha Vida para imóvel de até R$ 1,4 milhão; entenda",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/incorporadoras-querem-minha-casa-minha-vida-para-imovel-de-ate-r-14-milhao-entenda.shtml",
+      "date": "2026-12-27T02:00:00.000Z",
+      "summary": "A Abrainc (Associação Brasileira de Incorporadoras Imobiliárias) propôs ao governo federal uma nova faixa do Minha Casa, Minha Vida para atender famílias de classe média que não se enquadram nos critérios atuais do programa e enfrentam dificuldades para financ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Concorrência chinesa pressiona indústria nacional e será desafio para Lula 4",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/concorrencia-chinesa-pressiona-industria-nacional-e-sera-desafio-para-lula-4.shtml",
+      "date": "2026-12-27T02:00:00.000Z",
+      "summary": "A concorrência com produtos baratos vindos da China constitui um dos maiores fatores de pressão sobre a indústria nacional e representará um desafio para a estratégia de reindustrialização do presidente Luiz Inácio Lula da Silva (PT) em seu quarto mandato. Lei",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Com crédito imobiliário mais caro, compra da casa própria vai exigir mais planejamento em 2027",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/com-credito-imobiliario-mais-caro-compra-da-casa-propria-vai-exigir-mais-planejamento-em-2027.shtml",
+      "date": "2026-12-27T02:00:00.000Z",
+      "summary": "Quase metade dos brasileiros manifesta intenção de comprar um imóvel, mas uma parcela menor pretende concluir a aquisição no curto prazo. Com juros ainda elevados, famílias endividadas e mudanças nas regras de uso da poupança, a compra da casa própria exigirá ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Malafaia e Carlos trocam farpas sobre pedido de visita a Bolsonaro",
+      "link": "https://www.poder360.com.br/poder-gente/malafaia-e-carlos-trocam-farpas-sobre-pedido-de-visita-a-bolsonaro/",
+      "date": "2026-12-27T00:52:58.000Z",
+      "summary": "Sem citar nomes, senador eleito diz que solicitações partem de terceiros; pastor afirma que dependem do aval do ex-presidente",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Israel diz ter atacado chefe militar do Hezbollah no Líbano",
+      "link": "https://www.poder360.com.br/poder-internacional/israel-diz-ter-atacado-chefe-militar-do-hezbollah-no-libano/",
+      "date": "2026-12-27T00:20:54.000Z",
+      "summary": "Ofensiva ocorreu em momento de protestos contra o desarmamento do grupo; morte do comandante ainda não foi confirmada",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Justiça manda EBC informar como será a transmissão do show de Roger Waters na posse de Lula",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/26/justica-manda-ebc-esclarecer-como-sera-a-transmissao-do-show-de-roger-waters-na-posse-de-lula.ghtml",
+      "date": "2026-12-27T00:13:13.000Z",
+      "summary": "A Justiça Federal em São Paulo determinou que a Empresa Brasil de Comunicação (EBC), vinculada à Secretaria de Comunicação Social da Presidência, preste esclarecimentos, em 72 horas, sobre como será a transmissão da apresentação do cantor Roger Waters na posse",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PF prende advogado investigado por incitar ataques contra Lula e apoiadores na posse",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-prende-advogado-investigado-por-incitar-ataques-contra-lula-e-apoiadores-na-posse/",
+      "date": "2026-12-27T00:06:05.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
       "title": "O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou Alexandre, O Grande",
       "link": "https://www.bbc.com/portuguese/articles/cm0ee1grrlw5o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-26T23:12:06.000Z",
@@ -177,75 +281,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Iraque entra em alerta após ameaça de milícia apoiada pelo Irã",
-      "link": "https://www.poder360.com.br/poder-internacional/iraque-entra-em-alerta-apos-ameaca-de-milicia-apoiada-pelo-ira/",
-      "date": "2026-12-26T21:34:37.000Z",
-      "summary": "Grupo ordenou que moradores deixem área próxima à embaixada dos EUA em Bagdá; governo reforçou a segurança na capital",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "China deve arrecadar recorde de R$ 1,68 tri em IR em 2026",
-      "link": "https://www.poder360.com.br/poder-china/china-deve-arrecadar-recorde-de-r-168-tri-em-ir-em-2026/",
-      "date": "2026-12-26T21:25:37.000Z",
-      "summary": "A alta se dá depois de autoridades intensificarem os esforços para cobrar mais impostos dos ricos do país",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente",
       "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-26T21:01:29.000Z",
       "summary": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidência; confira a lista de todos que já foram an",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo leva CEP a 16,3 milhões de moradores de favelas",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/governo-leva-cep-a-163-milhoes-de-moradores-de-favelas.shtml",
-      "date": "2026-12-26T21:00:00.000Z",
-      "summary": "Mais de 16,3 milhões de moradores de favelas e comunidades urbanas brasileiras passaram a contar com um número de CEP, o que facilita o recebimento de correspondências e encomendas, segundo o Ministério das Cidades. Leia mais (12/26/2026 - 18h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Qual rentabilidade você realmente precisa obter de seus investimentos?",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/qual-rentabilidade-voce-realmente-precisa-obter-de-seus-investimentos.shtml",
-      "date": "2026-12-26T21:00:00.000Z",
-      "summary": "Ao planejar uma viagem de automóvel, conhecer a distância e o horário em que precisamos chegar ao destino permite determinar a velocidade média necessária. Dirigir mais rapidamente pode antecipar nossa chegada, mas também pode aumentar desnecessariamente os ri",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "No ano novo de 2027, a Europa se prepara para um novo tipo de guerra",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/no-ano-novo-de-2027-a-europa-se-prepara-para-um-novo-tipo-de-guerra.shtml",
-      "date": "2026-12-26T20:51:00.000Z",
-      "summary": "Guerras crônicas ou recorrentes não são novidade. Na maior parte desgraçam povos muito pobres, que não são brancos e não afetam a vida do mundo rico. Quase não são assunto da dita \"opinião pública mundial\", pois. Até horrores como Gaza, Líbano, Síria ou mesmo ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alckmin diz que não há decisão sobre transferir Coaf e que órgão costuma ficar na Fazenda ou no BC",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alckmin-diz-que-nao-ha-decisao-sobre-transferir-coaf-e-que-orgao-costuma-ficar-na-fazenda-ou-no-bc.shtml",
-      "date": "2026-12-26T20:37:00.000Z",
-      "summary": "O vice-presidente da República, Geraldo Alckmin (PSB), disse neste sábado (26) que ainda não há decisão sobre transferir o Coaf (Conselho de Controle de Atividades Financeiras) para o Ministério da Segurança Pública, pasta que ele irá comandar a partir de 2027",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Os piores momentos do Poder Judiciário em 2026",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/frederico-vasconcelos/2026/12/os-piores-momentos-do-poder-judiciario-em-2026.shtml",
-      "date": "2026-12-26T20:00:00.000Z",
-      "summary": "Kassio Nunes Marques, presidente do TSE (Tribunal Superior Eleitoral), causou o maior prejuízo à democracia em 2026. Despreparado para exercer o cargo, foi suspeito de favorecer o senador Flávio Bolsonaro (PL-RJ). Leia mais (12/26/2026 - 17h00)",
-      "source": "Folha",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -267,38 +308,11 @@
       "type": "imprensa"
     },
     {
-      "title": "A ascensão, a queda e o retorno das máquinas de venda automática",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/a-ascensao-a-queda-e-o-retorno-das-maquinas-de-venda-automatica.shtml",
-      "date": "2026-12-26T19:47:00.000Z",
-      "summary": "\"Retirada rápida\", diz o rótulo da caixa. Você pode escolher entre caramelos, doces de chocolate ou chiclete. Insira uma moeda de dez centavos e gire o botão. Tlim, tlém, tum -seu \"delicioso doce\" é liberado. Sem interação humana, sem complicação, satisfação i",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula diz que Neymar é ‘único craque’ do Brasil e detona nível atual da seleção",
       "link": "https://www.estadao.com.br/esportes/futebol/lula-diz-que-neymar-e-unico-craque-do-brasil-detona-nivel-selecao-npres/",
       "date": "2026-12-26T19:40:30.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Preços reais de imóveis residenciais sofrem mais longa sequência de quedas desde 2008",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/precos-reais-de-imoveis-residenciais-sofrem-mais-longa-sequencia-de-quedas-desde-2008.shtml",
-      "date": "2026-12-26T19:16:00.000Z",
-      "summary": "Os preços dos imóveis residenciais no mundo, em termos reais, atravessam sua mais longa sequência de quedas desde o início dos registros recentes, há quase duas décadas, à medida que o encarecimento do crédito e a alta da inflação pressionam o valor das propri",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fim da reeleição não resolve os males da política",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/fim-da-reeleicao-nao-resolve-os-males-da-politica.shtml",
-      "date": "2026-12-26T19:00:00.000Z",
-      "summary": "O fim da reeleição e a concentração das escolhas populares em data única são daqueles fetiches que acometem o mundo político de tempos em tempos. Leia mais (12/26/2026 - 16h00)",
-      "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -317,7 +331,7 @@
       "date": "2026-12-26T17:16:19.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "politica",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -363,15 +377,6 @@
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-diz-que-governo-esta-a-disposicao-e-promete-vistorias-em-lares-de-idosos-apos-incendio-em-sc.ghtml",
-      "date": "2026-12-26T14:27:49.000Z",
-      "summary": "Lula diz que vai reforçar fiscalização em lares de idosos após incêndio em SC O presidente Luiz Inácio Lula da Silva (PT) lamentou neste sábado (26) o incêndio em um lar de idosos que deixou pelo menos 14 mortos e outras pessoas feridas na noite de sexta-feira",
-      "source": "g1",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
