@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-27T16:55:31.926Z",
+  "updated": "2026-12-27T21:19:23.420Z",
   "market": {
     "ibov": {
       "price": 166987.44,
       "pct": 0.63,
-      "time": "2026-12-27T16:54:27.181Z",
+      "time": "2026-12-27T21:19:18.550Z",
       "history": [
         {
           "d": "2026-11-27",
@@ -137,30 +137,183 @@
   },
   "news": [
     {
+      "title": "Senado faz ensaio geral para a posse de Lula",
+      "link": "https://www.poder360.com.br/poder-congresso/senado-faz-ensaio-geral-para-a-posse-de-lula/",
+      "date": "2026-12-27T21:08:19.000Z",
+      "summary": "Cerimônia será realizada em 5 de janeiro, às 9h30; organização estima público de até 1 milhão de pessoas na Esplanada dos Ministérios",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Tarcísio poderá acomodar aliado em Brasília com saída de bolsonarista de escritório do governo",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tarcisio-podera-acomodar-aliado-em-brasilia-com-saida-de-bolsonarista-de-escritorio-do-governo.shtml",
+      "date": "2026-12-27T21:00:00.000Z",
+      "summary": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), terá mais um cargo para acomodar aliado em 2027. Ex-chefe do escritório de representação estadual em Brasília, o advogado bolsonarista José Vicente Santini não deverá seguir na função. Leia mais (1",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Jogadora Letícia Villar, presa na Rússia e libertada após troca de presos, chega ao ES e deixa aeroporto escondida",
+      "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-reencontra-familia-apos-acordo-de-troca-de-presos-jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-que-estava-presa-na-russia-e-foi-libertada-apos-troca-de-presos-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-presa-na-russia-e-libertada-apos-troca-de-presos-chega-ao-es-e-deixa-aeroporto-escondida.ghtml",
+      "date": "2026-12-27T20:53:49.000Z",
+      "summary": "Letícia Villar, jogadora brasileira de futebol de areia Redes sociais A jogadora brasileira de futebol de areia Letícia Villar chegou a Espírito Santo, na tarde deste domingo (27), e reencontrou familiares ao desembarcar no Aeroporto de Vitória, após permanece",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Iranianos relatam escalada de tortura e execuções: 'Regime quer traumatizar uma geração'",
+      "link": "https://www.bbc.com/portuguese/articles/ck4ggqpzdv9zo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-27T20:43:41.000Z",
+      "summary": "Organizações de direitos humanos afirmam que o Irã intensificou a prática da tortura contra presos desde a repressão aos protestos de janeiro",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Custo de proteção contra calote de empresas de IA bate recorde",
+      "link": "https://www.poder360.com.br/poder-tech/custo-de-protecao-contra-calote-de-empresas-de-ia-bate-recorde/",
+      "date": "2026-12-27T20:04:29.000Z",
+      "summary": "Emissão de dívidas ligadas à inteligência artificial deve crescer cerca de 45% e alcançar US$ 940 bilhões em 2027, estima Morgan Stanley",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Rússia liberta atleta brasileira que relatou abusos em colônia penal",
+      "link": "https://www.dw.com/pt-br/rússia-liberta-atleta-brasileira-que-relatou-abusos-em-colônia-penal/a-80301967?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-27T20:02:00.000Z",
+      "summary": "Após mais de um ano presa na Rússia, Letícia Villar retorna ao Brasil com outros cinco brasileiros. Negociação diplomática teria envolvido a extradição de um suposto espião russo.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Feliz ano velho: tudo sugere que continuaremos a fazer piquenique ao lado do vulcão",
+      "link": "https://www.estadao.com.br/economia/luis-eduardo-assis/feliz-ano-velho/",
+      "date": "2026-12-27T20:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Seguro é proteção social: como fazer para aumentar a cobertura no Brasil?",
+      "link": "https://www.estadao.com.br/economia/antonio-penteado-mendonca/seguro-e-protecao-social/",
+      "date": "2026-12-27T20:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Jogadora brasileira volta ao país após mais de 1 ano presa na Rússia",
+      "link": "https://www.poder360.com.br/poder-internacional/jogadora-brasileira-volta-ao-pais-apos-mais-de-1-ano-presa-na-russia/",
+      "date": "2026-12-27T19:39:29.000Z",
+      "summary": "Letícia Villar chega a Brasília com outros 5 brasileiros; governo também informa extradição de cidadão russo",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Relatos Selvagens: polarização eleitoral e cinismo cívico",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/marcus-melo/2026/12/relatos-selvagens-polarizacao-eleitoral-e-cinismo-civico.shtml",
+      "date": "2026-12-27T19:30:00.000Z",
+      "summary": "Às patologias agudas da democracia brasileira -a degradação institucional dos três Poderes e o colapso reputacional do STF- soma-se uma crônica: o grande conluio rentista em torno dos despojos do poder. As transições de governo são especialmente reveladoras. A",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "IA: Um cataclismo ao virar da esquina?",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/mafalda-anjos/2026/12/ia-um-cataclismo-ao-virar-da-esquina.shtml",
+      "date": "2026-12-27T19:00:00.000Z",
+      "summary": "Ainda não está com medo? É que a possibilidade de um cataclismo tipo Tchernóbil tecnológico, de ciberataques devastadores ou mesmo de extermínio da Humanidade não são invenções de pessoas desinformadas ? são alertas reais e quase desesperados dos criadores da ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quem é Letícia Villar, atleta que voltou ao Brasil depois de ser presa na Rússia",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/quem-e-leticia-villar.ghtml",
+      "date": "2026-12-27T18:27:08.000Z",
+      "summary": "Letícia Villar, jogadora brasileira está presa na Rússia Reprodução/Instagram A jogadora brasileira de futebol de areia Letícia Villar retornou ao Brasil na manhã deste domingo (27), após permanecer presa na Rússia desde julho de 2025. A atleta chegou a Brasíl",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mais poder para quem preside a Câmara",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/lara-mesquita/2026/12/mais-poder-para-quem-preside-a-camara.shtml",
+      "date": "2026-12-27T18:00:00.000Z",
+      "summary": "No apagar das luzes do ano legislativo, a mesa diretora da Câmara dos Deputados ganhou um presente de Natal antecipado. Na última segunda-feira (21), o plenário aprovou o Projeto de Resolução 63/2026, que altera o regimento e entrega à mesa a tarefa de escreve",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fundos-ligados-a-inteligencia-artificial-lideram-ganhos-em-2026-criptoativos-tem-maiores-perdas.shtml",
+      "date": "2026-12-27T18:00:00.000Z",
+      "summary": "Fundos de investimento que apostaram em ações americanas ligadas à IA (inteligência artificial), em estratégias de compra e venda de ações e em operações macroeconômicas tiveram alguns dos melhores desempenhos de 2026. Na ponta negativa, carteiras expostas a c",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/27/atleta-brasileira-presa-na-russia-retorna-ao-brasil-apos-acordo-com-autoridades-russas.ghtml",
+      "date": "2026-12-27T17:48:01.000Z",
+      "summary": "T Atleta brasileira presa na Rússia pediu ajuda em carta: 'Muitas coisas cruéis juntas' A jogadora brasileira de futebol de areia Letícia Villar retornou ao Brasil na manhã deste domingo (27), após permanecer presa na Rússia desde julho de 2025. A atleta chego",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ataque cibernético atinge operações digitais da Vodafone no Reino Unido",
+      "link": "https://www.estadao.com.br/economia/ataque-cibernetico-atinge-operacoes-vodafone-reino-unido/",
+      "date": "2026-12-27T17:16:59.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula 4 deve chegar a 41 ministérios e caminha para bater recorde da gestão Dilma Rousseff",
+      "link": "https://www.estadao.com.br/politica/lula-4-deve-chegar-a-41-ministerios-e-caminha-para-bater-recorde-da-gestao-dilma-rousseff/",
+      "date": "2026-12-27T17:00:40.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "2027 será o ano da superinteligência?",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/12/2027-sera-o-ano-da-superinteligencia.shtml",
+      "date": "2026-12-27T17:00:00.000Z",
+      "summary": "A evolução das ferramentas de inteligência artificial do início de 2026 para o final do ano é chocante. Tem muita gente séria apostando que, se o ritmo continuar, 2027 será o ano da chegada da \"superinteligência\". O que isso significa? O momento em que a IA pa",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Presidente do Banco Central de Israel renuncia após oito anos no cargo",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/27/presidente-do-banco-central-de-israel-renuncia-apos-oito-anos-no-cargo.ghtml",
+      "date": "2026-12-27T16:55:59.000Z",
+      "summary": "Presidente do Banco Central de Israel, Amir Yaron, durante entrevista em Jerusalém, em 2020. REUTERS/Ronen Zvulun O presidente do Banco Central de Israel, Amir Yaron, anunciou neste domingo (27) que deixará o cargo em março, quase dois anos antes do fim de seu",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
       "title": "Ucrânia anuncia ataque inédito à Rússia usando apenas mísseis próprios",
       "link": "https://www.dw.com/pt-br/ucrânia-anuncia-ataque-inédito-à-rússia-usando-apenas-mísseis-próprios/a-80301595?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-27T16:32:00.000Z",
       "summary": "Segundo o presidente Volodimir Zelenski, operação contra fábrica russa de armas envolveu mísseis de cruzeiro e o FP-7, míssil balístico​​​​​​​ desenvolvido recentemente no país.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cuba diz estar pronta para enfrentar eventual ataque dos EUA",
-      "link": "https://www.poder360.com.br/poder-internacional/cuba-diz-estar-pronta-para-enfrentar-eventual-ataque-dos-eua/",
-      "date": "2026-12-27T16:31:47.000Z",
-      "summary": "O presidente de Cuba, Miguel Díaz-Canel, disse que o país não pretende ceder às pressões norte-americanas",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Hezbollah confirma morte de comandante em ataque de Israel",
-      "link": "https://www.poder360.com.br/poder-internacional/hezbollah-confirma-morte-de-comandante-em-ataque-de-israel/",
-      "date": "2026-12-27T16:11:14.000Z",
-      "summary": "Segundo o governo israelense, Abu Issa liderava os esforços de reconstrução da capacidade militar do grupo",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -173,21 +326,21 @@
       "type": "imprensa"
     },
     {
+      "title": "Em ensaio geral, Senado ajusta detalhes para a posse presidencial de Lula",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/27/em-ensaio-geral-senado-ajusta-detalhes-para-a-posse-presidencial-de-lula",
+      "date": "2026-12-27T15:30:00.000Z",
+      "summary": "A Secretaria de Relações Públicas do Senado realizou, na manhã deste domingo (27), no Congresso Nacional, o ensaio geral para a posse do presidente Luiz Inácio Lula da Silva e do vice-presidente Geraldo Alckmin. Responsável pela organização da cerimônia, a equ",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
       "title": "Um ano após reestruturação, Correios enfrentam desafio com pessoal e agências",
       "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/um-ano-apos-reestruturacao-correios-enfrentam-desafio-com-pessoal-e-agencias.shtml",
       "date": "2026-12-27T15:12:00.000Z",
       "summary": "Um ano após o pontapé inicial em seu plano de recuperação, os Correios conseguiram um fôlego de curto prazo para reequilibrar o caixa, mas a empresa enfrenta o desafio de avançar em ajustes estruturais para se provar financeiramente viável. Leia mais (12/27/20",
       "source": "Folha",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Campanha de Marinho diz que recesso reduz poder de pressão de Alcolumbre",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/campanha-de-marinho-diz-que-recesso-reduz-poder-de-pressao-de-alcolumbre.shtml",
-      "date": "2026-12-27T15:00:00.000Z",
-      "summary": "Coordenador da campanha de Rogério Marinho (PL-RN) à presidência do Senado, Efraim Filho (PL-PB) diz que a chegada do recesso parlamentar diminui os instrumentos de pressão de Davi Alcolumbre (União-AP) sobre a Casa. Leia mais (12/27/2026 - 12h00)",
-      "source": "Folha",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -200,63 +353,9 @@
       "type": "imprensa"
     },
     {
-      "title": "Presidente do Paraguai agradece ajuda humanitária de Lula",
-      "link": "https://www.poder360.com.br/poder-internacional/presidente-do-paraguai-agradece-ajuda-humanitaria-de-lula/",
-      "date": "2026-12-27T14:47:51.000Z",
-      "summary": "Governo brasileiro mobilizou 38 bombeiros militares, além de veículos, botes, drones, equipamentos e cães de busca",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Lula diz que ‘homem verdadeiro’ não deixa mulher pagar conta",
       "link": "https://www.estadao.com.br/politica/lula-diz-que-homem-verdadeiro-nao-deixa-mulher-pagar-conta-npr/",
       "date": "2026-12-27T14:18:05.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin nega “acordão” entre Supremo e Congresso",
-      "link": "https://www.poder360.com.br/poder-justica/fachin-nega-acordao-entre-supremo-e-congresso/",
-      "date": "2026-12-27T14:07:58.000Z",
-      "summary": "Em entrevista, presidente do STF diz que problemas estão dentro da própria Corte, que precisa enfrentá-los",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Aérea japonesa terá Wi-Fi gratuito e de alta velocidade em todos os aviões da Embraer",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/aerea-japonesa-tera-wi-fi-gratuito-e-de-alta-velocidade-em-todos-os-avioes-da-embraer.shtml",
-      "date": "2026-12-27T14:03:00.000Z",
-      "summary": "A ANA (All Nippon Airways) anunciou nesta sexta-feira (25) que disponibilizará Wi-Fi gratuito e de alta velocidade em todas as classes do novo jato regional Embraer E190-E2, a partir de 2028. A medida representa um salto significativo na experiência dos passag",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Carlos Bolsonaro e Silas Malafaia trocam críticas por visita a Jair depois de racha na direita",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/carlos-bolsonaro-e-silas-malafaia-trocam-criticas-por-visita-a-jair-depois-de-racha-na-direita.shtml",
-      "date": "2026-12-27T13:51:00.000Z",
-      "summary": "O senador eleito por Santa Catarina Carlos Bolsonaro (PL) e Silas Malafaia, pastor da Assembleia de Deus Vitória em Cristo, trocaram neste sábado (26) críticas nas redes sociais em razão de visita planejada por Malafaia a Jair Bolsonaro, preso domiciliarmente ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "China conclui investigações comerciais sobre EUA, mas não divulga resultado",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/china-conclui-investigacoes-comerciais-sobre-eua-mas-nao-divulga-resultado.shtml",
-      "date": "2026-12-27T13:37:00.000Z",
-      "summary": "A China afirmou neste domingo (27) que concluiu duas investigações sobre barreiras comerciais dos EUA, mas não divulgou suas conclusões, deixando em aberto o próximo passo de Pequim poucos dias depois de as duas superpotências prorrogarem sua trégua comercial ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin diz não defender ‘indefensável’ e admite ferimentos pessoais e institucionais no caso Master",
-      "link": "https://www.estadao.com.br/politica/fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais-e-institucionais-no-caso-master/",
-      "date": "2026-12-27T13:01:52.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
@@ -268,15 +367,6 @@
       "date": "2026-12-27T12:53:40.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin nega acordão com Congresso e diz que investigação sobre ministros será apreciada até março",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-nega-acordao-com-congresso-e-diz-que-investigacao-sobre-ministros-sera-apreciada-ate-marco.shtml",
-      "date": "2026-12-27T12:47:00.000Z",
-      "summary": "O presidente do STF (Supremo Tribunal Federal), Edson Fachin, negou, em entrevista ao jornal O Globo divulgada neste domingo (27), a possibilidade de fazer um acordão com o Congresso para preservar os ministros investigados por suspeita de ligação com Daniel V",
-      "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -335,48 +425,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Ao menos 121 companhias estão em situação crítica, mostra estudo",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/ao-menos-121-companhias-estao-em-situacao-critica-mostra-estudo/",
-      "date": "2026-12-27T09:00:01.000Z",
+      "title": "Sob avanço de facções no mercado de capitais, CVM tem núcleo antilavagem com apenas dois servidores",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/sob-avanco-de-faccoes-no-mercado-de-capitais-cvm-tem-nucleo-antilavagem-com-apenas-dois-servidores/",
+      "date": "2026-12-27T08:30:00.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "TikTok Shop fecha ano com 1,2 mi de criadores e 227 mil lojistas no Brasil",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/tiktok-shop-fecha-ano-com-12-mi-de-criadores-e-227-mil-lojistas-no-brasil/",
-      "date": "2026-12-27T09:00:01.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Do brinde ao churrasco do dia 1º: qual espumante servir no Ano-Novo",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/27/do-brinde-ao-churrasco-do-dia-1o-qual-espumante-servir-no-ano-novo.ghtml",
-      "date": "2026-12-27T09:00:00.000Z",
-      "summary": "Do brinde ao churrasco do dia 1º: qual espumante servir no Ano-Novo É uma cena clássica da meia-noite: sacudir a garrafa de espumante e deixar a rolha voar. Mas a brincadeira faz a bebida perder uma das suas principais características. 🗒️ Tem alguma sugestão ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Tribunais de Contas se fortalecem em 2026 e focam reforma tributária no novo ano",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/tribunais-de-contas-se-fortalecem-em-2026-e-focam-reforma-tributaria-no-novo-ano.shtml",
-      "date": "2026-12-27T09:00:00.000Z",
-      "summary": "A promulgação da PEC da Essencialidade, em maio de 2026, deu aos 33 tribunais de contas do país uma proteção constitucional contra tentativas de extinção. Leia mais (12/27/2026 - 06h00)",
-      "source": "Folha",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ex-JLL cria casa para assessorar fusões e aquisições em hotéis",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/ex-jll-cria-casa-para-assessorar-fusoes-e-aquisicoes-em-hoteis/",
-      "date": "2026-12-27T09:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -384,24 +438,6 @@
       "link": "https://g1.globo.com/politica/noticia/2026/12/26/justica-manda-ebc-esclarecer-como-sera-a-transmissao-do-show-de-roger-waters-na-posse-de-lula.ghtml",
       "date": "2026-12-27T00:13:13.000Z",
       "summary": "Justiça quer detalhes sobre show de Roger Waters na posse de Lula A Justiça Federal em São Paulo determinou que a Empresa Brasil de Comunicação (EBC), vinculada à Secretaria de Comunicação Social da Presidência, preste esclarecimentos, em 72 horas, sobre como ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "O mosaico de 2.400 anos encontrado em escola onde Aristóteles ensinou Alexandre, O Grande",
-      "link": "https://www.bbc.com/portuguese/articles/cm0ee1grrlw5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-26T23:12:06.000Z",
-      "summary": "O ministro da cultura da Grécia afirma que a descoberta é \"um dos mais belos\" mosaicos da era clássica.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Advogado que divulgou ameaças contra Lula e apoiadores é preso em Minas Gerais",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/26/advogado-que-divulgou-ameacas-contra-lula-e-apoiadores-e-preso-em-minas-gerais.ghtml",
-      "date": "2026-12-26T22:47:11.000Z",
-      "summary": "A Força Integrada de Combate ao Crime Organizado em Minas Gerais (Ficco) prendeu neste sábado (26) o advogado Matheus Diniz Sathler Garcia, investigado pela Polícia Federal por incitar a prática de um atentado contra o presidente Luiz Inácio Lula da Silva e se",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
@@ -420,42 +456,6 @@
       "link": "https://www.dw.com/pt-br/coreia-do-norte-quer-atrair-turistas-com-novo-resort-de-esqui/a-80298513?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-26T16:23:00.000Z",
       "summary": "Público-alvo seriam chineses e russos. Regime de Kim Jong-un precisa de moeda estrangeira para compensar as sanções internacionais.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula confirma Kassab em Cidades, anuncia Fátima Bezerra para Mulheres e adia lista final para 31/12",
-      "link": "https://www.estadao.com.br/politica/lula-cita-kassab-em-cidades-anuncia-fatima-bezerra-para-mulheres-e-adia-lista-final-quem-sabe-31/",
-      "date": "2026-12-26T16:11:30.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula anuncia a governadora do RN, Fátima Bezerra, como ministra das Mulheres",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-anuncia-fatima-bezerra-como-ministra-das-mulheres.ghtml",
-      "date": "2026-12-26T16:11:07.000Z",
-      "summary": "Lula ao lado da governadora Fátima Bezerra durante evento no Rio Grande do Norte. Ricardo Stuckert/PR O presidente Luiz Inácio Lula da Silva (PT) anunciou neste sábado (26) a governadora Fátima Bezerra (PT) para o Ministério das Mulheres. Segundo o presidente,",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula confirma Gilberto Kassab como ministro das Cidades no próximo mandato",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/26/lula-confirma-gilberto-kassab-como-ministro-das-cidades-no-proximo-mandato.ghtml",
-      "date": "2026-12-26T15:50:31.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) confirmou, neste sábado (26), que Gilberto Kassab será o ministro das Cidades no próximo mandato, a partir de janeiro. No início de dezembro, a colunista do g1, Natuza Nery, publicou que o presidente do PSD tinha ace",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Navio de guerra dos EUA surge perto de Cuba em meio a tensões",
-      "link": "https://www.dw.com/pt-br/navio-de-guerra-dos-eua-surge-perto-de-cuba-em-meio-a-tensões/a-80297925?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-26T12:54:00.000Z",
-      "summary": "Passageiros de cruzeiro avistam embarcação militar americana a pouca distância da costa do país, onde crescem os temores de uma intervenção dos EUA. Washington afirma realizar exercícios militares no Caribe.",
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -488,6 +488,15 @@
       "type": "imprensa"
     },
     {
+      "title": "Comissão aprova criação de sistema nacional para mapear violência contra mulheres com deficiência",
+      "link": "https://www.camara.leg.br/noticias/1332465-comissao-aprova-criacao-de-sistema-nacional-para-mapear-violencia-contra-mulheres-com-deficiencia",
+      "date": "2026-12-23T20:22:00.000Z",
+      "summary": "Proposta segue em análise na Câmara dos Deputados",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
       "title": "Quem é Camilo Santana, um dos líderes da virada de Lula que comandará a Casa Civil no novo governo",
       "link": "https://www.bbc.com/portuguese/articles/cr8680z96w7eo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-23T20:08:04.000Z",
@@ -495,6 +504,78 @@
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
+    },
+    {
+      "title": "Crédito suplementar prevê R$ 3,15 milhões para ações em bacias hidrográficas",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/credito-suplementar-preve-r-3-15-milhoes-para-acoes-em-bacias-hidrograficas",
+      "date": "2026-12-23T20:06:48.000Z",
+      "summary": "Foi publicada nesta quarta-feira (23), no Diário oficial da União, a Lei 15.590, de 2026, que abre crédito suplementar de R$ 3,15 milhões para a Agência Nacional de Águas e Saneamento Básico (ANA). O dinheiro, arrecadado com a cobrança pelo uso da água, será r",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "O Senado em 2026",
+      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/o-senado-em-2026",
+      "date": "2026-12-23T19:59:26.000Z",
+      "summary": "",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Conselho Nacional do Ministério Público receberá R$ 223 mil para despesas com servidores",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/23/conselho-nacional-do-ministerio-publico-recebera-r-223-mil-para-despesas-com-servidores",
+      "date": "2026-12-23T19:54:46.000Z",
+      "summary": "Foi publicada, em edição extra do Diário Oficial da União desta quarta-feira (23), a Lei 15.594, que libera R$ 223 mil para despesas do Conselho Nacional do Ministério Público (CNMP) neste ano. A lei teve origem no PLN 32/2026, projeto de lei aprovado pelo Con",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Comissão aprova projeto que estende benefício tributário de áreas de livre comércio a todos os estados do Norte",
+      "link": "https://www.camara.leg.br/noticias/1332441-comissao-aprova-projeto-que-estende-beneficio-tributario-de-areas-de-livre-comercio-a-todos-os-estados-do-norte",
+      "date": "2026-12-23T18:31:00.000Z",
+      "summary": "Proposta segue em análise na Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Projeto confirma período de auxílio-doença como tempo de contribuição para a Previdência",
+      "link": "https://www.camara.leg.br/noticias/1308172-projeto-confirma-periodo-de-auxilio-doenca-como-tempo-de-contribuicao-para-a-previdencia",
+      "date": "2026-12-23T17:03:00.000Z",
+      "summary": "Texto está em análise na Câmara",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Consultoria da Câmara divulga Raio X do Orçamento de 2027",
+      "link": "https://www.camara.leg.br/noticias/1332457-consultoria-da-camara-divulga-raio-x-do-orcamento-de-2027",
+      "date": "2026-12-23T14:46:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital",
+      "link": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital",
+      "date": "2026-12-23T14:00:00.000Z",
+      "summary": "Na área de direito digital, também foi aprovado limites ao uso de tecnologias de reconhecimento facial para proteger os direitos individuais",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Retrospectiva 2026: Câmara aprova PEC da Segurança, Lei Antifacção e aumenta penas",
+      "link": "https://www.camara.leg.br/noticias/1332196-retrospectiva-2026-camara-aprova-pec-da-seguranca-lei-antifaccao-e-aumenta-penas",
+      "date": "2026-12-23T13:55:00.000Z",
+      "summary": "Na área de legislação penal, Câmara também votou projetos sobre crimes sexuais, desaparecimento forçado, golpe do falso advogado, fraude em curatela e drones em presídios",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
     },
     {
       "title": "Guterres lembra que milhares de pessoas passarão Natal em países em guerra",
@@ -560,15 +641,6 @@
       "type": "oficial"
     },
     {
-      "title": "Pacote fiscal melhora primário em R$ 22 bi em 2027, mas dívida vai a 110% do PIB em 2037, diz IFI",
-      "link": "https://www.estadao.com.br/economia/ifi-pacote-fiscal-melhora-primario-divida-pib/",
-      "date": "2026-12-18T15:52:09.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "BC divulga Estatísticas do Setor Externo à imprensa",
       "link": "https://www.bcb.gov.br//detalhenoticia/21367/nota",
       "date": "2026-12-18T11:33:05.000Z",
@@ -594,13 +666,19 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
+    },
+    {
+      "title": "São Paulo Innovation Week recebe Prêmio Caio 2026; veja como será edição 2027",
+      "link": "https://www.estadao.com.br/economia/negocios/sao-paulo-innovation-week-recebe-premio-caio-2026-veja-como-sera-edicao-2027/",
+      "date": "2026-12-09T02:23:02.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
     }
   ],
   "errors": [
-    "Dívida R$ (SGS 13761): HTTP 304",
     "feed CNN Brasil: HTTP 404",
-    "feed CNN Brasil: HTTP 404",
-    "feed Agência Câmara: fetch failed",
-    "feed Agência Senado: fetch failed"
+    "feed CNN Brasil: HTTP 404"
   ]
 }
