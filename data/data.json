@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-27T21:19:23.420Z",
+  "updated": "2026-12-28T01:25:53.707Z",
   "market": {
     "ibov": {
       "price": 166987.44,
       "pct": 0.63,
-      "time": "2026-12-27T21:19:18.550Z",
+      "time": "2026-12-28T01:25:47.468Z",
       "history": [
-        {
-          "d": "2026-11-27",
-          "c": 176573.35
-        },
         {
           "d": "2026-11-30",
           "c": 178348.24
@@ -137,12 +133,102 @@
   },
   "news": [
     {
-      "title": "Senado faz ensaio geral para a posse de Lula",
-      "link": "https://www.poder360.com.br/poder-congresso/senado-faz-ensaio-geral-para-a-posse-de-lula/",
-      "date": "2026-12-27T21:08:19.000Z",
-      "summary": "Cerimônia será realizada em 5 de janeiro, às 9h30; organização estima público de até 1 milhão de pessoas na Esplanada dos Ministérios",
+      "title": "Flávio critica projeto de petista para tirar notas de R$ 50 a R$ 200",
+      "link": "https://www.poder360.com.br/poder-congresso/flavio-critica-projeto-de-petista-para-tirar-notas-de-r-50-a-r-200/",
+      "date": "2026-12-28T00:57:03.000Z",
+      "summary": "Senador vê tentativa de controlar finanças da população; proposta de Paulo Teixeira mantém cédulas de até R$ 20",
       "source": "Poder360",
       "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trump diz que Fed é o \"maior\" inimigo dos EUA, à frente de China e Rússia",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-diz-que-fed-e-o-maior-inimigo-dos-eua-a-frente-de-china-e-russia.ghtml",
+      "date": "2026-12-28T00:17:17.000Z",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, durante entrevista coletiva na cúpula do G20, em 15 de dezembro de 2026 Yves Herman/REUTERS O presidente americano, Donald Trump, afirmou, neste domingo (27), que o Federal Reserve (Fed) era o \"inimigo mais perigo",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trump deixará virarem lei restrições à exportação de chips à China",
+      "link": "https://www.poder360.com.br/poder-internacional/trump-deixara-restricoes-a-exportacao-de-chips-a-china-virarem-lei/",
+      "date": "2026-12-28T00:12:49.000Z",
+      "summary": "Republicano diz que medida é desnecessária e prejudica as relações com Pequim; texto entrará em vigor sem assinatura presidencial",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Advogados de longa data de Elizabeth Holmes deixarão de representá-la",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/advogados-de-longa-data-de-elizabeth-holmes-deixarao-de-representa-la.shtml",
+      "date": "2026-12-28T00:06:00.000Z",
+      "summary": "Os advogados de Elizabeth Holmes, a desacreditada fundadora da empresa de exames de sangue Theranos, deixarão de representá-la em sua tentativa de anular a condenação por fraude. Leia mais (12/27/2026 - 21h06)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bloco do Caribe propõe mediação entre Estados Unidos e Cuba",
+      "link": "https://www.poder360.com.br/poder-internacional/bloco-do-caribe-propoe-mediacao-entre-estados-unidos-e-cuba/",
+      "date": "2026-12-27T23:54:58.000Z",
+      "summary": "Proposta depende do aval dos 2 governos; líderes manifestam preocupação com os efeitos de uma eventual ofensiva militar",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trump chama o Fed de 'maior' inimigo dos EUA, à frente da China ou da Rússia",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/trump-chama-o-fed-de-maior-inimigo-dos-eua-a-frente-da-china-ou-da-russia.shtml",
+      "date": "2026-12-27T23:53:00.000Z",
+      "summary": "O presidente dos Estados Unidos, Donald Trump afirmou, neste domingo (27), que o Fed (Federal Reserve) é o \"inimigo mais perigoso\" do país, instando o banco central americano a reduzir as taxas de juros mais uma vez. Leia mais (12/27/2026 - 20h53)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Edinho vê “hostilidade política” contra Lula em editorial da “Folha”",
+      "link": "https://www.poder360.com.br/poder-midia/edinho-ve-hostilidade-politica-contra-lula-em-editorial-da-folha/",
+      "date": "2026-12-27T23:50:00.000Z",
+      "summary": "Presidente do PT defende política econômica do governo, cita o peso dos juros nas contas públicas e cobra revisão de benefícios fiscais",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Conseguir asilo ou cidadania na União Europeia está mais difícil",
+      "link": "https://www.dw.com/pt-br/conseguir-asilo-ou-cidadania-na-união-europeia-está-mais-difícil/a-80302318?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-27T22:54:00.000Z",
+      "summary": "Dez anos depois da crise de refugiados em 2015, maioria dos países da UE aprova menos pedidos de asilo, e ritmo de naturalizações caiu em sete de 18 países.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trump diz que permitirá que projeto de lei sobre controle de exportações se torne lei sem sua assinatura",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/trump-diz-que-permitira-que-projeto-de-lei-sobre-controle-de-exportacoes-se-torne-lei-sem-sua-assinatura.shtml",
+      "date": "2026-12-27T22:29:00.000Z",
+      "summary": "O presidente dos Estados Unidos, Donald Trump, publicou neste domingo (27) que permitiria que a Lei de Modernização dos Controles de Exportação de 2026 se tornasse lei sem sua assinatura, classificando a medida como desnecessária e prejudicial às relações entr",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trump recua e diz que não assinará lei que restringe chips à China",
+      "link": "https://g1.globo.com/mundo/noticia/2026/12/27/trump-anuncia-que-nao-assinara-lei-sobre-exportacao-de-chips-china.ghtml",
+      "date": "2026-12-27T21:56:15.000Z",
+      "summary": "Donald Trump ao lado de Xi Jinping durante sua chegada para a cúpula da Cooperação Econômica da Ásia e do Pacífico (APEC) em Shenzhen: para especialistas, Brasil está no meio do fogo cruzado da disputa entre as potências Mark Schiefelbein/Pool via Reuters O pr",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Presidente do PT critica editorial da Folha sobre política econômica do governo Lula",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/presidente-do-pt-critica-editorial-da-folha-sobre-politica-economica-do-governo-lula.shtml",
+      "date": "2026-12-27T21:26:00.000Z",
+      "summary": "O presidente nacional do PT, Edinho Silva, criticou o editorial da Folha deste domingo (27), que faz um balanço da política econômica do governo Lula 3 e relaciona as escolhas do presidente ao aumento do endividamento, dos juros e da inflação. Leia mais (12/27",
+      "source": "Folha",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -155,7 +241,7 @@
       "type": "imprensa"
     },
     {
-      "title": "Jogadora Letícia Villar, presa na Rússia e libertada após troca de presos, chega ao ES e deixa aeroporto escondida",
+      "title": "Jogadora Letícia Villar, libertada após troca de presos com a Rússia, chega ao ES e deixa aeroporto escondida",
       "link": "https://g1.globo.com/es/espirito-santo/noticia/2026/12/27/jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-reencontra-familia-apos-acordo-de-troca-de-presos-jogadora-leticia-villar-que-estava-presa-na-russia-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-que-estava-presa-na-russia-e-foi-libertada-apos-troca-de-presos-chega-ao-es-e-sai-escondida-de-aeroporto-jogadora-leticia-villar-presa-na-russia-e-libertada-apos-troca-de-presos-chega-ao-es-e-deixa-aeroporto-escondida.ghtml",
       "date": "2026-12-27T20:53:49.000Z",
       "summary": "Letícia Villar, jogadora brasileira de futebol de areia Redes sociais A jogadora brasileira de futebol de areia Letícia Villar chegou a Espírito Santo, na tarde deste domingo (27), e reencontrou familiares ao desembarcar no Aeroporto de Vitória, após permanece",
@@ -170,15 +256,6 @@
       "summary": "Organizações de direitos humanos afirmam que o Irã intensificou a prática da tortura contra presos desde a repressão aos protestos de janeiro",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Custo de proteção contra calote de empresas de IA bate recorde",
-      "link": "https://www.poder360.com.br/poder-tech/custo-de-protecao-contra-calote-de-empresas-de-ia-bate-recorde/",
-      "date": "2026-12-27T20:04:29.000Z",
-      "summary": "Emissão de dívidas ligadas à inteligência artificial deve crescer cerca de 45% e alcançar US$ 940 bilhões em 2027, estima Morgan Stanley",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -206,15 +283,6 @@
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Jogadora brasileira volta ao país após mais de 1 ano presa na Rússia",
-      "link": "https://www.poder360.com.br/poder-internacional/jogadora-brasileira-volta-ao-pais-apos-mais-de-1-ano-presa-na-russia/",
-      "date": "2026-12-27T19:39:29.000Z",
-      "summary": "Letícia Villar chega a Brasília com outros 5 brasileiros; governo também informa extradição de cidadão russo",
-      "source": "Poder360",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -254,19 +322,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Fundos ligados à inteligência artificial lideram ganhos em 2026; criptoativos têm maiores perdas",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fundos-ligados-a-inteligencia-artificial-lideram-ganhos-em-2026-criptoativos-tem-maiores-perdas.shtml",
-      "date": "2026-12-27T18:00:00.000Z",
-      "summary": "Fundos de investimento que apostaram em ações americanas ligadas à IA (inteligência artificial), em estratégias de compra e venda de ações e em operações macroeconômicas tiveram alguns dos melhores desempenhos de 2026. Na ponta negativa, carteiras expostas a c",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Atleta brasileira presa na Rússia retorna ao Brasil após acordo que extraditou cidadão russo",
       "link": "https://g1.globo.com/politica/noticia/2026/12/27/atleta-brasileira-presa-na-russia-retorna-ao-brasil-apos-acordo-com-autoridades-russas.ghtml",
       "date": "2026-12-27T17:48:01.000Z",
-      "summary": "T Atleta brasileira presa na Rússia pediu ajuda em carta: 'Muitas coisas cruéis juntas' A jogadora brasileira de futebol de areia Letícia Villar retornou ao Brasil na manhã deste domingo (27), após permanecer presa na Rússia desde julho de 2025. A atleta chego",
+      "summary": "Jogadora Lelê Villar chega ao Brasil após deixar a Rússia; veja foto A jogadora brasileira de futebol de areia Letícia Villar retornou ao Brasil na manhã deste domingo (27), após permanecer presa na Rússia desde julho de 2025. A atleta chegou a Brasília acompa",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
@@ -287,15 +346,6 @@
       "summary": "",
       "source": "Estadão",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "2027 será o ano da superinteligência?",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/ronaldolemos/2026/12/2027-sera-o-ano-da-superinteligencia.shtml",
-      "date": "2026-12-27T17:00:00.000Z",
-      "summary": "A evolução das ferramentas de inteligência artificial do início de 2026 para o final do ano é chocante. Tem muita gente séria apostando que, se o ritmo continuar, 2027 será o ano da chegada da \"superinteligência\". O que isso significa? O momento em que a IA pa",
-      "source": "Folha",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -335,33 +385,6 @@
       "type": "oficial"
     },
     {
-      "title": "Um ano após reestruturação, Correios enfrentam desafio com pessoal e agências",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/um-ano-apos-reestruturacao-correios-enfrentam-desafio-com-pessoal-e-agencias.shtml",
-      "date": "2026-12-27T15:12:00.000Z",
-      "summary": "Um ano após o pontapé inicial em seu plano de recuperação, os Correios conseguiram um fôlego de curto prazo para reequilibrar o caixa, mas a empresa enfrenta o desafio de avançar em ajustes estruturais para se provar financeiramente viável. Leia mais (12/27/20",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fazenda de Lula 3 avança em reformas financeiras e deixa fundos de investimento na mira",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fazenda-de-lula-3-avanca-em-reformas-financeiras-e-deixa-fundos-de-investimento-na-mira.shtml",
-      "date": "2026-12-27T15:00:00.000Z",
-      "summary": "O Ministério da Fazenda encerra o governo Lula 3 com mudanças na regulação dos mercados de crédito e de capitais, mas deixa para a próxima equipe uma agenda de reformas que inclui a revisão de regras dos fundos de investimento, a modernização dos mecanismos de",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula diz que ‘homem verdadeiro’ não deixa mulher pagar conta",
-      "link": "https://www.estadao.com.br/politica/lula-diz-que-homem-verdadeiro-nao-deixa-mulher-pagar-conta-npr/",
-      "date": "2026-12-27T14:18:05.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Justiça determina que EBC esclareça transmissão do show de Roger Waters na posse de Lula",
       "link": "https://www.estadao.com.br/politica/justica-determina-que-ebc-esclareca-transmissao-do-show-de-roger-waters-na-posse-de-lula-npr/",
       "date": "2026-12-27T12:53:40.000Z",
@@ -393,24 +416,6 @@
       "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/27/profissionais-carreiras-conteudo-erotico.ghtml",
       "date": "2026-12-27T10:56:52.000Z",
       "summary": "Profissionais que abandonaram carreiras para produzir conteúdo erótico Reprodução Naiane Porfírio, de 35 anos, havia realizado o sonho de ter o próprio consultório veterinário em São Paulo (SP). Especializada em cardiologia e pneumologia de cães e gatos, ela s",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/cavalos-de-competicao-na-regiao-de-itapetininga-recebem-tratamento-de-atletas-para-recuperacao.ghtml",
-      "date": "2026-12-27T10:30:00.000Z",
-      "summary": "Cavalos de competição na região de Itapetininga recebem tratamento de atletas para recuperação Reprodução / TV TEM Para manter cavalos saudáveis mesmo com treinos e competições de alta intensidade, especialistas da região de Itapetininga (SP) investem em trata",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Família de Araçatuba mantém viva a cultura dos relógios cuco",
-      "link": "https://g1.globo.com/sp/sorocaba-jundiai/nosso-campo/noticia/2026/12/27/familia-de-aracatuba-mantem-viva-a-cultura-dos-relogios-cuco.ghtml",
-      "date": "2026-12-27T10:30:00.000Z",
-      "summary": "Família de Araçatuba mantém viva a cultura dos relógios cuco Reprodução / TV TEM Originária da região da Floresta Negra, na Alemanha, a arte dos relógios cuco permanece ativa na zona rural de Araçatuba (SP). A família Miloch produz e vende peças artesanais par",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
@@ -448,15 +453,6 @@
       "date": "2026-12-26T21:01:29.000Z",
       "summary": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidência; confira a lista de todos que já foram an",
       "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Coreia do Norte quer atrair turistas com novo resort de esqui",
-      "link": "https://www.dw.com/pt-br/coreia-do-norte-quer-atrair-turistas-com-novo-resort-de-esqui/a-80298513?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-26T16:23:00.000Z",
-      "summary": "Público-alvo seriam chineses e russos. Regime de Kim Jong-un precisa de moeda estrangeira para compensar as sanções internacionais.",
-      "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
@@ -666,6 +662,15 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
+    },
+    {
+      "title": "Deputado eleito vê risco de ‘apagão logístico’ e prepara PEC que obriga 4% do PIB em infraestrutura",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/deputado-eleito-ve-risco-de-apagao-logistico-e-prepara-pec-que-obriga-4-do-pib-em-infraestrutura/",
+      "date": "2026-12-14T15:32:49.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
     },
     {
       "title": "São Paulo Innovation Week recebe Prêmio Caio 2026; veja como será edição 2027",
