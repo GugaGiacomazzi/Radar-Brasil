@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-28T19:54:38.221Z",
+  "updated": "2026-12-29T02:51:41.326Z",
   "market": {
     "ibov": {
-      "price": 166815.11,
-      "pct": -0.1,
-      "time": "2026-12-28T19:54:32.122Z",
+      "price": 166996.88,
+      "pct": 0.01,
+      "time": "2026-12-29T02:51:33.529Z",
       "history": [
         {
           "d": "2026-11-30",
@@ -80,7 +80,7 @@
         },
         {
           "d": "2026-12-28",
-          "c": 166765.5
+          "c": 166996.88
         }
       ]
     },
@@ -137,13 +137,301 @@
   },
   "news": [
     {
-      "title": "Dívida bruta chegará a 92,1% do PIB em 2031, diz Tesouro",
-      "link": "https://www.poder360.com.br/poder-economia/divida-bruta-chegara-a-921-do-pib-em-2031-diz-tesouro/",
-      "date": "2026-12-28T19:52:02.000Z",
-      "summary": "Endividamento só começará a recuar em 2032, mesmo com o cumprimento das metas fiscais; projeção do governo aumentou 4 pontos percentuais desde junho de 2026",
+      "title": "Apreço da esquerda por Cuba vai de amizade de Lula e Fidel a sentimento anti-EUA",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/apreco-da-esquerda-por-cuba-vai-de-amizade-de-lula-e-fidel-a-sentimento-anti-eua.shtml",
+      "date": "2026-12-29T02:00:00.000Z",
+      "summary": "Em março de 1990, Lula (PT) e sua mulher, Marisa Letícia, receberam Fidel Castro para almoçar em São Bernardo do Campo (SP). Uma reportagem publicada pela Folha no dia seguinte relata que o líder cubano elogiou o frango com polenta servido. Do lado de fora, um",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Embate geracional tensiona esquerda, direita e centrão e antecipa desafios para 2030",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/embate-geracional-tensiona-esquerda-direita-e-centrao-e-antecipa-desafios-para-2030.shtml",
+      "date": "2026-12-29T02:00:00.000Z",
+      "summary": "Na noite de 4 de dezembro, o deputado federal André Janones (Rede-MG), 42, foi recebido aos gritos de \"general\" na festa de fim de ano do coletivo jurídico de esquerda Prerrogativas, que contou com a presença do presidente Lula (PT), 81. Com um megafone nas mã",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ex-presidente do BRB lê '1984' na Papudinha",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-presidente-do-brb-le-1984-na-papudinha.shtml",
+      "date": "2026-12-29T02:00:00.000Z",
+      "summary": "Preso preventivamente desde abril, o ex-presidente do BRB (Banco de Brasília) Paulo Henrique Costa comprovou ter lido um novo livro no programa de remição de pena: \"1984\", romance distópico do escritor inglês George Orwell. Leia mais (12/28/2026 - 23h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil avança no front contra cortes de energia renovável, mas mantém perdas consideradas insustentáveis",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/brasil-avanca-no-front-contra-cortes-de-energia-renovavel-mas-mantem-perdas-consideradas-insustentaveis.shtml",
+      "date": "2026-12-29T02:00:00.000Z",
+      "summary": "Um buraco de R$ 605 milhões. Esse é o rombo que a Echoenergia acumula em razão dos cortes que sofre em suas usinas de geração eólica e solar. Ao longo dos últimos três anos, a empresa tem conseguido entregar 80% da energia que é capaz de produzir, enquanto o r",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Agro temia o El Niño, mas foi Trump quem levou os maiores dramas ao setor",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/agro-temia-o-el-nino-mas-foi-trump-quem-levou-os-maiores-dramas-ao-setor.shtml",
+      "date": "2026-12-29T02:00:00.000Z",
+      "summary": "O agronegócio entrou em 2026 temendo o El Niño e a queda dos preços das commodities, mas foi Donald Trump quem criou os maiores gargalos para o setor no ano. Foi um período difícil, mas com consequências menos dolorosas do que se imaginava no início. Leia mais",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "BorgWarner anuncia produção nacional de novas baterias para ônibus elétricos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/borgwarner-anuncia-producao-nacional-de-novas-baterias-para-onibus-eletricos.shtml",
+      "date": "2026-12-29T02:00:00.000Z",
+      "summary": "A BorgWarner produzirá na fábrica que mantém em Piracicaba (155 km de São Paulo) baterias para aplicação em veículos comerciais. O componente será utilizado em um ônibus nacional cuja marca continua sob sigilo. Leia mais (12/28/2026 - 23h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Primeira montadora chinesa a ter fábrica no Brasil, Chery confirma chegada da marca Lepas",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/eduardosodre/2026/12/primeira-montadora-chinesa-a-ter-fabrica-no-brasil-chery-confirma-chegada-da-marca-lepas.shtml",
+      "date": "2026-12-29T02:00:00.000Z",
+      "summary": "Primeira montadora chinesa a ter uma fábrica própria no Brasil, o grupo Chery confirmou a chegada de mais uma de suas marcas ao país. A Lepas estreia no segundo semestre de 2027 com SUVs híbridos e elétricos. Leia mais (12/28/2026 - 23h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sarney está estável e pode deixar a UTI, diz assessoria",
+      "link": "https://www.poder360.com.br/poder-gente/sarney-esta-estavel-e-pode-deixar-a-uti-diz-assessoria/",
+      "date": "2026-12-29T01:32:44.000Z",
+      "summary": "Ex-presidente, de 96 anos, está no Sírio-Libanês, em São Paulo, para tratar broncopneumonia e infecção urinária",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
+    },
+    {
+      "title": "Brasil, Canadá e México pedem que EUA evitem novas ofensivas em Cuba",
+      "link": "https://www.poder360.com.br/poder-internacional/brasil-canada-e-mexico-pedem-que-eua-evitem-novas-ofensivas-em-cuba/",
+      "date": "2026-12-29T01:27:04.000Z",
+      "summary": "Governos defendem soberania da ilha, proteção de civis e acesso à ajuda humanitária; oferecem apoio ao diálogo",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sérgio Cabral e ex-mulher são absolvidos em ação por lavagem de dinheiro com compra de joias",
+      "link": "https://www.estadao.com.br/politica/sergio-cabral-ex-mulher-absolvidos-acao-lavagem-dinheiro-compra-joias-nprp/",
+      "date": "2026-12-29T01:11:09.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Um trabalho de Sísifo: por que a criptografia robusta passou a ser essencial nos serviços de rede",
+      "link": "https://www.estadao.com.br/economia/demi-getschko/um-trabalho-de-sisifo/",
+      "date": "2026-12-29T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Captações de crédito privado devem ser menores pelo segundo ano seguido",
+      "link": "https://www.estadao.com.br/economia/coluna-da-broad/captacoes-de-credito-privado-devem-ser-menores-pelo-segundo-ano-seguido/",
+      "date": "2026-12-29T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Indústria de ar-condicionado se prepara para duplo efeito do El Niño",
+      "link": "https://www.estadao.com.br/economia/coluna-da-broad/industria-de-ar-condicionado-se-prepara-para-duplo-efeito-do-el-nino/",
+      "date": "2026-12-29T00:59:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula terá “tranquilidade maior para governar”, diz Kassab",
+      "link": "https://www.poder360.com.br/poder-governo/lula-tera-tranquilidade-maior-para-governar-diz-kassab/",
+      "date": "2026-12-29T00:47:48.000Z",
+      "summary": "Futuro ministro das Cidades cita convite a Trabuco e aproximação com o PSD como sinais de uma gestão mais ampla",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Kassab vê Motta perto da reeleição e Alcolumbre favorito no Senado",
+      "link": "https://www.poder360.com.br/poder-congresso/kassab-ve-motta-perto-da-reeleicao-e-alcolumbre-favorito-no-senado/",
+      "date": "2026-12-29T00:44:46.000Z",
+      "summary": "Futuro ministro das Cidades diz que Tereza Cristina pode ganhar força se Rogério Marinho não demonstrar ter 41 votos",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "'Biógrafo' de Cuba, Fernando Morais aposta que Trump não deve achar nome na ilha pra negociar: 'Lá não é a Venezuela'",
+      "link": "https://www.bbc.com/portuguese/articles/cmjww23lwy8lo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T00:36:14.000Z",
+      "summary": "Jornalista e escritor, autor de dois clássicos da reportagem sobre a ilha, Morais diz que o Congresso americano, que toma posse na semana que vem, deverá barrar uma eventual escalada.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "OAB diz apoiar 'toda medida contra decisões individuais' em resposta à proposta de Fachin",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-diz-apoiar-toda-medida-contra-decisoes-individuais-em-resposta-a-proposta-de-fachin.shtml",
+      "date": "2026-12-29T00:00:00.000Z",
+      "summary": "A OAB (Ordem dos Advogados do Brasil) se manifestou sobre a proposta apresentada pelo presidente do STF (Supremo Tribunal Federal), Edson Fachin, e disse que a advocacia irá apoiar toda medida que limite as decisões individuais dos ministros. Leia mais (12/28/",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Procuradores espreitam descapitalização e asfixia financeira do crime organizado em 2027",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/procuradores-planejam-reforcar-descapitalizacao-e-asfixia-financeira-do-crime-organizado-em-2027/",
+      "date": "2026-12-28T23:48:36.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Malafaia se queixa de visita negada a Bolsonaro e critica filhos do ex-presidente",
+      "link": "https://www.estadao.com.br/politica/malafaia-se-queixa-visita-negada-bolsonaro-critica-filhos-ex-presidente-nprp/",
+      "date": "2026-12-28T23:42:41.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trump conseguirá mudar regime de Cuba com bombardeios?",
+      "link": "https://www.bbc.com/portuguese/articles/ckqxx0rjz4z7o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T23:19:13.000Z",
+      "summary": "A justificativa do presidente americano para o ataque será colocada à prova nas próximas semanas, escreve Daniel Bush, correspondente da BBC em Washington.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "O que o inédito ataque direto dos EUA a Cuba representa para o Brasil e a América Latina",
+      "link": "https://www.bbc.com/portuguese/articles/cqkggy1kdkmjo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T23:12:17.000Z",
+      "summary": "Ação anunciada por Donald Trump vai muito além de ambições militares — ela traz recados sobre a política externa do republicano para a América Latina.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Em comunicado, Brasil, Canadá e México defendem a soberania e a integridade territorial de Cuba",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/28/em-comunicado-brasil-canada-e-mexico-defendem-a-soberania-e-a-integridade-territorial-de-cuba.ghtml",
+      "date": "2026-12-28T23:08:42.000Z",
+      "summary": "Milhares de pessoas foram às ruas de Havana em protesto contra o bombardeio dos EUA Reprodução/TV Globo Os governos do Brasil, Canadá e México divulgaram nesta segunda-feira (28) comunicado conjunto em que expressaram \"profunda preocupação com a situação em Cu",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Em carta ao Conselho de Segurança da ONU, Lula diz que ataques dos EUA contra Cuba são 'inaceitáveis'",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/28/lula-carta-onu-ataques-eua-cuba.ghtml",
+      "date": "2026-12-28T22:48:23.000Z",
+      "summary": "Lula divulga carta ao Conselho de Segurança da ONU O presidente Luiz Inácio Lula da Silva (PT) condenou, nesta segunda-feira (28), o ataque dos Estados Unidos contra Cuba. Em carta aos membros do Conselho de Segurança das Nações Unidas (ONU), Lula classificou ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lei preserva incentivos fiscais à cultura, ao audiovisual e ao esporte",
+      "link": "https://www.camara.leg.br/noticias/1332629-lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
+      "date": "2026-12-28T22:01:00.000Z",
+      "summary": "Norma também trata da tributação de projetos culturais, passagens aéreas, saúde e reciclagem",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Embaixador de Cuba no Brasil diz que ataque dos EUA foi 'violação injustificada' e fala em 'tentativa de assassinato de uma nação'",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/28/embaixador-de-cuba-no-brasil-diz-que-ataque-dos-eua-foi-violacao-injustificada-e-fala-em-tentativa-de-assassinato-de-uma-nacao.ghtml",
+      "date": "2026-12-28T21:21:22.000Z",
+      "summary": "Cuba acusa EUA de violar direito internacional O embaixador de Cuba no Brasil, Víctor Manuel Cairo Palomo, afirmou nesta segunda-feira (28) que o ataque dos Estados Unidos ao país foi uma \"violação injustificada\". \"O pretexto usado pelo governo dos EUA é total",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Número de palestinos mortos na Faixa de Gaza cruza marca de 75 mil",
+      "link": "https://www.dw.com/pt-br/número-de-palestinos-mortos-na-faixa-de-gaza-cruza-marca-de-75-mil/a-80311021?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-28T21:18:00.000Z",
+      "summary": "Marca foi atingida após a confirmação da morte de um profissional de saúde palestino. Segundo o Ministério da Saúde de Gaza, ligado ao Hamas, 1.849 palestinos foram mortos por Israel desde entrada em vigor de cessar-fogo",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "STJ: 78 desembargadores estaduais disputam três vagas para ministros do tribunal; veja lista",
+      "link": "https://www.estadao.com.br/politica/stj-78-desembargadores-estaduais-disputam-tres-vagas-para-ministros-do-tribunal-veja-lista-nprp/",
+      "date": "2026-12-28T21:13:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lei permite usar vale-cultura em eventos esportivos",
+      "link": "https://www.camara.leg.br/noticias/1332946-lei-permite-usar-vale-cultura-em-eventos-esportivos",
+      "date": "2026-12-28T21:03:00.000Z",
+      "summary": "Mudança entrou em vigor após o Congresso derrubar o veto ao projeto",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Mercado refaz projeções e passa a ver ‘recessão técnica’ no Brasil no fim deste ano",
+      "link": "https://www.estadao.com.br/economia/mercado-projecoes-recessao-tecnica/",
+      "date": "2026-12-28T21:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula faz reunião de emergência sobre Cuba e calcula riscos na reação a ataque dos EUA",
+      "link": "https://www.bbc.com/portuguese/articles/cqj991m8p4elo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-28T20:55:21.000Z",
+      "summary": "Nos últimos meses, governo brasileiro avaliava que momento político adverso de Trump poderia levá-lo a fazer incursão sobre Cuba.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Das sanções às bombas: o que Trump busca com seu ataque a Cuba?",
+      "link": "https://www.dw.com/pt-br/das-sanções-às-bombas-o-que-trump-busca-com-seu-ataque-a-cuba/a-80309658?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-28T20:50:00.000Z",
+      "summary": "Ataque militar dos EUA contra Cuba abre uma nova fase no longo conflito entre Washington e Havana. O que Trump planeja para o futuro da ilha não está claro.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Os 8 países que foram palco de ataques dos EUA desde a volta de Trump",
+      "link": "https://www.dw.com/pt-br/os-8-países-que-foram-palco-de-ataques-dos-eua-desde-a-volta-de-trump/a-80309690?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-28T20:33:00.000Z",
+      "summary": "Da Somália a Cuba, da Venezuela ao Irã. Presidente ampliou uso do poder militar americano desde que retornou ao poder em 2025, apesar de promessa de campanha de que não iniciaria \"novas guerras\".",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Medida provisória abre crédito de R$ 3 bilhões para pagar precatórios do Fundef",
+      "link": "https://www.camara.leg.br/noticias/1332771-medida-provisoria-abre-credito-de-r-3-bilhoes-para-pagar-precatorios-do-fundef",
+      "date": "2026-12-28T20:04:00.000Z",
+      "summary": "Texto já está em vigor, mas precisa ser aprovado pela Câmara e pelo Senado para virar lei",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
     },
     {
       "title": "Filipinas prorrogam proibição de importação de carne suína, mas permitem isenções limitadas",
@@ -155,78 +443,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Dívida pública deve subir 5,6 pontos percentuais do PIB em 2026",
-      "link": "https://www.poder360.com.br/poder-economia/divida-publica-deve-subir-56-pontos-percentuais-do-pib-em-2026/",
-      "date": "2026-12-28T19:45:24.000Z",
-      "summary": "Tesouro Nacional estima endividamento bruto de R$ 11,49 trilhões no fim do ano; juros nominais pressionam as contas",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Moraes rejeita visita de Malafaia a Bolsonaro após pastor criticar filhos do ex-presidente",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-rejeita-visita-de-malafaia-a-bolsonaro-apos-pastor-criticar-filhos-do-ex-presidente.shtml",
-      "date": "2026-12-28T19:38:00.000Z",
-      "summary": "O ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes rejeitou nesta segunda-feira (28) a visita do pastor Silas Malafaia, líder da Assembleia de Deus, a Jair Bolsonaro, solicitada pela defesa do ex-presidente. Leia mais (12/28/2026 - 16h38)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Centrais sindicais do Brasil fazem carta de apoio a Cuba",
-      "link": "https://www.poder360.com.br/poder-brasil/centrais-sindicais-do-brasil-fazem-carta-de-apoio-a-cuba/",
-      "date": "2026-12-28T19:35:59.000Z",
-      "summary": "Entidades dizem que ação violou direito internacional e criticam decisão de Trump sem aval do Congresso",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Gilberto Kassab diz que convite a Trabuco e ao PSD mostra que novo governo Lula será mais amplo",
-      "link": "https://www.estadao.com.br/politica/gilberto-kassab-diz-que-convite-a-trabuco-e-ao-psd-mostra-que-novo-governo-lula-sera-mais-amplo/",
-      "date": "2026-12-28T19:23:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Carlos Bolsonaro perde gabinete de Flávio no Senado e herda o de Marinho",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/carlos-bolsonaro-perde-o-gabinete-de-flavio-no-senado-e-herda-o-de-marinho.shtml",
-      "date": "2026-12-28T19:22:00.000Z",
-      "summary": "Sem o gabinete do irmão, o senador eleito e ex-vereador do Rio de Janeiro Carlos Bolsonaro (PL-SC) vai herdar o gabinete do líder da oposição no Senado, Rogério Marinho (PL-RN). Leia mais (12/28/2026 - 16h22)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ataque dos EUA a Cuba provoca ‘barraco’ em grupo de WhatsApp de advogados",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/ataque-dos-eua-a-cuba-provoca-barraco-em-grupo-de-whatsapp-de-advogados/",
-      "date": "2026-12-28T19:17:52.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo Lula tem 49% de aprovação e 47% de desaprovação, diz Nexus",
-      "link": "https://www.poder360.com.br/poder-governo/governo-lula-tem-49-de-aprovacao-e-47-de-desaprovacao-diz-nexus/",
-      "date": "2026-12-28T19:12:58.000Z",
-      "summary": "Pesquisa ouviu 2.006 pessoas presencialmente; mudança na coleta limita comparação com os resultados de novembro",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Justiça aponta que advogado tomou 'iniciativas concretas' de tentativa de golpe contra Lula",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/justica-aponta-que-advogado-tomou-iniciativas-concretas-de-tentativa-de-golpe-contra-lula.shtml",
-      "date": "2026-12-28T19:11:00.000Z",
-      "summary": "A Justiça Federal apontou a existência de indícios de que o advogado Matheus Diniz Sathler Garcia, preso pela Polícia Federal no último sábado (26), começou a executar atos que podem configurar crimes de tentativa violenta de abolição do Estado democrático e d",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Comissão aprova criação de programa para valorizar orientadores na residência médica",
       "link": "https://www.camara.leg.br/noticias/1332436-comissao-aprova-criacao-de-programa-para-valorizar-orientadores-na-residencia-medica",
       "date": "2026-12-28T19:04:00.000Z",
@@ -234,60 +450,6 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Pesquisa Nexus: terceiro governo Lula chega à reta final com 49% de aprovação e 47% de desaprovação",
-      "link": "https://www.estadao.com.br/politica/pesquisa-nexus-terceiro-governo-lula-chega-a-reta-final-com-49-de-aprovacao-e-47-de-desaprovacao-nprp/",
-      "date": "2026-12-28T19:00:07.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Moraes reduz pena de mais 47 condenados em atos do 8 de Janeiro; total de beneficiados chega a 384",
-      "link": "https://www.estadao.com.br/politica/moraes-reduz-pena-mais-47-condenados-8-janeiro-384-beneficiados-nprp/",
-      "date": "2026-12-28T18:54:39.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "BC estabelece requisitos mínimos para oferta de crédito em transações Pix",
-      "link": "https://www.estadao.com.br/economia/bc-estabelece-requisitos-minimos-para-oferta-de-credito-em-transacoes-pix/",
-      "date": "2026-12-28T18:51:03.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "INMA abre inscrições para prêmio internacional de inovação em jornalismo",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/novo-em-folha/2026/12/inma-abre-inscricoes-para-premio-internacional-de-inovacao-em-jornalismo.shtml",
-      "date": "2026-12-28T18:13:00.000Z",
-      "summary": "A INMA (International News Media Association) está com inscrições abertas para a edição de 2027 do Global Media Awards, premiação internacional que reconhece iniciativas de inovação, desenvolvimento de audiência e sustentabilidade financeira no setor de mídia.",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Medida provisória abre crédito de R$ 3 bilhões para pagar precatórios do Fundef",
-      "link": "https://www.camara.leg.br/noticias/1332771-medida-provisoria-abre-credito-de-r-3-bilhoes-para-pagar-precatorios-do-fundef",
-      "date": "2026-12-28T18:07:00.000Z",
-      "summary": "Texto já está em vigor, mas precisa ser aprovado pela Câmara e pelo Senado para virar lei",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Quando a natureza vira infraestrutura, as cidades ganham proteção contra o clima",
-      "link": "https://www.estadao.com.br/economia/quando-a-natureza-vira-infraestrutura-as-cidades-ganham-protecao-contra-o-clima/",
-      "date": "2026-12-28T18:05:03.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Lei fixa idade máxima para ingresso nas polícias e nos bombeiros militares",
@@ -308,31 +470,13 @@
       "type": "oficial"
     },
     {
-      "title": "Senadores pregam diálogo após ataque dos EUA a Cuba",
+      "title": "Presidente da CRE prega diálogo após ataque dos EUA a Cuba",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/senadores-pregam-dialogo-apos-ataque-dos-eua-a-cuba",
       "date": "2026-12-28T17:41:08.000Z",
-      "summary": "Diante do ataque aéreo dos Estados Unidos à Cuba nesta segunda-feira (28), o presidente da Comissão de Relações Exteriores e Defesa Nacional (CRE), senador Nelsinho Trad (PSD-MS), informou que vai conversar com parlamentares dos EUA em busca de mais informaçõe",
+      "summary": "Diante do ataque aéreo dos Estados Unidos a Cuba nesta segunda-feira (28), o presidente da Comissão de Relações Exteriores e Defesa Nacional (CRE), senador Nelsinho Trad (PSD-MS), informou que vai conversar com parlamentares dos EUA em busca de mais informaçõe",
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Da Revolução Cubana à escalada da pressão de Washington: a linha do tempo da rivalidade",
-      "link": "https://www.bbc.com/portuguese/articles/cqm223rk5574o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T17:40:20.000Z",
-      "summary": "Ataque anunciado por Trump é o capítulo mais recente de uma relação marcada por invasão apoiada pela CIA, ameaça de guerra nuclear e mais de seis décadas de embargo",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Indústria de ar-condicionado reverte queda e diz que varejo tem estoque para onda de calor",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/industria-de-ar-condicionado-reverte-queda-e-diz-que-varejo-tem-estoque-para-onda-de-calor.shtml",
-      "date": "2026-12-28T17:37:00.000Z",
-      "summary": "A indústria de ar-condicionado afirma que o varejo está abastecido para suportar a demanda, que já explodiu com o calor deste fim de ano. Leia mais (12/28/2026 - 14h37)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "As imagens da destruição do bombardeio americano",
@@ -347,7 +491,7 @@
       "title": "Vale-cultura já pode ser usado em eventos esportivos",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/vale-cultura-ja-pode-ser-usado-em-eventos-esportivos",
       "date": "2026-12-28T17:32:22.000Z",
-      "summary": "O uso do vale-cultura em eventos esportivos já está valendo. É o que determina a Lei 15.596 de 23/12/2026, sancionada na quarta-feira (23). O vale-cultura oferece um benefício mensal de R$ 50, destinado prioritariamente aos trabalhadores que recebem até cinco ",
+      "summary": "O uso do vale-cultura em eventos esportivos já está valendo. É o que determina a Lei 15.596, de 2026, promulgada na última quarta-feira (23). O vale-cultura oferece um benefício mensal de R$ 50, destinado prioritariamente aos trabalhadores que recebem até cinc",
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
@@ -371,24 +515,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Comissão aprova exigência de socorristas em casas de shows e estabelecimentos de grande circulação",
-      "link": "https://www.camara.leg.br/noticias/1332507-comissao-aprova-exigencia-de-socorristas-em-casas-de-shows-e-estabelecimentos-de-grande-circulacao",
-      "date": "2026-12-28T17:15:00.000Z",
-      "summary": "Projeto de lei segue em análise na Câmara dos Deputados",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "'É patético', diz Guga Chacra sobre justificativa de Trump para atacar Cuba",
-      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/28/patetico-esse-argumento-diz-guga-chacra-sobre-justificativa-de-trump-para-atacar-cuba.ghtml",
-      "date": "2026-12-28T16:57:56.000Z",
-      "summary": "Guga Chacra: 'Absolutamente ninguém acredita que Cuba oferecesse ameaça aos EUA' O argumento do presidente dos Estados Unidos, Donald Trump, de que Cuba representa uma ameaça militar ao país não se sustenta, avalia o comentarista de política internacional da G",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Salário mínimo será de R$ 1.743 em 2027",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027",
       "date": "2026-12-28T16:52:31.000Z",
@@ -396,15 +522,6 @@
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Ataque dos EUA a Cuba: Itamaraty diz que não há registros de brasileiros feridos e que embaixada em Havana funciona normalmente",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/28/ataque-dos-eua-a-cuba-embaixada-do-brasil-em-havana-diz-nao-haver-registros-de-brasileiros-feridos.ghtml",
-      "date": "2026-12-28T16:52:22.000Z",
-      "summary": "O Ministério das Relações Exteriores informou nesta segunda-feira (28) que não há registros de cidadãos brasileiros atingidos pelo ataque militar realizado pelos Estados Unidos contra alvos em Havana, capital de Cuba. À GloboNews, o Itamaraty disse ainda que a",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
     },
     {
       "title": "Quem é Marco Rubio, o arquiteto do cerco de Trump a Cuba",
@@ -425,15 +542,6 @@
       "type": "imprensa"
     },
     {
-      "title": "B3 dá prazo até junho de 2027 para CVC regularizar cotação das ações",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/b3-da-prazo-ate-junho-de-2027-para-cvc-regularizar-cotacao-das-acoes.shtml",
-      "date": "2026-12-28T16:24:00.000Z",
-      "summary": "A CVC Brasil informou nesta segunda-feira que a B3 solicitou que a operadora de turismo divulgue até 9 de junho um cronograma e os procedimentos que serão adotados para enquadrar a cotação das suas ações, que permanecem cotadas abaixo de R$ 1. Leia mais (12/28",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Um ano após protestos no Irã, vítimas ainda buscam justiça",
       "link": "https://www.dw.com/pt-br/um-ano-após-protestos-no-irã-vítimas-ainda-buscam-justiça/a-80307501?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-28T16:20:00.000Z",
@@ -443,79 +551,7 @@
       "type": "imprensa"
     },
     {
-      "title": "BC cria grupo de trabalho para analisar autorização da A5X, nova Bolsa brasileira",
-      "link": "https://www.estadao.com.br/economia/bc-cria-grupo-de-trabalho-para-analisar-autorizacao-da-a5x-nova-bolsa-brasileira/",
-      "date": "2026-12-28T16:01:07.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Calor extremo: Ministério da Saúde reforça orientações para população se proteger; veja quais",
-      "link": "https://g1.globo.com/saude/noticia/2026/12/28/calor-extremo-no-pais-ministerio-da-saude-reforca-orientacoes-para-populacao-se-proteger-veja-quais.ghtml",
-      "date": "2026-12-28T15:21:55.000Z",
-      "summary": "O Ministério da Saúde reforçou nesta segunda-feira (28) as orientações de proteção à saúde diante do avanço de ondas de calor em diferentes regiões do país. Segundo o painel de monitoramento da pasta, 483 municípios estão em alerta para excesso de calor nesta ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "ANPD abre inscrições para concurso com 50 vagas e salário de R$ 17,7 mil",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/anpd-abre-inscricoes-para-concurso-com-50-vagas-e-salario-de-r-177-mil.shtml",
-      "date": "2026-12-28T15:14:00.000Z",
-      "summary": "A ANPD (Agência Nacional de Proteção de Dados) abriu nesta segunda-feira (28) inscrições para concurso público com 50 vagas imediatas e formação de cadastro de reserva para especialista em regulação de proteção de dados. A remuneração inicial é de R$ 17.726,42",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova projeto que concede porte de arma para zootecnista",
-      "link": "https://www.camara.leg.br/noticias/1332490-comissao-aprova-projeto-que-concede-porte-de-arma-para-zootecnista",
-      "date": "2026-12-28T15:01:00.000Z",
-      "summary": "A Câmara dos Deputados continua discutindo o assunto",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Teste revela risco de vazamento de dados no assistente de saúde de IA da Amazon",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/teste-revela-risco-de-vazamento-de-dados-no-assistente-de-saude-de-ia-da-amazon.shtml",
-      "date": "2026-12-28T14:42:00.000Z",
-      "summary": "O assistente de saúde com inteligência artificial da Amazon foi induzido a contornar mecanismos de proteção e expor possíveis vulnerabilidades do sistema, destacando o crescente risco cibernético que agentes de IA representam para empresas que coletam dados se",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Professor apoiado por estudantes vence eleição presidencial na Sérvia",
-      "link": "https://www.dw.com/pt-br/professor-apoiado-por-estudantes-vence-eleição-presidencial-na-sérvia/a-80307468?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-28T13:46:00.000Z",
-      "summary": "Estreante na política, Radomir Saicic conseguiu 85% dos votos em pleito, consolidando avanço de movimento estudantil sobre nacionalistas que dominavam política do país dos Bálcãs.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Focus: mercado financeiro volta a elevar projeção para fechamento da inflação deste ano",
-      "link": "https://www.estadao.com.br/economia/focus-mercado-financeiro-projecao-fechamento-inflacao-2026/",
-      "date": "2026-12-28T13:14:39.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo Lula e México defendem Cuba; Argentina e Colômbia ficam do lado dos EUA: a divisão na América Latina",
-      "link": "https://www.bbc.com/portuguese/articles/cqx22m7ne741o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T12:50:42.000Z",
-      "summary": "Itamaraty pede fim imediato das hostilidades; México, Irã e Rússia também criticam ação, e na Europa há de condenações a apelos por contenção",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dólar oscila e Ibovespa recua em meio às tensões após o ataque dos EUA a Cuba",
+      "title": "Dólar fecha em leve alta, a R$ 5,67, em meio à tensão após ataque dos EUA a Cuba; Ibovespa avança",
       "link": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
       "date": "2026-12-28T12:00:24.000Z",
       "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia american",
@@ -569,39 +605,12 @@
       "type": "oficial"
     },
     {
-      "title": "O histórico de intervenções dos EUA na América Latina",
-      "link": "https://www.dw.com/pt-br/o-histórico-de-intervenções-dos-eua-na-américa-latina/a-75435021?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-28T11:31:00.000Z",
-      "summary": "Recente ataque dos EUA a Cuba é mais um capítulo de uma longa história de intervenções militares e influência política americana na região, que ocorre há mais de 200 anos, com vários exemplos durante a Guerra Fria.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
       "link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
       "date": "2026-12-28T08:00:00.000Z",
       "summary": "'Imposto do Pecado' passa a valer em fevereiro O governo federal sancionou, no dia 16 de dezembro, a Lei nº 15.588/2026, que define as regras de cobrança do Imposto Seletivo, conhecido como \"imposto do pecado\". Criado pela reforma tributária, o imposto busca e",
       "source": "g1",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Conseguir asilo ou cidadania na União Europeia está mais difícil",
-      "link": "https://www.dw.com/pt-br/conseguir-asilo-ou-cidadania-na-união-europeia-está-mais-difícil/a-80302318?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-27T22:54:00.000Z",
-      "summary": "Dez anos depois da crise de refugiados em 2015, maioria dos países da UE aprova menos pedidos de asilo, e ritmo de naturalizações caiu em sete de 18 países.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-26T21:01:29.000Z",
-      "summary": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidência; confira a lista de todos que já foram an",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -621,15 +630,6 @@
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
-    },
-    {
-      "title": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
-      "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T09:49:03.000Z",
-      "summary": "Formação tem, de um lado, a economista Laura Carvalho, da FEA-USP e que trabalhou em campanha de Guilherme Boulos à prefeitura de São Paulo e, de outro, Samuel Pessôa, mais alinhado às demandas do mercado financeiro.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Guterres lembra que milhares de pessoas passarão Natal em países em guerra",
@@ -677,17 +677,16 @@
       "type": "oficial"
     },
     {
-      "title": "Trump ameaça novo ataque a Cuba e diz que 'todas as opções estão na mesa'; acompanhe",
+      "title": "Brasil, México e Canadá pedem que EUA respeitem soberania de Cuba",
       "link": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt?at_medium=RSS&at_campaign=rss",
       "date": null,
-      "summary": "Presidente dos EUA diz que ataque destruiu também o estaleiro naval do porto de Havana, capital da ilha. 'Venceremos', afirmou o vice-ministro de Relações Exteriores de Cuba; siga as atualizações em tempo real e repercussão.",
+      "summary": "Conselho de Segurança da ONU fará reunião de emergência sobre ofensiva a Cuba nesta terça-feira (29/12). Mais cedo, Lula publicou carta afirmando que ataques dos EUA são 'inaceitáveis'",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
     }
   ],
   "errors": [
-    "Dívida R$ (SGS 13761): HTTP 304",
     "feed CNN Brasil: HTTP 404",
     "feed CNN Brasil: HTTP 404"
   ]
