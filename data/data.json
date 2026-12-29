@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29T18:18:49.497Z",
+  "updated": "2026-12-29T23:49:09.781Z",
   "market": {
     "ibov": {
-      "price": 168245.45,
-      "pct": 0.75,
-      "time": "2026-12-29T18:18:40.690Z",
+      "price": 168224.94,
+      "pct": 0.74,
+      "time": "2026-12-29T23:49:03.370Z",
       "history": [
         {
           "d": "2026-11-30",
@@ -84,7 +84,7 @@
         },
         {
           "d": "2026-12-29",
-          "c": 168233.9375
+          "c": 168224.9375
         }
       ]
     },
@@ -141,22 +141,328 @@
   },
   "news": [
     {
-      "title": "PIB da China pode ser US$ 3,5 tri menor do que indicam dados oficiais",
-      "link": "https://www.poder360.com.br/poder-china/pib-da-china-pode-ser-us-35-tri-menor-do-que-indicam-dados-oficiais/",
-      "date": "2026-12-29T18:15:48.000Z",
-      "summary": "Consultoria Rhodium Group projeta PIB chinês de US$ 18,5 trilhões em 2026 com base nas estimativas de crescimento dos últimos 5 anos",
+      "title": "Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/29/lula-liga-para-o-presidente-de-cuba-para-tratar-do-ataque-militar-dos-eua.ghtml",
+      "date": "2026-12-29T23:42:49.000Z",
+      "summary": "O presidente do Brasil, Luiz Inácio Lula da Silva, discursa durante a terceira sessão plenária e almoço de trabalho da Cúpula de Líderes do G20 no resort Trump National Doral Miami em Doral, Flórida, em 15 de dezembro de 2026 Mandel NGAN / POOL / AFP O preside",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bráulio Borges desiste de ocupar cargo na equipe de Trabuco na Fazenda",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/braulio-borges-desiste-de-ocupar-cargo-na-equipe-de-trabuco-na-fazenda.shtml",
+      "date": "2026-12-29T23:20:00.000Z",
+      "summary": "O economista Bráulio Borges desistiu de ocupar o cargo de secretário-adjunto de Política Econômica do Ministério da Fazenda, para o qual havia sido indicado na equipe do chefe da pasta, Luiz Carlos Trabuco. A informação foi confirmada por pessoas ligadas à pas",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "PT mineiro abre comissão para apurar falas de Pedro Rousseff sobre maioridade penal",
+      "link": "https://www.estadao.com.br/politica/pt-mineiro-abre-comissao-para-apurar-falas-de-pedro-rousseff-pt-mg-sobre-maioridade-penal/",
+      "date": "2026-12-29T23:00:08.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ações de Trump inauguram novos ‘tempos ásperos’ para Lula e para a América Latina",
+      "link": "https://www.estadao.com.br/politica/marcelo-godoy/acoes-de-trump-inauguram-novos-tempos-asperos-para-lula-e-para-a-america-latina/",
+      "date": "2026-12-29T23:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Já ouvi esse discurso",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/ja-ouvi-esse-discurso/",
+      "date": "2026-12-29T23:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Home office: 142 vagas para trabalho remoto [29/12]",
+      "link": "https://www.estadao.com.br/tecmundo/home-office-142-vagas-para-trabalho-remoto-2912/",
+      "date": "2026-12-29T23:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml",
+      "date": "2026-12-29T22:53:00.000Z",
+      "summary": "O presidente Luiz Inácio Lula da Silva (PT) convidou Jorge Viana para o Ministério do Meio Ambiente. O PC do B, que chegou a ser cotado para a vaga, ficará com o Ministério do Empreendedorismo. A presidente da sigla, Luciana Santos, deixará o Ministério de Ciê",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mudança climática custou 2,5 bilhões de libras à economia de Londres no último verão",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/mudanca-climatica-custou-25-bilhoes-de-libras-a-economia-de-londres-no-ultimo-verao.shtml",
+      "date": "2026-12-29T22:50:00.000Z",
+      "summary": "A mudança climática custou mais de 2,5 bilhões de libras (R$ 18 bi) à economia de Londres ao longo do último verão do hemisfério norte, alertou o prefeito da cidade, Sadiq Khan. As perdas devem aumentar caso a capital não se torne mais resiliente a fenômenos m",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "'Que levem junto o presidente', diz Pedro Rousseff sobre processo disciplinar aberto pelo PT",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/que-levem-junto-o-presidente-diz-pedro-rousseff-sobre-processo-disciplinar-aberto-pelo-pt.shtml",
+      "date": "2026-12-29T22:32:00.000Z",
+      "summary": "Em resposta à decisão do PT de Minas Gerais de abrir um processo na Comissão de Ética da legenda, o vereador e deputado federal eleito Pedro Rousseff (PT-MG) reafirmou a posição em defesa da redução da maioridade penal. E disse que, se quiserem levá-lo ao cons",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "STF acaba com auxílio-reforço escolar para servidores da Assembleia do Rio",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/stf-acaba-com-auxilio-reforco-escolar-para-servidores-da-assembleia-do-rio/",
+      "date": "2026-12-29T22:30:03.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trump reúne líderes das Américas após ataque a Cuba",
+      "link": "https://www.poder360.com.br/poder-internacional/trump-reune-lideres-das-americas-apos-ataque-a-cuba/",
+      "date": "2026-12-29T22:20:46.000Z",
+      "summary": "Jantar do Escudo das Américas será realizado em Mar-a-Lago; 6 presidentes e primeiros-ministros confirmaram presença",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Cuba diz que Forças Armadas estão em “plena prontidão” para combate",
-      "link": "https://www.poder360.com.br/poder-internacional/cuba-diz-que-forcas-armadas-estao-em-plena-prontidao-para-combate/",
-      "date": "2026-12-29T18:14:17.000Z",
-      "summary": "Embaixador Ernesto Soberón Guzmán afirma que país está preparado para defender seu território de novas ofensivas dos EUA",
+      "title": "Lula escolhe comandante do Exército para Gabinete de Segurança Institucional",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-escolhe-comandante-do-exercito-para-gabinete-de-seguranca-institucional.shtml",
+      "date": "2026-12-29T22:17:00.000Z",
+      "summary": "O presidente Lula (PT) escolheu o comandante do Exército, Tomás Paiva, para chefiar o GSI (Gabinete de Segurança Institucional), órgão responsável pela segurança da Presidência e suporte militar ao poder Executivo. Leia mais (12/29/2026 - 19h17)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "2026 foi o maior ano da história da inteligência artificial (até agora)",
+      "link": "https://www.estadao.com.br/economia/alexandre-chiavegatto-filho/2026-maior-ano-historia-inteligencia-artificial-ate-agora/",
+      "date": "2026-12-29T22:10:43.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "CEOs de empresas de IA irão depor ao Congresso dos EUA",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/ceos-de-empresas-de-ia-irao-depor-ao-congresso-dos-eua.shtml",
+      "date": "2026-12-29T22:10:00.000Z",
+      "summary": "Os CEOs das principais empresas de inteligência artificial dos Estados Unidos, incluindo Elon Musk, Sam Altman e Dario Amodei, prestarão depoimento perante o Congresso em 9 de fevereiro, em um primeiro teste de quão rigorosamente a nova maioria democrata prete",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bráulio Borges desiste de cargo na equipe de Trabuco",
+      "link": "https://www.poder360.com.br/poder-governo/braulio-borges-desiste-de-cargo-na-equipe-de-trabuco/",
+      "date": "2026-12-29T21:52:57.000Z",
+      "summary": "Economista havia sido anunciado para a Secretaria de Política Econômica; Vilma Pinto deve assumir a função",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
+    },
+    {
+      "title": "Hacker copia código de modelos de IA de ponta do Google em ataque cibernético",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/hacker-copia-codigo-de-modelos-de-ia-de-ponta-do-google-em-ataque-cibernetico.shtml",
+      "date": "2026-12-29T21:50:00.000Z",
+      "summary": "O FBI está investigando um ataque cibernético contra o Google, no qual um hacker roubou códigos de dois dos modelos de inteligência artificial mais avançados da empresa. A situação expõe a vulnerabilidade das maiores empresas de tecnologia do mundo a violações",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Vetada inclusão da equoterapia entre práticas terapêuticas do SUS; prática já é oferecida como reabilitação",
+      "link": "https://www.camara.leg.br/noticias/1332779-vetada-inclusao-da-equoterapia-entre-praticas-terapeuticas-do-sus-pratica-ja-e-oferecida-como-reabilitacao",
+      "date": "2026-12-29T21:47:00.000Z",
+      "summary": "Veto presidencial a projeto de lei ainda será analisado pelo Congresso",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Quem é Rossano Maranhão, executivo que volta ao comando do Banco do Brasil",
+      "link": "https://www.estadao.com.br/economia/quem-e-rossano-maranhao-executivo-que-volta-ao-comando-do-banco-do-brasil/",
+      "date": "2026-12-29T21:46:47.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula pede aplicação da Lei da Reciprocidade contra a Europa",
+      "link": "https://www.poder360.com.br/poder-governo/governo-lula-pede-aplicacao-da-lei-da-reciprocidade-contra-a-europa/",
+      "date": "2026-12-29T21:38:36.000Z",
+      "summary": "Medida é resposta às restrições do bloco às exportações de carne de aves e mel",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "João Paulo Cunha herdará gabinete de Aécio Neves em ala de ex-presidentes da Câmara",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/joao-paulo-cunha-herdara-gabinete-de-aecio-neves-em-ala-de-ex-presidentes-da-camara.shtml",
+      "date": "2026-12-29T21:30:00.000Z",
+      "summary": "O deputado eleito e ex-presidente da Câmara João Paulo Cunha (PT-SP) vai herdar o gabinete do deputado federal Aécio Neves (PSDB-MG). Leia mais (12/29/2026 - 18h30)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Kassab anuncia nomes para equipe do Ministério das Cidades",
+      "link": "https://www.poder360.com.br/poder-governo/kassab-anuncia-nomes-para-equipe-do-ministerio-das-cidades/",
+      "date": "2026-12-29T21:22:26.000Z",
+      "summary": "Presidente nacional do PSD assume em 6 de janeiro de 2027 e ainda define os demais integrantes da gestão",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Posse Presidencial: as tradições da cerimônia; assista",
+      "link": "https://www.camara.leg.br/noticias/1333267-posse-presidencial-as-tradicoes-da-cerimonia-assista",
+      "date": "2026-12-29T21:16:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Faixa Presidencial: histórias e curiosidades de um símbolo do poder; assista",
+      "link": "https://www.camara.leg.br/noticias/1333255-faixa-presidencial-historias-e-curiosidades-de-um-simbolo-do-poder-assista",
+      "date": "2026-12-29T21:02:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Entenda por que a posse presidencial mudou de data",
+      "link": "https://www.camara.leg.br/noticias/1332473-entenda-por-que-a-posse-presidencial-mudou-de-data",
+      "date": "2026-12-29T20:56:00.000Z",
+      "summary": "Mudança aprovada pelo Congresso em 2021 busca facilitar a participação de autoridades nacionais e estrangeiras nas cerimônias",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Kassab define nomes para o Ministério das Cidades com ex-prefeitos do interior de SP",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/29/kassab-define-nomes-para-o-ministerio-das-cidades-com-ex-prefeitos-do-interior-de-sp.ghtml",
+      "date": "2026-12-29T20:43:27.000Z",
+      "summary": "O presidente Nacional do PSD, Gilberto Kassab, e o presidente reeleito Lula (PT). Montagem/g1/Reprodução/GloboNews/Marcelo Camargo/Agência Brasil O presidente nacional do PSD, Gilberto Kassab, anunciou nesta terça-feira (29) os primeiros nomes que vão compor a",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão de Constituição e Justiça aprova divulgação ampla dos direitos da Política Nacional de Cuidados",
+      "link": "https://www.camara.leg.br/noticias/1332971-comissao-de-constituicao-e-justica-aprova-divulgacao-ampla-dos-direitos-da-politica-nacional-de-cuidados",
+      "date": "2026-12-29T20:09:00.000Z",
+      "summary": "Projeto de lei ainda será analisado pelo Senado Federal",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Os cubanos em Miami que comemoram ataque dos EUA a Cuba, apesar das dúvidas sobre o que vem a seguir",
+      "link": "https://www.bbc.com/portuguese/articles/c8lyyz3wr417o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-29T20:02:54.000Z",
+      "summary": "A Pequena Havana de Miami, nos Estados Unidos, ficou repleta de pessoas que se reuniram para comemorar o ataque norte-americano contra Cuba desta segunda-feira (28/12). Mas também houve aqueles que rejeitaram a ideia de uma eventual guerra contra a ilha caribe",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo pede aplicação de Lei da Reciprocidade contra UE por barreiras ao agro brasileiro",
+      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/29/governo-pede-aplicacao-de-lei-da-reciprocidade-contra-ue-por-barreiras-ao-agro-brasileiro.ghtml",
+      "date": "2026-12-29T19:50:28.000Z",
+      "summary": "Exportação da carne de frango Reuters O governo brasileiro pediu, na segunda-feira (28), ao Comitê Interministerial de Negociação e Contramedidas Econômicas e Comerciais o início do processo para aplicar a Lei da Reciprocidade Econômica contra a União Europeia",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Comissão de Constituição e Justiça aprova garantia de pagamento a profissionais de saúde em parcerias com Organizações Sociais",
+      "link": "https://www.camara.leg.br/noticias/1332980-comissao-de-constituicao-e-justica-aprova-garantia-de-pagamento-a-profissionais-de-saude-em-parcerias-com-organizacoes-sociais",
+      "date": "2026-12-29T19:14:00.000Z",
+      "summary": "Projeto de lei ainda será analisado pelo Senado Federal",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
+      "date": "2026-12-29T19:12:20.000Z",
+      "summary": "Rossano Maranhão Pinto Sergio Zacchi/Valor Econômico O Banco do Brasil confirmou na tarde desta terça-feira (29) que recebeu a indicação do presidente Luiz Inácio Lula da Silva (PT) para Rossano Maranhão assumir a presidência do banco. Ele já presidiu o banco ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alemanha quebra recorde de exportações de armas em 2026",
+      "link": "https://www.dw.com/pt-br/alemanha-quebra-recorde-de-exportações-de-armas-em-2026/a-80316863?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-29T19:03:00.000Z",
+      "summary": "Governo autorizou vendas de 20,71 bilhões de euros, quase 55% a mais que o recorde anterior de 13,4 bilhões de euros em 2024. Ministro do Exterior defende negócios: \"É um toma lá, dá cá.\"",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Movimento Roraimeira é reconhecido como manifestação da cultura nacional",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/movimento-roraimeira-e-reconhecido-como-manifestacao-da-cultura-nacional",
+      "date": "2026-12-29T18:37:36.000Z",
+      "summary": "O presidente da República, Luiz Inácio Lula da Silva, sancionou nesta segunda-feira (28) a Lei 15.604, de 2026, que reconhece o Movimento Cultural Roraimeira, como manifestação da cultura nacional. Surgido na década de 1980, o movimento artístico tem como obje",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Morre Carlos Alberto Serpa de Oliveira, fundador da Fundação Cesgranrio",
+      "link": "https://g1.globo.com/trabalho-e-carreira/concursos/noticia/2026/12/29/morre-carlos-alberto-serpa-de-oliveira-fundador-da-fundacao-cesgranrio.ghtml",
+      "date": "2026-12-29T18:34:32.000Z",
+      "summary": "Carlos Alberto Serpa de Oliveira, fundador da Fundação Cesgranrio Cesgranrio Morreu nesta terça-feira (29), aos 84 anos, o professor Carlos Alberto Serpa de Oliveira, fundador da Fundação Cesgranrio e um dos responsáveis pela implantação do vestibular unificad",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Relatório da PF diz que extradição de espião russo preso no Brasil foi ‘exfiltração’ de agente a serviço da Rússia",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/29/relatorio-da-pf-diz-que-extradicao-de-russo-preso-no-brasil-foi-exfiltracao-de-agente-a-servico-da-russia.ghtml",
+      "date": "2026-12-29T18:29:36.000Z",
+      "summary": "Um relatório da Polícia Federal concluiu que a extradição do russo Sergey Vladimirovich Cherkasov, realizada no domingo (27), seria, na verdade, um processo de exfiltração, ou seja, a retirada do Brasil de um espião a serviço do governo da Rússia. Cherkasov, q",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas",
+      "date": "2026-12-29T18:16:55.000Z",
+      "summary": "O Sistema Único de Saúde (SUS) deverá distribuir obrigatoriamente cordões de fita com desenhos de girassóis para identificar pessoas com deficiências ocultas. É o que determina a Lei 15.602, de 2026, publicada no Diário Oficial da União desta terça-feira (29).",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Lei garante fala da defesa no julgamento de habeas corpus",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+      "date": "2026-12-29T18:15:14.000Z",
+      "summary": "O direito à sustentação oral (fala da defesa aos juízes antes da decisão) no julgamento de habeas corpus agora é garantido na legislação. A regra está em lei publicada nesta terça-feira (29), no Diário Oficial da União. O habeas corpus é uma ação judicial dest",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
     },
     {
       "title": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
@@ -168,103 +474,13 @@
       "type": "oficial"
     },
     {
-      "title": "Mudança no Estatuto do Aprendiz pode ampliar informalidade e dificultar contratações, diz CIEE",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/mudanca-no-estatuto-do-aprendiz-pode-ampliar-informalidade-e-dificultar-contratacoes-diz-ciee.shtml",
-      "date": "2026-12-29T18:00:00.000Z",
-      "summary": "A sanção da emenda 16 ao Estatuto do Aprendiz pode provocar um apagão de mão de obra, além de empurrar jovens para a informalidade e o crime, segundo Humberto Casagrande, presidente do CIEE (Centro de Integração Empresa-Escola). Leia mais (12/29/2026 - 15h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Conta de luz alta no verão? Veja seis formas de gastar menos com ar-condicionado",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/conta-de-luz-alta-no-verao-veja-seis-formas-de-gastar-menos-com-ar-condicionado.shtml",
-      "date": "2026-12-29T18:00:00.000Z",
-      "summary": "Com a onda de calor deste verão, intensificada pelo El Niño, o ar-condicionado passa mais tempo ligado e pode encarecer a conta de luz. Alguns cuidados, porém, ajudam a reduzir o consumo sem abrir mão do aparelho. Leia mais (12/29/2026 - 15h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Prorrogada até 2031 isenção de taxa de navegação de carga no Norte e Nordeste",
+      "title": "Prorrogada até 2027 isenção de taxa de navegação de carga no Norte e Nordeste",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
       "date": "2026-12-29T17:56:32.000Z",
-      "summary": "Foi publicada nesta terça-feira (29) a lei que prorroga para até 31 de dezembro de 2031 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A isenção reduz os custos logísticos e estimula a competitividade da navegação fluvia",
+      "summary": "Foi publicada nesta terça-feira (29) a lei que prorroga para até 8 de janeiro de 2027 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A isenção reduz os custos logísticos e estimula a competitividade da navegação fluvial ",
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Em reunião da ONU, Cuba pede reação do Conselho de Segurança",
-      "link": "https://www.poder360.com.br/poder-internacional/em-reuniao-da-onu-cuba-pede-reacao-do-conselho-de-seguranca/",
-      "date": "2026-12-29T17:55:55.000Z",
-      "summary": "Embaixador Ernesto Soberón Guzmán cobra ação contra novas ofensivas dos EUA e nega que ilha tenha armas para atacar o país",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula convida Luciana Santos, atual ministra da Ciência e Tecnologia, para assumir Ministério do Empreendedorismo",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/lula-convida-luciana-santos-atual-ministra-da-ciencia-e-tecnologia-para-assumir-ministerio-do-empreendedorismo.ghtml",
-      "date": "2026-12-29T17:55:21.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) convidou a atual ministra de Ciência e Tecnologia, Luciana Santos, para ocupar o Ministério do Empreendedorismo no seu quarto mandato, que se inicia em 5 de janeiro de 2027. Ela representa o PCdoB na base de apoio do",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Audo Faleiro indica Juliana Bendetti como chefe de gabinete no Itamaraty",
-      "link": "https://www.poder360.com.br/poder-governo/audo-faleiro-indica-juliana-bendetti-como-chefe-de-gabinete-no-itamaraty/",
-      "date": "2026-12-29T17:52:52.000Z",
-      "summary": "Diplomata é assessora especial de Lula e já ocupou cargos no Itamaraty e em representações brasileiras no exterior",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei garante benefício social a trabalhador contratado por safra",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-beneficio-social-a-trabalhador-contratado-por-safra",
-      "date": "2026-12-29T17:46:40.000Z",
-      "summary": "A remuneração dos trabalhadores contratados por safra não será considerada no cálculo da renda familiar mensal para manutenção de benefícios sociais. A medida está prevista na Lei 15.600, de 2026, publicada no Diário Oficial da União (DOU) desta terça-feira (2",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Toledo, no Paraná, recebe título de capital nacional da proteína animal",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/toledo-no-parana-recebe-titulo-de-capital-nacional-da-proteina-animal",
-      "date": "2026-12-29T17:44:15.000Z",
-      "summary": "Foi publicada no Diário Oficial da União desta terça-feira (29) a Lei 15.608, que dá ao município de Toledo, localizado no oeste paranaense, o título de Capital Nacional da Proteína Animal. A norma teve origem no PL 2.298/2024, projeto de lei apresentado pelo ",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Gilmar dá 15 dias para Tribunal de Contas do Distrito Federal explicar pagamento de penduricalhos",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/gilmar-da-15-dias-para-tribunal-de-contas-do-distrito-federal-explicar-pagamento-de-penduricalhos.shtml",
-      "date": "2026-12-29T17:43:00.000Z",
-      "summary": "O ministro Gilmar Mendes, do STF (Supremo Tribunal Federal), determinou que o TCDF (Tribunal de Contas do Distrito Federal) e o MPCDF (Ministério Público de Contas do Distrito Federal) expliquem, em 15 dias, o pagamento de penduricalhos por acúmulo de funções.",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Contas públicas têm déficit de R$ 47 bilhões no ano até novembro, melhor resultado de Lula 3",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/contas-publicas-tem-deficit-de-r-47-bilhoes-no-ano-ate-novembro-melhor-resultado-de-lula-3.shtml",
-      "date": "2026-12-29T17:40:00.000Z",
-      "summary": "As contas do governo central acumulam um déficit de R$ 47,04 bilhões no ano até novembro de 2026, informou nesta terça-feira (29) o Tesouro Nacional. O resultado é o melhor para o período desde 2022, quando houve saldo positivo de R$ 54,1 bilhões, em valores j",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Brasil diz na ONU que justificativa dos EUA para ataque a Cuba é 'ficção'",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/29/brasil-diz-na-onu-que-justificativa-dos-eua-para-ataque-a-cuba-e-ficcao.ghtml",
-      "date": "2026-12-29T17:38:00.000Z",
-      "summary": "O embaixador do Brasil na Organização das Nações Unidas (ONU), Sérgio Danese, afirmou nesta terça-feira (29) que a justificativa apresentada pelos Estados Unidos para o ataque militar contra Cuba parece ser, \"para dizer o mínimo, uma ficção\". A declaração foi ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
     },
     {
       "title": "Contas do governo têm déficit de R$ 9 bilhões em novembro, melhor saldo para o mês em dois anos",
@@ -272,97 +488,7 @@
       "date": "2026-12-29T17:36:17.000Z",
       "summary": "Fachada do Ministério da Fazenda, na Esplanada dos Ministérios Bianca Marinho/G1 As contas do governo registraram um déficit primário de R$ 9,06 bilhões em novembro, informou Tesouro Nacional nesta terça-feira (29). 🔎 O déficit primário ocorre quando as recei",
       "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alcolumbre aumenta auxílio-moradia do Senado em 90%, reajusta cota e permite gasto com IA",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/alcolumbre-aumenta-auxilio-moradia-do-senado-em-90-reajusta-cota-e-permite-gasto-com-ia.shtml",
-      "date": "2026-12-29T17:35:00.000Z",
-      "summary": "O presidente do Senado, Davi Alcolumbre (União Brasil-AP), determinou que o valor do auxílio-moradia pago aos senadores praticamente dobre a partir de fevereiro de 2027, passando dos atuais R$ 5,5 mil para R$ 10,5 mil. Leia mais (12/29/2026 - 14h35)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei garante assistência integral pelo SUS a vítimas de queimaduras",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
-      "date": "2026-12-29T17:30:56.000Z",
-      "summary": "Vítimas de queimaduras terão direito a tratamento integral pelo Sistema Único de Saúde (SUS), incluindo o cuidado com sequelas de qualquer natureza. É o que prevê uma lei publicada nesta terça-feira (29) no Diário Oficial da União, com dois vetos. A norma asse",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Volume de fusões e aquisições supera US$ 5,1 trilhões em 2026, pela segunda vez na história",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/volume-de-fusoes-e-aquisicoes-supera-us-51-trilhoes-em-2026-pela-segunda-vez-na-historia.shtml",
-      "date": "2026-12-29T17:24:00.000Z",
-      "summary": "O volume de fusões e aquisições superou US$ 5,1 trilhões em 2026, pela segunda vez na história, à medida que as empresas americanas aproveitaram a revolução da IA e um ambiente antitruste favorável em Washington para levar adiante uma sucessão de transações bi",
-      "source": "Folha",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula bate o martelo, escolhe Marco Aurélio para Justiça e comunica decisão a atual ministro",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/lula-bate-o-martelo-escolhe-marco-aurelio-para-justica-e-comunica-decisao-a-atual-ministro.shtml",
-      "date": "2026-12-29T17:23:00.000Z",
-      "summary": "O presidente Lula bateu o martelo e o advogado e coordenador do grupo Prerrogativas, Marco Aurélio Carvalho, será o futuro ministro da Justiça no Lula 4. O convite foi feito há dez dias, mas mantido sob sigilo até que Lula informasse a decisão ao atual ocupant",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Camilo Santana anuncia Chagas Vieira e Gilberto Carvalho para a equipe da Casa Civil",
-      "link": "https://www.estadao.com.br/politica/camilo-santana-anuncia-chagas-vieira-e-gilberto-carvalho-para-a-equipe-da-casa-civil/",
-      "date": "2026-12-29T17:20:19.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Governo Lula oferece Sebrae ao Podemos e avalia mais espaços para fechar aliança",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/governo-lula-oferece-sebrae-ao-podemos-e-avalia-mais-espacos-para-fechar-alianca.shtml",
-      "date": "2026-12-29T16:53:00.000Z",
-      "summary": "Emissários do presidente Luiz Inácio Lula da Silva (PT) confirmaram à cúpula do Podemos que o partido terá o comando do Sebrae (Serviço Brasileiro de Apoio às Micro e Pequenas Empresas). Dessa forma, a bancada da legenda no Congresso Nacional vai se aliar ao P",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "MPF vê riscos ao combate a lavagem de dinheiro em PL sobre discriminação de políticos por bancos",
-      "link": "https://www.estadao.com.br/politica/ministerio-publico-federal-aponta-riscos-em-pl-sobre-discriminacao-de-politicos-por-bancos-nprp/",
-      "date": "2026-12-29T16:42:27.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão de Constituição e Justiça aprova programa de certificação do artesanato brasileiro",
-      "link": "https://www.camara.leg.br/noticias/1332975-comissao-de-constituicao-e-justica-aprova-programa-de-certificacao-do-artesanato-brasileiro",
-      "date": "2026-12-29T16:41:00.000Z",
-      "summary": "Caso não haja recurso para votação no plenário, o projeto pode seguir para sanção presidencial",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Alcolumbre aumenta auxílio-moradia e cota parlamentar para senadores a partir de 2027",
-      "link": "https://www.estadao.com.br/politica/alcolumbre-aumenta-auxilio-moradia-e-cota-parlamentar-para-senadores-a-partir-de-2027/",
-      "date": "2026-12-29T16:40:33.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ex-presidente José Sarney se mantém estável e médicos “falam em deixar a UTI”, diz assessoria",
-      "link": "https://www.estadao.com.br/politica/ex-presidente-jose-sarney-se-mantem-estavel-e-medicos-falam-em-deixar-a-uti-diz-assessoria-nprp/",
-      "date": "2026-12-29T16:37:29.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -375,33 +501,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Ações do Banco do Brasil sobem com expectativa de mudança no comando",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-banco-do-brasil-sobem-com-expectativa-de-mudanca-no-comando.ghtml",
-      "date": "2026-12-29T16:27:34.000Z",
-      "summary": "Agora no g1 As ações do Banco do Brasil (BB) subiam mais de 1% nesta terça-feira (29), registrando o melhor desempenho entre os bancos que compõem o Ibovespa, principal índice da bolsa brasileira. A alta ocorre em meio à expectativa de que uma mudança no coman",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cotado para o Ministério da Justiça, Marco Aurélio Carvalho terá desafio de articular reforma do Judiciário se assumir pasta",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/29/cotado-para-o-ministerio-da-justica-marco-aurelio-carvalho-tera-desafio-de-articular-reforma-do-judiciario-se-assumir-pasta.ghtml",
-      "date": "2026-12-29T16:18:49.000Z",
-      "summary": "O advogado Marco Aurélio de Carvalho é visto como nome certo para assumir o Ministério da Justiça no quarto mandato do presidente Lula. Interlocutores afirmam que uma primeira conversa reservada ocorreu com o presidente, na semana passada. A expectativa é que ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "‘Política pública está sendo desconstruída’, diz presidente do CIEE sobre Estatuto do Aprendiz",
-      "link": "https://www.estadao.com.br/economia/ciee-presidente-estatuto-do-aprendiz/",
-      "date": "2026-12-29T16:16:25.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Por que a economia de Cuba está em colapso",
       "link": "https://www.dw.com/pt-br/por-que-a-economia-de-cuba-está-em-colapso/a-80316086?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-29T15:42:00.000Z",
@@ -409,15 +508,6 @@
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
-    },
-    {
-      "title": "Comissão aprova projeto que exige detalhamento de gastos orçamentários com crianças e adolescentes",
-      "link": "https://www.camara.leg.br/noticias/1333127-comissao-aprova-projeto-que-exige-detalhamento-de-gastos-orcamentarios-com-criancas-e-adolescentes",
-      "date": "2026-12-29T15:39:00.000Z",
-      "summary": "A Câmara dos Deputados continua discutindo o assunto",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
     },
     {
       "title": "Por que a Presidência da França já não tem o poder de outros tempos",
@@ -429,51 +519,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Governo veta projeto que proíbe alterações no texto da Bíblia",
-      "link": "https://www.camara.leg.br/noticias/1333035-governo-veta-projeto-que-proibe-alteracoes-no-texto-da-biblia",
-      "date": "2026-12-29T15:26:00.000Z",
-      "summary": "Deputados e senadores ainda podem derrubar o veto presidencial",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Ações do Magazine Luiza despencam mais de 11% após empresa negar negociações com gigante chinesa",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/29/acoes-do-magazine-luiza-despencam-mais-de-10percent-apos-empresa-negar-negociacoes-com-gigante-chinesa.ghtml",
-      "date": "2026-12-29T15:09:01.000Z",
-      "summary": "As ações do Magazine Luiza caíam mais de 11% nesta terça-feira (29), após a varejista negar que esteja negociando a venda de parte da empresa ao grupo chinês de comércio eletrônico JD. Por volta das 14h, as ações recuavam 11,92%, a R$ 8,87, registrando o pior ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Café: consumo volta a subir no Brasil após queda dos preços; quadro deve seguir favorável em 2027",
-      "link": "https://www.estadao.com.br/economia/agronegocios/cafe-consumo-sobe-apos-queda-precos/",
-      "date": "2026-12-29T15:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Banco Central vai exigir autorização prévia para oferecer empréstimo no PIX",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/29/banco-central-vai-exigir-autorizacao-previa-para-oferecer-emprestimo-no-pix.ghtml",
-      "date": "2026-12-29T14:55:53.000Z",
-      "summary": "Agora no g1 O Banco Central (BC) divulgou nesta segunda-feira (28) novas regras para a oferta de empréstimos na hora de fazer um PIX. As instituições terão de pedir autorização antes de exibir essas ofertas e informar quanto o cliente vai pagar se contratar o ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
-      "link": "https://www.camara.leg.br/noticias/1332773-lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular",
-      "date": "2026-12-29T14:03:00.000Z",
-      "summary": "Norma foi promulgada após Congresso derrubar o veto presidencial a projeto",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Milhares protestam na Europa contra ataque dos EUA a Cuba",
       "link": "https://www.dw.com/pt-br/milhares-protestam-na-europa-contra-ataque-dos-eua-a-cuba/a-80313522?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-29T13:17:00.000Z",
@@ -483,22 +528,13 @@
       "type": "imprensa"
     },
     {
-      "title": "Comissão aprova projeto que criminaliza conteúdo sexual criado por IA sem autorização",
-      "link": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao",
-      "date": "2026-12-29T12:51:00.000Z",
-      "summary": "Texto ainda será analisado pelo Plenário da Câmara",
-      "source": "Agência Câmara",
-      "cat": "politica",
+      "title": "Chefe da ONU diz que \"força da lei\" deve prevalecer na crise entre EUA e Cuba",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855266",
+      "date": "2026-12-29T12:00:00.000Z",
+      "summary": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade agora é evitar novos confrontos e proteger a população cubana.",
+      "source": "ONU News",
+      "cat": "internacional",
       "type": "oficial"
-    },
-    {
-      "title": "Taxa de desemprego fica em 5% no trimestre encerrado em novembro, menor nível da série histórica",
-      "link": "https://www.estadao.com.br/economia/taxa-de-desemprego-ibge-pnad-continua-novembro-2026/",
-      "date": "2026-12-29T12:14:50.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Putin admite que míssil russo entrou no espaço aéreo finlandês",
@@ -510,46 +546,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Sabor regional: proximidade da 99Food com restaurantes aquece delivery no Brasil",
-      "link": "https://www.estadao.com.br/economia/sabor-regional-proximidade-da-99food-com-restaurantes-aquece-delivery-no-brasil/",
-      "date": "2026-12-29T11:01:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Conselho de Segurança faz reunião de emergência sobre Cuba",
-      "link": "https://www.dw.com/pt-br/conselho-de-segurança-faz-reunião-de-emergência-sobre-cuba/live-80303215?maca=bra-rss-br-all-1030-xml-mrss",
+      "title": "Reunião do Conselho de Segurança sobre Cuba termina sem ação concreta",
+      "link": "https://www.dw.com/pt-br/reunião-do-conselho-de-segurança-sobre-cuba-termina-sem-ação-concreta/live-80303215?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-29T08:11:00.000Z",
-      "summary": "China e Rússia, dois membros permanentes do Conselho, solicitaram a reunião devido ao \"uso ilegal da força pelos EUA contra Cuba\".",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump conseguirá mudar regime de Cuba com bombardeios?",
-      "link": "https://www.bbc.com/portuguese/articles/ckqxx0rjz4z7o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T23:19:13.000Z",
-      "summary": "A justificativa do presidente americano para o ataque será colocada à prova nas próximas semanas, escreve Daniel Bush, correspondente da BBC em Washington.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei preserva incentivos fiscais à cultura, ao audiovisual e ao esporte",
-      "link": "https://www.camara.leg.br/noticias/1332629-lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
-      "date": "2026-12-28T22:01:00.000Z",
-      "summary": "Norma também trata da tributação de projetos culturais, passagens aéreas, saúde e reciclagem",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Número de palestinos mortos na Faixa de Gaza cruza marca de 75 mil",
-      "link": "https://www.dw.com/pt-br/número-de-palestinos-mortos-na-faixa-de-gaza-cruza-marca-de-75-mil/a-80311021?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-28T21:18:00.000Z",
-      "summary": "Marca foi atingida após a confirmação da morte de um profissional de saúde palestino. Segundo o Ministério da Saúde de Gaza, ligado ao Hamas, 1.849 palestinos foram mortos por Israel desde entrada em vigor de cessar-fogo",
+      "summary": "Apesar da ampla condenação às ações dos Estados Unidos, a sessão de emergência do Conselho de Segurança não resultou em nenhuma decisão concreta.",
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -618,6 +618,15 @@
       "type": "imprensa"
     },
     {
+      "title": "‘Segurança mantém bancos dois passos atrás na IA com clientes’, diz diretor da Febraban",
+      "link": "https://www.estadao.com.br/economia/seguranca-mantem-bancos-dois-passos-atras-na-ia-com-clientes-diz-diretor-da-febraban/",
+      "date": "2026-12-24T14:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
       "title": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
       "date": "2026-12-24T12:00:00.000Z",
@@ -643,15 +652,6 @@
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
-    },
-    {
-      "title": "Guterres lembra que milhares de pessoas passarão Natal em países em guerra",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855239",
-      "date": "2026-12-23T12:00:00.000Z",
-      "summary": "Líder da ONU descreve situações deploráveis de frio, fome e medo que assola populações acuadas por conflitos ao redor do globo; ele pediu ações concretas pela paz nesta época do ano e após; ao ser perguntado, disse ter \"ótima impressão\" de Catherine Pollard, i",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
     },
     {
       "title": "BC comunica ocorrência em instituição",
@@ -690,10 +690,10 @@
       "type": "oficial"
     },
     {
-      "title": "Ataque a Cuba: China e Rússia chamam ofensiva dos EUA de 'ilegal' e embaixador americano defende Trump na ONU",
+      "title": "Ataque a Cuba: Brasil, Rússia, China e França se unem para criticar EUA na ONU; Washington defende ofensiva",
       "link": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
       "date": null,
-      "summary": "Encontro foi solicitado por China e Rússia para discutir ação militar ordenada por Trump. Escudo das Américas, grupo convocado por Trump, também tem encontro previsto para esta terça-feira, dia seguinte da ofensiva norte-americana que destruiu instalações mili",
+      "summary": "Na reunião do Conselho de Segurança da ONU, representante dos EUA defendeu a decisão de Trump, afirmando que o presidente agiu \"corretamente\" diante de uma \"crescente ameaça militar ofensiva\". Representante de Cuba classificou a justificativa americana como \"t",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -701,7 +701,6 @@
   ],
   "errors": [
     "feed CNN Brasil: HTTP 404",
-    "feed CNN Brasil: HTTP 404",
-    "feed Planalto (governo): HTTP 429"
+    "feed CNN Brasil: HTTP 404"
   ]
 }
