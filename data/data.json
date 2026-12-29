@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-29T02:51:41.326Z",
+  "updated": "2026-12-29T10:39:48.073Z",
   "market": {
     "ibov": {
       "price": 166996.88,
       "pct": 0.01,
-      "time": "2026-12-29T02:51:33.529Z",
+      "time": "2026-12-29T10:39:43.977Z",
       "history": [
         {
           "d": "2026-11-30",
@@ -137,66 +137,156 @@
   },
   "news": [
     {
+      "title": "Para 2027, vale a pena reavaliar os gostos e preferências",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/deborah-bizarria/2026/12/para-2027-vale-a-pena-reavaliar-os-gostos-e-preferencias.shtml",
+      "date": "2026-12-29T10:00:00.000Z",
+      "summary": "Para quem já fez o balanço das metas e resoluções cumpridas neste ano e decidiu quais renovar para o próximo, gostaria de propor um exercício adicional. Ao refletir sobre lazer, considere há quanto tempo decidiu que algumas das alternativas à sua disposição nã",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Para 2027, vale a pena reavaliar os gostos e preferências",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/deborah-bizarria/2026/12/para-2027-vale-a-pena-reavaliar-os-gostos-e-preferencias.shtml",
+      "date": "2026-12-29T10:00:00.000Z",
+      "summary": "Para quem já fez o balanço das metas e resoluções cumpridas neste ano e decidiu quais renovar para o próximo, gostaria de propor um exercício adicional. Ao refletir sobre lazer, considere há quanto tempo decidiu que algumas das alternativas à sua disposição nã",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "PF acha 78 relógios de grife e R$ 27 milhões na conta de ex-consultor-geral do TCE de Mato Grosso",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/pf-acha-78-relogios-de-grife-e-r-27-milhoes-na-conta-de-ex-consultor-geral-do-tce-de-mato-grosso/",
+      "date": "2026-12-29T10:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Endividamento sobe em 2026, enquanto BC reduz previsão para crédito",
+      "link": "https://www.poder360.com.br/poder-economia/endividamento-sobe-em-2026-enquanto-bc-reduz-previsao-para-credito/",
+      "date": "2026-12-29T09:00:57.000Z",
+      "summary": "Percentual de endividados passou de 79,5% em janeiro para 81,8% em novembro; alta real deve ser de 1,9% no saldo de crédito em 2027",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Prefeitura de Macapá paga cachê 62% maior para show de Arlindinho, que fará Réveillon no RJ",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/prefeitura-de-macapa-paga-cache-62-maior-para-show-de-arlindinho-que-fara-reveillon-no-rj.shtml",
+      "date": "2026-12-29T09:00:00.000Z",
+      "summary": "A prefeitura de Macapá vai pagar R$ 260 mil pelo show do sambista Arlindinho para o dia 1º de janeiro na capital. O valor é 62,5% maior que o pago ao cantor para um show em Arraial do Cabo (RJ), que será na virada do ano. Leia mais (12/29/2026 - 06h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ano volátil do ouro abala mercado bilionário de empréstimos garantidos pelo metal na Índia",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/ano-volatil-do-ouro-abala-mercado-bilionario-de-emprestimos-garantidos-pelo-metal-na-india.shtml",
+      "date": "2026-12-29T09:00:00.000Z",
+      "summary": "O ano volátil do ouro provocou estragos no mercado indiano de empréstimos garantidos pelo metal, avaliado em US$ 100 bilhões. A forte queda de preço está forçando milhões de tomadores a reforçar suas garantias e aumenta a pressão sobre os consumidores na econo",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Candidato à reeleição, Motta lidará com Câmara mais à direita e disputa sobre emendas",
+      "link": "https://www.estadao.com.br/politica/candidato-a-reeleicao-motta-lidara-com-camara-mais-a-direita-e-disputa-sobre-emendas/",
+      "date": "2026-12-29T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ataque a Cuba municia guinada ideológica no Itamaraty e retórica de Lula de olho no Nobel da Paz",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/ataque-a-cuba-reforca-guinada-ideologica-no-itamaraty-e-retorica-de-lula-de-olho-no-nobel-da-paz/",
+      "date": "2026-12-29T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Por que o aperto no crédito deve seguir em 2027 e reforçar a desaceleração da atividade econômica",
+      "link": "https://www.estadao.com.br/economia/aperto-credito-desaceleracao-atividade-economica-2027/",
+      "date": "2026-12-29T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Conselho de Segurança fará reunião de emergência sobre Cuba",
+      "link": "https://www.dw.com/pt-br/conselho-de-segurança-fará-reunião-de-emergência-sobre-cuba/live-80303215?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-29T08:11:00.000Z",
+      "summary": "China e Rússia, dois membros permanentes do Conselho, solicitaram a reunião devido ao \"uso ilegal da força pelos EUA contra Cuba\".",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Licença-paternidade de 10 dias começa a valer nesta sexta; veja quando chega a 20",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/29/licenca-paternidade-de-10-dias-comeca-a-valer-nesta-sexta-veja-quando-chega-a-20.ghtml",
+      "date": "2026-12-29T08:00:00.000Z",
+      "summary": "Licença-paternidade ampliada: veja o que muda A lei que amplia a licença-paternidade no Brasil, sancionada pelo presidente Luiz Inácio Lula da Silva (PT) em março, começa a valer nesta sexta-feira (1º). Com a mudança, pais de recém-nascidos, de crianças adotad",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "De Janones a Henrique Vieira: quem são os sete deputados evangélicos eleitos pela esquerda",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/de-janones-a-henrique-vieira-quem-sao-os-sete-deputados-evangelicos-eleitos-pela-esquerda.shtml",
+      "date": "2026-12-29T07:03:00.000Z",
+      "summary": "A associação entre evangélicos e direita se tornou tão frequente no debate político que a presença de parlamentares dessa religião em partidos de esquerda pode parecer uma contradição. Não é. Nem todo evangélico no Congresso está do lado da bancada evangélica.",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Peugeot 206 tem IPVA de R$ 384,80 em SP; veja os menores valores de 2027",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/peugeot-206-tem-ipva-de-r-38480-em-sp-veja-os-menores-valores-de-2027.shtml",
+      "date": "2026-12-29T07:00:00.000Z",
+      "summary": "O IPVA (Imposto sobre a Propriedade de Veículos Automotores) 2027 de um Peugeot 206 1.4, fabricado em 2007, custa R$ 384,80 em São Paulo. É o menor valor na categoria de automóveis, segundo levantamento da Sefaz-SP (Secretaria da Fazenda e Planejamento de São ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bill Gates doou pelo menos US$ 10 bilhões a uma nova organização sem fins lucrativos",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/bill-gates-doou-pelo-menos-us-10-bilhoes-a-uma-nova-organizacao-sem-fins-lucrativos.shtml",
+      "date": "2026-12-29T07:00:00.000Z",
+      "summary": "Bill Gates doou discretamente cerca de US$ 10 bilhões (R$ 56,7 bi) ao que pode vir a se tornar uma das organizações de defesa de causas globais mais bem financiadas do mundo, movimento que lhe confere uma capacidade maior do que nunca para atuar em assuntos in",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Multas de trânsito: avisos pelo celular vão substituir os enviados pelo correio em 2027; veja o que muda",
+      "link": "https://g1.globo.com/carros/noticia/2026/12/29/multas-de-transito-avisos-pelo-celular-vao-substituir-os-enviados-pelo-correio-em-2027-veja-o-que-muda.ghtml",
+      "date": "2026-12-29T06:00:19.000Z",
+      "summary": "Aplicativo da CNH do Brasil Divulgação / Serpro A partir de 1º de janeiro de 2027, os motoristas cadastrados no aplicativo CNH do Brasil deixarão de receber pelo correio os avisos de infrações e multas de trânsito. Eles passarão a ser enviados diretamente para",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mega da Virada 2026: entenda como funciona o bolão e saiba como jogar",
+      "link": "https://g1.globo.com/loterias/noticia/2026/12/29/mega-da-virada-2026-entenda-como-funciona-o-bolao-e-saiba-como-jogar.ghtml",
+      "date": "2026-12-29T03:00:00.000Z",
+      "summary": "Seis apostas vão dividiram o maior prêmio da história da Mega da Virada no ano passado Jornal Nacional/ Reprodução A Mega da Virada de 2026 tem prêmio estimado em mais de R$ 1 bilhão. Além das apostas individuais, os jogadores podem participar de bolões, modal",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
       "title": "Apreço da esquerda por Cuba vai de amizade de Lula e Fidel a sentimento anti-EUA",
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/mundo/2026/12/apreco-da-esquerda-por-cuba-vai-de-amizade-de-lula-e-fidel-a-sentimento-anti-eua.shtml",
       "date": "2026-12-29T02:00:00.000Z",
       "summary": "Em março de 1990, Lula (PT) e sua mulher, Marisa Letícia, receberam Fidel Castro para almoçar em São Bernardo do Campo (SP). Uma reportagem publicada pela Folha no dia seguinte relata que o líder cubano elogiou o frango com polenta servido. Do lado de fora, um",
       "source": "Folha",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Embate geracional tensiona esquerda, direita e centrão e antecipa desafios para 2030",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/embate-geracional-tensiona-esquerda-direita-e-centrao-e-antecipa-desafios-para-2030.shtml",
-      "date": "2026-12-29T02:00:00.000Z",
-      "summary": "Na noite de 4 de dezembro, o deputado federal André Janones (Rede-MG), 42, foi recebido aos gritos de \"general\" na festa de fim de ano do coletivo jurídico de esquerda Prerrogativas, que contou com a presença do presidente Lula (PT), 81. Com um megafone nas mã",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ex-presidente do BRB lê '1984' na Papudinha",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/ex-presidente-do-brb-le-1984-na-papudinha.shtml",
-      "date": "2026-12-29T02:00:00.000Z",
-      "summary": "Preso preventivamente desde abril, o ex-presidente do BRB (Banco de Brasília) Paulo Henrique Costa comprovou ter lido um novo livro no programa de remição de pena: \"1984\", romance distópico do escritor inglês George Orwell. Leia mais (12/28/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Brasil avança no front contra cortes de energia renovável, mas mantém perdas consideradas insustentáveis",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/brasil-avanca-no-front-contra-cortes-de-energia-renovavel-mas-mantem-perdas-consideradas-insustentaveis.shtml",
-      "date": "2026-12-29T02:00:00.000Z",
-      "summary": "Um buraco de R$ 605 milhões. Esse é o rombo que a Echoenergia acumula em razão dos cortes que sofre em suas usinas de geração eólica e solar. Ao longo dos últimos três anos, a empresa tem conseguido entregar 80% da energia que é capaz de produzir, enquanto o r",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Agro temia o El Niño, mas foi Trump quem levou os maiores dramas ao setor",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/agro-temia-o-el-nino-mas-foi-trump-quem-levou-os-maiores-dramas-ao-setor.shtml",
-      "date": "2026-12-29T02:00:00.000Z",
-      "summary": "O agronegócio entrou em 2026 temendo o El Niño e a queda dos preços das commodities, mas foi Donald Trump quem criou os maiores gargalos para o setor no ano. Foi um período difícil, mas com consequências menos dolorosas do que se imaginava no início. Leia mais",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "BorgWarner anuncia produção nacional de novas baterias para ônibus elétricos",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/borgwarner-anuncia-producao-nacional-de-novas-baterias-para-onibus-eletricos.shtml",
-      "date": "2026-12-29T02:00:00.000Z",
-      "summary": "A BorgWarner produzirá na fábrica que mantém em Piracicaba (155 km de São Paulo) baterias para aplicação em veículos comerciais. O componente será utilizado em um ônibus nacional cuja marca continua sob sigilo. Leia mais (12/28/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Primeira montadora chinesa a ter fábrica no Brasil, Chery confirma chegada da marca Lepas",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/eduardosodre/2026/12/primeira-montadora-chinesa-a-ter-fabrica-no-brasil-chery-confirma-chegada-da-marca-lepas.shtml",
-      "date": "2026-12-29T02:00:00.000Z",
-      "summary": "Primeira montadora chinesa a ter uma fábrica própria no Brasil, o grupo Chery confirmou a chegada de mais uma de suas marcas ao país. A Lepas estreia no segundo semestre de 2027 com SUVs híbridos e elétricos. Leia mais (12/28/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -254,57 +344,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Lula terá “tranquilidade maior para governar”, diz Kassab",
-      "link": "https://www.poder360.com.br/poder-governo/lula-tera-tranquilidade-maior-para-governar-diz-kassab/",
-      "date": "2026-12-29T00:47:48.000Z",
-      "summary": "Futuro ministro das Cidades cita convite a Trabuco e aproximação com o PSD como sinais de uma gestão mais ampla",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Kassab vê Motta perto da reeleição e Alcolumbre favorito no Senado",
-      "link": "https://www.poder360.com.br/poder-congresso/kassab-ve-motta-perto-da-reeleicao-e-alcolumbre-favorito-no-senado/",
-      "date": "2026-12-29T00:44:46.000Z",
-      "summary": "Futuro ministro das Cidades diz que Tereza Cristina pode ganhar força se Rogério Marinho não demonstrar ter 41 votos",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "'Biógrafo' de Cuba, Fernando Morais aposta que Trump não deve achar nome na ilha pra negociar: 'Lá não é a Venezuela'",
       "link": "https://www.bbc.com/portuguese/articles/cmjww23lwy8lo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-29T00:36:14.000Z",
       "summary": "Jornalista e escritor, autor de dois clássicos da reportagem sobre a ilha, Morais diz que o Congresso americano, que toma posse na semana que vem, deverá barrar uma eventual escalada.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "OAB diz apoiar 'toda medida contra decisões individuais' em resposta à proposta de Fachin",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/oab-diz-apoiar-toda-medida-contra-decisoes-individuais-em-resposta-a-proposta-de-fachin.shtml",
-      "date": "2026-12-29T00:00:00.000Z",
-      "summary": "A OAB (Ordem dos Advogados do Brasil) se manifestou sobre a proposta apresentada pelo presidente do STF (Supremo Tribunal Federal), Edson Fachin, e disse que a advocacia irá apoiar toda medida que limite as decisões individuais dos ministros. Leia mais (12/28/",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Procuradores espreitam descapitalização e asfixia financeira do crime organizado em 2027",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/procuradores-planejam-reforcar-descapitalizacao-e-asfixia-financeira-do-crime-organizado-em-2027/",
-      "date": "2026-12-28T23:48:36.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Malafaia se queixa de visita negada a Bolsonaro e critica filhos do ex-presidente",
-      "link": "https://www.estadao.com.br/politica/malafaia-se-queixa-visita-negada-bolsonaro-critica-filhos-ex-presidente-nprp/",
-      "date": "2026-12-28T23:42:41.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -371,15 +416,6 @@
       "type": "imprensa"
     },
     {
-      "title": "STJ: 78 desembargadores estaduais disputam três vagas para ministros do tribunal; veja lista",
-      "link": "https://www.estadao.com.br/politica/stj-78-desembargadores-estaduais-disputam-tres-vagas-para-ministros-do-tribunal-veja-lista-nprp/",
-      "date": "2026-12-28T21:13:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Lei permite usar vale-cultura em eventos esportivos",
       "link": "https://www.camara.leg.br/noticias/1332946-lei-permite-usar-vale-cultura-em-eventos-esportivos",
       "date": "2026-12-28T21:03:00.000Z",
@@ -387,15 +423,6 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Mercado refaz projeções e passa a ver ‘recessão técnica’ no Brasil no fim deste ano",
-      "link": "https://www.estadao.com.br/economia/mercado-projecoes-recessao-tecnica/",
-      "date": "2026-12-28T21:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Governo Lula faz reunião de emergência sobre Cuba e calcula riscos na reação a ataque dos EUA",
@@ -479,10 +506,10 @@
       "type": "oficial"
     },
     {
-      "title": "As imagens da destruição do bombardeio americano",
+      "title": "As imagens da destruição causada pelo bombardeio dos EUA em Cuba",
       "link": "https://www.bbc.com/portuguese/articles/cqn88xd3g954o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-28T17:32:32.000Z",
-      "summary": "Trump alega que seu governo pretendia destruir um arsenal cubano de drones e mísseis que poderia ser usado contra os Estados Unidos. Cuba nega a existência dessa ameaça",
+      "summary": "Governo Trump alega que objetivo era destruir arsenal cubano de drones e mísseis que poderia ser usado contra os EUA. Cuba nega existência dessa ameaça.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -504,15 +531,6 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Lula planeja carta a membros do Conselho de Segurança da ONU após ataque dos EUA a Cuba, diz Celso Amorim",
-      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/28/lula-carta-conselho-seguranca-onu-ataque-eua-cuba-celso-amorim.ghtml",
-      "date": "2026-12-28T17:24:55.000Z",
-      "summary": "Lula planeja carta a membros do Conselho de Segurança da ONU após ataque dos EUA a Cuba O assessor especial da Presidência para assuntos internacionais, Celso Amorim, disse que o presidente Luiz Inácio Lula da Silva (PT) planeja divulgar uma carta aberta aos m",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
     },
     {
       "title": "Salário mínimo será de R$ 1.743 em 2027",
@@ -539,24 +557,6 @@
       "summary": "Caças F-35 bombardearam uma instalação militar e um estaleiro naval em Havana. Governo Trump diz que ação mirou programa de drones e mísseis da ilha. Regime cubano classifica pretexto para o ataque como \"falso\".",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Um ano após protestos no Irã, vítimas ainda buscam justiça",
-      "link": "https://www.dw.com/pt-br/um-ano-após-protestos-no-irã-vítimas-ainda-buscam-justiça/a-80307501?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-28T16:20:00.000Z",
-      "summary": "Há um ano, iranianos se levantaram contra o regime em protestos que evoluíram para manifestações em escala nacional e desencadearam uma resposta brutal do governo.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dólar fecha em leve alta, a R$ 5,67, em meio à tensão após ataque dos EUA a Cuba; Ibovespa avança",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/28/dolar-ibovespa.ghtml",
-      "date": "2026-12-28T12:00:24.000Z",
-      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia american",
-      "source": "g1",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -587,15 +587,6 @@
       "type": "oficial"
     },
     {
-      "title": "Inadimplência e endividamento batem recorde; uso do cartão de crédito rotativo chega a inéditos R$ 425 bilhões na parcial do ano",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/28/inadimplencia-e-endividamento-batem-recorde-uso-do-cartao-de-credito-rotativo-chega-a-ineditos-r-425-bilhoes-na-parcial-do-ano.ghtml",
-      "date": "2026-12-28T11:55:20.000Z",
-      "summary": "A taxa de inadimplência nas operações de crédito bateu recorde, assim como o indicador de endividamento das famílias. Os números foram divulgados nesta segunda-feira (28) pelo Banco Central (BC). Ao mesmo tempo, o uso do cartão de crédito rotativo atingiu a ma",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "BC divulga Estatísticas Monetárias e de Crédito à imprensa",
       "link": "https://www.bcb.gov.br//detalhenoticia/21376/nota",
       "date": "2026-12-28T11:34:20.000Z",
@@ -603,15 +594,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "'Imposto do pecado': veja quando começa a cobrança e quais produtos serão taxados",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/28/imposto-do-pecado-veja-quando-comeca-a-cobranca-e-quais-produtos-serao-taxados.ghtml",
-      "date": "2026-12-28T08:00:00.000Z",
-      "summary": "'Imposto do Pecado' passa a valer em fevereiro O governo federal sancionou, no dia 16 de dezembro, a Lei nº 15.588/2026, que define as regras de cobrança do Imposto Seletivo, conhecido como \"imposto do pecado\". Criado pela reforma tributária, o imposto busca e",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
@@ -677,10 +659,10 @@
       "type": "oficial"
     },
     {
-      "title": "Brasil, México e Canadá pedem que EUA respeitem soberania de Cuba",
-      "link": "https://www.bbc.co.uk/portuguese/live/cqm22yw9m1jpt?at_medium=RSS&at_campaign=rss",
+      "title": "Conselho de Segurança da ONU faz reunião de emergência após ataque dos EUA a Cuba; acompanhe",
+      "link": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
       "date": null,
-      "summary": "Conselho de Segurança da ONU fará reunião de emergência sobre ofensiva a Cuba nesta terça-feira (29/12). Mais cedo, Lula publicou carta afirmando que ataques dos EUA são 'inaceitáveis'",
+      "summary": "Reunião começa às 12h (horário de Brasília). Escudo das Américas, grupo convocado por Trump, também tem encontro previsto para esta terça-feira, dia seguinte da ofensiva norte-americana que destruiu instalações militares em Havana.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
