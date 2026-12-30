@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T05:45:07.289Z",
+  "updated": "2026-12-30T13:55:40.306Z",
   "market": {
     "ibov": {
-      "price": 168224.94,
-      "pct": 0.74,
-      "time": "2026-12-30T05:45:01.889Z",
+      "price": 168430.34,
+      "pct": 0.12,
+      "time": "2026-12-30T13:55:33.306Z",
       "history": [
         {
           "d": "2026-11-30",
@@ -85,6 +85,10 @@
         {
           "d": "2026-12-29",
           "c": 168224.93
+        },
+        {
+          "d": "2026-12-30",
+          "c": 168290.4219
         }
       ]
     },
@@ -116,14 +120,14 @@
       "value": 4.82
     },
     "debtPct": {
-      "date": "2026-10-01",
-      "value": 83.28
+      "date": "2026-11-01",
+      "value": 83.61
     },
     "debt": {
-      "value": 11268267830000,
-      "refMonth": "2026-10",
-      "from": "2026-11-01T03:00:00.000Z",
-      "perSec": 44787.81519533232
+      "value": 11378704160000,
+      "refMonth": "2026-11",
+      "from": "2026-12-01T03:00:00.000Z",
+      "perSec": 44006.15391933029
     }
   },
   "tax": {
@@ -141,65 +145,353 @@
   },
   "news": [
     {
-      "title": "REPRISE - A virada histórica de Lula: presidente do Brasil pela quarta vez - O Assunto #1875",
-      "link": "https://g1.globo.com/podcast/o-assunto/noticia/2026/12/30/reprise-a-virada-historica-de-lula-presidente-do-brasil-pela-quarta-vez-o-assunto-1875.ghtml",
-      "date": "2026-12-30T03:30:00.000Z",
-      "summary": "O Assunto #1832: A virada histórica de Lula: presidente do Brasil pela quarta vez O resultado das urnas no dia 25 de outubro apresentou alguns ineditismos. Pela primeira vez na história, uma eleição para a Presidência registrou uma virada entre o 1º e o 2º tur",
+      "title": "Lei cria a Rota Turística Religiosa do Cariri, no Ceará",
+      "link": "https://www.camara.leg.br/noticias/1333174-lei-cria-a-rota-turistica-religiosa-do-cariri-no-ceara",
+      "date": "2026-12-30T13:49:00.000Z",
+      "summary": "Medida pretende valorizar patrimônio cultural e histórico de municípios cearenses",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Dia da Previdência Complementar será celebrado em 16 de abril",
+      "link": "https://www.camara.leg.br/noticias/1333172-dia-da-previdencia-complementar-sera-celebrado-em-16-de-abril",
+      "date": "2026-12-30T13:48:00.000Z",
+      "summary": "Nova lei entrou em vigor nesta semana",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Lei institui Dia de Conscientização sobre as Doenças do Sangue",
+      "link": "https://www.camara.leg.br/noticias/1333170-lei-institui-dia-de-conscientizacao-sobre-as-doencas-do-sangue",
+      "date": "2026-12-30T13:47:00.000Z",
+      "summary": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
+      "date": "2026-12-30T13:37:23.000Z",
+      "summary": "A economia brasileira fechou 12,75 mil empregos formais em novembro deste ano, informou nesta quarta-feira (30) o Ministério do Trabalho e Emprego (MTE). Ao todo, segundo o governo federal, foram registradas em novembro: ➡️ 1,909 milhões de contratações; ➡️ 1,",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Lei antidesmatamento da UE começa a valer nesta quarta; veja o que muda para o agro brasileiro",
-      "link": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml",
-      "date": "2026-12-30T03:00:01.000Z",
-      "summary": "Soja é um dos principais produtos de exportação do Brasil para a UE que será atingido pela nova legislaçã Divulgação Após dois anos de adiamento, a União Europeia começa a proibir, nesta quarta-feira (30), a importação de produtos vindos de áreas desmatadas ap",
+      "title": "Governo cassa aposentadoria de R$ 23 mil de Silvinei Vasques, ex-diretor da PRF condenado pelo STF",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/30/governo-cassa-aposentadoria-de-r-23-mil-de-silvinei-vasques-ex-diretor-da-prf-condenado-pelo-stf.ghtml",
+      "date": "2026-12-30T13:33:22.000Z",
+      "summary": "O governo federal publicou nesta quarta-feira (30), no \"Diário Oficial da União\", a portaria que cassa a aposentadoria de Silvinei Vasques, que foi diretor-geral da Polícia Rodoviária Federal (PRF) durante a gestão do ex-presidente Jair Bolsonaro. Assinada pel",
       "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde 2021",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-chega-a-836-do-pib-maior-nivel-desde-2021.shtml",
+      "date": "2026-12-30T13:21:00.000Z",
+      "summary": "A dívida bruta do Brasil avançou para 83,6% do PIB (Produto Interno Bruto) em novembro, uma alta de 0,3 ponto percentual em relação ao mês anterior sob pressão dos gastos do governo com juros, conforme dados do Banco Central divulgados nesta quarta-feira. Leia",
+      "source": "Folha",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Mega da Virada 2026 paga R$ 1 bi: até quando posso jogar?",
-      "link": "https://g1.globo.com/loterias/noticia/2026/12/30/mega-da-virada-2026-paga-r-1-bi-ate-quando-posso-jogar.ghtml",
-      "date": "2026-12-30T03:00:00.000Z",
-      "summary": "Sorteio da Mega da Virada deve pagar o maior prêmio da história, de R$ 1 bilhão Tomaz Silva/ Agência Brasil O concurso especial da Mega da Virada 2026 tem prêmio estimado em mais de R$ 1 bilhão. Os interessados podem registrar suas apostas até as 22h do dia 31",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Abono Salarial PIS/Pasep 2026: prazo para saque termina hoje; veja como receber",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/abono-salarial-pispasep-2026-prazo-para-saque-termina-hoje-veja-como-receber.ghtml",
-      "date": "2026-12-30T03:00:00.000Z",
-      "summary": "Mais de 276 mil trabalhadores ainda não sacaram o abono salarial; veja como receber O prazo para sacar o abono salarial PIS/Pasep termina nesta quarta-feira (30). O abono é pago a trabalhadores da iniciativa privada e servidores públicos que cumprem os requisi",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Pagamento do INSS de janeiro: veja calendário e datas",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/30/pagamento-do-inss-de-janeiro-veja-calendario-e-datas.ghtml",
-      "date": "2026-12-30T03:00:00.000Z",
-      "summary": "Simulador do INSS mostra valores e tempo de contribuição pelas novas regras de aposentados O pagamento do INSS de janeiro de 2027 começa no dia 25 para os beneficiários que recebem até um salário mínimo. Os depósitos seguem até 5 de fevereiro de 2027, conforme",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cartéis só entendem “linguagem da espada”, diz secretário de Guerra dos EUA",
-      "link": "https://www.poder360.com.br/poder-internacional/carteis-so-entendem-linguagem-da-espada-diz-secretario-de-guerra-dos-eua/",
-      "date": "2026-12-30T02:47:34.000Z",
-      "summary": "Secretário de Guerra dos EUA defendeu ampliar operações militares conjuntas contra organizações criminosas na América",
+      "title": "PT contesta Pedro Rousseff por falas sobre maioridade penal",
+      "link": "https://www.poder360.com.br/poder-partidos-politicos/pt-contesta-pedro-rousseff-por-falas-sobre-maioridade-penal/",
+      "date": "2026-12-30T13:14:21.000Z",
+      "summary": "Partido decidiu instaurar uma Comissão Ético-Disciplinar contra o vereador e deputado eleito",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "“Paciência dos EUA com a ditadura cubana não é ilimitada”, diz Trump",
-      "link": "https://www.poder360.com.br/poder-internacional/paciencia-dos-eua-com-a-ditadura-cubana-nao-e-ilimitada-diz-trump/",
-      "date": "2026-12-30T02:16:02.000Z",
-      "summary": "Republicano diz esperar uma Cuba livre em breve e afirma que Rubio foi encarregado de levar as condições do país a Havana",
+      "title": "A faixa pode faltar, a assinatura, não: como a posse presidencial mudou desde 1891",
+      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/a-faixa-pode-faltar-a-assinatura-nao-como-a-posse-presidencial-mudou-desde-1891",
+      "date": "2026-12-30T13:13:35.000Z",
+      "summary": "",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Lei antidesmatamento da UE entra em vigor após dois adiamentos",
+      "link": "https://www.dw.com/pt-br/lei-antidesmatamento-da-ue-entra-em-vigor-após-dois-adiamentos/a-80320854?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-30T13:12:00.000Z",
+      "summary": "Regulamento proíbe importação de produtos oriundos de áreas desmatadas após 31 de dezembro de 2020 e vale para soja, café, cacau e carne bovina, entre outros.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Stellantis vende participação em negócio de baterias para carros elétricos à Samsung",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/stellantis-vende-participacao-em-negocio-de-baterias-para-carros-eletricos-a-samsung.shtml",
+      "date": "2026-12-30T13:07:00.000Z",
+      "summary": "A Stellantis, dona da Jeep, anunciou nesta quarta-feira (30) que venderá sua participação de 49% em uma joint venture de baterias para veículos elétricos à parceira Samsung. Leia mais (12/30/2026 - 10h07)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Novas regras para aposentadoria em 2027",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/romulo-saraiva/2026/12/novas-regras-para-aposentadoria-em-2027.shtml",
+      "date": "2026-12-30T13:00:00.000Z",
+      "summary": "Poucos minutos após os fogos eclodirem na festa do réveillon, serão alteradas as regras para o trabalhador conseguir se aposentar. A comemoração da chegada de um novo ano não é mais a mesma coisa desde 2019, quando a reforma da Previdência implantou um calendá",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dólar abre último pregão do ano em queda, com mercado à espera de ata do Fed",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-ultimo-pregao-do-ano-em-queda-com-mercado-a-espera-de-ata-do-fed.shtml",
+      "date": "2026-12-30T12:54:00.000Z",
+      "summary": "O dólar abriu em forte queda no último pregão do ano, nesta quarta-feira (30), com os investidores atentos à disputa pela formação da Ptax de fim de mês. Calculada pelo BC (Banco Central) com base nas cotações do mercado à vista, a taxa serve de referência par",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030",
+      "date": "2026-12-30T12:45:14.000Z",
+      "summary": "Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação. A prorrogação preserva condições de custo reduzido para projetos tecnológicos d",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Lula oficializa nesta quarta convite para novos comandantes das Forças Armadas",
+      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/lula-oficializa-nesta-quarta-convite-para-novos-comandantes-das-forcas-armadas.ghtml",
+      "date": "2026-12-30T12:43:44.000Z",
+      "summary": "Depois de formalizar a escolha do general Tomás Paiva para o Gabinete de Segurança Institucional (GSI), o presidente Luiz Inácio Lula da Silva (PT) recebe nesta quarta-feira (30) os militares que serão convidados para assumir os comandos das Forças Armadas em ",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Projeto cria agência nacional para regular vestibulares",
+      "link": "https://www.camara.leg.br/noticias/1312032-projeto-cria-agencia-nacional-para-regular-vestibulares",
+      "date": "2026-12-30T12:22:00.000Z",
+      "summary": "",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
+      "date": "2026-12-30T12:11:14.000Z",
+      "summary": "O Banco Central informou nesta quarta-feira (30) que as empresas estatais federais registraram um déficit de R$ 11,8 bilhões de janeiro a novembro deste ano. 🔎O termo \"déficit\" significa que o gasto somado dessas estatais foi maior que a receita que elas cons",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Com público mais próximo, Congresso empossa Lula na terça, 5 de janeiro",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/com-publico-mais-proximo-congresso-empossa-lula-na-terca-5-de-janeiro",
+      "date": "2026-12-30T12:06:55.000Z",
+      "summary": "Luiz Inácio Lula da Silva e Geraldo Alckmin tomarão posse para mais um mandato como presidente e vice-presidente da República, respectivamente, no dia 5 de janeiro de 2027. Além da nova data, serão novidades o horário da cerimônia, às 9h30, e a possibilidade d",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Valor da mensalidade, um desafio para as escolas",
+      "link": "https://www.estadao.com.br/economia/valor-da-mensalidade-um-desafio-para-as-escolas/",
+      "date": "2026-12-30T12:05:56.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dia 31 de dezembro é feriado? Entenda o que diz a lei",
+      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/dia-31-de-dezembro-e-feriado-entenda-o-que-diz-a-lei.ghtml",
+      "date": "2026-12-30T12:03:26.000Z",
+      "summary": "Por que algumas pessoas trabalham e outras folgam no dia 31 de dezembro Já está em clima de virada? Atenção: dia 31 de dezembro não é um feriado. A data, no entanto, é considerada ponto facultativo a partir das 14h. O ponto facultativo ocorre quando o governo ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dólar opera em queda de olho em ata do Fed e tensões entre EUA e Cuba; Ibovespa avança",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
+      "date": "2026-12-30T12:00:11.000Z",
+      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia american",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Países lusófonos são pontes contra agravamento de conflitos no mundo, diz Guterres",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855270",
+      "date": "2026-12-30T12:00:00.000Z",
+      "summary": "Na última entrevista ao Podcast ONU News, líder ONU elogia Brasil por respeitar direito internacional e ter “autoridade moral”; ao deixar organização após 10 anos, António Guterres revela de momento mais dramático, cita impasse no Conselho de Segurança, critic",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Cleitinho aciona TCU contra aumento de auxílio-moradia no Senado e auxílio-mudança a reeleitos",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/cleitinho-aciona-tcu-contra-aumento-de-auxilio-moradia-no-senado-e-auxilio-mudanca-a-reeleitos/",
+      "date": "2026-12-30T11:58:01.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
+      "link": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T11:46:01.000Z",
+      "summary": "Em 2023, o Dalai Lama reconheceu publicamente a criança como a mais recente reencarnação de Bogd, a figura mais importante do budismo tibetano na Mongólia.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "BC divulga Estatísticas Fiscais à imprensa",
+      "link": "https://www.bcb.gov.br//detalhenoticia/21378/nota",
+      "date": "2026-12-30T11:33:04.000Z",
+      "summary": "",
+      "source": "Banco Central",
+      "cat": "economia",
+      "type": "oficial"
+    },
+    {
+      "title": "Bolívia explica rota de voo presidencial após rumor de veto do Brasil",
+      "link": "https://www.poder360.com.br/poder-internacional/bolivia-explica-rota-de-voo-presidencial-apos-rumor-de-veto-do-brasil/",
+      "date": "2026-12-30T11:29:42.000Z",
+      "summary": "Suspeita de impedimento de sobrevoo pelo espaço aéreo brasileiro circulou nas redes; porta-voz boliviano disse que país não pediu autorização",
       "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil chama justificativa dos EUA para atacar Cuba de \"ficção\"",
+      "link": "https://www.dw.com/pt-br/brasil-chama-justificativa-dos-eua-para-atacar-cuba-de-ficção/live-80303215?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-30T10:58:00.000Z",
+      "summary": "Embaixador Sérgio França Danese reforça condenação \"veemente\" de agressão militar \"em flagrante violação do Direito internacional\".",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "O conglomerado secreto que domina a economia de Cuba",
+      "link": "https://www.bbc.com/portuguese/articles/cmn889x61ldqo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T10:51:29.000Z",
+      "summary": "Integrada às Forças Armadas, holding Gaesa gerencia cerca de 40% do PIB e constrói luxuosos hotéis, em contraste com extrema escassez e apagões. Mas para onde vão os lucros da empresa?",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Milei e Bukele apoiam Trump no ataque a Cuba",
+      "link": "https://www.dw.com/pt-br/milei-e-bukele-apoiam-trump-no-ataque-a-cuba/a-80319338?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-30T10:32:00.000Z",
+      "summary": "Presidentes de Argentina e El Salvador sentam ao lado de Trump em reunião do Escudo das Américas. Também colombiano Espriella declara apoio às ações contra Cuba.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Saiba quais são todos os ministros já confirmados para o Lula 4",
+      "link": "https://www.poder360.com.br/poder-governo/saiba-quais-sao-todos-os-ministros-ja-confirmados-para-o-lula-4-2/",
+      "date": "2026-12-30T10:30:17.000Z",
+      "summary": "Presidente terá o maior número de ministros da história e disse que só vai anunciar lista completa depois do ano novo",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula escolhe os 3 comandantes das Forças Armadas; saiba quem são",
+      "link": "https://www.poder360.com.br/poder-governo/lula-escolhe-os-3-comandantes-das-forcas-armadas-saiba-quem-sao/",
+      "date": "2026-12-30T10:30:05.000Z",
+      "summary": "General Montenegro (Exército), tenente-brigadeiro do Ar Walcyr (Aeronáutica) e almirante de Esquadra Bettega (Marinha) terão encontro com presidente nesta 4ª feira (30.dez)",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Contra limitações de tribunais, nova lei abre à defesa direito de manifestação oral em habeas corpus",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/contra-limitacoes-de-tribunais-nova-lei-abre-a-defesa-direito-de-manifestacao-oral-em-habeas-corpus/",
+      "date": "2026-12-30T10:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trump diz que EUA estão negociando com lideranças cubanas",
+      "link": "https://www.dw.com/pt-br/trump-diz-que-eua-estão-negociando-com-lideranças-cubanas/a-80319029?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-30T09:51:00.000Z",
+      "summary": "Marco Rubio está \"conversando com eles diariamente\", afirma presidente dos Estados Unidos. Entre os interlocutores estaria Raúl Guillermo Rodríguez Castro, neto de Raúl Castro.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Após críticas por ataque a Cuba, Trump sugere que Irã forneceu armas à ilha",
+      "link": "https://www.bbc.com/portuguese/articles/cwz003vmd22jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T09:39:37.000Z",
+      "summary": "Trump diz que secretário de Estado, Marco Rubio, está tendo 'conversas extremamente boas' com representantes do governo de Cuba, mas alerta que a paciência de Washington é limitada.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Aliados de Kassio veem mais chance de sucesso em revisão de pena de ex-ministro do que de Bolsonaro",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/aliados-de-kassio-veem-mais-chance-de-sucesso-em-revisao-de-pena-de-ex-ministro-do-que-de-bolsonaro.shtml",
+      "date": "2026-12-30T09:00:00.000Z",
+      "summary": "Aliados do ministro do STF (Supremo Tribunal Federal) Kassio Nunes Marques avaliam que o pedido de revisão criminal feito pelo ex-ministro da Justiça Anderson Torres tem mais chances de prosperar do que o do ex-presidente Jair Bolsonaro (PL). Leia mais (12/30/",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
+      "link": "https://www.bbc.com/portuguese/articles/cmqllyg79gn5o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T08:43:22.000Z",
+      "summary": "'Eu não defenderia a revolução, mesmo que os americanos invadissem', disse um cubano entrevistado pela BBC em Havana após ataque do EUA; outros, continuam apoiando o governo.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Cúpula do PT tentou até a última hora barrar Pomini em Portos e Aeroportos; saiba o motivo",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/cupula-do-pt-tentou-ate-a-ultima-hora-barrar-pomini-em-portos-e-aeroportos-saiba-o-motivo/",
+      "date": "2026-12-30T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fux e Dino concentram 4 em cada 10 decisões liminares individuais do STF em 2026",
+      "link": "https://www.estadao.com.br/politica/fux-e-dino-concentram-4-em-cada-10-decisoes-liminares-individuais-do-stf-em-2026/",
+      "date": "2026-12-30T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "O que as buscas feitas pelos brasileiros na internet em 2026 revelam sobre o País?",
+      "link": "https://www.estadao.com.br/economia/camila-farani/o-que-brasileiro-mais-buscou-2026/",
+      "date": "2026-12-30T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Posse de Lula terá Esplanada fechada por quase uma semana e reforço da fiscalização nas rodovias",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/posse-de-lula-tera-esplanada-fechada-por-quase-uma-semana-e-reforco-da-fiscalizacao-nas-rodovias.shtml",
+      "date": "2026-12-30T07:04:00.000Z",
+      "summary": "O esquema de segurança para a posse do presidente Luiz Inácio Lula da Silva (PT) em seu quarto mandato mobilizará todo o efetivo disponível das forças de segurança do Distrito Federal e de órgãos federais, prevê o fechamento antecipado da Esplanada dos Ministé",
+      "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -217,150 +509,6 @@
       "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/adiamento-de-indicacao-ao-stf-trava-nomeacoes-em-16-agencias-e-deixa-43-vagas-abertas.shtml",
       "date": "2026-12-30T02:00:00.000Z",
       "summary": "O adiamento para 2027 da escolha de um novo ministro do STF (Supremo Tribunal Federal) deixou represadas também indicações para cargos de direção em agências reguladoras e outros órgãos federais. Ao todo, são 43 vagas abertas em 16 instituições. Leia mais (12/",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ricardo Couto abriga auditores no TJ e tenta blindar órgão ambiental alvo de Ruas",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/ricardo-couto-abriga-auditores-no-tj-e-tenta-blindar-orgao-ambiental-alvo-de-ruas.shtml",
-      "date": "2026-12-30T02:00:00.000Z",
-      "summary": "Em seus últimos dias como governador interino do Rio de Janeiro, o desembargador Ricardo Couto cedeu para o Tribunal de Justiça, que também comanda, servidores responsáveis pelas auditorias realizadas no Executivo fluminense. Leia mais (12/29/2026 - 23h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Exportação brasileira a Cuba cai 28% em 2026 após EUA ampliarem sanções",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/exportacao-brasileira-a-cuba-cai-28-em-2026-apos-eua-ampliarem-sancoes.shtml",
-      "date": "2026-12-30T02:00:00.000Z",
-      "summary": "Quarto maior fornecedor de Cuba, que importa cerca de 70% dos alimentos que consome, o Brasil reduziu suas exportações à ilha em 28,1% em 2026 até novembro, após os Estados Unidos ampliarem sanções a bancos e empresas de outros países que fazem negócios com os",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei antidesmatamento da Europa começa a valer sob impasse no rastreamento do agro brasileiro",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/agro/2026/12/lei-antidesmatamento-da-europa-comeca-a-valer-sob-impasse-no-rastreamento-do-agro-brasileiro.shtml",
-      "date": "2026-12-30T02:00:00.000Z",
-      "summary": "Após dois anos de sucessivos adiamentos, a União Europeia começa a aplicar nesta quarta-feira (30) sua legislação de combate ao desmatamento. As novas regras entram em vigor no momento em que ainda há impasses sobre os mecanismos de rastreamento da produção ag",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "“Teremos uma Cuba livre”, diz Trump",
-      "link": "https://www.poder360.com.br/poder-internacional/teremos-uma-cuba-livre-diz-trump/",
-      "date": "2026-12-30T01:52:34.000Z",
-      "summary": "Presidente dos Estados Unidos classificou o governo da ilha como um “regime comunista corrupto”",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump diz que armas de Cuba podem ter tecnologia iraniana",
-      "link": "https://www.poder360.com.br/poder-internacional/trump-diz-que-armas-de-cuba-podem-ter-tecnologia-iraniana/",
-      "date": "2026-12-30T01:46:33.000Z",
-      "summary": "O presidente dos Estados Unidos afirma que o governo cubano preparava e armava drones de ataque, mísseis e submersíveis com explosivos",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Nunes Marques autoriza diplomação de deputado de Rondônia condenado por corrupção",
-      "link": "https://www.estadao.com.br/politica/nunes-marques-autoriza-diplomacao-deputado-rondonia-condenado-corrupcao-tse-nprp/",
-      "date": "2026-12-30T01:31:13.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Itaú deve ter banco completo nos EUA em 2027",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/itau-deve-ter-banco-completo-nos-eua-em-2027/",
-      "date": "2026-12-30T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Crédito estruturado para construção cresce e atrai mais empresas",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/credito-estruturado-para-construcao-cresce-e-atrai-mais-empresas/",
-      "date": "2026-12-30T00:59:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "PT do Paraná avalia punir deputado eleito por defesa da escritora britânica J.K. Rowling",
-      "link": "https://www.estadao.com.br/politica/pt-do-parana-avalia-punir-deputado-eleito-por-defesa-da-escritora-britanica-de-jk-rowling-nprp/",
-      "date": "2026-12-30T00:31:01.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Guerras de Trump são laboratório para o futuro das agressões americanas",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/guerras-de-trump-sao-laboratorio-para-o-futuro-das-agressoes-americanas.shtml",
-      "date": "2026-12-29T23:53:00.000Z",
-      "summary": "Por mais demenciais, perversas e, em tese, contraproducentes que sejam, as agressões de Donald Trump ao que restava da dita \"ordem internacional\" regida por regras representam ou agregam interesses do establishment econômico, político e militar dos EUA, embora",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula liga para o presidente de Cuba para tratar do ataque militar dos EUA",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/29/lula-liga-para-o-presidente-de-cuba-para-tratar-do-ataque-militar-dos-eua.ghtml",
-      "date": "2026-12-29T23:42:49.000Z",
-      "summary": "O presidente do Brasil, Luiz Inácio Lula da Silva, discursa durante a terceira sessão plenária e almoço de trabalho da Cúpula de Líderes do G20 no resort Trump National Doral Miami em Doral, Flórida, em 15 de dezembro de 2026 Mandel NGAN / POOL / AFP O preside",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bráulio Borges desiste de ocupar cargo na equipe de Trabuco na Fazenda",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/braulio-borges-desiste-de-ocupar-cargo-na-equipe-de-trabuco-na-fazenda.shtml",
-      "date": "2026-12-29T23:20:00.000Z",
-      "summary": "O economista Bráulio Borges desistiu de ocupar o cargo de secretário-adjunto de Política Econômica do Ministério da Fazenda, para o qual havia sido indicado na equipe do chefe da pasta, Luiz Carlos Trabuco. A informação foi confirmada por pessoas ligadas à pas",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "PT mineiro abre comissão para apurar falas de Pedro Rousseff sobre maioridade penal",
-      "link": "https://www.estadao.com.br/politica/pt-mineiro-abre-comissao-para-apurar-falas-de-pedro-rousseff-pt-mg-sobre-maioridade-penal/",
-      "date": "2026-12-29T23:00:08.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ações de Trump inauguram novos ‘tempos ásperos’ para Lula e para a América Latina",
-      "link": "https://www.estadao.com.br/politica/marcelo-godoy/acoes-de-trump-inauguram-novos-tempos-asperos-para-lula-e-para-a-america-latina/",
-      "date": "2026-12-29T23:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Home office: 142 vagas para trabalho remoto [29/12]",
-      "link": "https://www.estadao.com.br/tecmundo/home-office-142-vagas-para-trabalho-remoto-2912/",
-      "date": "2026-12-29T23:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml",
-      "date": "2026-12-29T22:53:00.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) convidou Jorge Viana para o Ministério do Meio Ambiente. O PC do B, que chegou a ser cotado para a vaga, ficará com o Ministério do Empreendedorismo. A presidente da sigla, Luciana Santos, deixará o Ministério de Ciê",
       "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
@@ -384,40 +532,22 @@
       "type": "oficial"
     },
     {
-      "title": "Faixa Presidencial: histórias e curiosidades de um símbolo do poder; assista",
-      "link": "https://www.camara.leg.br/noticias/1333255-faixa-presidencial-historias-e-curiosidades-de-um-simbolo-do-poder-assista",
-      "date": "2026-12-29T21:02:00.000Z",
+      "title": "Dinâmica de crime é elucidada por plataforma de IA desenvolvida para a PM de Goiás",
+      "link": "https://www.estadao.com.br/economia/dinamica-de-crime-e-elucidada-por-plataforma-de-ia-desenvolvida-para-a-pm-de-goias/",
+      "date": "2026-12-29T21:07:06.000Z",
       "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Entenda por que a posse presidencial mudou de data",
-      "link": "https://www.camara.leg.br/noticias/1332473-entenda-por-que-a-posse-presidencial-mudou-de-data",
-      "date": "2026-12-29T20:56:00.000Z",
-      "summary": "Mudança aprovada pelo Congresso em 2021 busca facilitar a participação de autoridades nacionais e estrangeiras nas cerimônias",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Kassab define nomes para o Ministério das Cidades com ex-prefeitos do interior de SP",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/29/kassab-define-nomes-para-o-ministerio-das-cidades-com-ex-prefeitos-do-interior-de-sp.ghtml",
-      "date": "2026-12-29T20:43:27.000Z",
-      "summary": "O presidente Nacional do PSD, Gilberto Kassab, e o presidente reeleito Lula (PT). Montagem/g1/Reprodução/GloboNews/Marcelo Camargo/Agência Brasil O presidente nacional do PSD, Gilberto Kassab, anunciou nesta terça-feira (29) os primeiros nomes que vão compor a",
-      "source": "g1",
-      "cat": "politica",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Comissão de Constituição e Justiça aprova divulgação ampla dos direitos da Política Nacional de Cuidados",
-      "link": "https://www.camara.leg.br/noticias/1332971-comissao-de-constituicao-e-justica-aprova-divulgacao-ampla-dos-direitos-da-politica-nacional-de-cuidados",
-      "date": "2026-12-29T20:09:00.000Z",
-      "summary": "Projeto de lei ainda será analisado pelo Senado Federal",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
+      "title": "Tecnologia ajuda a obter elementos que comprovaram indício de autoria de roubo a residência",
+      "link": "https://www.estadao.com.br/economia/tecnologia-ajuda-a-obter-elementos-que-comprovaram-indicio-de-autoria-de-roubo-a-residencia/",
+      "date": "2026-12-29T21:02:20.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
     },
     {
       "title": "Os cubanos em Miami que comemoram ataque dos EUA a Cuba, apesar das dúvidas sobre o que vem a seguir",
@@ -426,24 +556,6 @@
       "summary": "A Pequena Havana de Miami, nos Estados Unidos, ficou repleta de pessoas que se reuniram para comemorar o ataque norte-americano contra Cuba desta segunda-feira (28/12). Mas também houve aqueles que rejeitaram a ideia de uma eventual guerra contra a ilha caribe",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Comissão de Constituição e Justiça aprova garantia de pagamento a profissionais de saúde em parcerias com Organizações Sociais",
-      "link": "https://www.camara.leg.br/noticias/1332980-comissao-de-constituicao-e-justica-aprova-garantia-de-pagamento-a-profissionais-de-saude-em-parcerias-com-organizacoes-sociais",
-      "date": "2026-12-29T19:14:00.000Z",
-      "summary": "Projeto de lei ainda será analisado pelo Senado Federal",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Banco do Brasil confirma que recebeu indicação de Rossano Maranhão para presidência do banco",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/29/banco-do-brasil-confirma-que-recebeu-indicacao-de-rossano-maranhao-para-presidencia-do-banco.ghtml",
-      "date": "2026-12-29T19:12:20.000Z",
-      "summary": "Rossano Maranhão Pinto Sergio Zacchi/Valor Econômico O Banco do Brasil confirmou na tarde desta terça-feira (29) que recebeu a indicação do presidente Luiz Inácio Lula da Silva (PT) para Rossano Maranhão assumir a presidência do banco. Ele já presidiu o banco ",
-      "source": "g1",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -456,82 +568,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Movimento Roraimeira é reconhecido como manifestação da cultura nacional",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/movimento-roraimeira-e-reconhecido-como-manifestacao-da-cultura-nacional",
-      "date": "2026-12-29T18:37:36.000Z",
-      "summary": "O presidente da República, Luiz Inácio Lula da Silva, sancionou nesta segunda-feira (28) a Lei 15.604, de 2026, que reconhece o Movimento Cultural Roraimeira, como manifestação da cultura nacional. Surgido na década de 1980, o movimento artístico tem como obje",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "SUS deverá distribuir cordão de girassóis para identificar pessoas com deficiências ocultas",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/sus-devera-distribuir-cordao-de-girassois-para-identificar-pessoas-com-deficiencias-ocultas",
-      "date": "2026-12-29T18:16:55.000Z",
-      "summary": "O Sistema Único de Saúde (SUS) deverá distribuir obrigatoriamente cordões de fita com desenhos de girassóis para identificar pessoas com deficiências ocultas. É o que determina a Lei 15.602, de 2026, publicada no Diário Oficial da União desta terça-feira (29).",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Lei garante fala da defesa no julgamento de habeas corpus",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
-      "date": "2026-12-29T18:15:14.000Z",
-      "summary": "O direito à sustentação oral (fala da defesa aos juízes antes da decisão) no julgamento de habeas corpus agora é garantido na legislação. A regra está em lei publicada nesta terça-feira (29), no Diário Oficial da União. O habeas corpus é uma ação judicial dest",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-500-mil",
-      "date": "2026-12-29T18:08:02.000Z",
-      "summary": "As jogadoras titulares e reservas da seleção brasileira feminina de futebol que participaram da Copa do Mundo de 1995 poderão receber um prêmio de R$ 500 mil cada. A medida está prevista em lei sancionada pelo presidente Luiz Inácio Lula da Silva e publicada n",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Prorrogada até 2027 isenção de taxa de navegação de carga no Norte e Nordeste",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/29/prorrogada-ate-2031-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
-      "date": "2026-12-29T17:56:32.000Z",
-      "summary": "Foi publicada nesta terça-feira (29) a lei que prorroga para até 8 de janeiro de 2027 a isenção da taxa de navegação para cargas transportadas nas Regiões Norte e Nordeste. A isenção reduz os custos logísticos e estimula a competitividade da navegação fluvial ",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "EUA violaram direito internacional em Cuba? Quais as consequências para Trump?",
-      "link": "https://www.bbc.com/portuguese/articles/cmvgge379gp8o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-29T16:31:16.000Z",
-      "summary": "Professores de direito internacional dizem que ação militar não se enquadra nas exceções que permitem o uso da força; Congresso dos EUA também questiona operação.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Por que a economia de Cuba está em colapso",
       "link": "https://www.dw.com/pt-br/por-que-a-economia-de-cuba-está-em-colapso/a-80316086?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-29T15:42:00.000Z",
       "summary": "País enfrenta pior crise econômica em décadas, marcada por apagões, inflação e escassez de alimentos. Bloqueio americano de combustíveis agrava situação e dificulta recuperação.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Por que a Presidência da França já não tem o poder de outros tempos",
-      "link": "https://www.dw.com/pt-br/por-que-a-presidência-da-frança-já-não-tem-o-poder-de-outros-tempos/a-80314970?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-29T15:33:00.000Z",
-      "summary": "A cada 5 anos, os franceses elegem um presidente na expectativa de que ele resolva todos os problemas. No entanto, dificuldades para formar maioria parlamentar e problemas orçamentários têm enfraquecido poder do cargo.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Milhares protestam na Europa contra ataque dos EUA a Cuba",
-      "link": "https://www.dw.com/pt-br/milhares-protestam-na-europa-contra-ataque-dos-eua-a-cuba/a-80313522?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-29T13:17:00.000Z",
-      "summary": "Manifestantes entoaram palavras de ordem de apoio a Cuba. Muitas manifestações foram realizadas perto de embaixadas dos EUA.",
       "source": "DW Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -546,24 +586,6 @@
       "type": "oficial"
     },
     {
-      "title": "Putin admite que míssil russo entrou no espaço aéreo finlandês",
-      "link": "https://www.dw.com/pt-br/putin-admite-que-míssil-russo-entrou-no-espaço-aéreo-finlandês/a-80312846?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-29T11:32:00.000Z",
-      "summary": "Presidente da Rússia afirma que incidente não foi intencional e que havia dado ordem para abater míssil. Líder finlandês diz que Putin pediu desculpas pelo ocorrido.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Reunião do Conselho de Segurança sobre Cuba termina sem ação concreta",
-      "link": "https://www.dw.com/pt-br/reunião-do-conselho-de-segurança-sobre-cuba-termina-sem-ação-concreta/live-80303215?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-29T08:11:00.000Z",
-      "summary": "Apesar da ampla condenação às ações dos Estados Unidos, a sessão de emergência do Conselho de Segurança não resultou em nenhuma decisão concreta.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "BC estabelece novas regras para ampliar a transparência e a proteção dos usuários do Pix",
       "link": "https://www.bcb.gov.br//detalhenoticia/21377/nota",
       "date": "2026-12-28T17:57:57.000Z",
@@ -571,15 +593,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "As imagens da destruição causada pelo bombardeio dos EUA em Cuba",
-      "link": "https://www.bbc.com/portuguese/articles/cqn88xd3g954o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-28T17:32:32.000Z",
-      "summary": "Trump alega que seu governo pretendia destruir um arsenal cubano de drones e mísseis que poderia ser usado contra os Estados Unidos. Cuba nega a existência dessa ameaça",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Líder da ONU condena ataque a Cuba e diz que mundo não pode ter mais um conflito",
@@ -618,24 +631,6 @@
       "type": "oficial"
     },
     {
-      "title": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-26T21:01:29.000Z",
-      "summary": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidência; confira a lista de todos que já foram an",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "‘Segurança mantém bancos dois passos atrás na IA com clientes’, diz diretor da Febraban",
-      "link": "https://www.estadao.com.br/economia/seguranca-mantem-bancos-dois-passos-atras-na-ia-com-clientes-diz-diretor-da-febraban/",
-      "date": "2026-12-24T14:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
       "date": "2026-12-24T12:00:00.000Z",
@@ -643,24 +638,6 @@
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
-    },
-    {
-      "title": "Missão de Apuração sobre Irã alerta para aumento da repressão",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855237",
-      "date": "2026-12-24T12:00:00.000Z",
-      "summary": "Especialistas em direitos humanos divulgam comunicado um ano após protestos sobre crise econômica e a resposta brutal do governo; autoridades usam confrontos com Estados Unidos e Israel como “pretexto” para impor leis punitivas e pena de morte, diz texto.",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
-      "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T09:49:03.000Z",
-      "summary": "Formação tem, de um lado, a economista Laura Carvalho, da FEA-USP e que trabalhou em campanha de Guilherme Boulos à prefeitura de São Paulo e, de outro, Samuel Pessôa, mais alinhado às demandas do mercado financeiro.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "BC comunica ocorrência em instituição",
@@ -690,15 +667,6 @@
       "type": "oficial"
     },
     {
-      "title": "BC divulga Estatísticas do Setor Externo à imprensa",
-      "link": "https://www.bcb.gov.br//detalhenoticia/21367/nota",
-      "date": "2026-12-18T11:33:05.000Z",
-      "summary": "",
-      "source": "Banco Central",
-      "cat": "economia",
-      "type": "oficial"
-    },
-    {
       "title": "Trump: negociações com Cuba estão em andamento, mas 'paciência' dos EUA 'não é ilimitada'",
       "link": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
       "date": null,
@@ -709,6 +677,7 @@
     }
   ],
   "errors": [
+    "IPCA 12m (SGS 13522): HTTP 304",
     "feed CNN Brasil: HTTP 404",
     "feed CNN Brasil: HTTP 404"
   ]
