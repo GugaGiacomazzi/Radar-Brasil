@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T13:55:40.306Z",
+  "updated": "2026-12-30T20:37:56.973Z",
   "market": {
     "ibov": {
-      "price": 168430.34,
-      "pct": 0.12,
-      "time": "2026-12-30T13:55:33.306Z",
+      "price": 168022.69,
+      "pct": -0.12,
+      "time": "2026-12-30T20:37:52.095Z",
       "history": [
         {
           "d": "2026-11-30",
@@ -88,7 +88,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 168290.4219
+          "c": 167990.5
         }
       ]
     },
@@ -145,76 +145,364 @@
   },
   "news": [
     {
-      "title": "Lei cria a Rota Turística Religiosa do Cariri, no Ceará",
-      "link": "https://www.camara.leg.br/noticias/1333174-lei-cria-a-rota-turistica-religiosa-do-cariri-no-ceara",
-      "date": "2026-12-30T13:49:00.000Z",
-      "summary": "Medida pretende valorizar patrimônio cultural e histórico de municípios cearenses",
+      "title": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
+      "link": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T20:34:19.000Z",
+      "summary": "Ministro do STF baseia decisão na alegação de que Bolsonaro teria sido líder de organização criminosa",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Flávio e aliados pressionam por impeachment de Moraes após pena de Bolsonaro não ser reduzida",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/flavio-e-aliados-pressionam-por-impeachment-de-moraes-apos-pena-de-bolsonaro-nao-ser-reduzida.shtml",
+      "date": "2026-12-30T20:21:00.000Z",
+      "summary": "O senador Flávio Bolsonaro (PL-RJ) e outros políticos bolsonaristas criticaram a decisão do ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes de não reduzir as penas de Jair Bolsonaro (PL) na trama golpista com base na Lei da Dosimetria e voltaram",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Marinho critica Moraes por manter pena de Bolsonaro",
+      "link": "https://www.poder360.com.br/poder-justica/marinho-critica-moraes-por-manter-pena-de-bolsonaro/",
+      "date": "2026-12-30T20:17:19.000Z",
+      "summary": "Líder da Oposição no Senado diz que decisão desrespeita o Congresso e defende a retomada das discussões sobre anistia",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Copa Feminina de 2027 terá isenções de tributos federais",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/copa-feminina-de-2027-tera-isencoes-de-tributos-federais",
+      "date": "2026-12-30T20:08:20.000Z",
+      "summary": "Já está em vigor a Lei 15.621, de 2026, que concede benefícios tributários para a realização da Copa do Mundo Feminina de Futebol de 2027, que acontecerá no Brasil. As isenções e suspensões de tributos federais previstas são destinadas à Federação Internaciona",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Nova lei garante assistência integral pelo SUS a vítimas de queimaduras",
+      "link": "https://www.camara.leg.br/noticias/1333235-nova-lei-garante-assistencia-integral-pelo-sus-a-vitimas-de-queimaduras",
+      "date": "2026-12-30T20:02:00.000Z",
+      "summary": "Dispositivo que considerava vítimas de queimaduras com sequelas como pessoas com deficiência foi vetado pelo governo",
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
     },
     {
-      "title": "Dia da Previdência Complementar será celebrado em 16 de abril",
-      "link": "https://www.camara.leg.br/noticias/1333172-dia-da-previdencia-complementar-sera-celebrado-em-16-de-abril",
-      "date": "2026-12-30T13:48:00.000Z",
-      "summary": "Nova lei entrou em vigor nesta semana",
+      "title": "Pão de Açúcar faz acordo com a União e reduz débitos de R$ 10,2 bi para R$ 2,5 bi",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/pao-de-acucar-faz-acordo-com-a-uniao-e-reduz-debitos-de-r-102-bi-para-r-25-bi.shtml",
+      "date": "2026-12-30T19:58:00.000Z",
+      "summary": "O Grupo Pão de Açúcar (GPA) firmou um acordo para encerrar uma cobrança de R$ 10,2 bilhões em tributos junto à PGFN (Procuradoria-Geral da Fazenda Nacional) e à Receita Federal. A transação tributária estabelece condições para a regularização do débito, com de",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Moraes nega redução de penas a condenados pela trama golpista",
+      "link": "https://www.poder360.com.br/poder-justica/moraes-nega-reducao-de-penas-a-condenados-pela-trama-golpista/",
+      "date": "2026-12-30T19:55:06.000Z",
+      "summary": "Ministro do STF rejeitou a aplicação de trecho da Lei da Dosimetria e manteve a soma das penas de Bolsonaro e aliados",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fachin autoriza antecipação do pagamento de R$3 bi em precatórios para sete estados",
+      "link": "https://www.estadao.com.br/politica/fachin-autoriza-antecipacao-do-pagamento-de-r3-bi-em-precatorios-para-sete-estados-nprp/",
+      "date": "2026-12-30T19:54:51.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Formação da base aliada será decisiva para as votações na Câmara e no Senado",
+      "link": "https://www.camara.leg.br/noticias/1333492-formacao-da-base-aliada-sera-decisiva-para-as-votacoes-na-camara-e-no-senado",
+      "date": "2026-12-30T19:50:00.000Z",
+      "summary": "Cientista político prevê maioria para aprovar propostas do governo, mas aponta negociações mais difíceis em temas ligados à pauta conservadora",
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
     },
     {
-      "title": "Lei institui Dia de Conscientização sobre as Doenças do Sangue",
-      "link": "https://www.camara.leg.br/noticias/1333170-lei-institui-dia-de-conscientizacao-sobre-as-doencas-do-sangue",
-      "date": "2026-12-30T13:47:00.000Z",
+      "title": "Risco Brasil recua 6,8% em novembro, diz Tesouro Nacional",
+      "link": "https://www.poder360.com.br/poder-economia/risco-brasil-recua-68-em-novembro-diz-tesouro-nacional/",
+      "date": "2026-12-30T19:48:09.000Z",
+      "summary": "Medidas fiscais contribuíram para a queda dos juros futuros; órgão espera encerrar 2026 dentro dos limites previstos para a dívida pública",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trump enviará representante especial à posse de Lula",
+      "link": "https://www.poder360.com.br/poder-internacional/trump-enviara-representante-especial-a-posse-de-lula/",
+      "date": "2026-12-30T19:38:47.000Z",
+      "summary": "Secretário adjunto para o hemisfério Ocidental virá a Brasília; novo embaixador também deve participar da cerimônia",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Da ordenha ao queijo: veja os cuidados para produzir leite de qualidade",
+      "link": "https://g1.globo.com/economia/agronegocios/globo-rural/noticia/2026/12/30/da-ordenha-ao-queijo-veja-os-cuidados-para-produzir-leite-de-qualidade.ghtml",
+      "date": "2026-12-30T19:34:22.000Z",
+      "summary": "Ordenha pode ser manual ou mecanizada e deve seguir rígidos padrões de controle Canva Para produzir leite e queijo artesanal de qualidade, é preciso ter boas práticas de ordenha. Uma cartilha gratuita elaborada pela Empresa Brasileira de Pesquisa Agropecuária ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Orçamento de 2027 limita espaço para prioridades do novo governo",
+      "link": "https://www.camara.leg.br/noticias/1332327-orcamento-de-2027-limita-espaco-para-prioridades-do-novo-governo",
+      "date": "2026-12-30T19:27:00.000Z",
+      "summary": "Gastos obrigatórios ocupam mais de 90% do limite de despesas federais; investimentos e meta fiscal também entram nas contas",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "'Revoltante', diz irmão de Michelle sobre decisão de Moraes que mantém pena de Bolsonaro",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/revoltante-diz-irmao-de-michelle-sobre-decisao-de-moraes-que-mantem-pena-de-bolsonaro.shtml",
+      "date": "2026-12-30T19:27:00.000Z",
+      "summary": "Irmão de Michelle Bolsonaro (PL-DF), Eduardo Torres diz que a decisão de Alexandre de Moraes de manter intacta a pena do ex-presidente Jair Bolsonaro (PL) revolta, mas não surpreende porque, do ministro, \"não vem nada de bom\". \"É revoltante. Eu não posso nem d",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alerta no celular vai divulgar desaparecimento de idosos, crianças e PcDs",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds",
+      "date": "2026-12-30T19:20:20.000Z",
+      "summary": "Foi publicada nesta quarta-feira (30) a Lei 15.619, de 2026, que exige alerta público imediato — em celulares — nos casos de desaparecimento de crianças, adolescentes, idosos e pessoas com deficiência (PcDs). Batizado de Alerta Pri, o aviso deve ser enviado de",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Presidente do STJ mantém prisão de operador do 'banco do crime' do PCC",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/30/presidente-do-stj-mantem-prisao-de-operador-do-banco-do-crime-do-pcc.ghtml",
+      "date": "2026-12-30T19:20:04.000Z",
+      "summary": "O presidente do Superior Tribunal de Justiça (STJ), ministro Luis Felipe Salomão, manteve nesta quarta-feira (30) a prisão de Danillo Vinícius da Silva Rosário, que é apontado como suposto operador do chamado \"banco do crime\", uma estrutura financeira clandest",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Presidente do STJ nega liberdade a advogado preso em esquema de tráfico de maconha em sofás",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/presidente-do-stj-nega-liberdade-a-advogado-preso-em-esquema-de-trafico-de-maconha-em-sofas/",
+      "date": "2026-12-30T19:16:04.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Podemos aceita comandar Sebrae em articulação de Lula por apoio no Congresso",
+      "link": "https://www.estadao.com.br/politica/podemos-aceita-comandar-sebrae-em-articulacao-de-lula-por-apoio-no-congresso/",
+      "date": "2026-12-30T19:07:01.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "61 contas na Polymarket apostaram em ataque dos EUA a Cuba antes de anúncio de Trump",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/61-contas-na-polymarket-apostaram-em-ataque-dos-eua-a-cuba-antes-de-anuncio-de-trump.shtml",
+      "date": "2026-12-30T18:57:00.000Z",
+      "summary": "Dezenas de contas recém-criadas na plataforma internacional de apostas preditivas Polymarket fizeram apostas aparentemente bem cronometradas e lucrativas antes dos ataques militares dos Estados Unidos a Cuba, nas primeiras horas de segunda-feira (28), segundo ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Hospitais prevêem negociação com planos de saúde pressionada em 2027",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/hospitais-preveem-negociacao-com-planos-de-saude-pressionada-em-2027.shtml",
+      "date": "2026-12-30T18:55:00.000Z",
+      "summary": "O noticiário sobre os planos de saúde pode voltar a mostrar um cenário nebuloso em 2027, conforme sinalizam algumas das perspectivas de especialistas. Leia mais (12/30/2026 - 15h55)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Estatais federais têm rombo recorde de R$ 11,8 bi no ano até novembro, aponta BC",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/estatais-federais-tem-rombo-recorde-de-r-118-bi-no-ano-ate-novembro-aponta-bc.shtml",
+      "date": "2026-12-30T18:50:00.000Z",
+      "summary": "As empresas estatais federais tiveram um déficit primário de R$ 11,8 bilhões no ano até novembro, segundo dados divulgados pelo Banco Central nesta quarta-feira (30). O resultado é o pior para o período em toda a série histórica, iniciada em dezembro de 2001. ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sancionada prioridade habitacional para famílias de jovens com câncer",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer",
+      "date": "2026-12-30T18:39:37.000Z",
+      "summary": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer. Foi publicada nesta quarta-feira (30), no Diário Oficial da União (DOU), a Lei 15.620, de 2026, que dá a essas famílias precedência no acesso ao p",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Moraes mantém pena de Bolsonaro apesar da Lei da Dosimetria",
+      "link": "https://www.dw.com/pt-br/moraes-mantém-pena-de-bolsonaro-apesar-da-lei-da-dosimetria/a-80323141?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-30T18:32:00.000Z",
+      "summary": "Ministro do STF rejeita pedido da defesa para reduzir condenação de 27 anos e três meses. Decisão considera que crimes foram cometidos em contextos distintos.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Prorrogada isenção de taxa de navegação de carga no Norte e Nordeste",
+      "link": "https://www.camara.leg.br/noticias/1333303-prorrogada-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+      "date": "2026-12-30T18:19:00.000Z",
+      "summary": "Lei foi promulgada após o Congresso derrubar veto presidencial a projeto",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Nova lei garante fala da defesa no julgamento de habeas corpus",
+      "link": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+      "date": "2026-12-30T18:18:00.000Z",
       "summary": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado",
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
     },
     {
-      "title": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
-      "date": "2026-12-30T13:37:23.000Z",
-      "summary": "A economia brasileira fechou 12,75 mil empregos formais em novembro deste ano, informou nesta quarta-feira (30) o Ministério do Trabalho e Emprego (MTE). Ao todo, segundo o governo federal, foram registradas em novembro: ➡️ 1,909 milhões de contratações; ➡️ 1,",
-      "source": "g1",
+      "title": "Lei prorroga prazo para estados usarem recursos destinados à internet em escolas públicas",
+      "link": "https://www.camara.leg.br/noticias/1333220-lei-prorroga-prazo-para-estados-usarem-recursos-destinados-a-internet-em-escolas-publicas",
+      "date": "2026-12-30T18:18:00.000Z",
+      "summary": "Norma surgiu de projeto aprovado pela Câmara dos Deputados e pelo Senado Federal",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Moraes nega redução da pena de Bolsonaro com base na Lei da Dosimetria",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/moraes-nega-reducao-da-pena-de-bolsonaro-com-base-na-lei-da-dosimetria/",
+      "date": "2026-12-30T18:17:26.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Governo cassa aposentadoria de R$ 23 mil de Silvinei Vasques, ex-diretor da PRF condenado pelo STF",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/30/governo-cassa-aposentadoria-de-r-23-mil-de-silvinei-vasques-ex-diretor-da-prf-condenado-pelo-stf.ghtml",
-      "date": "2026-12-30T13:33:22.000Z",
-      "summary": "O governo federal publicou nesta quarta-feira (30), no \"Diário Oficial da União\", a portaria que cassa a aposentadoria de Silvinei Vasques, que foi diretor-geral da Polícia Rodoviária Federal (PRF) durante a gestão do ex-presidente Jair Bolsonaro. Assinada pel",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dívida bruta do Brasil chega a 83,6% do PIB, maior nível desde 2021",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/divida-bruta-do-brasil-chega-a-836-do-pib-maior-nivel-desde-2021.shtml",
-      "date": "2026-12-30T13:21:00.000Z",
-      "summary": "A dívida bruta do Brasil avançou para 83,6% do PIB (Produto Interno Bruto) em novembro, uma alta de 0,3 ponto percentual em relação ao mês anterior sob pressão dos gastos do governo com juros, conforme dados do Banco Central divulgados nesta quarta-feira. Leia",
+      "title": "Moraes descarta redução de penas para Bolsonaro e aliados por trama golpista com base na Lei da Dosimetria",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-pena-de-27-anos-e-3-meses-de-bolsonaro-na-trama-golpista.shtml",
+      "date": "2026-12-30T18:06:00.000Z",
+      "summary": "O ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes, relator da trama golpista, decidiu nesta quarta-feira (30) manter a pena do ex-presidente Jair Bolsonaro, condenado a 27 anos e três meses de prisão por tentativa de golpe de Estado. Leia mais (",
       "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Repórteres especiais da Folha dizem quais seriam as melhores notícias para 2027",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/reporteres-especiais-da-folha-dizem-quais-seriam-as-melhores-noticias-para-2027.shtml",
+      "date": "2026-12-30T18:00:00.000Z",
+      "summary": "Repórteres especiais da Folha contam aos leitores qual a reportagem que, em um mundo hipotético, gostariam de assinar no ano que começa pensando em dias melhores à frente em suas áreas de cobertura. Leia mais (12/30/2026 - 15h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Novos parâmetros de segurança para motoristas profissionais entram em vigor",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/novos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor",
+      "date": "2026-12-30T17:59:32.000Z",
+      "summary": "O presidente da República, Luiz Inácio Lula da Silva, sancionou sem vetos nesta terça-feira (29) a lei que estabelece novos parâmetros de segurança e saúde para os motoristas profissionais. As especificações dos fabricantes, homologadas pela autoridade compete",
+      "source": "Agência Senado",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Dívida pública sobe para 83,6% do PIB em novembro, maior patamar desde março de 2021",
+      "link": "https://www.estadao.com.br/economia/divida-publica-sobe-para-836-do-pib-em-novembro-maior-patamar-desde-marco-de-2021/",
+      "date": "2026-12-30T17:58:06.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "PT contesta Pedro Rousseff por falas sobre maioridade penal",
-      "link": "https://www.poder360.com.br/poder-partidos-politicos/pt-contesta-pedro-rousseff-por-falas-sobre-maioridade-penal/",
-      "date": "2026-12-30T13:14:21.000Z",
-      "summary": "Partido decidiu instaurar uma Comissão Ético-Disciplinar contra o vereador e deputado eleito",
-      "source": "Poder360",
+      "title": "Dosimetria: Moraes nega pedido de Bolsonaro e mantém pena de 27 anos e 3 meses por trama golpista",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/30/dosimetria-moraes-nega-pedido-de-bolsonaro-e-mantem-pena-de-27-anos-e-3-meses-por-trama-golpista.ghtml",
+      "date": "2026-12-30T17:57:55.000Z",
+      "summary": "Moraes mantém pena de Bolsonaro por trama golpista O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), manteve a pena do ex-presidente Jair Bolsonaro pela condenação na chamada trama golpista. Moraes decidiu que parte da Lei da Dosimetria não se",
+      "source": "g1",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "A faixa pode faltar, a assinatura, não: como a posse presidencial mudou desde 1891",
-      "link": "https://www12.senado.leg.br/noticias/infomaterias/2026/12/a-faixa-pode-faltar-a-assinatura-nao-como-a-posse-presidencial-mudou-desde-1891",
-      "date": "2026-12-30T13:13:35.000Z",
+      "title": "Lei da Dosimetria: Moraes decide manter penas de condenados da trama golpista",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/30/lei-da-dosimetria-moraes-decide-manter-penas-de-condenados-da-trama-golpista.ghtml",
+      "date": "2026-12-30T17:44:35.000Z",
+      "summary": "Alexandre de Moraes em sessão plenária do STF - 10/12/2026 Sophia Santos/STF O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), manteve nesta quarta-feira (30) as penas de 26 condenados de quatro núcleos da chamada trama golpista. Moraes decidi",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Babá pulou no mar para tentar salvar filho de goleiro do Santos após acidente com lancha, relatam testemunhas à polícia",
+      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/30/baba-pulou-no-mar-para-tentar-salvar-filho-de-goleiro-do-santos-apos-acidente-com-lancha-relatam-testemunhas-a-policia.ghtml",
+      "date": "2026-12-30T17:17:58.000Z",
+      "summary": "Delegado Lauro Coelho Ferreira Neto em entrevista ao Estúdio I Reprodução Testemunhas do acidente com uma lancha que matou o goleiro do Santos Diógenes Vinicius da Silva, de 25 anos, e outras três pessoas em Armação dos Búzios, na Região dos Lagos do Rio de Ja",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Além dos graves: como a tecnologia está elevando a qualidade sonora dos fones de ouvido",
+      "link": "https://www.estadao.com.br/economia/negocios/alem-dos-graves-como-a-tecnologia-esta-elevando-a-qualidade-sonora-dos-fones-de-ouvido/",
+      "date": "2026-12-30T16:46:39.000Z",
       "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Brasil fecha 12,7 mil vagas formais em novembro e tem o pior resultado para o mês desde 2020",
+      "link": "https://www.estadao.com.br/economia/brasil-fecha-127-mil-vagas-formais-em-novembro-e-tem-o-pior-resultado-para-o-mes-desde-2020/",
+      "date": "2026-12-30T15:54:27.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Cabe a Rossano Maranhão resgatar confiança entre o Banco do Brasil e o agronegócio; leia análise",
+      "link": "https://www.estadao.com.br/economia/agronegocios/cabe-a-rossano-maranhao-resgatar-confianca-entre-o-banco-do-brasil-e-o-agronegocio-leia-analise/",
+      "date": "2026-12-30T15:44:27.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/30/anunciado-para-a-equipe-da-fazenda-braulio-borges-desiste-do-cargo-samuel-pessoa-critica-gestao-de-dilma-na-economia-em-artigo.ghtml",
+      "date": "2026-12-30T15:20:55.000Z",
+      "summary": "O economista Bráulio Borges, do FGV Ibre, que chegou a ser anunciado na semana passada como subsecretário de Política Econômica (SPE) no quarto mandato do presidente Luiz Inácio Lula da Silva, informou que não mais assumirá o cargo. De acordo com a assessoria ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Sancionada com vetos lei que regulamenta serviços de streaming no Brasil",
+      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-com-vetos-lei-que-regulamenta-servicos-de-streaming-no-brasil",
+      "date": "2026-12-30T14:16:06.000Z",
+      "summary": "As plataformas de streaming terão de reservar, de forma gradual, pelo menos 10% do catálogo para produções brasileiras e pagar uma contribuição anual de até 3% sobre o faturamento no país. As medidas estão previstas em lei sancionada com vetos pelo presidente ",
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
+    },
+    {
+      "title": "Brasil fecha 12,7 mil empregos formais em novembro, pior resultado para o mês desde 2020, diz Ministério do Trabalho",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/30/brasil-fecha-127-mil-empregos-formais-em-novembro-pior-resultado-para-o-mes-desde-2020.ghtml",
+      "date": "2026-12-30T13:37:23.000Z",
+      "summary": "A economia brasileira fechou 12,75 mil empregos formais em novembro deste ano, informou nesta quarta-feira (30) o Ministério do Trabalho e Emprego (MTE). Ao todo, segundo o governo federal, foram registradas em novembro: 1,909 milhões de contratações; 1,922 mi",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
     },
     {
       "title": "Lei antidesmatamento da UE entra em vigor após dois adiamentos",
@@ -226,100 +514,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Stellantis vende participação em negócio de baterias para carros elétricos à Samsung",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/stellantis-vende-participacao-em-negocio-de-baterias-para-carros-eletricos-a-samsung.shtml",
-      "date": "2026-12-30T13:07:00.000Z",
-      "summary": "A Stellantis, dona da Jeep, anunciou nesta quarta-feira (30) que venderá sua participação de 49% em uma joint venture de baterias para veículos elétricos à parceira Samsung. Leia mais (12/30/2026 - 10h07)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Novas regras para aposentadoria em 2027",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/romulo-saraiva/2026/12/novas-regras-para-aposentadoria-em-2027.shtml",
-      "date": "2026-12-30T13:00:00.000Z",
-      "summary": "Poucos minutos após os fogos eclodirem na festa do réveillon, serão alteradas as regras para o trabalhador conseguir se aposentar. A comemoração da chegada de um novo ano não é mais a mesma coisa desde 2019, quando a reforma da Previdência implantou um calendá",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dólar abre último pregão do ano em queda, com mercado à espera de ata do Fed",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/dolar-abre-ultimo-pregao-do-ano-em-queda-com-mercado-a-espera-de-ata-do-fed.shtml",
-      "date": "2026-12-30T12:54:00.000Z",
-      "summary": "O dólar abriu em forte queda no último pregão do ano, nesta quarta-feira (30), com os investidores atentos à disputa pela formação da Ptax de fim de mês. Calculada pelo BC (Banco Central) com base nas cotações do mercado à vista, a taxa serve de referência par",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030",
-      "date": "2026-12-30T12:45:14.000Z",
-      "summary": "Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação. A prorrogação preserva condições de custo reduzido para projetos tecnológicos d",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Lula oficializa nesta quarta convite para novos comandantes das Forças Armadas",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/30/lula-oficializa-nesta-quarta-convite-para-novos-comandantes-das-forcas-armadas.ghtml",
-      "date": "2026-12-30T12:43:44.000Z",
-      "summary": "Depois de formalizar a escolha do general Tomás Paiva para o Gabinete de Segurança Institucional (GSI), o presidente Luiz Inácio Lula da Silva (PT) recebe nesta quarta-feira (30) os militares que serão convidados para assumir os comandos das Forças Armadas em ",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Projeto cria agência nacional para regular vestibulares",
-      "link": "https://www.camara.leg.br/noticias/1312032-projeto-cria-agencia-nacional-para-regular-vestibulares",
-      "date": "2026-12-30T12:22:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
       "link": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
       "date": "2026-12-30T12:11:14.000Z",
-      "summary": "O Banco Central informou nesta quarta-feira (30) que as empresas estatais federais registraram um déficit de R$ 11,8 bilhões de janeiro a novembro deste ano. 🔎O termo \"déficit\" significa que o gasto somado dessas estatais foi maior que a receita que elas cons",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Com público mais próximo, Congresso empossa Lula na terça, 5 de janeiro",
-      "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/com-publico-mais-proximo-congresso-empossa-lula-na-terca-5-de-janeiro",
-      "date": "2026-12-30T12:06:55.000Z",
-      "summary": "Luiz Inácio Lula da Silva e Geraldo Alckmin tomarão posse para mais um mandato como presidente e vice-presidente da República, respectivamente, no dia 5 de janeiro de 2027. Além da nova data, serão novidades o horário da cerimônia, às 9h30, e a possibilidade d",
-      "source": "Agência Senado",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Valor da mensalidade, um desafio para as escolas",
-      "link": "https://www.estadao.com.br/economia/valor-da-mensalidade-um-desafio-para-as-escolas/",
-      "date": "2026-12-30T12:05:56.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dia 31 de dezembro é feriado? Entenda o que diz a lei",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/30/dia-31-de-dezembro-e-feriado-entenda-o-que-diz-a-lei.ghtml",
-      "date": "2026-12-30T12:03:26.000Z",
-      "summary": "Por que algumas pessoas trabalham e outras folgam no dia 31 de dezembro Já está em clima de virada? Atenção: dia 31 de dezembro não é um feriado. A data, no entanto, é considerada ponto facultativo a partir das 14h. O ponto facultativo ocorre quando o governo ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dólar opera em queda de olho em ata do Fed e tensões entre EUA e Cuba; Ibovespa avança",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/30/dolar-ibovespa.ghtml",
-      "date": "2026-12-30T12:00:11.000Z",
-      "summary": "Entenda o que faz o preço do dólar subir ou cair 1%a 9, referente que mede a abertura de vagas no mercado de trabalho do país. Outro indicador importante é o ISM industrial de novembro. Os dois dados podem trazer novos sinais sobre a força da economia american",
+      "summary": "Estatais acumulam rombo de R$ 11,8 bilhões O Banco Central informou nesta quarta-feira (30) que as empresas estatais federais registraram um déficit de R$ 11,8 bilhões de janeiro a novembro deste ano. 🔎O termo \"déficit\" significa que o gasto somado dessas est",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
@@ -332,15 +530,6 @@
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
-    },
-    {
-      "title": "Cleitinho aciona TCU contra aumento de auxílio-moradia no Senado e auxílio-mudança a reeleitos",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/cleitinho-aciona-tcu-contra-aumento-de-auxilio-moradia-no-senado-e-auxilio-mudanca-a-reeleitos/",
-      "date": "2026-12-30T11:58:01.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
     },
     {
       "title": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
@@ -361,24 +550,6 @@
       "type": "oficial"
     },
     {
-      "title": "Bolívia explica rota de voo presidencial após rumor de veto do Brasil",
-      "link": "https://www.poder360.com.br/poder-internacional/bolivia-explica-rota-de-voo-presidencial-apos-rumor-de-veto-do-brasil/",
-      "date": "2026-12-30T11:29:42.000Z",
-      "summary": "Suspeita de impedimento de sobrevoo pelo espaço aéreo brasileiro circulou nas redes; porta-voz boliviano disse que país não pediu autorização",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Brasil chama justificativa dos EUA para atacar Cuba de \"ficção\"",
-      "link": "https://www.dw.com/pt-br/brasil-chama-justificativa-dos-eua-para-atacar-cuba-de-ficção/live-80303215?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-30T10:58:00.000Z",
-      "summary": "Embaixador Sérgio França Danese reforça condenação \"veemente\" de agressão militar \"em flagrante violação do Direito internacional\".",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "O conglomerado secreto que domina a economia de Cuba",
       "link": "https://www.bbc.com/portuguese/articles/cmn889x61ldqo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-30T10:51:29.000Z",
@@ -397,33 +568,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Saiba quais são todos os ministros já confirmados para o Lula 4",
-      "link": "https://www.poder360.com.br/poder-governo/saiba-quais-sao-todos-os-ministros-ja-confirmados-para-o-lula-4-2/",
-      "date": "2026-12-30T10:30:17.000Z",
-      "summary": "Presidente terá o maior número de ministros da história e disse que só vai anunciar lista completa depois do ano novo",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula escolhe os 3 comandantes das Forças Armadas; saiba quem são",
-      "link": "https://www.poder360.com.br/poder-governo/lula-escolhe-os-3-comandantes-das-forcas-armadas-saiba-quem-sao/",
-      "date": "2026-12-30T10:30:05.000Z",
-      "summary": "General Montenegro (Exército), tenente-brigadeiro do Ar Walcyr (Aeronáutica) e almirante de Esquadra Bettega (Marinha) terão encontro com presidente nesta 4ª feira (30.dez)",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Contra limitações de tribunais, nova lei abre à defesa direito de manifestação oral em habeas corpus",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/contra-limitacoes-de-tribunais-nova-lei-abre-a-defesa-direito-de-manifestacao-oral-em-habeas-corpus/",
-      "date": "2026-12-30T10:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Trump diz que EUA estão negociando com lideranças cubanas",
       "link": "https://www.dw.com/pt-br/trump-diz-que-eua-estão-negociando-com-lideranças-cubanas/a-80319029?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-30T09:51:00.000Z",
@@ -433,127 +577,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Após críticas por ataque a Cuba, Trump sugere que Irã forneceu armas à ilha",
-      "link": "https://www.bbc.com/portuguese/articles/cwz003vmd22jo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T09:39:37.000Z",
-      "summary": "Trump diz que secretário de Estado, Marco Rubio, está tendo 'conversas extremamente boas' com representantes do governo de Cuba, mas alerta que a paciência de Washington é limitada.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Aliados de Kassio veem mais chance de sucesso em revisão de pena de ex-ministro do que de Bolsonaro",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/aliados-de-kassio-veem-mais-chance-de-sucesso-em-revisao-de-pena-de-ex-ministro-do-que-de-bolsonaro.shtml",
-      "date": "2026-12-30T09:00:00.000Z",
-      "summary": "Aliados do ministro do STF (Supremo Tribunal Federal) Kassio Nunes Marques avaliam que o pedido de revisão criminal feito pelo ex-ministro da Justiça Anderson Torres tem mais chances de prosperar do que o do ex-presidente Jair Bolsonaro (PL). Leia mais (12/30/",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
       "link": "https://www.bbc.com/portuguese/articles/cmqllyg79gn5o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-30T08:43:22.000Z",
       "summary": "'Eu não defenderia a revolução, mesmo que os americanos invadissem', disse um cubano entrevistado pela BBC em Havana após ataque do EUA; outros, continuam apoiando o governo.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cúpula do PT tentou até a última hora barrar Pomini em Portos e Aeroportos; saiba o motivo",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/cupula-do-pt-tentou-ate-a-ultima-hora-barrar-pomini-em-portos-e-aeroportos-saiba-o-motivo/",
-      "date": "2026-12-30T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fux e Dino concentram 4 em cada 10 decisões liminares individuais do STF em 2026",
-      "link": "https://www.estadao.com.br/politica/fux-e-dino-concentram-4-em-cada-10-decisoes-liminares-individuais-do-stf-em-2026/",
-      "date": "2026-12-30T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "O que as buscas feitas pelos brasileiros na internet em 2026 revelam sobre o País?",
-      "link": "https://www.estadao.com.br/economia/camila-farani/o-que-brasileiro-mais-buscou-2026/",
-      "date": "2026-12-30T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Posse de Lula terá Esplanada fechada por quase uma semana e reforço da fiscalização nas rodovias",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/posse-de-lula-tera-esplanada-fechada-por-quase-uma-semana-e-reforco-da-fiscalizacao-nas-rodovias.shtml",
-      "date": "2026-12-30T07:04:00.000Z",
-      "summary": "O esquema de segurança para a posse do presidente Luiz Inácio Lula da Silva (PT) em seu quarto mandato mobilizará todo o efetivo disponível das forças de segurança do Distrito Federal e de órgãos federais, prevê o fechamento antecipado da Esplanada dos Ministé",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump fez um gol de placa",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/eliogaspari/2026/12/trump-fez-um-gol-de-placa.shtml",
-      "date": "2026-12-30T02:00:00.000Z",
-      "summary": "Quem diria? O mais generoso e criativo programa social da praça saiu em 2025 de um Congresso republicano e começou a rodar no governo de Donald Trump. Para desespero dos milhões de americanos que detestam o presidente, 10 milhões de pessoas já cadastraram seus",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Adiamento de indicação ao STF trava nomeações em 16 agências e deixa 43 vagas abertas",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/adiamento-de-indicacao-ao-stf-trava-nomeacoes-em-16-agencias-e-deixa-43-vagas-abertas.shtml",
-      "date": "2026-12-30T02:00:00.000Z",
-      "summary": "O adiamento para 2027 da escolha de um novo ministro do STF (Supremo Tribunal Federal) deixou represadas também indicações para cargos de direção em agências reguladoras e outros órgãos federais. Ao todo, são 43 vagas abertas em 16 instituições. Leia mais (12/",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Vetada inclusão da equoterapia entre práticas terapêuticas do SUS; prática já é oferecida como reabilitação",
-      "link": "https://www.camara.leg.br/noticias/1332779-vetada-inclusao-da-equoterapia-entre-praticas-terapeuticas-do-sus-pratica-ja-e-oferecida-como-reabilitacao",
-      "date": "2026-12-29T21:47:00.000Z",
-      "summary": "Veto presidencial a projeto de lei ainda será analisado pelo Congresso",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Posse Presidencial: as tradições da cerimônia; assista",
-      "link": "https://www.camara.leg.br/noticias/1333267-posse-presidencial-as-tradicoes-da-cerimonia-assista",
-      "date": "2026-12-29T21:16:00.000Z",
-      "summary": "",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Dinâmica de crime é elucidada por plataforma de IA desenvolvida para a PM de Goiás",
-      "link": "https://www.estadao.com.br/economia/dinamica-de-crime-e-elucidada-por-plataforma-de-ia-desenvolvida-para-a-pm-de-goias/",
-      "date": "2026-12-29T21:07:06.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Tecnologia ajuda a obter elementos que comprovaram indício de autoria de roubo a residência",
-      "link": "https://www.estadao.com.br/economia/tecnologia-ajuda-a-obter-elementos-que-comprovaram-indicio-de-autoria-de-roubo-a-residencia/",
-      "date": "2026-12-29T21:02:20.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Os cubanos em Miami que comemoram ataque dos EUA a Cuba, apesar das dúvidas sobre o que vem a seguir",
-      "link": "https://www.bbc.com/portuguese/articles/c8lyyz3wr417o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-29T20:02:54.000Z",
-      "summary": "A Pequena Havana de Miami, nos Estados Unidos, ficou repleta de pessoas que se reuniram para comemorar o ataque norte-americano contra Cuba desta segunda-feira (28/12). Mas também houve aqueles que rejeitaram a ideia de uma eventual guerra contra a ilha caribe",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -631,6 +658,15 @@
       "type": "oficial"
     },
     {
+      "title": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-26T21:01:29.000Z",
+      "summary": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidência; confira a lista de todos que já foram an",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
       "title": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
       "date": "2026-12-24T12:00:00.000Z",
@@ -638,6 +674,15 @@
       "source": "ONU News",
       "cat": "internacional",
       "type": "oficial"
+    },
+    {
+      "title": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
+      "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-24T09:49:03.000Z",
+      "summary": "Formação tem, de um lado, a economista Laura Carvalho, da FEA-USP e que trabalhou em campanha de Guilherme Boulos à prefeitura de São Paulo e, de outro, Samuel Pessôa, mais alinhado às demandas do mercado financeiro.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
     },
     {
       "title": "BC comunica ocorrência em instituição",
@@ -665,19 +710,9 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Trump: negociações com Cuba estão em andamento, mas 'paciência' dos EUA 'não é ilimitada'",
-      "link": "https://www.bbc.co.uk/portuguese/live/cmq55z4wwz06t?at_medium=RSS&at_campaign=rss",
-      "date": null,
-      "summary": "Mais cedo, em reunião no Conselho de Segurança da ONU, representante dos EUA argumentou que Trump agiu \"corretamente\" ao atacar diante de uma \"crescente ameaça militar ofensiva\". Representante de Cuba classificou a justificativa americana como \"totalmente calu",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     }
   ],
   "errors": [
-    "IPCA 12m (SGS 13522): HTTP 304",
     "feed CNN Brasil: HTTP 404",
     "feed CNN Brasil: HTTP 404"
   ]
