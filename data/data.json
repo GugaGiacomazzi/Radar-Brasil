@@ -1,15 +1,11 @@
 {
-  "updated": "2026-12-30T20:37:56.973Z",
+  "updated": "2026-12-31T01:20:17.723Z",
   "market": {
     "ibov": {
-      "price": 168022.69,
-      "pct": -0.12,
-      "time": "2026-12-30T20:37:52.095Z",
+      "price": 168104.05,
+      "pct": -0.07,
+      "time": "2026-12-31T01:20:10.540Z",
       "history": [
-        {
-          "d": "2026-11-30",
-          "c": 178348.24
-        },
         {
           "d": "2026-12-01",
           "c": 174631.18
@@ -88,7 +84,7 @@
         },
         {
           "d": "2026-12-30",
-          "c": 167990.5
+          "c": 168104.04
         }
       ]
     },
@@ -145,31 +141,274 @@
   },
   "news": [
     {
-      "title": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
-      "link": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T20:34:19.000Z",
-      "summary": "Ministro do STF baseia decisão na alegação de que Bolsonaro teria sido líder de organização criminosa",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Flávio e aliados pressionam por impeachment de Moraes após pena de Bolsonaro não ser reduzida",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/flavio-e-aliados-pressionam-por-impeachment-de-moraes-apos-pena-de-bolsonaro-nao-ser-reduzida.shtml",
-      "date": "2026-12-30T20:21:00.000Z",
-      "summary": "O senador Flávio Bolsonaro (PL-RJ) e outros políticos bolsonaristas criticaram a decisão do ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes de não reduzir as penas de Jair Bolsonaro (PL) na trama golpista com base na Lei da Dosimetria e voltaram",
+      "title": "Após vencer 'fogo amigo', Fonteles assume riscos ao trocar Piauí por MEC, dizem especialistas",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/apos-vencer-fogo-amigo-fonteles-assume-riscos-ao-trocar-piaui-por-mec-dizem-especialistas.shtml",
+      "date": "2026-12-31T01:12:00.000Z",
+      "summary": "Após vencer a resistência de \"fogo amigo\" dentro do próprio partido e de setores da esquerda ligados à educação, o governador do Piauí, Rafael Fonteles (PT), vai assumir riscos políticos ao aceitar o cargo de ministro da Educação após reeleito no primeiro turn",
       "source": "Folha",
       "cat": "politica",
       "type": "imprensa"
     },
     {
-      "title": "Marinho critica Moraes por manter pena de Bolsonaro",
-      "link": "https://www.poder360.com.br/poder-justica/marinho-critica-moraes-por-manter-pena-de-bolsonaro/",
-      "date": "2026-12-30T20:17:19.000Z",
-      "summary": "Líder da Oposição no Senado diz que decisão desrespeita o Congresso e defende a retomada das discussões sobre anistia",
+      "title": "Marina só teve certeza de que ficaria de fora do governo após anúncio e nega a aliados que esteja cansada",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/marina-so-teve-certeza-de-que-ficaria-de-fora-do-governo-apos-anuncio-e-nega-a-aliados-que-esteja-cansada.shtml",
+      "date": "2026-12-31T01:10:00.000Z",
+      "summary": "A ex-ministra do Meio Ambiente Marina Silva (Rede) até imaginava que não integraria o primeiro escalão do Lula 4 ao não ser chamada para uma conversa com Lula, mas só teve a certeza disso após o anúncio oficial do governo e com a live do presidente. Leia mais ",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Decisão de Moraes sobre pena de Bolsonaro é coerente com posições anteriores, dizem especialistas",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/decisao-de-moraes-sobre-pena-de-bolsonaro-e-coerente-com-posicoes-anteriores-dizem-especialistas.shtml",
+      "date": "2026-12-31T01:08:00.000Z",
+      "summary": "A decisão do ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes, relator da trama golpista, de manter nesta quarta-feira (30) a pena do ex-presidente Jair Bolsonaro, condenado a 27 anos e três meses de prisão por tentativa de golpe de Estado, é coe",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula amplia número de ministérios, mas reduz presença de mulheres no quarto mandato",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-amplia-numero-de-ministerios-mas-reduz-presenca-de-mulheres-no-quarto-mandato.shtml",
+      "date": "2026-12-31T01:04:00.000Z",
+      "summary": "As mulheres ocuparão menos de um quarto dos cargos do primeiro escalão do quarto mandato do presidente Lula (PT). Na composição ministerial anunciada nesta quarta-feira (30), serão 10 mulheres e 31 homens no comando das 41 pastas. Leia mais (12/30/2026 - 22h04",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "‘Sem pancadaria’, Portobello conclui renegociação de dívida com bancos",
+      "link": "https://www.estadao.com.br/economia/coluna-da-broad/sem-pancadaria-portobello-conclui-renegociacao-de-divida-com-bancos/",
+      "date": "2026-12-31T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Icatu reforça ofensiva em seguro de vida individual e mira alta renda",
+      "link": "https://www.estadao.com.br/economia/coluna-da-broad/icatu-reforca-ofensiva-em-seguro-de-vida-individual-e-mira-alta-renda/",
+      "date": "2026-12-31T00:59:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Marinho chama de “bobagem” atribuir demissões ao fim da 6 X 1",
+      "link": "https://www.poder360.com.br/poder-economia/marinho-chama-de-bobagem-atribuir-demissoes-ao-fim-da-6-x-1/",
+      "date": "2026-12-31T00:58:32.000Z",
+      "summary": "Ministro atribui saldo negativo de 12.751 empregos formais em novembro à desaceleração da economia e aos juros elevados",
       "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
+    },
+    {
+      "title": "Lula amplia Esplanada, mas reduz número de ministras no 4º mandato",
+      "link": "https://www.poder360.com.br/poder-governo/lula-amplia-esplanada-mas-reduz-numero-de-ministras-no-4o-mandato/",
+      "date": "2026-12-31T00:56:55.000Z",
+      "summary": "Mulheres comandarão 10 dos 41 órgãos, ante 11 das 37 no início do 3º mandato do petista",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula pede chope no fim de live para celebrar",
+      "link": "https://www.poder360.com.br/poder-governo/lula-pede-chope-no-fim-de-live-para-celebrar/",
+      "date": "2026-12-31T00:37:20.000Z",
+      "summary": "Janja serviu a bebida ao presidente e ao deputado André Janones, que participou da transmissão nesta 4ª feira",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Dívida bruta do Brasil atinge 83,6% do PIB, maior nível desde 2021",
+      "link": "https://www.poder360.com.br/poder-economia/divida-bruta-do-brasil-atinge-836-do-pib-maior-nivel-desde-2021/",
+      "date": "2026-12-31T00:36:17.000Z",
+      "summary": "Endividamento chegou a R$ 11,4 trilhões em novembro e subiu 11,9 pontos percentuais do PIB no 3º mandato de Lula",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula sanciona lei do streaming com vetos e contribuição de até 3% sobre faturamento de plataformas",
+      "link": "https://www.estadao.com.br/politica/lula-sanciona-lei-streaming-vetos-contribuicao-faturamento-plataformas-nprp/",
+      "date": "2026-12-31T00:36:09.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Grupo Pão de Açúcar fecha acordo com a União e reduz dívida de R$ 10,3 bilhões para R$ 2,47 bilhões",
+      "link": "https://g1.globo.com/economia/noticia/2026/12/30/gpa-acordo-uniao.ghtml",
+      "date": "2026-12-31T00:24:52.000Z",
+      "summary": "Loja do Pão de Açúcar (GPA) no Rio de Janeiro MAURO PIMENTEL/AFP O Grupo Pão de Açúcar (GPA) anunciou nesta quarta-feira (30) um acordo com o governo federal que garante um desconto de 75,9% sobre R$ 10,3 bilhões em dívidas e contingências tributárias federais",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "O que pode dar certo em 2027",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/viniciustorres/2026/12/o-que-pode-dar-certo-em-2027.shtml",
+      "date": "2026-12-31T00:12:00.000Z",
+      "summary": "A estagnação da economia em 2027 deixou de ser previsão apenas. Apareceu nos números do segundo semestre e deste final de 2026. O PIB encolheu no terceiro trimestre. Na melhor das hipóteses, ficou estagnado no quarto trimestre. Isto é, o PIB ficou menor na seg",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula reduz em 18% a presença de mulheres no ministério de seu novo mandato",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-reduz-em-18percent-a-presenca-de-mulheres-no-novo-mandato.ghtml",
+      "date": "2026-12-30T23:58:58.000Z",
+      "summary": "Presidente da República, Luiz Inácio Lula da Silva Ricardo Stuckert / PR O novo governo do presidente Luiz Inácio Lula da Silva (PT) terá menos mulheres no comando de ministérios do que em 2023, quando começou o terceiro mandato do petista. Lula iniciou o terc",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Com Camilo e Fonteles, mas sem Haddad: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
+      "link": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T23:53:04.000Z",
+      "summary": "Além de organizar a casa para seu novo — e último — governo, Lula também pode estar colocando à prova alguns nomes de olho em sua sucessão, ainda que pareça cedo para falar em 2030.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula deixa Marina Silva de fora do governo, diz que não conversou com ex-ministra e volta a falar em criar Autoridade Climática",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/30/lula-deixa-marina-silva-de-fora-do-governo-diz-que-nao-conversou-com-ex-ministra-e-volta-a-falar-em-criar-autoridade-climatica.ghtml",
+      "date": "2026-12-30T23:51:17.000Z",
+      "summary": "O presidente Luiz Inácio Lula da Silva (PT) voltou a falar nesta quarta-feira (30) sobre a criação de uma autoridade climática para enfrentar os desafios relacionados ao aquecimento global e aos eventos extremos que têm afetado o Brasil e diz querer que a ex-m",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Qual o tamanho do Brasil na crise cubana?",
+      "link": "https://www.estadao.com.br/politica/william-waack/qual-o-tamanho-do-brasil-na-crise-cubana/",
+      "date": "2026-12-30T23:49:26.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula completa lista de ministros de seu novo mandato; confira nomes",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T23:30:02.000Z",
+      "summary": "Número de ministros no quarto mandato de Lula será recorde. Titulares das pastas e secretarias tomarão posse junto com o presidente, em 5 de janeiro.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fachin recorre a mecanismo da PEC do ajuste fiscal e suspende R$ 1,2 bi em precatórios",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/fachin-recorre-a-mecanismo-da-pec-do-ajuste-fiscal-e-suspende-r-12-bi-em-precatorios.shtml",
+      "date": "2026-12-30T23:21:00.000Z",
+      "summary": "O presidente do CNJ (Conselho Nacional de Justiça), Edson Fachin, aceitou pedido da União para suspender o pagamento de R$ 1,2 bilhão em precatórios da Funai (Fundação Nacional dos Povos Indígenas) com base em mecanismo criado pela emenda constitucional de aju",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Produtor rural e deputado, veja quem é Domingos Neto, futuro ministro da Agricultura",
+      "link": "https://www.estadao.com.br/economia/agronegocios/produtor-rural-e-deputado-veja-quem-e-domingos-neto-futuro-ministro-da-agricultura/",
+      "date": "2026-12-30T23:17:57.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula confirma permanência de Bruno Moretti no Ministério do Planejamento",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-confirma-permanencia-de-bruno-moretti-no-ministerio-do-planejamento.shtml",
+      "date": "2026-12-30T23:12:00.000Z",
+      "summary": "O presidente Luiz Inácio Lula da Silva (PT) anunciou que Bruno Moretti continuará no comando do Ministério do Planejamento em seu próximo mandato. A informação foi confirmada pelo petista em live ao lado do deputado André Janones (Rede-MG) e por nota do Paláci",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Bolsonaro pede ao STF para receber irmãos de Michelle no Ano Novo",
+      "link": "https://www.estadao.com.br/politica/bolsonaro-pede-stf-receber-irmaos-michelle-ano-novo-nprp/",
+      "date": "2026-12-30T23:03:31.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Janja diz que 170 delegações estrangeiras confirmaram presença na posse de Lula",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/30/janja-diz-que-170-delegacoes-estrangeiras-confirmaram-presenca-na-posse-de-lula.ghtml",
+      "date": "2026-12-30T22:54:55.000Z",
+      "summary": "Da esquerda para a direita, André Janones, Lula e Janja da Silva Reprodução Internet A primeira-dama Janja da Silva anunciou nesta quarta-feira (30), em uma transmissão na internet ao lado do presidente Luiz Inácio Lula da Silva (PT), que 170 delegações estran",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula indica freio em crédito a estados e municípios e autoriza só R$ 2,25 bi para 2027",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/governo-lula-indica-freio-em-credito-a-estados-e-municipios-e-autoriza-so-r-225-bi-para-2027.shtml",
+      "date": "2026-12-30T22:43:00.000Z",
+      "summary": "O governo de Luiz Inácio Lula da Silva (PT) indicou um freio na concessão de crédito a estados e municípios e autorizou um limite de apenas R$ 2,25 bilhões para a contratação de novas operações em 2027. A decisão foi anunciada nesta quarta-feira (30), após reu",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "'É impressionante a capacidade de inventar história que os Estados Unidos têm', diz Lula",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/30/e-impressionante-a-capacidade-de-inventar-historia-que-os-estados-unidos-tem-diz-lula.ghtml",
+      "date": "2026-12-30T22:24:24.000Z",
+      "summary": "O presidente brasileiro Luiz Inácio Lula da Silva discursa em coletiva de imprensa após a Cúpula de Líderes do G20 em Doral, no hotel Ritz-Carlton Coconut Grove em Miami, Flórida, EUA, em 15 de dezembro de 2026 REUTERS/Raquel Cunha O presidente Luiz Inácio Lul",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Prorrogada isenção de taxa de navegação de carga no Norte e Nordeste",
+      "link": "https://www.camara.leg.br/noticias/1333303-prorrogada-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
+      "date": "2026-12-30T22:19:00.000Z",
+      "summary": "Lei foi promulgada após o Congresso derrubar veto presidencial a projeto",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
+    },
+    {
+      "title": "Os argumentos de Alexandre de Moraes para negar redução da pena de Jair Bolsonaro sob nova lei da dosimetria",
+      "link": "https://www.bbc.com/portuguese/articles/cq700z8yxg2jo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T22:07:56.000Z",
+      "summary": "Ministro do STF baseia decisão na alegação de que Bolsonaro teria sido líder de organização criminosa. Defesa do ex-presidente afirmou que pretende recorrer, e caso pode ser julgado pela Primeira Turma do STF.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula anuncia mais nomes para 4º mandato e completa Esplanada com recorde de 41 ministros; veja quais",
+      "link": "https://www.estadao.com.br/politica/lula-anuncia-novos-nomes-para-4-mandato-e-completa-esplanada-com-41-ministros-veja-quem-sao/",
+      "date": "2026-12-30T22:05:22.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Aumenta o colesterol da economia",
+      "link": "https://www.estadao.com.br/economia/celso-ming/aumenta-o-colesterol-da-economia/",
+      "date": "2026-12-30T21:21:21.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nova lei garante fala da defesa no julgamento de habeas corpus",
+      "link": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
+      "date": "2026-12-30T21:18:00.000Z",
+      "summary": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado",
+      "source": "Agência Câmara",
+      "cat": "politica",
+      "type": "oficial"
     },
     {
       "title": "Copa Feminina de 2027 terá isenções de tributos federais",
@@ -190,33 +429,6 @@
       "type": "oficial"
     },
     {
-      "title": "Pão de Açúcar faz acordo com a União e reduz débitos de R$ 10,2 bi para R$ 2,5 bi",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/pao-de-acucar-faz-acordo-com-a-uniao-e-reduz-debitos-de-r-102-bi-para-r-25-bi.shtml",
-      "date": "2026-12-30T19:58:00.000Z",
-      "summary": "O Grupo Pão de Açúcar (GPA) firmou um acordo para encerrar uma cobrança de R$ 10,2 bilhões em tributos junto à PGFN (Procuradoria-Geral da Fazenda Nacional) e à Receita Federal. A transação tributária estabelece condições para a regularização do débito, com de",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Moraes nega redução de penas a condenados pela trama golpista",
-      "link": "https://www.poder360.com.br/poder-justica/moraes-nega-reducao-de-penas-a-condenados-pela-trama-golpista/",
-      "date": "2026-12-30T19:55:06.000Z",
-      "summary": "Ministro do STF rejeitou a aplicação de trecho da Lei da Dosimetria e manteve a soma das penas de Bolsonaro e aliados",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin autoriza antecipação do pagamento de R$3 bi em precatórios para sete estados",
-      "link": "https://www.estadao.com.br/politica/fachin-autoriza-antecipacao-do-pagamento-de-r3-bi-em-precatorios-para-sete-estados-nprp/",
-      "date": "2026-12-30T19:54:51.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Formação da base aliada será decisiva para as votações na Câmara e no Senado",
       "link": "https://www.camara.leg.br/noticias/1333492-formacao-da-base-aliada-sera-decisiva-para-as-votacoes-na-camara-e-no-senado",
       "date": "2026-12-30T19:50:00.000Z",
@@ -224,24 +436,6 @@
       "source": "Agência Câmara",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Risco Brasil recua 6,8% em novembro, diz Tesouro Nacional",
-      "link": "https://www.poder360.com.br/poder-economia/risco-brasil-recua-68-em-novembro-diz-tesouro-nacional/",
-      "date": "2026-12-30T19:48:09.000Z",
-      "summary": "Medidas fiscais contribuíram para a queda dos juros futuros; órgão espera encerrar 2026 dentro dos limites previstos para a dívida pública",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump enviará representante especial à posse de Lula",
-      "link": "https://www.poder360.com.br/poder-internacional/trump-enviara-representante-especial-a-posse-de-lula/",
-      "date": "2026-12-30T19:38:47.000Z",
-      "summary": "Secretário adjunto para o hemisfério Ocidental virá a Brasília; novo embaixador também deve participar da cerimônia",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
     },
     {
       "title": "Da ordenha ao queijo: veja os cuidados para produzir leite de qualidade",
@@ -262,15 +456,6 @@
       "type": "oficial"
     },
     {
-      "title": "'Revoltante', diz irmão de Michelle sobre decisão de Moraes que mantém pena de Bolsonaro",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/revoltante-diz-irmao-de-michelle-sobre-decisao-de-moraes-que-mantem-pena-de-bolsonaro.shtml",
-      "date": "2026-12-30T19:27:00.000Z",
-      "summary": "Irmão de Michelle Bolsonaro (PL-DF), Eduardo Torres diz que a decisão de Alexandre de Moraes de manter intacta a pena do ex-presidente Jair Bolsonaro (PL) revolta, mas não surpreende porque, do ministro, \"não vem nada de bom\". \"É revoltante. Eu não posso nem d",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Alerta no celular vai divulgar desaparecimento de idosos, crianças e PcDs",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/alerta-no-celular-vai-divulgar-desaparecimento-de-idosos-criancas-e-pcds",
       "date": "2026-12-30T19:20:20.000Z",
@@ -278,60 +463,6 @@
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Presidente do STJ mantém prisão de operador do 'banco do crime' do PCC",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/30/presidente-do-stj-mantem-prisao-de-operador-do-banco-do-crime-do-pcc.ghtml",
-      "date": "2026-12-30T19:20:04.000Z",
-      "summary": "O presidente do Superior Tribunal de Justiça (STJ), ministro Luis Felipe Salomão, manteve nesta quarta-feira (30) a prisão de Danillo Vinícius da Silva Rosário, que é apontado como suposto operador do chamado \"banco do crime\", uma estrutura financeira clandest",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Presidente do STJ nega liberdade a advogado preso em esquema de tráfico de maconha em sofás",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/presidente-do-stj-nega-liberdade-a-advogado-preso-em-esquema-de-trafico-de-maconha-em-sofas/",
-      "date": "2026-12-30T19:16:04.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Podemos aceita comandar Sebrae em articulação de Lula por apoio no Congresso",
-      "link": "https://www.estadao.com.br/politica/podemos-aceita-comandar-sebrae-em-articulacao-de-lula-por-apoio-no-congresso/",
-      "date": "2026-12-30T19:07:01.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "61 contas na Polymarket apostaram em ataque dos EUA a Cuba antes de anúncio de Trump",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/61-contas-na-polymarket-apostaram-em-ataque-dos-eua-a-cuba-antes-de-anuncio-de-trump.shtml",
-      "date": "2026-12-30T18:57:00.000Z",
-      "summary": "Dezenas de contas recém-criadas na plataforma internacional de apostas preditivas Polymarket fizeram apostas aparentemente bem cronometradas e lucrativas antes dos ataques militares dos Estados Unidos a Cuba, nas primeiras horas de segunda-feira (28), segundo ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Hospitais prevêem negociação com planos de saúde pressionada em 2027",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/hospitais-preveem-negociacao-com-planos-de-saude-pressionada-em-2027.shtml",
-      "date": "2026-12-30T18:55:00.000Z",
-      "summary": "O noticiário sobre os planos de saúde pode voltar a mostrar um cenário nebuloso em 2027, conforme sinalizam algumas das perspectivas de especialistas. Leia mais (12/30/2026 - 15h55)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Estatais federais têm rombo recorde de R$ 11,8 bi no ano até novembro, aponta BC",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2026/12/estatais-federais-tem-rombo-recorde-de-r-118-bi-no-ano-ate-novembro-aponta-bc.shtml",
-      "date": "2026-12-30T18:50:00.000Z",
-      "summary": "As empresas estatais federais tiveram um déficit primário de R$ 11,8 bilhões no ano até novembro, segundo dados divulgados pelo Banco Central nesta quarta-feira (30). O resultado é o pior para o período em toda a série histórica, iniciada em dezembro de 2001. ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Sancionada prioridade habitacional para famílias de jovens com câncer",
@@ -352,24 +483,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Prorrogada isenção de taxa de navegação de carga no Norte e Nordeste",
-      "link": "https://www.camara.leg.br/noticias/1333303-prorrogada-isencao-de-taxa-de-navegacao-de-carga-no-norte-e-nordeste",
-      "date": "2026-12-30T18:19:00.000Z",
-      "summary": "Lei foi promulgada após o Congresso derrubar veto presidencial a projeto",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
-      "title": "Nova lei garante fala da defesa no julgamento de habeas corpus",
-      "link": "https://www.camara.leg.br/noticias/1333314-nova-lei-garante-fala-da-defesa-no-julgamento-de-habeas-corpus",
-      "date": "2026-12-30T18:18:00.000Z",
-      "summary": "Norma surgiu de projeto aprovado pela Câmara e pelo Senado",
-      "source": "Agência Câmara",
-      "cat": "politica",
-      "type": "oficial"
-    },
-    {
       "title": "Lei prorroga prazo para estados usarem recursos destinados à internet em escolas públicas",
       "link": "https://www.camara.leg.br/noticias/1333220-lei-prorroga-prazo-para-estados-usarem-recursos-destinados-a-internet-em-escolas-publicas",
       "date": "2026-12-30T18:18:00.000Z",
@@ -379,33 +492,6 @@
       "type": "oficial"
     },
     {
-      "title": "Moraes nega redução da pena de Bolsonaro com base na Lei da Dosimetria",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/moraes-nega-reducao-da-pena-de-bolsonaro-com-base-na-lei-da-dosimetria/",
-      "date": "2026-12-30T18:17:26.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Moraes descarta redução de penas para Bolsonaro e aliados por trama golpista com base na Lei da Dosimetria",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/moraes-mantem-pena-de-27-anos-e-3-meses-de-bolsonaro-na-trama-golpista.shtml",
-      "date": "2026-12-30T18:06:00.000Z",
-      "summary": "O ministro do STF (Supremo Tribunal Federal) Alexandre de Moraes, relator da trama golpista, decidiu nesta quarta-feira (30) manter a pena do ex-presidente Jair Bolsonaro, condenado a 27 anos e três meses de prisão por tentativa de golpe de Estado. Leia mais (",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Repórteres especiais da Folha dizem quais seriam as melhores notícias para 2027",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/reporteres-especiais-da-folha-dizem-quais-seriam-as-melhores-noticias-para-2027.shtml",
-      "date": "2026-12-30T18:00:00.000Z",
-      "summary": "Repórteres especiais da Folha contam aos leitores qual a reportagem que, em um mundo hipotético, gostariam de assinar no ano que começa pensando em dias melhores à frente em suas áreas de cobertura. Leia mais (12/30/2026 - 15h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Novos parâmetros de segurança para motoristas profissionais entram em vigor",
       "link": "https://www12.senado.leg.br/noticias/materias/2026/12/30/novos-parametros-de-seguranca-para-motoristas-profissionais-entram-em-vigor",
       "date": "2026-12-30T17:59:32.000Z",
@@ -413,69 +499,6 @@
       "source": "Agência Senado",
       "cat": "politica",
       "type": "oficial"
-    },
-    {
-      "title": "Dívida pública sobe para 83,6% do PIB em novembro, maior patamar desde março de 2021",
-      "link": "https://www.estadao.com.br/economia/divida-publica-sobe-para-836-do-pib-em-novembro-maior-patamar-desde-marco-de-2021/",
-      "date": "2026-12-30T17:58:06.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Dosimetria: Moraes nega pedido de Bolsonaro e mantém pena de 27 anos e 3 meses por trama golpista",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/30/dosimetria-moraes-nega-pedido-de-bolsonaro-e-mantem-pena-de-27-anos-e-3-meses-por-trama-golpista.ghtml",
-      "date": "2026-12-30T17:57:55.000Z",
-      "summary": "Moraes mantém pena de Bolsonaro por trama golpista O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), manteve a pena do ex-presidente Jair Bolsonaro pela condenação na chamada trama golpista. Moraes decidiu que parte da Lei da Dosimetria não se",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lei da Dosimetria: Moraes decide manter penas de condenados da trama golpista",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/30/lei-da-dosimetria-moraes-decide-manter-penas-de-condenados-da-trama-golpista.ghtml",
-      "date": "2026-12-30T17:44:35.000Z",
-      "summary": "Alexandre de Moraes em sessão plenária do STF - 10/12/2026 Sophia Santos/STF O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), manteve nesta quarta-feira (30) as penas de 26 condenados de quatro núcleos da chamada trama golpista. Moraes decidi",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Babá pulou no mar para tentar salvar filho de goleiro do Santos após acidente com lancha, relatam testemunhas à polícia",
-      "link": "https://g1.globo.com/politica/blog/andreia-sadi/post/2026/12/30/baba-pulou-no-mar-para-tentar-salvar-filho-de-goleiro-do-santos-apos-acidente-com-lancha-relatam-testemunhas-a-policia.ghtml",
-      "date": "2026-12-30T17:17:58.000Z",
-      "summary": "Delegado Lauro Coelho Ferreira Neto em entrevista ao Estúdio I Reprodução Testemunhas do acidente com uma lancha que matou o goleiro do Santos Diógenes Vinicius da Silva, de 25 anos, e outras três pessoas em Armação dos Búzios, na Região dos Lagos do Rio de Ja",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Além dos graves: como a tecnologia está elevando a qualidade sonora dos fones de ouvido",
-      "link": "https://www.estadao.com.br/economia/negocios/alem-dos-graves-como-a-tecnologia-esta-elevando-a-qualidade-sonora-dos-fones-de-ouvido/",
-      "date": "2026-12-30T16:46:39.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Brasil fecha 12,7 mil vagas formais em novembro e tem o pior resultado para o mês desde 2020",
-      "link": "https://www.estadao.com.br/economia/brasil-fecha-127-mil-vagas-formais-em-novembro-e-tem-o-pior-resultado-para-o-mes-desde-2020/",
-      "date": "2026-12-30T15:54:27.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cabe a Rossano Maranhão resgatar confiança entre o Banco do Brasil e o agronegócio; leia análise",
-      "link": "https://www.estadao.com.br/economia/agronegocios/cabe-a-rossano-maranhao-resgatar-confianca-entre-o-banco-do-brasil-e-o-agronegocio-leia-analise/",
-      "date": "2026-12-30T15:44:27.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
     },
     {
       "title": "Anunciado para compor Fazenda, Bráulio Borges desiste de cargo; e futuro secretário assina artigo com crítica à gestão Dilma",
@@ -514,13 +537,13 @@
       "type": "imprensa"
     },
     {
-      "title": "Estatais federais acumulam déficit recorde de R$ 11,8 bilhões até novembro, mais que o dobro de todo ano passado",
-      "link": "https://g1.globo.com/economia/noticia/2026/12/30/estatais-federais-acumulam-deficit-recorde-de-r-118-bilhoes-ate-novembro-mais-que-o-dobro-de-todo-ano-passado.ghtml",
-      "date": "2026-12-30T12:11:14.000Z",
-      "summary": "Estatais acumulam rombo de R$ 11,8 bilhões O Banco Central informou nesta quarta-feira (30) que as empresas estatais federais registraram um déficit de R$ 11,8 bilhões de janeiro a novembro deste ano. 🔎O termo \"déficit\" significa que o gasto somado dessas est",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
+      "title": "Haiti rumo a 2027: segurança \"tem melhoras\", mas paz ainda não está garantida",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855278",
+      "date": "2026-12-30T12:00:00.000Z",
+      "summary": "Na sua última visita oficial ao país caribenho, a vice-secretária-geral Amina Mohammed, visitou o país, e contou à ONU News ver esperança nas mulheres e nos jovens; violência, deslocamento e preparação das eleições continuam sendo desafios urgentes. &nbsp;",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
     },
     {
       "title": "Países lusófonos são pontes contra agravamento de conflitos no mundo, diz Guterres",
@@ -573,15 +596,6 @@
       "date": "2026-12-30T09:51:00.000Z",
       "summary": "Marco Rubio está \"conversando com eles diariamente\", afirma presidente dos Estados Unidos. Entre os interlocutores estaria Raúl Guillermo Rodríguez Castro, neto de Raúl Castro.",
       "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Cubanos relatam ansiedade e medo sobre futuro da ilha após ataque dos EUA",
-      "link": "https://www.bbc.com/portuguese/articles/cmqllyg79gn5o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T08:43:22.000Z",
-      "summary": "'Eu não defenderia a revolução, mesmo que os americanos invadissem', disse um cubano entrevistado pela BBC em Havana após ataque do EUA; outros, continuam apoiando o governo.",
-      "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
     },
@@ -656,33 +670,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "Lula anuncia Kassab no Ministério das Cidades e Fátima Bezerra no das Mulheres: quem são os nomes que vão compor novo mandato do presidente",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-26T21:01:29.000Z",
-      "summary": "Entre os nomes confirmados estão Camilo Santana para a Casa Civil, Miriam Belchior para a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania e Guilherme Boulos para a Secretaria-Geral da Presidência; confira a lista de todos que já foram an",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Quênia informa estar há mais de 40 dias sem qualquer caso de ebola",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855243",
-      "date": "2026-12-24T12:00:00.000Z",
-      "summary": "Nação africana atuou para conter disseminação da doença, monitorando infectados e pessoas com quem entraram em contato direto; ao todo, foram nove notificações, com duas mortes e sete recuperações; OMS elogia ação conjunta entre governo, profissionais de saúde",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Ajustes fiscais robustos ou gastos públicos como solução? Como se divide a nova equipe de Luiz Carlos Trabuco",
-      "link": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-24T09:49:03.000Z",
-      "summary": "Formação tem, de um lado, a economista Laura Carvalho, da FEA-USP e que trabalhou em campanha de Guilherme Boulos à prefeitura de São Paulo e, de outro, Samuel Pessôa, mais alinhado às demandas do mercado financeiro.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "BC comunica ocorrência em instituição",
