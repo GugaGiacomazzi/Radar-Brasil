@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-31T16:31:24.263Z",
+  "updated": "2026-12-31T22:12:48.823Z",
   "market": {
     "ibov": {
       "price": 168104.05,
       "pct": -0.07,
-      "time": "2026-12-31T16:31:17.344Z",
+      "time": "2026-12-31T22:12:42.144Z",
       "history": [
         {
           "d": "2026-12-01",
@@ -141,11 +141,227 @@
   },
   "news": [
     {
-      "title": "Instagram acumula queixas de usuários por perfis derrubados",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2026/12/instagram-acumula-queixas-de-usuarios-por-perfis-derrubados.shtml",
-      "date": "2026-12-31T16:23:00.000Z",
-      "summary": "Centenas de usuários do Instagram têm registrado queixas contra a rede social neste fim de ano, no site Reclame Aqui. Eles afirmam que seus perfis foram desativados sem motivo. Leia mais (12/31/2026 - 13h23)",
+      "title": "Renda fixa lidera investimentos em 2026 e bitcoin fica em último",
+      "link": "https://www.poder360.com.br/poder-economia/renda-fixa-lidera-investimentos-em-2026-e-bitcoin-fica-em-ultimo/",
+      "date": "2026-12-31T22:11:44.000Z",
+      "summary": "Tesouro IPCA+ 2029 avançou 15,38%, CDI rendeu 13,92% e bitcoin recuou 42,17%; prévia da inflação acumulou alta de 5,08%",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Meio direita, meio esquerda, Lula 4 desperta otimismo ou pessimismo?",
+      "link": "https://www.estadao.com.br/politica/eliane-cantanhede/meio-direita-meio-esquerda-lula-4-desperta-otimismo-ou-pessimismo/",
+      "date": "2026-12-31T22:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Daniel Vorcaro tem alta hospitalar após ser internado com dores abdominais",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/daniel-vorcaro-tem-alta-hospitalar-apos-ser-internado-com-dores-abdominais.shtml",
+      "date": "2026-12-31T21:55:00.000Z",
+      "summary": "O ex-banqueiro Daniel Vorcaro, dono do Banco Master, recebeu nesta quinta-feira (31) alta do hospital DF Star, em Brasília, onde estava internado desde segunda-feira (28) para investigar um quadro de dor abdominal. Leia mais (12/31/2026 - 18h55)",
       "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "José Guimarães tem doador 100% compatível para tratar anemia",
+      "link": "https://www.poder360.com.br/poder-saude/jose-guimaraes-tem-doador-100-compativel-para-tratar-anemia/",
+      "date": "2026-12-31T21:37:22.000Z",
+      "summary": "Ministro está em São Paulo para exames pré-operatórios e deve passar por cirurgia no início de janeiro",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Marina Silva é alvo de críticas nas redes após resposta a Lula",
+      "link": "https://www.poder360.com.br/poder-governo/marina-silva-e-alvo-de-criticas-nas-redes-apos-resposta-a-lula/",
+      "date": "2026-12-31T21:30:26.000Z",
+      "summary": "Ex-ministra contestou afirmação do presidente de que estaria cansada; Jorge Viana assumirá o Meio Ambiente no 4º mandato",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fernanda Machiavelli comemora permanência no governo Lula",
+      "link": "https://www.poder360.com.br/poder-gente/fernanda-machiavelli-comemora-permanencia-no-governo-lula/",
+      "date": "2026-12-31T21:11:46.000Z",
+      "summary": "Reconduzida ao Desenvolvimento Agrário no governo Lula 4, ministra celebra ao som de “Anunciação” e agradece confiança do presidente",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Venezuela: um ano de transição sob tutela dos EUA e sem eleições",
+      "link": "https://www.dw.com/pt-br/venezuela-um-ano-de-transição-sob-tutela-dos-eua-e-sem-eleições/a-80327683?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-31T21:08:00.000Z",
+      "summary": "Um ano após a captura de Maduro, reformas econômicas avançam no país, mas democratização segue sem prazo. Quais são os limites e riscos do modelo imposto pelos EUA?",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Kassab trata filiação de senador do PL como certa e prevê ampliação da bancada",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/kassab-trata-filiacao-de-senador-do-pl-como-certa-e-preve-ampliacao-da-bancada.shtml",
+      "date": "2026-12-31T21:00:00.000Z",
+      "summary": "O presidente do PSD, Gilberto Kassab, agora ministro das Cidades do governo Lula (PT), trata a filiação do senador Eduardo Gomes (PL-TO) como certa e garante a aliados que a bancada do partido no Senado ficará com seis integrantes em 2027. Leia mais (12/31/202",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quanto você pode gastar por mês sem comprometer seu futuro?",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/blogs/de-grao-em-grao/2026/12/quanto-voce-pode-gastar-por-mes-sem-comprometer-seu-futuro.shtml",
+      "date": "2026-12-31T21:00:00.000Z",
+      "summary": "Uma empresa que recebe o pagamento de um contrato não pode considerar todo o dinheiro que entrou no caixa disponível para distribuição aos sócios. Parte terá de financiar os custos do negócio, pagar tributos e honrar compromissos assumidos. Para descobrir quan",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Alckmin escolhe delegado que comandou plano anticrime no ES como nº 2 do Ministério da Segurança",
+      "link": "https://www.estadao.com.br/politica/alckmin-escolhe-delegado-que-comandou-plano-anticrime-no-es-como-n-2-do-ministerio-seguranca-npr/",
+      "date": "2026-12-31T20:24:28.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ex-assessor do Tribunal de Contas de MT desviou R$ 55 milhões em 3 anos, R$ 29 mil por dia, diz PF",
+      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/ex-assessor-do-tribunal-de-contas-de-mt-desviou-r-55-milhoes-em-3-anos-r-29-mil-por-dia-diz-pf/",
+      "date": "2026-12-31T20:15:28.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Guilherme Campos deve ser o número 2 do Ministério da Agricultura",
+      "link": "https://www.estadao.com.br/economia/agronegocios/guilherme-campos-deve-ser-o-numero-2-do-ministerio-da-agricultura/",
+      "date": "2026-12-31T20:05:58.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Por que alguns pacientes precisam de quimioterapia mesmo após retirar o tumor do intestino, como Gleisi Hoffmann",
+      "link": "https://g1.globo.com/saude/noticia/2026/12/31/por-que-alguns-pacientes-precisam-de-quimioterapia-mesmo-apos-retirar-o-tumor-do-intestino-como-gleisi-hoffmann.ghtml",
+      "date": "2026-12-31T19:37:09.000Z",
+      "summary": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada federal Gleisi Hoffmann (PT) revelou nesta quinta-feira (31) que retirou um tumor do intestino em uma cirurgia de emergência e passou por quatro sessões de quimioterapia. Anunciada para o Ministé",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Gleisi diz que tirou tumor do intestino e que encerrou quimioterapia",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/gleisi-diz-que-tirou-tumor-do-intestino-e-que-encerrou-quimioterapia.shtml",
+      "date": "2026-12-31T19:12:00.000Z",
+      "summary": "A deputada federal Gleisi Hoffmann (PT), futura ministra do Desenvolvimento Social, disse nas redes sociais nesta quinta-feira (31) que retirou um tumor do intestino e que encerrou uma sequência de quimioterapia. Leia mais (12/31/2026 - 16h12)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Gleisi Hoffmann revela ter feito cirurgia para retirar tumor e quimioterapia: ‘Volto à ativa`",
+      "link": "https://www.estadao.com.br/politica/gleisi-hoffmann-revela-cirurgia-de-emergencia-para-retirada-de-tumor-volto-a-ativa-npr/",
+      "date": "2026-12-31T19:08:36.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Posse de Lula diz o que o governo quer ser: fomos de Raoni a Roger Waters",
+      "link": "https://www.estadao.com.br/economia/elena-landau/de-raoni-a-roger-waters/",
+      "date": "2026-12-31T19:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Substituto de Marina diz que 'não haverá retrocessos' na política ambiental e que espera contar com 'conselhos' de ex-ministra",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
+      "date": "2026-12-31T18:39:08.000Z",
+      "summary": "Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o Ministério do Meio Ambiente no quarto mandato, o ex-senador Jorge Viana afirmou nesta quinta-feira (31) que \"não haverá retrocessos\" na política ambiental conduzida por Marina Silva e dis",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'",
+      "link": "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml",
+      "date": "2026-12-31T18:35:35.000Z",
+      "summary": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada Gleisi Hoffmann (PT-PR) revelou nesta quinta-feira (31) que passou por uma cirurgia de emergência para a retirada de um tumor no intestino e concluiu, neste mês de dezembro, um tratamento com qui",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mais ricos do mundo ficaram ainda mais ricos pelo quarto ano consecutivo em 2026",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/mais-ricos-do-mundo-ficaram-ainda-mais-ricos-pelo-quarto-ano-consecutivo-em-2026.shtml",
+      "date": "2026-12-31T18:33:00.000Z",
+      "summary": "Foi mais um ano extraordinário para os mais ricos do mundo. Leia mais (12/31/2026 - 15h33)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ao menos 60 fundos com R$ 38 bi foram usados em esquemas criminosos, diz Receita",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/financas/2026/12/ao-menos-60-fundos-com-r-38-bi-foram-usados-em-esquemas-criminosos-diz-receita.shtml",
+      "date": "2026-12-31T18:07:00.000Z",
+      "summary": "Ao menos 60 fundos de investimento, com patrimônio de R$ 38,3 bilhões, aparecem em esquemas de lavagem de dinheiro identificados pela Receita Federal a partir de quatro operações desde 2025: Carbono Oculto, Poço de Lobato, Fluxo Oculto e Crédito Oculto. Parte ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Acervo da Presidência ganha 36 obras de arte contemporâneas em 2026",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/acervo-da-presidencia-ganha-36-obras-de-arte-contemporaneas-em-2026.shtml",
+      "date": "2026-12-31T18:00:00.000Z",
+      "summary": "O acervo da Presidência, que reúne os itens do Palácio do Planalto e do Palácio da Alvorada, recebeu a doação de 36 obras de arte contemporâneas no ano de 2026. Leia mais (12/31/2026 - 15h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quem entra e quem sai da Esplanada no novo governo Lula",
+      "link": "https://www.dw.com/pt-br/quem-entra-e-quem-sai-da-esplanada-no-novo-governo-lula/a-80326670?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-31T17:32:00.000Z",
+      "summary": "Presidente amplia espaço do PT e do Centrão para garantir apoio no Congresso. Nova equipe terá 41 ministros, com Marina Silva e Fernando Haddad de fora e menor participação feminina no quarto mandato do petista.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula completa lista de ministros de seu novo mandato; confira nomes",
+      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T16:46:19.000Z",
+      "summary": "Número de ministros no quarto mandato de Lula será recorde. Titulares das pastas e secretarias tomarão posse junto com o presidente, em 5 de janeiro.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
+      "link": "https://www.bbc.com/portuguese/articles/cmjeewkpkdd2o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T16:44:57.000Z",
+      "summary": "A medida, uma das ações mais drásticas do governo Washington em relação à indústria automobilística em décadas, surge na sequência de preocupações com segurança nacional e empregos.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Leilões de transmissão de energia em 2027 podem atrair investimentos de R$ 50 bilhões",
+      "link": "https://www.estadao.com.br/economia/leiloes-de-transmissao-de-energia-em-2027-podem-atrair-investimentos-de-r-50-bilhoes/",
+      "date": "2026-12-31T16:39:18.000Z",
+      "summary": "",
+      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -159,33 +375,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Governo renova concessão da Enel Ceará, mas futuro da empresa em SP segue em aberto após apagões",
-      "link": "https://www.estadao.com.br/economia/governo-renova-concessao-da-enel-ceara-mas-futuro-da-empresa-em-sp-segue-em-aberto-apos-apagoes/",
-      "date": "2026-12-31T16:03:30.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula 4 distribui centrão de forma desigual no Orçamento, e siglas falam em rebelião no Congresso",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/lula-4-distribui-centrao-de-forma-desigual-no-orcamento-e-siglas-falam-em-rebeliao-no-congresso.shtml",
-      "date": "2026-12-31T16:00:00.000Z",
-      "summary": "Definidos os ministérios do governo Lula 4, os cinco partidos do centrão que vão compor a base aliada terão um orçamento total para investimentos em 2027 maior do que o do PT, mas a distribuição desigual de espaços entre as siglas do grupo e em relação ao tama",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Redução das verbas do Sistema S vai afetar em cheio formação do capital humano do Brasil",
-      "link": "https://www.estadao.com.br/economia/jose-pastore/reducao-das-verbas-do-sistema-s-vai-afetar-em-cheio-a-formacao-do-capital-humano-do-brasil/",
-      "date": "2026-12-31T15:55:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "A resposta de Marina a Lula após ser preterida no Meio Ambiente: 'Concordar que estou cansada seria concordar que estou cansada de viver'",
       "link": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-31T15:49:07.000Z",
@@ -195,145 +384,10 @@
       "type": "imprensa"
     },
     {
-      "title": "Sem citar Marina, Janones diz que “ninguém deve nada a ninguém”",
-      "link": "https://www.poder360.com.br/poder-governo/sem-citar-marina-janones-diz-que-ninguem-deve-nada-a-ninguem/",
-      "date": "2026-12-31T15:47:41.000Z",
-      "summary": "Ex-ministra do Meio Ambiente ficou de fora do 4º mandato de Lula e contestou a justificativa apresentada pelo presidente",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Erika Hilton e Sonia Guajajara lamentam Marina fora do governo Lula 4",
-      "link": "https://www.poder360.com.br/poder-governo/erika-hilton-e-sonia-guajajara-lamentam-marina-fora-do-governo-lula-4/",
-      "date": "2026-12-31T15:32:35.000Z",
-      "summary": "Deputadas reeleitas destacaram trajetória de ex-ministra, que foi preterida no comando do Meio Ambiente por Jorge Viana",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Motta e Alcolumbre abusam do poder para se reeleger",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/dora-kramer/2026/12/motta-e-alcolumbre-abusam-do-poder-para-se-reeleger.shtml",
-      "date": "2026-12-31T15:21:00.000Z",
-      "summary": "Os presidentes da Câmara e do Senado são dois entusiastas do fim da reeleição para chefes dos Executivos nas instâncias federal, estadual e municipal. Leia mais (12/31/2026 - 12h21)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Fachin diz que 'ética' no STF será central em 2027 e fala em 'choque republicano'",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-etica-no-stf-e-fortalecimento-da-colegialidade-serao-centrais-em-2027.shtml",
-      "date": "2026-12-31T15:21:00.000Z",
-      "summary": "O presidente do STF (Supremo Tribunal Federal), ministro Edson Fachin, divulgou uma mensagem de fim de ano em que afirma que o Brasil precisa de um \"choque republicano\" e diz que a \"ética\" e o fortalecimento da colegialidade devem estar no centro da agenda da ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Empresas de energia eólica em alto-mar ameaçam cancelar ou adiar projetos europeus",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/economia-sustentavel/2026/12/empresas-de-energia-eolica-offshore-ameacam-cancelar-ou-adiar-projetos-europeus.shtml",
-      "date": "2026-12-31T15:15:00.000Z",
-      "summary": "Alguns dos maiores projetos de energia eólica offshore (com turbinas instaladas em alto-mar) da Europa correm o risco de ser cancelados ou adiados diante da disparada dos custos, o que suscita dúvidas sobre um setor vital para o cumprimento das metas de energi",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump considera nova ofensiva contra Irã, diz “WSJ”",
-      "link": "https://www.poder360.com.br/poder-internacional/trump-considera-nova-ofensiva-contra-ira-diz-wsj/",
-      "date": "2026-12-31T15:10:12.000Z",
-      "summary": "Segundo jornal, presidente norte-americano está insatisfeito com a falta de avanços nas negociações diplomáticas e a intensificação dos ataques a embarcações no estreito de Ormuz",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Aéreas dos Estados Unidos pedem que Trump não imponha tarifa de 10% sobre aeronaves brasileiras",
-      "link": "https://www.estadao.com.br/economia/negocios/aereas-dos-estados-unidos-pedem-que-trump-nao-imponha-tarifa-de-10-sobre-aeronaves-brasileiras/",
-      "date": "2026-12-31T15:08:23.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "STJ mantém preso torcedor do Bahia acusado de vazar operação policial",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/stj-mantem-preso-torcedor-do-bahia-acusado-de-vazar-operacao-policial/",
-      "date": "2026-12-31T15:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Mapa das apostas em bets esportivas revela jogo em localidades indígenas e em áreas do Bolsa Família",
-      "link": "https://www.estadao.com.br/economia/mapa-das-apostas-em-bets-esportivas-revela-jogo-em-localidades-indigenas-e-em-areas-do-bolsa-familia/",
-      "date": "2026-12-31T15:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Fachin diz que confiança do povo no Judiciário depende da conduta de magistrados, defende ética e regras claras de remuneração",
       "link": "https://g1.globo.com/politica/noticia/2026/12/31/em-mensagem-de-fim-de-ano-fachin-diz-que-confianca-da-sociedade-no-judiciario-depende-da-conduta-de-juizes.ghtml",
       "date": "2026-12-31T14:45:45.000Z",
       "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, afirmou, em uma mensagem de fim de ano, que a confiança da sociedade no Judiciário \"depende da conduta de seus integrantes\" e da \"integridade na administração de recursos públicos\". No text",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Xi Jinping promete plano de modernização da China para 2027",
-      "link": "https://www.poder360.com.br/poder-internacional/xi-jinping-promete-plano-de-modernizacao-da-china-para-2027/",
-      "date": "2026-12-31T14:41:08.000Z",
-      "summary": "Em fala de ano novo, presidente chinês estipula medidas para elevar renda das famílias e modernizar as Forças Armadas",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Morre aos 99 anos Peter Walker, ator que deu rosto ao homem de Marlboro",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2026/12/morre-aos-99-anos-peter-walker-ator-que-deu-rosto-ao-homem-de-marlboro.shtml",
-      "date": "2026-12-31T13:57:00.000Z",
-      "summary": "Conhecido mundialmente como \"homem de Marlboro\" e ícone das propagandas da marca de cigarro nos anos 1950, Peter Walker morreu no último dia 12, aos 99 anos, no centro médico para veteranos em West Haven, Connecticut, nos Estados Unidos. Embora ele não tenha s",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Desenvolvedoras oferecem dinheiro a moradores para aprovar data centers",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/desenvolvedoras-oferecem-dinheiro-a-moradores-para-aprovar-data-centers.shtml",
-      "date": "2026-12-31T13:39:00.000Z",
-      "summary": "O copresidente-executivo da QTS, desenvolvedora de data centers controlada pela Blackstone, percebeu a dimensão da reação contrária à expansão da infraestrutura de inteligência artificial quando sua mãe, de 87 anos, começou a fazer perguntas sobre o uso de águ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Decisão de Moraes dá fôlego a candidaturas de Marinho e Tereza na disputa contra Alcolumbre no Senado",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/decisao-de-moraes-da-folego-a-candidaturas-de-marinho-e-tereza-na-disputa-contra-alcolumbre-no-senado.ghtml",
-      "date": "2026-12-31T13:38:29.000Z",
-      "summary": "Logo depois que foi divulgada a decisão do ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), de manter a pena de 27 anos e três meses de prisão do ex-presidente Jair Bolsonaro, os aliados de Rogério Marinho (PL-RN) e Tereza Cristina (PP-MS) aval",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump assina lei que proíbe venda de carros chineses nos EUA até 2042",
-      "link": "https://www.bbc.com/portuguese/articles/cmjeewkpkdd2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T13:25:48.000Z",
-      "summary": "A medida, uma das ações mais drásticas do governo Washington em relação à indústria automobilística em décadas, surge na sequência de preocupações com segurança nacional e empregos.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lewandowski será convidado para presidir comissão sobre reforma do Judiciário",
-      "link": "https://g1.globo.com/politica/blog/valdo-cruz/post/2026/12/31/lewandowski-sera-convidado-para-presidir-comissao-sobre-reforma-do-judiciario.ghtml",
-      "date": "2026-12-31T13:16:45.000Z",
-      "summary": "O ministro aposentado do Supremo Tribunal Federal (STF) e ex-titular do Ministério da Justiça, Ricardo Lewandowski, será convidado para presidir uma comissão especial que vai tratar sobre a reforma do Judiciário. A ideia é do advogado Marco Aurélio de Carvalho",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
@@ -348,12 +402,57 @@
       "type": "imprensa"
     },
     {
+      "title": "ONU aprova novo orçamento de US$ 3,39 bilhões e inclui cortes",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855288",
+      "date": "2026-12-31T12:00:00.000Z",
+      "summary": "Valor global em 2027 destina US$ 414,6 milhões para missões políticas especiais; US$ 70 milhões para equipes nacionais pelo mundo e restrições financeiras.",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Jovem brasileiro compartilha experiências em encontro de Embaixadores da Paz",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855285",
+      "date": "2026-12-31T12:00:00.000Z",
+      "summary": "Representantes da juventude de 20 países se reuniram em Mascate, Omã, compartilhando ideias e ações que promovem o diálogo e a compreensão; Evandro da Silva Almeida Júnior representou o Brasil; ele produz reportagens que abordam o impacto das mudanças climátic",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Comércio internacional de produtos florestais atinge US$ 489 bilhões",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855282",
+      "date": "2026-12-31T12:00:00.000Z",
+      "summary": "China liderou exportações líquidas globais no setor, seguida pelo Brasil, onde&nbsp;desde 2021, consumo de madeira em tora para fins industriais cresce; China mantém mesmo nível, mas países produtores, como Canadá, Rússia e Estados Unidos indicam queda.",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
+      "title": "Países lusófonos são pontes contra agravamento de conflitos no mundo, diz Guterres",
+      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855270",
+      "date": "2026-12-31T12:00:00.000Z",
+      "summary": "Na última entrevista ao Podcast ONU News, líder ONU elogia Brasil por respeitar direito internacional e ter “autoridade moral”; ao deixar organização após 10 anos, António Guterres revela de momento mais dramático, cita impasse no Conselho de Segurança, critic",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
       "title": "Governo mantém desoneração do etanol até o fim de janeiro, mas reduz benefício da gasolina em R$ 0,10 por litro",
       "link": "https://g1.globo.com/economia/noticia/2026/12/31/governo-mantem-desoneracao-do-etanol-ate-o-fim-de-janeiro-mas-reduz-beneficio-da-gasolina-em-r-010-por-litro.ghtml",
       "date": "2026-12-31T11:27:39.000Z",
       "summary": "Reprodução/TV Mirante O Ministério da Fazenda informou nesta quinta-feira (31) que o governo decidiu manter a desoneração sobre o etanol e sobre a gasolina até o fim de janeiro. Entretanto, o subsídio para a gasolina foi reduzido em R$ 0,10. Ao invés de R$ 0,8",
       "source": "g1",
-      "cat": "politica",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Com Camilo e Fonteles, mas sem Haddad e Marina: como escolhas de Lula para ministérios posicionam peças para sua sucessão",
+      "link": "https://www.bbc.com/portuguese/articles/cmwy0wrgengjo?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31T10:55:14.000Z",
+      "summary": "Além de organizar a casa para seu novo — e último — governo, Lula também pode estar colocando à prova alguns nomes de olho em sua sucessão, ainda que pareça cedo para falar em 2030.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
       "type": "imprensa"
     },
     {
@@ -363,33 +462,6 @@
       "summary": "drazen_zigic/Freepik Contestado por empresários no Brasil, o chamado \"split payment\", em criação para viabilizar o recolhimento de tributos sobre o consumo em tempo real para o governo, estados e municípios nas operações entre empresas e reduzir a sonegação fi",
       "source": "g1",
       "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Presença recorde de idosos nas urnas reforça importância de eleitorado com histórico de mobilizações",
-      "link": "https://www.estadao.com.br/politica/presenca-recorde-de-idosos-nas-urnas-reforca-importancia-de-eleitorado-com-historico-de-mobilizacoes/",
-      "date": "2026-12-31T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Posse será ‘a toque de caixa’ no Planalto, mas Lula pretende prestigiar Trabuco na Fazenda",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/posse-sera-a-toque-de-caixa-no-planalto-mas-lula-pretende-prestigiar-trabuco-na-fazenda/",
-      "date": "2026-12-31T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ministério ‘anti-impeachment’ de Lula mostra que presidente sabe que terá último mandato turbulento",
-      "link": "https://www.estadao.com.br/politica/ricardo-correa/ministerio-anti-impeachment-de-lula-mostra-que-presidente-sabe-que-tera-ultimo-mandato-turbulento/",
-      "date": "2026-12-31T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -411,12 +483,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Lula completa lista de ministros de seu novo mandato; confira nomes",
-      "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T02:34:33.000Z",
-      "summary": "Número de ministros no quarto mandato de Lula será recorde. Titulares das pastas e secretarias tomarão posse junto com o presidente, em 5 de janeiro.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
+      "title": "‘Sem pancadaria’, Portobello conclui renegociação de dívida com bancos",
+      "link": "https://www.estadao.com.br/economia/coluna-da-broad/sem-pancadaria-portobello-conclui-renegociacao-de-divida-com-bancos/",
+      "date": "2026-12-31T01:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -555,15 +627,6 @@
       "type": "oficial"
     },
     {
-      "title": "Países lusófonos são pontes contra agravamento de conflitos no mundo, diz Guterres",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855270",
-      "date": "2026-12-30T12:00:00.000Z",
-      "summary": "Na última entrevista ao Podcast ONU News, líder ONU elogia Brasil por respeitar direito internacional e ter “autoridade moral”; ao deixar organização após 10 anos, António Guterres revela de momento mais dramático, cita impasse no Conselho de Segurança, critic",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
       "title": "BC divulga Estatísticas Fiscais à imprensa",
       "link": "https://www.bcb.gov.br//detalhenoticia/21378/nota",
       "date": "2026-12-30T11:33:04.000Z",
@@ -571,33 +634,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "O conglomerado secreto que domina a economia de Cuba",
-      "link": "https://www.bbc.com/portuguese/articles/cmn889x61ldqo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T10:51:29.000Z",
-      "summary": "Integrada às Forças Armadas, holding Gaesa gerencia cerca de 40% do PIB e constrói luxuosos hotéis, em contraste com extrema escassez e apagões. Mas para onde vão os lucros da empresa?",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump diz que EUA estão negociando com lideranças cubanas",
-      "link": "https://www.dw.com/pt-br/trump-diz-que-eua-estão-negociando-com-lideranças-cubanas/a-80319029?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-30T09:51:00.000Z",
-      "summary": "Marco Rubio está \"conversando com eles diariamente\", afirma presidente dos Estados Unidos. Entre os interlocutores estaria Raúl Guillermo Rodríguez Castro, neto de Raúl Castro.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Alemanha quebra recorde de exportações de armas em 2026",
-      "link": "https://www.dw.com/pt-br/alemanha-quebra-recorde-de-exportações-de-armas-em-2026/a-80316863?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-29T19:03:00.000Z",
-      "summary": "Governo autorizou vendas de 20,71 bilhões de euros, quase 55% a mais que o recorde anterior de 13,4 bilhões de euros em 2024. Ministro do Exterior defende negócios: \"É um toma lá, dá cá.\"",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "Por que a economia de Cuba está em colapso",
@@ -618,39 +654,21 @@
       "type": "oficial"
     },
     {
+      "title": "Os 8 países que foram palco de ataques dos EUA desde a volta de Trump",
+      "link": "https://www.dw.com/pt-br/os-8-países-que-foram-palco-de-ataques-dos-eua-desde-a-volta-de-trump/a-80309690?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2026-12-28T20:33:00.000Z",
+      "summary": "Da Somália a Cuba, da Venezuela ao Irã. Presidente ampliou uso do poder militar americano desde que retornou ao poder em 2025, apesar de promessa de campanha de que não iniciaria \"novas guerras\".",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
       "title": "BC estabelece novas regras para ampliar a transparência e a proteção dos usuários do Pix",
       "link": "https://www.bcb.gov.br//detalhenoticia/21377/nota",
       "date": "2026-12-28T17:57:57.000Z",
       "summary": "",
       "source": "Banco Central",
       "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "Líder da ONU condena ataque a Cuba e diz que mundo não pode ter mais um conflito",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855260",
-      "date": "2026-12-28T12:00:00.000Z",
-      "summary": "António Guterres afirmou que ação militar dos Estados Unidos viola o direito internacional; ele pediu que as duas nações evitem qualquer escalada e busquem o caminho do diálogo e da diplomacia.",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "ONU: Guerra no Sudão cruza fronteiras e pode refletir-se no Chifre da África",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855255",
-      "date": "2026-12-28T12:00:00.000Z",
-      "summary": "Secretário-geral expressa grave preocupação com ofensivas e ataques de drones no estado oriental de Gedaref; agências de notícias informaram que governo de Cartum declarou Etiópia “Estado agressor”, enquanto milhares fogem dos combates.",
-      "source": "ONU News",
-      "cat": "internacional",
-      "type": "oficial"
-    },
-    {
-      "title": "Escalada do conflito no Sudão leva milhares a fugir no sudeste",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855248",
-      "date": "2026-12-28T12:00:00.000Z",
-      "summary": "Confrontos entre militares rivais no estado de Gedaref ameaça mais de 55 mil refugiados e 150 mil deslocados internos que vivem na região; guerra começou em abril de 2023.",
-      "source": "ONU News",
-      "cat": "internacional",
       "type": "oficial"
     },
     {
@@ -661,15 +679,6 @@
       "source": "Banco Central",
       "cat": "economia",
       "type": "oficial"
-    },
-    {
-      "title": "O legado contemporâneo de Marlene Dietrich",
-      "link": "https://www.dw.com/pt-br/o-legado-contemporâneo-de-marlene-dietrich/a-60267649?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-27T15:48:00.000Z",
-      "summary": "Dietrich completaria 125 anos neste 27 de dezembro. Ícone do estilo, atriz alemã que conquistou Hollywood também se destacou por sua oposição ao nazismo. Cosmopolita e independente, sua vida ainda serve de modelo.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
     },
     {
       "title": "BC comunica ocorrência em instituição",
