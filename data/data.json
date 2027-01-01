@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-01T10:51:02.070Z",
+  "updated": "2027-01-01T18:47:07.576Z",
   "market": {
     "ibov": {
       "price": 168104.05,
       "pct": -0.07,
-      "time": "2027-01-01T10:50:55.302Z",
+      "time": "2027-01-01T18:47:03.448Z",
       "history": [
         {
           "d": "2026-12-02",
@@ -137,66 +137,255 @@
   },
   "news": [
     {
+      "title": "Por que marcas decidiram diversificar portfólio apostando no segmento de tranças em 2026",
+      "link": "https://www.estadao.com.br/economia/governanca/por-que-marcas-decidiram-diversificar-portfolio-apostando-no-segmento-de-trancas-em-2026/",
+      "date": "2027-01-01T18:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Quanto as empresas deixam de ganhar por falta de itens específicos para consumidor negro",
+      "link": "https://www.estadao.com.br/economia/governanca/quanto-as-empresas-deixam-de-ganhar-por-falta-de-itens-especificos-para-consumidor-negro/",
+      "date": "2027-01-01T18:29:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trump diz acreditar que família Castro sairá de Cuba",
+      "link": "https://www.poder360.com.br/poder-internacional/trump-diz-acreditar-que-familia-castro-saira-de-cuba/",
+      "date": "2027-01-01T18:07:54.000Z",
+      "summary": "Presidente norte-americano fez a declaração 3 dias depois de ofensiva militar dos EUA contra a ilha",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "BYD encerra 2026 como quarta maior montadora do Brasil, quase dobrando participação de mercado",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2027/01/byd-encerra-2026-como-quarta-maior-montadora-do-brasil-quase-dobrando-participacao-de-mercado.shtml",
+      "date": "2027-01-01T18:07:00.000Z",
+      "summary": "A fabricante chinesa de carros elétricos BYD afirmou nesta sexta-feira que encerrou 2026 como a quarta maior montadora do Brasil em vendas, quase dobrando sua participação de mercado, para 8,4%. Leia mais (01/01/2027 - 15h07)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "STJ nega pedido para que líder do PCC retorne a hospital psiquiátrico",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/stj-nega-pedido-para-que-lider-do-pcc-retorne-a-hospital-psiquiatrico.shtml",
+      "date": "2027-01-01T18:00:00.000Z",
+      "summary": "O presidente do STJ, Luis Felipe Salomão, negou o pedido feito pela defesa de um preso apontado como um dos líderes do PCC (Primeiro Comando da Capital) para retornar ao hospital psiquiátrico. Leia mais (01/01/2027 - 15h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fux propõe extinguir turmas do STF e deixar execução de penas na 1ª instância",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/fux-propoe-extinguir-turmas-do-stf-e-deixar-execucao-de-penas-na-1a-instancia.shtml",
+      "date": "2027-01-01T17:46:00.000Z",
+      "summary": "O ministro Luiz Fux, do STF (Supremo Tribunal Federal), propõe extinguir as duas turmas da corte, ampliar as restrições às decisões individuais dos ministros e transferir para a primeira instância a execução das penas impostas pelo tribunal. Leia mais (01/01/2",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trabalhador cai durante montagem de estrutura para posse de Lula",
+      "link": "https://www.estadao.com.br/politica/trabalhador-cai-durante-montagem-de-estrutura-para-posse-de-lula/",
+      "date": "2027-01-01T17:43:06.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Rubio x Vance: o que o ataque a Cuba projeta para a sucessão de Trump",
+      "link": "https://www.bbc.com/portuguese/articles/cwlyy8v0rdygo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-01T17:41:58.000Z",
+      "summary": "No episódio do bombardeio americano a Cuba chamou atenção o protagonismo do secretário de Estado americano, Marco Rubio, e a ausência do vice-presidente, JD Vance, que meses antes esteve no centro das discussões da guerra contra o Irã.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "STJ e cortes superiores terão 6 novas cadeiras vagas em 2027",
+      "link": "https://www.poder360.com.br/poder-justica/stj-e-cortes-superiores-terao-7-novas-cadeiras-vagas-em-2027/",
+      "date": "2027-01-01T17:00:56.000Z",
+      "summary": "Rotatividade é resultado da aposentadoria compulsória dos ministros aos 75 anos; TSE segue rito próprio",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Moraes assume STF e 4 ministros deixam tribunais em 2027",
+      "link": "https://www.poder360.com.br/poder-justica/moraes-assume-stf-e-4-ministros-deixam-tribunais-em-2027/",
+      "date": "2027-01-01T17:00:29.000Z",
+      "summary": "Trocas de comando atingem Supremo e tribunais superiores; 4 ministros deixam os cargos ao completar 75 anos",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "PT terá os maiores orçamentos em 2027, mas Centrão ficará com ministérios mais recheados de emendas",
+      "link": "https://www.estadao.com.br/politica/pt-maiores-orcamentos-centrao-ministerios-emendas/",
+      "date": "2027-01-01T17:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Jornadas de até 12 horas por dia: como CEOs tentam equilibrar trabalho e vida pessoal",
+      "link": "https://www.estadao.com.br/economia/negocios/como-ceos-tentam-equilibrar-trabalho-e-vida-pessoal/",
+      "date": "2027-01-01T17:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula veta trecho na LDO que permitia a ex-parlamentares manter controle sobre emendas",
+      "link": "https://www.estadao.com.br/economia/lula-vetos-dispositivos-ldo/",
+      "date": "2027-01-01T16:54:02.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Petrobras anuncia queda de 20,9% no preço do QAV para distribuidoras",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/petrobras-anuncia-queda-de-209-no-preco-do-qav-para-distribuidoras.shtml",
+      "date": "2027-01-01T16:29:00.000Z",
+      "summary": "O querosene de aviação (QAV) comercializado pela Petrobras começa o novo ano 20,9% mais barato, informou a empresa nesta sexta-feira (1º). Leia mais (01/01/2027 - 13h29)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "União Europeia proíbe importação de gás natural liquefeito da Rússia",
+      "link": "https://www.dw.com/pt-br/união-europeia-proíbe-importação-de-gás-natural-liquefeito-da-rússia/a-80332259?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2027-01-01T16:24:00.000Z",
+      "summary": "Proibição da entrada de GNL russo transportado por navios entrou em vigor nesta sexta. UE tem como próximo alvo importações por gasodutos. Europeus tentam reduzir dependência da Rússia e negar receitas para o Kremlin",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
+      "link": "https://g1.globo.com/politica/noticia/2027/01/01/lula-veta-regra-que-pouparia-congresso-e-judiciario-de-cortar-gastos-para-atingir-meta-fiscal.ghtml",
+      "date": "2027-01-01T16:07:50.000Z",
+      "summary": "O presidente Luiz Inácio Lula da Silva (PT) vetou nesta quinta-feira (31) uma regra da Lei de Diretrizes Orçamentárias (LDO) de 2027 que previa que o Executivo arcasse sozinho com contingenciamento de gastos feitos para levar o resultado das contas públicas ao",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "China foi país que mais deu presentes a Lula neste mandato, e Rússia foi a única a dar vodcas",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2027/01/china-foi-pais-que-mais-deu-presentes-a-lula-neste-mandato-e-russia-foi-a-unica-a-dar-vodkas.shtml",
+      "date": "2027-01-01T16:00:00.000Z",
+      "summary": "Um quadro bordado de fios de seda com a imagem oficial do presidente Luiz Inácio Lula da Silva (PT). Esse foi um dos cerca de 30 presentes dados pela China ao petista neste mandato, o país que mais presenteou o chefe do Executivo brasileiro ao longo dos último",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fux propõe limitar decisões individuais no STF e extinguir Turmas",
+      "link": "https://www.poder360.com.br/poder-justica/fux-propoe-limitar-decisoes-individuais-no-stf-e-extinguir-turmas/",
+      "date": "2027-01-01T15:50:54.000Z",
+      "summary": "Ministro encaminhou proposta de reforma do regimento interno da Corte após protagonizar guerra de liminares com Flávio Dino",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Fux propõe acabar com turmas do STF e limitar decisões individuais",
+      "link": "https://www.estadao.com.br/politica/fux-propoe-acabar-com-turmas-do-stf-e-limitar-decisoes-individuais/",
+      "date": "2027-01-01T15:41:09.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Restrições dos EUA a chips destinados à China devem virar lei, elevando risco de novas tensões comerciais",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/restricoes-dos-eua-a-chips-destinados-a-china-devem-virar-lei-elevando-risco-de-novas-tensoes-comerciais.shtml",
+      "date": "2027-01-01T15:18:00.000Z",
+      "summary": "Novas e abrangentes restrições ao acesso da China a tecnologias americanas sensíveis para a fabricação de chips de computador devem virar lei se o presidente Donald Trump cumprir a promessa de não vetar a medida. A iniciativa pode reacender as tensões comercia",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Chefe da PRF já discute nomes para equipe e articula permanência no cargo no Lula 4",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/chefe-da-prf-ja-discute-nomes-para-equipe-e-articula-permanencia-no-cargo-no-lula-4.shtml",
+      "date": "2027-01-01T15:00:00.000Z",
+      "summary": "Diante da possível mudança nos comandos das corporações policiais no Lula 4, o atual diretor-geral da PRF (Polícia Rodoviária Federal), Antônio Fernando Souza, se articula para permanecer no cargo e já discute eventuais nomes para compor a nova equipe. Leia ma",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Estudo aponta revolução de 1959, e não embargo, como principal causa da queda do PIB de Cuba",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/estudo-aponta-revolucao-de-1959-e-nao-embargo-como-principal-causa-da-queda-do-pib-de-cuba.shtml",
+      "date": "2027-01-01T15:00:00.000Z",
+      "summary": "Se Cuba não tivesse passado pela revolução em 1959 e pelo embargo econômico imposto pelos Estados Unidos nos anos seguintes, o PIB (Produto Interno Bruto) per capita da ilha seria maior, mesmo sem o apoio econômico da União Soviética, de acordo com um estudo p",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Conheça o Reels da Silva, personagem viral que ironiza os políticos influencers",
+      "link": "https://www.estadao.com.br/politica/conheca-o-reels-da-silva-personagem-viral-que-ironiza-os-politicos-influencers/",
+      "date": "2027-01-01T15:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ataques israelenses deixam mais de dez mortos em Gaza no 1° dia do ano",
+      "link": "https://www.dw.com/pt-br/ataques-israelenses-deixam-mais-de-dez-mortos-em-gaza-no-1°-dia-do-ano/a-80331868?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2027-01-01T14:49:00.000Z",
+      "summary": "Entre as vítimas estão sete integrantes de uma mesma família, incluindo uma criança de 4 anos. Mortes elevam para pelo menos 100 o número de palestinos mortos desde a posse do primeiro-ministro Gadi Eisenkot.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
+      "link": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml",
+      "date": "2027-01-01T14:13:24.000Z",
+      "summary": "Mega da Virada 2026: veja os números sorteados O sorteio da Mega da Virada 2026 foi realizado na manhã desta sexta-feira (1). Em sua 18ª edição, o concurso especial de número 3100 tem prêmio de R$ 905.097.557,01. Sete apostas acertaram as seis dezenas da Mega ",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Trump anuncia tarifa adicional de 10% sobre carros do Canadá",
+      "link": "https://www.dw.com/pt-br/trump-anuncia-tarifa-adicional-de-10-sobre-carros-do-canadá/a-80331218?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2027-01-01T12:16:00.000Z",
+      "summary": "Pouco antes da virada do ano, presidente dos EUA anuncia elevação de 25% par 35% nas tarifas sobre carros e componentes automotivos canadenses. Premiê do Canadá diz que nova tarifa é \"totalmente injustificada\".",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "No Conselho de Segurança, Portugal promoverá diálogo e parcerias",
+      "link": "https://news.un.org/feed/view/pt/story/2027/01/1855295",
+      "date": "2027-01-01T12:00:00.000Z",
+      "summary": "País assume, pela quarta vez, assento rotativo no órgão, neste 1 de janeiro, após campanha de sucesso sob o tema: prevenir, proteger e parcerias; primeiro-ministro Luís Montenegro deverá presidir debate temático no fim do mês; Conselho ainda precisa escolher s",
+      "source": "ONU News",
+      "cat": "internacional",
+      "type": "oficial"
+    },
+    {
       "title": "Ano de eleições decisivas pode ter profundo impacto na UE",
       "link": "https://www.dw.com/pt-br/ano-de-eleições-decisivas-pode-ter-profundo-impacto-na-ue/a-80270547?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2027-01-01T10:35:00.000Z",
       "summary": "França, onde Marine Le Pen lidera pesquisas, é a mais importante, mas também Itália, onde Georgia Meloni é desafiada à direita, e Polônia realizarão pleitos decisivos para equilíbrio de forças na UE.",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Saiba quais serão os feriados nacionais em 2027",
-      "link": "https://www.poder360.com.br/poder-brasil/saiba-quais-serao-os-feriados-nacionais-em-2027/",
-      "date": "2027-01-01T09:00:23.000Z",
-      "summary": "Calendário do governo federal tem 7 feriados em dias úteis e 3 aos sábados; veja oportunidades de emenda",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Revolução Cubana completa 68 anos após ofensiva dos EUA",
-      "link": "https://www.poder360.com.br/poder-internacional/revolucao-cubana-completa-68-anos-apos-ofensiva-dos-eua/",
-      "date": "2027-01-01T09:00:08.000Z",
-      "summary": "Governo comunista enfrenta apagões, escassez de combustíveis e perspectivas de retração econômica em 2027",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bolsonaristas criticam deputado do PL que disputa Câmara contra Motta",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/bolsonaristas-criticam-deputado-do-pl-que-disputa-camara-contra-motta.shtml",
-      "date": "2027-01-01T09:00:00.000Z",
-      "summary": "Deputados federais do PL têm feito críticas ao colega de bancada Luiz Philippe de Orleans e Bragança (PL-SP), candidato à Presidência da Câmara contra Hugo Motta (Republicanos-PB). Leia mais (01/01/2027 - 06h00)",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Lula inicia 4º mandato com vagas abertas em tribunais e cobrança por igualdade de gênero",
-      "link": "https://www.estadao.com.br/politica/lula-inicia-4-mandato-com-vagas-abertas-em-tribunais-e-cobranca-por-igualdade-de-genero/",
-      "date": "2027-01-01T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "O ‘prêmio de consolação’ que Marina Silva pode receber de Lula",
-      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/o-premio-de-consolacao-que-marina-silva-pode-receber-de-lula/",
-      "date": "2027-01-01T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Estímulos do governo esbarram em dívidas e não impulsionam o consumo",
-      "link": "https://www.estadao.com.br/economia/estimulos-do-governo-esbarram-em-dividas-e-nao-impulsionam-o-consumo/",
-      "date": "2027-01-01T08:30:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -218,92 +407,11 @@
       "type": "imprensa"
     },
     {
-      "title": "Regras da aposentadoria do INSS mudam a partir desta sexta (1º); veja quem consegue o benefício em 2027",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/regras-da-aposentadoria-do-inss-mudam-a-partir-desta-sexta-1o-veja-quem-consegue-o-beneficio-em-2027.shtml",
-      "date": "2027-01-01T07:00:00.000Z",
-      "summary": "As regras da aposentadoria do INSS (Instituto Nacional do Seguro Social) mudam a partir desta sexta-feira, 1º de janeiro de 2027. A alteração atinge quem já estava no mercado de trabalho quando a reforma da Previdência foi publicada, em novembro de 2019. Leia ",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Aplicativos de namoro apostam em eventos em grupo para ajudar usuários a encontrar o amor",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2027/01/aplicativos-de-namoro-apostam-em-eventos-em-grupo-para-ajudar-usuarios-a-encontrar-o-amor.shtml",
-      "date": "2027-01-01T07:00:00.000Z",
-      "summary": "Os aplicativos de namoro estão recorrendo a aulas de pintura, cabarés, shows ao vivo e outros eventos para reconquistar solteiros cansados de deslizar perfis e acometidos pela \"fadiga dos encontros\". Leia mais (01/01/2027 - 04h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "INSS libera novo salário-paternidade de até 10 dias; veja como pedir",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/inss-libera-novo-salario-paternidade-de-ate-10-dias-veja-como-pedir.shtml",
-      "date": "2027-01-01T07:00:00.000Z",
-      "summary": "O INSS (Instituto Nacional do Seguro Social) passa a liberar o salário-paternidade de até dez dias a partir desta sexta-feira, 1º de janeiro. Aprovado em 2025 e sancionado pelo presidente Lula em março de 2026, o benefício e a licença-paternidade estendida for",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Salário mínimo sobe para R$ 1.743 nesta sexta (1º) e muda aposentadorias do INSS",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/salario-minimo-sobe-para-r-1743-nesta-sexta-1o-e-muda-aposentadorias-do-inss.shtml",
-      "date": "2027-01-01T07:00:00.000Z",
-      "summary": "O salário mínimo passa a ser de R$ 1.743 a partir desta sexta-feira, 1º de janeiro de 2027. O novo valor, definido por decreto do presidente Luiz Inácio Lula da Silva (PT) em 24 de dezembro, representa um aumento de R$ 122 em relação ao piso de 2026, de R$ 1.6",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Ano novo, regras novas: o que muda para MEIs, pequenas empresas, autônomos e quem quer se aposentar",
       "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/01/o-que-muda-para-meis-pequenas-empresas-autonomos-e-quem-quer-se-aposentar.ghtml",
       "date": "2027-01-01T06:00:00.000Z",
       "summary": "Agora no g1 A partir desta sexta-feira (1º), entram em vigor mudanças que afetam microempreendedores individuais, pequenas empresas, profissionais liberais e trabalhadores que planejam se aposentar. As alterações têm quatro origens: o avanço da reforma tributá",
       "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "China anuncia que tomará medidas contra EUA após proibição de carros chineses até 2042",
-      "link": "https://g1.globo.com/carros/noticia/2027/01/01/china-anuncia-que-tomara-medidas-contra-eua-apos-proibicao-de-carros-chineses-ate-2042.ghtml",
-      "date": "2027-01-01T04:37:12.000Z",
-      "summary": "A China afirmou nesta sexta-feira (1º) que vai retaliar os Estados Unidos após o presidente Donald Trump sancionar uma lei que proíbe a venda de carros chineses no mercado americano pelo menos até 2042. 🗒️Tem alguma sugestão de reportagem? Envie para o g1 Um ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Elmano de Freitas, no Ceará, enfrenta desafio de se desvincular da imagem de Camilo Santana",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/elmano-de-freitas-no-ceara-enfrenta-desafio-de-se-desvincular-da-imagem-de-camilo-santana.shtml",
-      "date": "2027-01-01T02:00:00.000Z",
-      "summary": "O governador reeleito do Ceará, Elmano de Freitas (PT), terá como desafio em seu segundo mandato criar uma identidade própria que vá além do padrinho político Camilo Santana (PT). Diante de um Ciro Gomes (PSDB) que tende a se recolher após a derrota nas urnas ",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Tarcísio 2 tem de investir R$ 342 mi por dia e cumprir uma promessa por semana para atender plano eleitoral",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/poder/2026/12/tarcisio-2-tem-de-investir-r-342-mi-por-dia-e-cumprir-uma-promessa-por-semana-para-atender-plano-eleitoral.shtml",
-      "date": "2027-01-01T02:00:00.000Z",
-      "summary": "O governador de São Paulo, Tarcísio de Freitas (Republicanos), começa o mandato que pretende cacifá-lo para a disputa pela Presidência com uma lista de 216 promessas para cumprir nos próximos quatro anos, segundo levantamento feito pela Folha a partir do plano",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Grandes bancos perdem valor de mercado na B3 em 2026, mas Itaú destoa",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/grandes-bancos-perdem-valor-de-mercado-na-b3-em-2026-mas-itau-destoa/",
-      "date": "2027-01-01T01:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Construtora de SC prevê faturar R$ 300 milhões com obras de data centers",
-      "link": "https://www.estadao.com.br/economia/coluna-da-broad/construtora-de-sc-preve-faturar-r-300-milhoes-com-obras-de-data-centers/",
-      "date": "2027-01-01T00:59:00.000Z",
-      "summary": "",
-      "source": "Estadão",
       "cat": "economia",
       "type": "imprensa"
     },
@@ -317,57 +425,12 @@
       "type": "imprensa"
     },
     {
-      "title": "Daniel Vorcaro tem alta e deixa hospital em Brasília após dois dias internado com dores abdominais",
-      "link": "https://www.estadao.com.br/politica/daniel-vorcaro-tem-alta-e-deixa-hospital-em-brasilia-apos-dois-dias-internado-com-dores-abdominais-npr/",
-      "date": "2026-12-31T23:57:34.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Após governo dar início a processo de reciprocidade, UE diz que continuará dialogando com o Brasil",
-      "link": "https://www.estadao.com.br/economia/apos-governo-dar-inicio-a-processo-de-reciprocidade-ue-diz-que-continuara-dialogando-com-o-brasil/",
-      "date": "2026-12-31T23:22:13.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Olavo Noleto será secretário-executivo da Secom",
-      "link": "https://www.poder360.com.br/poder-governo/olavo-noleto-sera-secretario-executivo-da-secom/",
-      "date": "2026-12-31T23:00:46.000Z",
-      "summary": "Presidente da ABDI voltará ao cargo que ocupou durante governo da ex-presidente Dilma Rousseff; ministério será comandado por Reginaldo Lopes",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Bolsas dos EUA têm perdas de até 2,76% na última semana do ano",
-      "link": "https://www.poder360.com.br/poder-economia/bolsas-dos-eua-tem-perdas-de-ate-276-na-ultima-semana-do-ano/",
-      "date": "2026-12-31T22:42:24.000Z",
-      "summary": "Nasdaq registra o pior desempenho entre 11 índices analisados; bolsa alemã lidera os ganhos, com alta de 1,06%, e Ibovespa sobe 0,67%",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Venezuela: um ano de transição sob tutela dos EUA e sem eleições",
       "link": "https://www.dw.com/pt-br/venezuela-um-ano-de-transição-sob-tutela-dos-eua-e-sem-eleições/a-80327683?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2026-12-31T21:08:00.000Z",
       "summary": "Um ano após a captura de Maduro, reformas econômicas avançam no país, mas democratização segue sem prazo. Quais são os limites e riscos do modelo imposto pelos EUA?",
       "source": "DW Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Kassab trata filiação de senador do PL como certa e prevê ampliação da bancada",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2026/12/kassab-trata-filiacao-de-senador-do-pl-como-certa-e-preve-ampliacao-da-bancada.shtml",
-      "date": "2026-12-31T21:00:00.000Z",
-      "summary": "O presidente do PSD, Gilberto Kassab, agora ministro das Cidades do governo Lula (PT), trata a filiação do senador Eduardo Gomes (PL-TO) como certa e garante a aliados que a bancada do partido no Senado ficará com seis integrantes em 2027. Leia mais (12/31/202",
-      "source": "Folha",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -384,15 +447,6 @@
       "link": "https://g1.globo.com/politica/noticia/2026/12/31/substituto-de-marina-diz-que-nao-havera-retrocessos-na-politica-ambiental-e-que-espera-contar-com-conselhos-de-ex-ministra.ghtml",
       "date": "2026-12-31T18:39:08.000Z",
       "summary": "Escolhido pelo presidente Luiz Inácio Lula da Silva (PT) para comandar o Ministério do Meio Ambiente no quarto mandato, o ex-senador Jorge Viana afirmou nesta quinta-feira (31) que \"não haverá retrocessos\" na política ambiental conduzida por Marina Silva e dis",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Gleisi Hoffmann revela retirada de tumor do intestino: 'Agora eu volto à ativa'",
-      "link": "https://g1.globo.com/politica/noticia/2026/12/31/gleisi-hoffmann-revela-retirada-de-tumor-do-intestino-agora-eu-volto-a-ativa.ghtml",
-      "date": "2026-12-31T18:35:35.000Z",
-      "summary": "Gleisi Hoffmann revela retirada de tumor do intestino A deputada Gleisi Hoffmann (PT-PR) revelou nesta quinta-feira (31) que passou por uma cirurgia de emergência para a retirada de um tumor no intestino e concluiu, neste mês de dezembro, um tratamento com qui",
       "source": "g1",
       "cat": "politica",
       "type": "imprensa"
@@ -420,24 +474,6 @@
       "link": "https://www.bbc.com/portuguese/articles/cmjeewkpkdd2o?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-31T16:44:57.000Z",
       "summary": "A medida, uma das ações mais drásticas do governo Washington em relação à indústria automobilística em décadas, surge na sequência de preocupações com segurança nacional e empregos.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "A resposta de Marina a Lula após ser preterida no Meio Ambiente: 'Concordar que estou cansada seria concordar que estou cansada de viver'",
-      "link": "https://www.bbc.com/portuguese/articles/c64gg9km0pkxo?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T15:49:07.000Z",
-      "summary": "Ex-ministra rebateu declaração do presidente de que estaria cansada de ocupar o cargo, agradeceu pelo apoio recebido durante o governo e deixou um alerta sobre o futuro da política ambiental brasileira.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "'Em Cuba, quem manda não é um homem só': partido, militares e família Castro sob pressão máxima dos EUA",
-      "link": "https://www.bbc.com/portuguese/articles/cmy44l7llv49o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T12:02:18.000Z",
-      "summary": "Especialista afirma que Trump não conseguiu rachar a elite cubana e o ataque desta segunda não deve mudar esse cenário. Poder no país é constituído por aliança institucional entre o Partido Comunista, a cúpula militar e a família Castro.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -485,15 +521,6 @@
       "summary": "Além de organizar a casa para seu novo — e último — governo, Lula também pode estar colocando à prova alguns nomes de olho em sua sucessão, ainda que pareça cedo para falar em 2030.",
       "source": "BBC News Brasil",
       "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Após ficar fora do governo, Marina reage à fala de Lula sobre estar cansada",
-      "link": "https://www.estadao.com.br/politica/apos-ficar-fora-do-governo-marina-reage-a-fala-de-lula-sobre-estar-cansada-npr/",
-      "date": "2026-12-31T05:19:46.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
       "type": "imprensa"
     },
     {
@@ -578,15 +605,6 @@
       "type": "oficial"
     },
     {
-      "title": "Moraes mantém pena de Bolsonaro apesar da Lei da Dosimetria",
-      "link": "https://www.dw.com/pt-br/moraes-mantém-pena-de-bolsonaro-apesar-da-lei-da-dosimetria/a-80323141?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-30T18:32:00.000Z",
-      "summary": "Ministro do STF rejeita pedido da defesa para reduzir condenação de 27 anos e três meses. Decisão considera que crimes foram cometidos em contextos distintos.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Lei prorroga prazo para estados usarem recursos destinados à internet em escolas públicas",
       "link": "https://www.camara.leg.br/noticias/1333220-lei-prorroga-prazo-para-estados-usarem-recursos-destinados-a-internet-em-escolas-publicas",
       "date": "2026-12-30T18:18:00.000Z",
@@ -614,15 +632,6 @@
       "type": "oficial"
     },
     {
-      "title": "Lei antidesmatamento da UE entra em vigor após dois adiamentos",
-      "link": "https://www.dw.com/pt-br/lei-antidesmatamento-da-ue-entra-em-vigor-após-dois-adiamentos/a-80320854?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-30T13:12:00.000Z",
-      "summary": "Regulamento proíbe importação de produtos oriundos de áreas desmatadas após 31 de dezembro de 2020 e vale para soja, café, cacau e carne bovina, entre outros.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "Haiti rumo a 2027: segurança \"tem melhoras\", mas paz ainda não está garantida",
       "link": "https://news.un.org/feed/view/pt/story/2026/12/1855278",
       "date": "2026-12-30T12:00:00.000Z",
@@ -632,30 +641,21 @@
       "type": "oficial"
     },
     {
+      "title": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
+      "link": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-30T11:46:01.000Z",
+      "summary": "Em 2023, o Dalai Lama reconheceu publicamente a criança como a mais recente reencarnação de Bogd, a figura mais importante do budismo tibetano na Mongólia.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
       "title": "BC divulga Estatísticas Fiscais à imprensa",
       "link": "https://www.bcb.gov.br//detalhenoticia/21378/nota",
       "date": "2026-12-30T11:33:04.000Z",
       "summary": "",
       "source": "Banco Central",
       "cat": "economia",
-      "type": "oficial"
-    },
-    {
-      "title": "Por que a economia de Cuba está em colapso",
-      "link": "https://www.dw.com/pt-br/por-que-a-economia-de-cuba-está-em-colapso/a-80316086?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2026-12-29T15:42:00.000Z",
-      "summary": "País enfrenta pior crise econômica em décadas, marcada por apagões, inflação e escassez de alimentos. Bloqueio americano de combustíveis agrava situação e dificulta recuperação.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Chefe da ONU diz que \"força da lei\" deve prevalecer na crise entre EUA e Cuba",
-      "link": "https://news.un.org/feed/view/pt/story/2026/12/1855266",
-      "date": "2026-12-29T12:00:00.000Z",
-      "summary": "Em sessão de emergência do Conselho de Segurança, António Guterres adverte para “perigosa escalada” regional; com relações diplomáticas rompidas por Cuba, prioridade agora é evitar novos confrontos e proteger a população cubana.",
-      "source": "ONU News",
-      "cat": "internacional",
       "type": "oficial"
     },
     {
@@ -705,7 +705,6 @@
     }
   ],
   "errors": [
-    "IPCA 12m (SGS 13522): HTTP 304",
     "feed CNN Brasil: HTTP 404",
     "feed CNN Brasil: HTTP 404"
   ]
