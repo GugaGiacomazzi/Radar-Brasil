@@ -1,10 +1,10 @@
 {
-  "updated": "2027-01-02T07:07:37.844Z",
+  "updated": "2027-01-02T14:40:18.645Z",
   "market": {
     "ibov": {
       "price": 168104.05,
       "pct": -0.07,
-      "time": "2027-01-02T07:07:33.419Z",
+      "time": "2027-01-02T14:40:12.048Z",
       "history": [
         {
           "d": "2026-12-03",
@@ -133,16 +133,205 @@
   },
   "news": [
     {
-      "title": "GWM Tank 300 vira flex sem perder a vocação de jipão; g1 testou na cidade e na trilha",
-      "link": "https://g1.globo.com/carros/noticia/2027/01/02/gwm-tank-300-vira-flex-sem-perder-a-vocacao-de-jipao-g1-testou-na-cidade-e-na-trilha.ghtml",
-      "date": "2027-01-02T07:00:00.000Z",
-      "summary": "GWM Tank 300 Flex Carlos Cereijo/g1 Carros refletem os gostos e as preferências de seus proprietários, sobretudo nos segmentos de preços mais altos. Desfilar com um jipão pela cidade é dizer ao mundo, mesmo que de forma indireta, que o motorista gosta de avent",
+      "title": "Reforma tributária: veja as regras para nano, microempreendedores, empresas do Simples e saiba quem precisa de CNPJ técnico",
+      "link": "https://g1.globo.com/economia/noticia/2027/01/02/reforma-tributaria-veja-as-regras-para-nano-microempreendedores-empresas-do-simples-e-saiba-quem-precisa-de-cnpj-tecnico.ghtml",
+      "date": "2027-01-02T14:37:34.000Z",
+      "summary": "A reforma tributária sobre o consumo teve seu início adiado para março, quando começa efetivamente a cobrança da CBS do governo federal, com alíquota de 10,5%, e o IBS dos estados e municípios, com alíquota marginal neste ano. Entretanto, os empresários têm al",
       "source": "g1",
       "cat": "economia",
       "type": "imprensa"
     },
     {
-      "title": "Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor é recorde",
+      "title": "Macron convoca conselho de defesa após ataque de Israel e EUA",
+      "link": "https://www.poder360.com.br/poder-internacional/macron-convoca-conselho-de-defesa-apos-ataque-de-israel-e-eua/",
+      "date": "2027-01-02T14:32:54.000Z",
+      "summary": "Presidente da França também pediu ao Irã que não intensifique a guerra e volte às negociações",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Irã pede que vizinhos não apoiem ofensiva de EUA e Israel",
+      "link": "https://www.poder360.com.br/poder-internacional/ira-pede-que-vizinhos-nao-apoiem-ofensiva-de-eua-e-israel/",
+      "date": "2027-01-02T14:29:51.000Z",
+      "summary": "Governo iraniano citou obrigações internacionais após retomada dos bombardeios confirmada por Trump e Israel",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ataques dos EUA e de Israel deixam 97 mortos e 389 feridos, diz Irã",
+      "link": "https://www.poder360.com.br/poder-internacional/ataques-dos-eua-e-de-israel-deixam-97-mortos-e-389-feridos-diz-ira/",
+      "date": "2027-01-02T14:23:44.000Z",
+      "summary": "Ministério da Saúde iraniano informa que 215 pessoas permanecem hospitalizadas; presidente promete resposta “esmagadora”",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Conflito no Oriente Médio pode deixar mundo mais perto de recessão, alerta economista",
+      "link": "https://g1.globo.com/economia/noticia/2027/01/02/conflito-no-oriente-medio-pode-deixar-mundo-mais-perto-de-recessao-alerta-economista.ghtml",
+      "date": "2027-01-02T14:14:59.000Z",
+      "summary": "Economista Mohamed El-Erian afirmou, em entrevista à BBC Radio 4, que a alta dos preços da energia, dos juros dos financiamentos imobiliários e da inflação deve aumentar a pressão sobre o custo de vida. Reuters via BBC A recente escalada de tensões entre os EU",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Após impasse diplomático, novo embaixador dos EUA embarca com a família para o Brasil",
+      "link": "https://g1.globo.com/politica/noticia/2027/01/02/apos-impasse-diplomatico-novo-embaixador-dos-eua-embarca-com-a-familia-para-o-brasil.ghtml",
+      "date": "2027-01-02T13:56:14.000Z",
+      "summary": "O diplomata Daniel Perez, novo embaixador dos Estados Unidos em Brasília, embarcou com a família para o Brasil Reprodução/X O novo embaixador dos Estados Unidos no Brasil, Daniel Perez, embarcou neste sábado (2) com a família para o país para assumir a represe",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Conflito no Oriente Médio pode deixar mundo mais perto de recessão, alerta economista",
+      "link": "https://www.bbc.com/portuguese/articles/cmx22qwyg40eo?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T13:47:37.000Z",
+      "summary": "O aumento dos custos de energia e das taxas de hipoteca é \"quase inevitável\" se a recente escalada de tensões entre os EUA, Israel e Irã continuar, afirma o professor Mohamed El-Erian.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Os 8 países que foram palco de ataques dos EUA desde a volta de Trump",
+      "link": "https://www.dw.com/pt-br/os-8-países-que-foram-palco-de-ataques-dos-eua-desde-a-volta-de-trump/a-80309690?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2027-01-02T13:18:00.000Z",
+      "summary": "Da Somália a Cuba, da Venezuela ao Irã. Presidente ampliou uso do poder militar americano desde que retornou ao poder em 2025, apesar de promessa de campanha de que não iniciaria \"novas guerras\".",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo Lula fala em pente-fino desde 2023; iniciativas anteriores falharam",
+      "link": "https://www.poder360.com.br/poder-governo/governo-lula-fala-em-pente-fino-desde-2023-iniciativas-anteriores-falharam/",
+      "date": "2027-01-02T13:00:02.000Z",
+      "summary": "União gastou R$ 86 bilhões a mais que o esperado com benefícios de 2023 a 2025; governo agora estima economizar R$ 16 bi em 2027",
+      "source": "Poder360",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "'Guerra de liminares': Fachin quer reunião de comissão para tentar consenso sobre mudanças no regimento do STF",
+      "link": "https://g1.globo.com/politica/noticia/2027/01/02/guerra-de-liminares-fachin-quer-reuniao-de-comissao-para-tentar-consenso-sobre-mudancas-no-regimento-do-stf.ghtml",
+      "date": "2027-01-02T12:47:58.000Z",
+      "summary": "O presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, propôs neste sábado (2), aos integrantes da Comissão de Regimento da Corte, a realização de uma reunião para analisar as propostas de alteração regimental apresentadas recentemente. Ainda n",
+      "source": "g1",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Ataques dos EUA afetam transporte aéreo em países do Oriente Médio, com voos cancelados",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/ataques-dos-eua-afetam-transporte-aereo-em-paises-do-oriente-medio-com-voos-cancelados.shtml",
+      "date": "2027-01-02T12:35:00.000Z",
+      "summary": "O transporte aéreo no Oriente Médio sofreu fortes transtornos neste sábado (2), quando uma onda de ataques dos EUA e de Israel contra o Irã forçou o fechamento parcial do espaço aéreo da região em um dos períodos de viagem mais movimentados do ano. Leia mais (",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Análise: Trump reacende a guerra com o Irã e se prepara para o confronto com o Congresso",
+      "link": "https://www.bbc.com/portuguese/articles/crkggqpkppv0o?at_medium=RSS&at_campaign=rss",
+      "date": "2027-01-02T12:21:26.000Z",
+      "summary": "O presidente lançou grandes ações militares em Cuba e no Irã poucos dias antes de os democratas assumirem o controle do Congresso, escreve Anthony Zurcher.",
+      "source": "BBC News Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Petrobras reduz preço do querosene de aviação em 20,9% para distribuidoras",
+      "link": "https://g1.globo.com/economia/noticia/2027/01/02/petrobras-reduz-preco-do-querosene-de-aviacao-em-20percent-para-distribuidoras.ghtml",
+      "date": "2027-01-02T12:12:11.000Z",
+      "summary": "Viagem de avião com crianças e adolescentes deve ter cuidado redobrado com documentos de autorização Pexels/Reprodução A Petrobras reduziu em 20,9% o preço médio de venda do querosene de aviação (QAV) às distribuidoras. O novo valor entrou em vigor nesta sexta",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "O estranho gosto pelas ditaduras",
+      "link": "https://www.estadao.com.br/politica/fernando-schuler/o-estranho-gosto-pelas-ditaduras/",
+      "date": "2027-01-02T12:00:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "EUA suspendem apoio a navios no estreito de Hormuz após novos ataques ao Irã, diz agência",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/eua-suspendem-apoio-a-navios-no-estreito-de-hormuz-apos-novos-ataques-ao-ira-diz-agencia.shtml",
+      "date": "2027-01-02T11:57:00.000Z",
+      "summary": "As Forças Armadas dos EUA informaram a empresas de navegação neste sábado que suspenderam o apoio de segurança a embarcações que pretendem cruzar o estreito de Hormuz, depois que Washington lançou novos ataques aéreos contra o Irã. A informação é da Bloomberg ",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "O que se sabe sobre os novos ataques de EUA e Israel contra o Irã",
+      "link": "https://www.dw.com/pt-br/o-que-se-sabe-sobre-os-novos-ataques-de-eua-e-israel-contra-o-irã/a-80335135?maca=bra-rss-br-all-1030-xml-mrss",
+      "date": "2027-01-02T11:56:00.000Z",
+      "summary": "Dois dias antes da posse de novo Congresso dominado pela oposição democrata, Trump ordena uma nova e ampla ofensiva contra o Irã, com forças mirando figuras do regime.",
+      "source": "DW Brasil",
+      "cat": "internacional",
+      "type": "imprensa"
+    },
+    {
+      "title": "Nova ofensiva de EUA e Israel contra o Irã reacende temor de petróleo a US$ 100",
+      "link": "https://g1.globo.com/economia/noticia/2027/01/02/nova-ofensiva-de-eua-e-israel-contra-o-ira-reacende-temor-de-petroleo-a-us-100.ghtml",
+      "date": "2027-01-02T11:25:23.000Z",
+      "summary": "Vista de Teerã após os Estados Unidos e Israel lançarem novos ataques, em Teerã, Irã, 2 de janeiro de 2027 Majid Asgaripour/WANA (West Asia News Agency) via REUTERS Os novos ataques dos Estados Unidos e de Israel contra o Irã elevaram o risco de uma nova inter",
+      "source": "g1",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "'Brasil gasta muito mais com beleza do que o PIB sugeriria', diz presidente da Unilever",
+      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/painelsa/2027/01/brasil-gasta-muito-mais-com-beleza-do-que-o-pib-sugeriria-diz-presidente-da-unilever.shtml",
+      "date": "2027-01-02T10:00:00.000Z",
+      "summary": "Segundo Thais Hagge, presidente da vertical de beleza e cuidados da Unilever para a América Latina, o brasileiro não para de gastar com bem-estar e cosméticos mesmo em meio ao aperto financeiro das famílias. Leia mais (01/02/2027 - 07h00)",
+      "source": "Folha",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Júlia Zanatta quer derrubar portaria do MEC sobre composição de Fórum de Educação",
+      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/painel/2027/01/julia-zanatta-quer-derrubar-portaria-do-mec-sobre-composicao-de-forum-de-educacao.shtml",
+      "date": "2027-01-02T09:00:00.000Z",
+      "summary": "A deputada federal Júlia Zanatta (PL-SC) apresentou um projeto de decreto legislativo para sustar uma portaria do Ministério da Educação (MEC) que trata da composição do Fórum Nacional de Educação. Leia mais (01/02/2027 - 06h00)",
+      "source": "Folha",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula fixou dois critérios para indicar ministro do STF: Confiança pessoal e certeza de aprovação",
+      "link": "https://www.estadao.com.br/politica/coluna-do-estadao/lula-fixou-dois-criterios-para-indicar-ministro-do-stf-confianca-pessoal-e-certeza-de-aprovacao/",
+      "date": "2027-01-02T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Lula terá mais espaço para governar e ala radical do bolsonarismo ficará isolada, diz Abranches",
+      "link": "https://www.estadao.com.br/politica/lula-tera-mais-espaco-para-governar-e-ala-radical-do-bolsonarismo-ficara-isolada-diz-abranches/",
+      "date": "2027-01-02T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "politica",
+      "type": "imprensa"
+    },
+    {
+      "title": "Preço dos imóveis perde para a inflação em SP em 2026, enquanto estoque cresce 36%",
+      "link": "https://www.estadao.com.br/economia/negocios/preco-imoveis-inflacao-sp-estoque-cresce/",
+      "date": "2027-01-02T08:30:00.000Z",
+      "summary": "",
+      "source": "Estadão",
+      "cat": "economia",
+      "type": "imprensa"
+    },
+    {
+      "title": "Governo paga R$ 46,1 bilhões em emendas parlamentares em 2026; valor nominal é recorde",
       "link": "https://g1.globo.com/politica/noticia/2027/01/02/governo-paga-r-461-bilhoes-em-emendas-parlamentares-em-2026-valor-e-recorde.ghtml",
       "date": "2027-01-02T03:00:00.000Z",
       "summary": "Torres do Prédio do Congresso Nacional, na Esplanada dos Ministérios, no dia 13 de julho de 2026 Rafa Neddermeyer/Agência Brasil O ano de 2026 bateu recorde de emendas parlamentares pagas pelo governo federal. Ao todo, foram R$ 46,12 bilhões, entre emendas do ",
@@ -151,21 +340,12 @@
       "type": "imprensa"
     },
     {
-      "title": "China e Rússia enviam representantes de nível mais alto que os EUA para a posse de Lula",
+      "title": "Posse de Lula: China e Rússia enviam representantes de nível mais alto que o dos designados pelos EUA",
       "link": "https://g1.globo.com/politica/noticia/2027/01/02/china-e-russia-enviam-representantes-de-nivel-mais-alto-que-os-eua-para-a-posse-de-lula.ghtml",
       "date": "2027-01-02T03:00:00.000Z",
-      "summary": "Presidente Luiz Inácio Lula da Silva Ricardo Stuckert. O governo chinês vai enviar para a posse do presidente Luiz Inácio Lula da Silva (PT), marcada para a próxima terça-feira (5), um representante no nível de vice-chefe de governo. O nome ainda não foi divul",
+      "summary": "O governo chinês vai enviar para a posse do presidente Luiz Inácio Lula da Silva (PT), marcada para a próxima terça-feira (5), um representante no nível de vice-chefe de governo. O nome ainda não foi divulgado. Maior comprador e maior fornecedor do Brasil, a C",
       "source": "g1",
       "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Abono salarial PIS/Pasep 2027: veja calendário, quem tem direito e as regras para receber",
-      "link": "https://g1.globo.com/trabalho-e-carreira/noticia/2027/01/02/abono-salarial-pispasep-2027-calendario-de-pagamentos.ghtml",
-      "date": "2027-01-02T03:00:00.000Z",
-      "summary": "Antigo PIS/Pasep: novo lote de dinheiro esquecido começa a ser pago nesta sexta (25) Quem trabalhou com carteira assinada em 2025 pode ter direito a receber o abono salarial em 2027. Os pagamentos começam em 15 de fevereiro e seguem até 16 agosto, conforme cal",
-      "source": "g1",
-      "cat": "economia",
       "type": "imprensa"
     },
     {
@@ -196,51 +376,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Economistas propõem rever reservas internacionais e dizem que câmbio virou 'bet de luxo'",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/mercado/2027/01/economistas-propoem-rever-reservas-internacionais-e-dizem-que-cambio-virou-bet-de-luxo.shtml",
-      "date": "2027-01-02T02:00:00.000Z",
-      "summary": "Um estudo liderado pelo economista José Roberto Afonso propõe rever alguns dogmas do mercado de câmbio, como o patamar atual de reservas brasileiras em moeda estrangeira e a regulação de fluxos de capitais e derivativos, contratos negociados na Bolsa que ele c",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Colunistas do C-Level recomendam cautela e adaptação na preparação para 2027",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://c-level.folha.uol.com.br/negocios/2027/01/colunistas-do-c-level-recomendam-cautela-e-adaptacao-na-preparacao-para-2027.shtml",
-      "date": "2027-01-02T02:00:00.000Z",
-      "summary": "Economia mais fraca, juros altos, a entrada em vigor da reforma tributária, a adaptação à escala 5x2 e o avanço da inteligência artificial formam o cenário que empreendedores e profissionais irão enfrentar em 2027. Leia mais (01/01/2027 - 23h00)",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "A genialidade do calendário",
-      "link": "https://redir.folha.com.br/redir/online/mercado/rss091/*https://www1.folha.uol.com.br/colunas/sergio-zimerman/2027/01/a-genialidade-do-calendario.shtml",
-      "date": "2027-01-02T02:00:00.000Z",
-      "summary": "Você já imaginou como seria a nossa vida se não existisse o Ano-Novo? Se os dias simplesmente se sucedessem, sem que houvesse um momento em que pudéssemos dizer que um ciclo terminou e outro começou? Entre 31 de dezembro e 1º de janeiro passam-se apenas 24 hor",
-      "source": "Folha",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "ONU aprova orçamento de US$ 3,39 bilhões com cortes",
-      "link": "https://www.poder360.com.br/poder-internacional/onu-aprova-orcamento-de-us-339-bilhoes-com-cortes/",
-      "date": "2027-01-02T01:52:37.000Z",
-      "summary": "Verba para 2027 estabelece congelamento de salários por 2 anos e altera benefícios concedidos a funcionários internacionais",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Chegou a hora de uma nova realidade no Oriente Médio, diz Eisenkot",
-      "link": "https://www.poder360.com.br/poder-internacional/chegou-a-hora-de-uma-nova-realidade-no-oriente-medio-diz-eisenkot/",
-      "date": "2027-01-02T01:34:27.000Z",
-      "summary": "Primeiro-ministro israelense afirma que retomada das operações militares contra o Irã “pode ser um esforço prolongado”",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Sem reformas estruturais, estamos caminhando para a recessão, a inflação ou ambas",
       "link": "https://www.estadao.com.br/economia/jose-marcio-camargo/sem-reformas-estruturais-estamos-caminhando-para-a-recessao-a-inflacao-ou-ambas/",
       "date": "2027-01-02T01:00:00.000Z",
@@ -255,24 +390,6 @@
       "date": "2027-01-02T00:45:11.000Z",
       "summary": "",
       "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Grandes economias devem resistir ao impacto da IA no emprego em 2027",
-      "link": "https://www.poder360.com.br/poder-economia/grandes-economias-devem-resistir-ao-impacto-da-ia-no-emprego-em-2027/",
-      "date": "2027-01-02T00:18:04.000Z",
-      "summary": "Pesquisa do “Financial Times” indica que 55% dos economistas esperam estabilidade ou pouca variação nas vagas",
-      "source": "Poder360",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Irã reage a ataque dos EUA e lança mísseis contra Israel",
-      "link": "https://www.poder360.com.br/poder-internacional/ira-reage-a-ataque-dos-eua-e-lanca-misseis-contra-israel/",
-      "date": "2027-01-02T00:02:42.000Z",
-      "summary": "O presidente Donald Trump anunciou uma nova ofensiva contra o território iraniano; nas redes sociais, fez novas ameaças",
-      "source": "Poder360",
       "cat": "politica",
       "type": "imprensa"
     },
@@ -313,15 +430,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Cuba, ilha de símbolos",
-      "link": "https://redir.folha.com.br/redir/online/poder/rss091/*https://www1.folha.uol.com.br/colunas/demetriomagnoli/2027/01/cuba-ilha-de-simbolos.shtml",
-      "date": "2027-01-01T21:14:00.000Z",
-      "summary": "O ataque dos EUA a Cuba nasceu da frustração. Durante meses, sem sucesso, Rubio e a CIA procuraram uma Delcy Rodríguez cubana. Descobriram, como reconheceu o secretário de Estado, que Cuba não é uma Venezuela -e isso em vários sentidos. Leia mais (01/01/2027 -",
-      "source": "Folha",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Medo de novos ataques dos EUA ainda paira sobre Havana",
       "link": "https://www.dw.com/pt-br/medo-de-novos-ataques-dos-eua-ainda-paira-sobre-havana/a-80332974?maca=bra-rss-br-all-1030-xml-mrss",
       "date": "2027-01-01T21:03:00.000Z",
@@ -331,54 +439,9 @@
       "type": "imprensa"
     },
     {
-      "title": "Juristas elogiam proposta de Fux de limitar decisões individuais, mas criticam fim de Turmas do STF",
-      "link": "https://www.estadao.com.br/politica/juristas-elogiam-proposta-de-fux-de-limitar-decisoes-individuais-mas-criticam-fim-de-turmas-do-stf/",
-      "date": "2027-01-01T21:00:00.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Posse Lula: 133 países e 37 organismos internacionais confirmam presença; veja lista completa",
-      "link": "https://g1.globo.com/politica/noticia/2027/01/01/posse-lula-133-paises-e-37-organismos-internacionais-confirmam-presenca-veja-lista-completa.ghtml",
-      "date": "2027-01-01T20:52:15.000Z",
-      "summary": "Presidente Luiz Inácio Lula da Silva (PT) no Palácio do Planalto. Ricardo Stuckert A posse do presidente Luiz Inácio Lula da Silva (PT), na terça-feira (5), em Brasília, já tem presença confirmada de 170 delegações, entre representantes de 133 países e 37 orga",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "O retorno do financiamento empresarial: por que dizer sim, mas com regras claras",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/o-retorno-do-financiamento-empresarial-por-que-dizer-sim-mas-com-regras-claras/",
-      "date": "2027-01-01T20:28:43.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "O que as bibliotecas australianas ensinam ao Brasil",
-      "link": "https://www.estadao.com.br/politica/blog-do-fausto-macedo/o-que-as-bibliotecas-australianas-ensinam-ao-brasil/",
-      "date": "2027-01-01T20:10:14.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
       "title": "Salário-paternidade começa a valer nesta sexta-feira; veja quem tem direito ao benefício",
       "link": "https://www.estadao.com.br/economia/salario-paternidade-comeca-a-valer-nesta-sexta-feira-veja-quem-tem-direito-ao-beneficio/",
       "date": "2027-01-01T19:41:04.000Z",
-      "summary": "",
-      "source": "Estadão",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Por que marcas decidiram diversificar portfólio apostando no segmento de tranças em 2026",
-      "link": "https://www.estadao.com.br/economia/governanca/por-que-marcas-decidiram-diversificar-portfolio-apostando-no-segmento-de-trancas-em-2026/",
-      "date": "2027-01-01T18:30:00.000Z",
       "summary": "",
       "source": "Estadão",
       "cat": "economia",
@@ -403,42 +466,6 @@
       "type": "imprensa"
     },
     {
-      "title": "Lula veta regra que pouparia Congresso e Judiciário de cortar gastos para atingir meta fiscal",
-      "link": "https://g1.globo.com/politica/noticia/2027/01/01/lula-veta-regra-que-pouparia-congresso-e-judiciario-de-cortar-gastos-para-atingir-meta-fiscal.ghtml",
-      "date": "2027-01-01T16:07:50.000Z",
-      "summary": "O presidente Luiz Inácio Lula da Silva (PT) vetou nesta quinta-feira (31) uma regra da Lei de Diretrizes Orçamentárias (LDO) de 2027 que previa que o Executivo arcasse sozinho com contingenciamento de gastos feitos para levar o resultado das contas públicas ao",
-      "source": "g1",
-      "cat": "politica",
-      "type": "imprensa"
-    },
-    {
-      "title": "Ataques israelenses deixam mais de dez mortos em Gaza no 1° dia do ano",
-      "link": "https://www.dw.com/pt-br/ataques-israelenses-deixam-mais-de-dez-mortos-em-gaza-no-1°-dia-do-ano/a-80331868?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2027-01-01T14:49:00.000Z",
-      "summary": "Entre as vítimas estão sete integrantes de uma mesma família, incluindo uma criança de 4 anos. Mortes elevam para pelo menos 100 o número de palestinos mortos desde a posse do primeiro-ministro Gadi Eisenkot.",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Mega da Virada 2026: confira os números sorteados; sete apostas ganharam",
-      "link": "https://g1.globo.com/loterias/mega-sena/noticia/2027/01/01/mega-da-virada-2026-resultado.ghtml",
-      "date": "2027-01-01T14:13:24.000Z",
-      "summary": "Mega da Virada 2026: veja os números sorteados O sorteio da Mega da Virada 2026 foi realizado na manhã desta sexta-feira (1). Em sua 18ª edição, o concurso especial de número 3100 tem prêmio de R$ 905.097.557,01. Sete apostas acertaram as seis dezenas da Mega ",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
-      "title": "Trump anuncia tarifa adicional de 10% sobre carros do Canadá",
-      "link": "https://www.dw.com/pt-br/trump-anuncia-tarifa-adicional-de-10-sobre-carros-do-canadá/a-80331218?maca=bra-rss-br-all-1030-xml-mrss",
-      "date": "2027-01-01T12:16:00.000Z",
-      "summary": "Pouco antes da virada do ano, presidente dos EUA anuncia elevação de 25% par 35% nas tarifas sobre carros e componentes automotivos canadenses. Premiê do Canadá diz que nova tarifa é \"totalmente injustificada\".",
-      "source": "DW Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "No Conselho de Segurança, Portugal promoverá diálogo e parcerias",
       "link": "https://news.un.org/feed/view/pt/story/2027/01/1855295",
       "date": "2027-01-01T12:00:00.000Z",
@@ -448,28 +475,10 @@
       "type": "oficial"
     },
     {
-      "title": "LISTA: veja os 10 carros de até R$ 200 mil com os maiores porta-malas",
-      "link": "https://g1.globo.com/carros/noticia/2027/01/01/lista-veja-os-10-carros-de-ate-r-200-mil-com-os-maiores-porta-malas.ghtml",
-      "date": "2027-01-01T08:00:00.000Z",
-      "summary": "Os 10 carros de até R$ 200 mil com maiores porta-malas arte/g1 Com a chegada das férias, o espaço no porta-malas vira até motivo de briga: quem vai poder levar mais bagagem na viagem? Em alguns carros, cabe pouco mais que uma mochila. Em outros, dá até para de",
-      "source": "g1",
-      "cat": "economia",
-      "type": "imprensa"
-    },
-    {
       "title": "Com João Campos e Rafael Fonteles, Lula completa lista de ministros de seu novo mandato",
       "link": "https://www.bbc.com/portuguese/articles/cm1dvvqzze1qo?at_medium=RSS&at_campaign=rss",
       "date": "2026-12-31T16:46:19.000Z",
       "summary": "Número de ministros no quarto mandato de Lula será recorde. Titulares das pastas e secretarias tomarão posse junto com o presidente, em 5 de janeiro.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
-      "title": "Por que Trump assinou lei que proíbe venda de carros chineses nos EUA até 2042",
-      "link": "https://www.bbc.com/portuguese/articles/cmjeewkpkdd2o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-31T16:44:57.000Z",
-      "summary": "A medida, uma das ações mais drásticas do governo Washington em relação à indústria automobilística em décadas, surge na sequência de preocupações com segurança nacional e empregos.",
       "source": "BBC News Brasil",
       "cat": "internacional",
       "type": "imprensa"
@@ -637,15 +646,6 @@
       "type": "oficial"
     },
     {
-      "title": "Por que menino de 11 anos escolhido como líder budista na Mongólia provoca a ira da China",
-      "link": "https://www.bbc.com/portuguese/articles/ck200lveqq22o?at_medium=RSS&at_campaign=rss",
-      "date": "2026-12-30T11:46:01.000Z",
-      "summary": "Em 2023, o Dalai Lama reconheceu publicamente a criança como a mais recente reencarnação de Bogd, a figura mais importante do budismo tibetano na Mongólia.",
-      "source": "BBC News Brasil",
-      "cat": "internacional",
-      "type": "imprensa"
-    },
-    {
       "title": "BC divulga Estatísticas Fiscais à imprensa",
       "link": "https://www.bcb.gov.br//detalhenoticia/21378/nota",
       "date": "2026-12-30T11:33:04.000Z",
@@ -701,6 +701,7 @@
     }
   ],
   "errors": [
+    "Dívida R$ (SGS 13761): HTTP 304",
     "feed CNN Brasil: HTTP 404",
     "feed CNN Brasil: HTTP 404"
   ]
